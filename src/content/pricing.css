@@ -1,0 +1,1051 @@
+/* =========================================
+   GENERAL RESET
+========================================= */
+
+.dec-section,
+.dec-section * {
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif !important;
+}
+
+.dec-section {
+    --dec-background: #f1f5fa;
+    --dec-heading: #0b1730;
+    --dec-text: #31415d;
+    --dec-border: #d7e0ea;
+    --dec-blue: #80b5ff;
+    --dec-green: #08b653;
+    --dec-highlight: #d9e6fa;
+
+    width: 100%;
+    margin: 0;
+    padding: 100px 24px 105px;
+    overflow: hidden;
+    background: var(--dec-background);
+    color: var(--dec-text);
+}
+
+.dec-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.dec-heading {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.dec-heading h2 {
+    margin: 0 0 16px;
+    color: var(--dec-heading);
+    font-size: clamp(38px, 4vw, 56px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+.dec-heading p {
+    margin: 0;
+    color: #53627a;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.dec-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #a9b8ca #e6edf5;
+}
+
+.dec-table-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.dec-table-wrapper::-webkit-scrollbar-track {
+    background: #e6edf5;
+    border-radius: 20px;
+}
+
+.dec-table-wrapper::-webkit-scrollbar-thumb {
+    background: #a9b8ca;
+    border-radius: 20px;
+}
+
+.dec-table {
+    width: 100%;
+    min-width: 980px;
+}
+
+/* =========================================
+   TABLE ROWS
+========================================= */
+
+.dec-row {
+    display: grid;
+    grid-template-columns:
+        minmax(310px, 1.45fr)
+        minmax(190px, 1fr)
+        minmax(220px, 1fr)
+        minmax(240px, 1.15fr);
+
+    width: 100%;
+    min-height: 74px;
+    border-bottom: 1px solid var(--dec-border);
+    transition: background-color 0.25s ease;
+}
+
+.dec-row:not(.dec-header):hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.dec-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 12px 18px;
+    color: var(--dec-text);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.dec-feature {
+    justify-content: flex-start;
+    padding-left: 8px;
+    text-align: left;
+}
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.dec-header {
+    min-height: 58px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.dec-header .dec-cell {
+    color: #263750;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.dec-enterprise-title {
+    color: var(--dec-blue) !important;
+}
+
+/* =========================================
+   CATEGORY TITLE
+========================================= */
+
+.dec-category {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 60px;
+    padding: 17px 8px 10px;
+    color: var(--dec-heading);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 0.2px;
+}
+
+/* =========================================
+   ENTERPRISE HIGHLIGHT BOX
+========================================= */
+
+.dec-highlight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 295px;
+    min-height: 42px;
+    padding: 8px 18px;
+    border-radius: 9px;
+    background: var(--dec-highlight);
+}
+
+.dec-value {
+    color: #0d1930;
+    font-weight: 700;
+}
+
+/* =========================================
+   CHECK AND DASH ICONS
+========================================= */
+
+.dec-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dec-green);
+    font-family: Arial, sans-serif !important;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.dec-blue {
+    color: var(--dec-blue);
+}
+
+.dec-dash {
+    color: #69778b;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1024px) {
+    .dec-section {
+        padding: 80px 18px 90px;
+    }
+
+    .dec-heading {
+        margin-bottom: 50px;
+    }
+
+    .dec-heading h2 {
+        font-size: 43px;
+    }
+
+    .dec-cell {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 767px) {
+    .dec-section {
+        padding: 60px 14px 70px;
+    }
+
+    .dec-heading {
+        margin-bottom: 38px;
+    }
+
+    .dec-heading h2 {
+        margin-bottom: 12px;
+        font-size: 32px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+    }
+
+    .dec-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .dec-table-wrapper {
+        padding-bottom: 12px;
+    }
+
+    .dec-table {
+        min-width: 810px;
+    }
+
+    .dec-row {
+        grid-template-columns:
+            235px
+            180px
+            190px
+            205px;
+
+        min-height: 68px;
+    }
+
+    .dec-cell {
+        padding: 10px 13px;
+        font-size: 14px;
+    }
+
+    .dec-feature {
+        padding-left: 7px;
+    }
+
+    .dec-header .dec-cell {
+        font-size: 13px;
+    }
+
+    .dec-category {
+        min-height: 54px;
+        padding-top: 15px;
+        font-size: 15px;
+    }
+
+    .dec-highlight {
+        min-height: 39px;
+        padding: 7px 12px;
+        border-radius: 7px;
+    }
+
+    .dec-check {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 480px) {
+    .dec-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .dec-heading h2 {
+        font-size: 29px;
+    }
+}
+
+/* =========================================================
+   FLEXIBLE PLANS
+   Page background: #F7F9FB
+   Brand blue: #316FF7
+========================================================= */
+
+.de-pricing,
+.de-pricing *{
+    box-sizing:border-box;
+}
+
+.de-pricing{
+    --blue:#316FF7;
+    --blue-hover:#2458D6;
+    --blue-deep:#1E46B8;
+
+    --page:#F7F9FB;
+    --card:#FFFFFF;
+    --card-border:#D8DEE7;
+
+    --ink:#111827;
+    --body:#5F6D7B;
+    --line:#D8DEE7;
+
+    width:100%;
+    padding:38px 24px 44px;
+
+    background:var(--page);
+
+    font-family:"Montserrat",sans-serif;
+    color:var(--ink);
+}
+
+.de-pricing-container{
+    width:100%;
+    max-width:1140px;
+    margin:0 auto;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.de-pricing-heading{
+    max-width:900px;
+    margin:0 auto 54px;
+    text-align:center;
+}
+
+.de-pricing-heading h2{
+    margin:0 0 16px;
+
+    font-size:42px;
+    line-height:1.1;
+    font-weight:700;
+    letter-spacing:-1.3px;
+
+    color:#111827;
+}
+
+.de-pricing-heading p{
+    max-width:760px;
+    margin:0 auto;
+
+    font-size:16px;
+    line-height:1.6;
+    font-weight:400;
+
+    color:#5F6D7B;
+}
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.de-pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    align-items:end;
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.de-plan{
+    min-width:0;
+    height:460px;
+
+    padding:28px 26px 24px;
+
+    display:flex;
+    flex-direction:column;
+
+    border:1px solid var(--card-border);
+    border-radius:14px;
+
+    background:var(--card);
+
+    box-shadow:
+        0 10px 24px rgba(15,23,42,.06);
+
+    color:var(--ink);
+}
+
+.de-plan-enterprise{
+    height:482px;
+
+    border-color:rgba(49,111,247,.28);
+
+    background:var(--blue);
+
+    box-shadow:
+        0 14px 28px rgba(49,111,247,.16);
+
+    color:#FFFFFF;
+}
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.de-plan-header{
+    min-height:164px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    text-align:center;
+}
+
+.de-plan h3{
+    margin:0 0 14px;
+
+    font-size:22px;
+    line-height:1.3;
+    font-weight:700;
+    letter-spacing:-.45px;
+
+    color:inherit;
+}
+
+.de-plan-description{
+    max-width:270px;
+    margin:0 auto;
+
+    font-size:14px;
+    line-height:1.55;
+    font-weight:500;
+
+    color:#5F6D7B;
+}
+
+.de-plan-enterprise .de-plan-description{
+    color:rgba(255,255,255,.92);
+}
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.de-plan-divider{
+    width:100%;
+    height:1px;
+
+    margin:0 0 20px;
+
+    background:var(--line);
+}
+
+.de-plan-enterprise .de-plan-divider{
+    background:rgba(30,70,184,.62);
+}
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.de-plan-features{
+    display:flex;
+    flex-direction:column;
+
+    gap:13px;
+
+    margin-bottom:22px;
+}
+
+.de-plan-feature{
+    display:grid;
+    grid-template-columns:16px minmax(0,1fr);
+
+    gap:9px;
+
+    align-items:start;
+
+    font-size:14px;
+    line-height:1.4;
+    font-weight:500;
+
+    color:#172033;
+}
+
+.de-plan-feature strong{
+    font-weight:700;
+}
+
+.de-plan-enterprise .de-plan-feature{
+    color:#FFFFFF;
+}
+
+.de-check{
+    width:13px;
+    height:13px;
+
+    margin-top:1px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#7BA7FF;
+
+    color:#FFFFFF;
+
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    line-height:1;
+    font-weight:700;
+}
+
+.de-plan-enterprise .de-check{
+    background:#FFFFFF;
+    color:var(--blue);
+}
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.de-plan-cta{
+    width:100%;
+    min-height:43px;
+
+    margin-top:auto;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:8px;
+
+    padding:0 18px;
+
+    border:0;
+    border-radius:7px;
+
+    background:var(--blue);
+
+    color:#FFFFFF !important;
+
+    font-family:"Montserrat",sans-serif;
+    font-size:14px;
+    line-height:1;
+    font-weight:700;
+
+    text-decoration:none !important;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.de-plan-cta:hover{
+    background:var(--blue-hover);
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(49,111,247,.18);
+}
+
+.de-plan-enterprise .de-plan-cta{
+    background:#FFFFFF;
+    color:var(--blue) !important;
+}
+
+.de-plan-enterprise .de-plan-cta:hover{
+    background:#F4F7FF;
+    color:var(--blue-hover) !important;
+
+    box-shadow:
+        0 8px 18px rgba(30,70,184,.16);
+}
+
+.de-mail{
+    width:15px;
+    height:15px;
+    flex:0 0 15px;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-pricing{
+        padding:48px 20px 56px;
+    }
+
+    .de-pricing-heading{
+        margin-bottom:38px;
+    }
+
+    .de-pricing-heading h2{
+        font-size:36px;
+    }
+
+    .de-pricing-grid{
+        grid-template-columns:1fr;
+        max-width:620px;
+        margin:0 auto;
+        gap:18px;
+    }
+
+    .de-plan,
+    .de-plan-enterprise{
+        height:auto;
+        min-height:430px;
+    }
+
+    .de-plan-enterprise{
+        order:-1;
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-pricing{
+        padding:38px 15px 46px;
+    }
+
+    .de-pricing-heading h2{
+        font-size:30px;
+        letter-spacing:-1px;
+    }
+
+    .de-pricing-heading p{
+        font-size:13px;
+    }
+
+    .de-plan,
+    .de-plan-enterprise{
+        min-height:0;
+
+        padding:26px 20px 22px;
+
+        border-radius:13px;
+    }
+
+    .de-plan-header{
+        min-height:145px;
+    }
+
+    .de-plan h3{
+        font-size:19px;
+    }
+
+    .de-plan-description{
+        font-size:11.5px;
+    }
+
+    .de-plan-feature{
+        font-size:12.5px;
+    }
+}
+
+/* =========================================
+   GENERAL RESET
+========================================= */
+
+.dec-section,
+.dec-section * {
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif !important;
+}
+
+.dec-section {
+    --dec-background: #F7F9FB;
+    --dec-heading: #0b1730;
+    --dec-text: #31415d;
+    --dec-border: #d7e0ea;
+    --dec-blue: #80b5ff;
+    --dec-green: #08b653;
+    --dec-highlight: #f0f5ff;
+
+    width: 100%;
+    margin: 0;
+    padding: 50px 24px 80px;
+    overflow: hidden;
+    background: var(--dec-background);
+    color: var(--dec-text);
+}
+
+.dec-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.dec-heading {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.dec-heading h2 {
+    margin: 0 0 16px;
+    color: var(--dec-heading);
+    font-size: clamp(38px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1.1px;
+}
+
+.dec-heading p {
+    margin: 0;
+    color: #53627a;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.dec-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #a9b8ca #e6edf5;
+}
+
+.dec-table-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.dec-table-wrapper::-webkit-scrollbar-track {
+    background: #e6edf5;
+    border-radius: 20px;
+}
+
+.dec-table-wrapper::-webkit-scrollbar-thumb {
+    background: #a9b8ca;
+    border-radius: 20px;
+}
+
+.dec-table {
+    width: 100%;
+    min-width: 980px;
+}
+
+/* =========================================
+   TABLE ROWS
+========================================= */
+
+.dec-row {
+    display: grid;
+    grid-template-columns:
+        minmax(310px, 1.45fr)
+        minmax(190px, 1fr)
+        minmax(220px, 1fr)
+        minmax(240px, 1.15fr);
+
+    width: 100%;
+    min-height: 74px;
+    border-bottom: 1px solid var(--dec-border);
+    transition: background-color 0.25s ease;
+}
+.dec-section {
+    --dec-background: #F7F9FB;
+    --dec-heading: #0b1730;
+    --dec-text: #31415d;
+    --dec-border: #d7e0ea;
+    --dec-blue: #80b5ff;
+    --dec-green: #08b653;
+    --dec-highlight: #DCE6F8;
+
+    /* CHANGE HOVER COLOR HERE */
+  --dec-row-hover: #F1F3F5;
+}
+
+.dec-row:not(.dec-header):hover {
+    background: var(--dec-row-hover);
+  }
+
+.dec-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 12px 18px;
+    color: var(--dec-text);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.dec-feature {
+    justify-content: flex-start;
+    padding-left: 8px;
+    text-align: left;
+}
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.dec-header {
+    min-height: 58px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.dec-header .dec-cell {
+    color: #263750;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.dec-enterprise-title {
+    color: var(--dec-blue) !important;
+}
+
+/* =========================================
+   CATEGORY TITLE
+========================================= */
+
+.dec-category {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 60px;
+    padding: 17px 8px 10px;
+    color: var(--dec-heading);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 0.2px;
+}
+
+/* =========================================
+   ENTERPRISE HIGHLIGHT BOX
+========================================= */
+
+.dec-highlight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 295px;
+    min-height: 42px;
+    padding: 8px 18px;
+    border-radius: 9px;
+    background: var(--dec-highlight);
+}
+
+.dec-value {
+    color: #0d1930;
+    font-weight: 700;
+}
+
+/* =========================================
+   CHECK AND DASH ICONS
+========================================= */
+
+.dec-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dec-green);
+    font-family: Arial, sans-serif !important;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.dec-blue {
+    color: var(--dec-blue);
+}
+
+.dec-dash {
+    color: #69778b;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1024px) {
+    .dec-section {
+        padding: 60px 18px 90px;
+    }
+
+    .dec-heading {
+        margin-bottom: 50px;
+    }
+
+    .dec-heading h2 {
+        font-size: 43px;
+    }
+
+    .dec-cell {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 767px) {
+    .dec-section {
+        padding: 50px 14px 70px;
+    }
+
+    .dec-heading {
+        margin-bottom: 38px;
+    }
+
+    .dec-heading h2 {
+        margin-bottom: 12px;
+        font-size: 32px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+    }
+
+    .dec-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .dec-table-wrapper {
+        padding-bottom: 12px;
+    }
+
+    .dec-table {
+        min-width: 810px;
+    }
+
+    .dec-row {
+        grid-template-columns:
+            235px
+            180px
+            190px
+            205px;
+
+        min-height: 68px;
+    }
+
+    .dec-cell {
+        padding: 10px 13px;
+        font-size: 14px;
+    }
+
+    .dec-feature {
+        padding-left: 7px;
+    }
+
+    .dec-header .dec-cell {
+        font-size: 13px;
+    }
+
+    .dec-category {
+        min-height: 54px;
+        padding-top: 15px;
+        font-size: 15px;
+    }
+
+    .dec-highlight {
+        min-height: 39px;
+        padding: 7px 12px;
+        border-radius: 7px;
+    }
+
+    .dec-check {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 480px) {
+    .dec-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .dec-heading h2 {
+        font-size: 29px;
+    }
+}

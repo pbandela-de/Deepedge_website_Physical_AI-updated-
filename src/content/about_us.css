@@ -1,0 +1,1029 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+#deHorizontalHistory,
+#deHorizontalHistory *{
+  box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+#deHorizontalHistory{
+
+  --blue:#316FF7;
+  --blue-hover:#2458D6;
+  --blue-light:#5B8CFF;
+
+  --dark:#111827;
+  --body:#64748B;
+
+  --timeline:#CBD5E1;
+
+  width:100%;
+
+  padding:64px 0 90px;
+
+  background:#F7F9FB;
+
+  font-family:'Montserrat',sans-serif;
+
+  color:var(--dark);
+
+  overflow:hidden;
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+#deHorizontalHistory .de-history-container{
+
+  width:calc(100% - 48px);
+
+  max-width:1140px;
+
+  margin:0 auto;
+
+}
+
+
+/* =========================================================
+   HEADING SECTION
+========================================================= */
+
+#deHorizontalHistory .de-history-heading{
+
+  width:100%;
+
+  max-width:960px;
+
+  margin:0 auto 64px;
+
+  text-align:center;
+
+}
+
+
+/* =========================================================
+   EYEBROW
+   SYSTEM:
+   12PX / 700 / 2.5PX
+========================================================= */
+
+#deHorizontalHistory .de-history-eyebrow{
+
+  display:block;
+
+  margin:0 0 20px;
+
+  padding:0;
+
+  font-family:'Montserrat',sans-serif;
+
+  font-size:12px;
+  line-height:1;
+
+  font-weight:700;
+
+  letter-spacing:2.5px;
+
+  text-transform:uppercase;
+
+  color:var(--blue);
+
+}
+
+
+/* =========================================================
+   TITLE
+   SYSTEM:
+   42PX / 700 / -1.1PX
+========================================================= */
+
+#deHorizontalHistory .de-history-title{
+
+  margin:0 auto 20px !important;
+
+  padding:0 !important;
+
+  max-width:940px;
+
+  font-family:'Montserrat',sans-serif !important;
+
+  font-size:42px !important;
+  line-height:1.15 !important;
+
+  font-weight:700 !important;
+
+  letter-spacing:-1.1px;
+
+  color:#111827 !important;
+
+}
+
+
+/* TITLE ACCENT */
+
+#deHorizontalHistory .de-history-title span{
+
+  color:var(--blue);
+
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   SYSTEM:
+   16PX / 24PX / 400
+========================================================= */
+
+#deHorizontalHistory .de-history-description{
+
+  max-width:900px;
+
+  margin:0 auto !important;
+
+  padding:0;
+
+  font-family:'Montserrat',sans-serif;
+
+  font-size:16px;
+  line-height:24px;
+
+  font-weight:400;
+
+  letter-spacing:0;
+
+  color:#64748B;
+
+}
+
+
+/* =========================================================
+   TIMELINE
+========================================================= */
+
+#deHorizontalHistory .de-history-timeline{
+
+  position:relative;
+
+  width:100%;
+
+  min-height:600px;
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(4,minmax(0,1fr));
+
+  gap:24px;
+
+  align-items:center;
+
+}
+
+
+/* =========================================================
+   MAIN HORIZONTAL LINE
+========================================================= */
+
+#deHorizontalHistory .de-main-line{
+
+  position:absolute;
+
+  top:50%;
+
+  left:2%;
+  right:2%;
+
+  height:2px;
+
+  background:var(--timeline);
+
+  border:0;
+
+  border-radius:999px;
+
+  transform:translateY(-50%);
+
+  z-index:1;
+
+}
+
+
+/* =========================================================
+   TIMELINE ITEM
+========================================================= */
+
+#deHorizontalHistory .de-history-item{
+
+  position:relative;
+
+  min-width:0;
+
+  height:590px;
+
+  display:grid;
+
+  grid-template-rows:
+    1fr
+    76px
+    1fr;
+
+  z-index:2;
+
+}
+
+
+/* TOP CARD */
+
+#deHorizontalHistory
+.de-history-top
+.de-history-card{
+
+  grid-row:1;
+
+  align-self:end;
+
+}
+
+
+/* TOP MARKER */
+
+#deHorizontalHistory
+.de-history-top
+.de-timeline-marker{
+
+  grid-row:2;
+
+}
+
+
+/* BOTTOM MARKER */
+
+#deHorizontalHistory
+.de-history-bottom
+.de-timeline-marker{
+
+  grid-row:2;
+
+}
+
+
+/* BOTTOM CARD */
+
+#deHorizontalHistory
+.de-history-bottom
+.de-history-card{
+
+  grid-row:3;
+
+  align-self:start;
+
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+#deHorizontalHistory .de-history-card{
+
+  position:relative;
+
+  width:100%;
+
+  height:245px;
+
+  overflow:hidden;
+
+  border:1px solid rgba(49,111,247,.32);
+
+  border-radius:18px;
+
+  background-repeat:no-repeat;
+
+  background-size:cover;
+
+  background-position:center;
+
+  box-shadow:
+    0 5px 0 rgba(49,111,247,.07),
+    0 14px 30px rgba(15,23,42,.11);
+
+  transition:
+    transform .32s ease,
+    box-shadow .32s ease,
+    border-color .32s ease;
+
+}
+
+
+/* =========================================================
+   BRIGHTER HOVER
+========================================================= */
+
+#deHorizontalHistory .de-history-card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:#5B8CFF;
+
+  box-shadow:
+    0 7px 0 rgba(91,140,255,.20),
+    0 20px 40px rgba(49,111,247,.18);
+
+}
+
+
+/* =========================================================
+   CARD IMAGES
+========================================================= */
+
+#deHorizontalHistory .de-history-card-2019{
+
+  background-image:
+    url("/images/unsplash/photo-1522071820081-009f0129c71c.jpg");
+
+}
+
+
+#deHorizontalHistory .de-history-card-2021{
+
+  background-image:
+    url("/images/unsplash/photo-1486406146926-c627a92ad1ab.jpg");
+
+}
+
+
+#deHorizontalHistory .de-history-card-2023{
+
+  background-image:
+    url("/images/unsplash/photo-1461749280684-dccba630e2f6.jpg");
+
+}
+
+
+#deHorizontalHistory .de-history-card-present{
+
+  background-image:
+    url("/images/unsplash/photo-1516321318423-f06f85e504b3.jpg");
+
+}
+
+
+/* =========================================================
+   CARD OVERLAY
+========================================================= */
+
+#deHorizontalHistory .de-card-overlay{
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,7,18,.95) 0%,
+      rgba(3,7,18,.80) 52%,
+      rgba(3,7,18,.38) 100%
+    );
+
+  transition:background .32s ease;
+
+}
+
+
+/* LIGHTER / BRIGHTER IMAGE ON HOVER */
+
+#deHorizontalHistory
+.de-history-card:hover
+.de-card-overlay{
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,7,18,.90) 0%,
+      rgba(3,7,18,.70) 52%,
+      rgba(49,111,247,.18) 100%
+    );
+
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+#deHorizontalHistory .de-card-inner{
+
+  position:relative;
+
+  z-index:2;
+
+  height:100%;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  padding:25px 24px;
+
+  color:#FFFFFF;
+
+}
+
+
+/* =========================================================
+   YEAR
+========================================================= */
+
+#deHorizontalHistory .de-card-year{
+
+  margin:0 0 14px;
+
+  font-family:'Montserrat',sans-serif;
+
+  font-size:28px;
+  line-height:1;
+
+  font-weight:700;
+
+  letter-spacing:-.6px;
+
+  color:var(--blue-light);
+
+  transition:
+    color .3s ease,
+    text-shadow .3s ease;
+
+}
+
+
+#deHorizontalHistory
+.de-history-card:hover
+.de-card-year{
+
+  color:#6F97FF;
+
+  text-shadow:
+    0 0 12px rgba(49,111,247,.22);
+
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+#deHorizontalHistory .de-card-inner h3{
+
+  margin:0 0 14px !important;
+
+  padding:0 !important;
+
+  font-family:'Montserrat',sans-serif !important;
+
+  font-size:18px !important;
+  line-height:1.28 !important;
+
+  font-weight:700 !important;
+
+  letter-spacing:-.25px;
+
+  color:#FFFFFF !important;
+
+}
+
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+#deHorizontalHistory .de-card-inner p{
+
+  margin:0 !important;
+
+  padding:0;
+
+  font-family:'Montserrat',sans-serif;
+
+  font-size:13px;
+  line-height:1.55;
+
+  font-weight:500;
+
+  color:rgba(255,255,255,.94);
+
+}
+
+
+/* =========================================================
+   TIMELINE MARKER
+========================================================= */
+
+#deHorizontalHistory .de-timeline-marker{
+
+  position:relative;
+
+  height:76px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+}
+
+
+/* =========================================================
+   NO BALLS
+========================================================= */
+
+#deHorizontalHistory .de-marker-dot{
+
+  display:none !important;
+
+}
+
+
+/* =========================================================
+   VERTICAL CONNECTORS
+========================================================= */
+
+#deHorizontalHistory .de-card-connector{
+
+  position:absolute;
+
+  left:50%;
+
+  width:2px;
+  height:39px;
+
+  background:var(--timeline);
+
+  border:0;
+
+  transform:translateX(-50%);
+
+  z-index:1;
+
+}
+
+
+/* TOP */
+
+#deHorizontalHistory
+.de-history-top
+.de-card-connector{
+
+  top:0;
+
+}
+
+
+/* BOTTOM */
+
+#deHorizontalHistory
+.de-history-bottom
+.de-card-connector{
+
+  bottom:0;
+
+}
+
+
+/* =========================================================
+   YEAR MARKERS
+========================================================= */
+
+#deHorizontalHistory .de-marker-box{
+
+  position:relative;
+
+  z-index:5;
+
+  width:56px;
+  min-width:56px;
+
+  height:56px;
+
+  padding:0;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border:1.5px solid #5B8CFF;
+
+  border-radius:10px;
+
+  background:#FFFFFF;
+
+  font-family:'Montserrat',sans-serif;
+
+  font-size:17px;
+  line-height:1;
+
+  font-weight:700;
+
+  color:var(--blue);
+
+  box-shadow:
+    0 5px 14px rgba(15,23,42,.07);
+
+  transition:
+    background .25s ease,
+    color .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease,
+    transform .25s ease;
+
+}
+
+
+/* =========================================================
+   MARKER BRIGHT HOVER
+========================================================= */
+
+#deHorizontalHistory .de-marker-box:hover{
+
+  background:#316FF7;
+
+  border-color:#316FF7;
+
+  color:#FFFFFF;
+
+  box-shadow:
+    0 7px 20px rgba(49,111,247,.24);
+
+}
+
+
+/* =========================================================
+   MARKER POSITION
+========================================================= */
+
+#deHorizontalHistory
+.de-history-top
+.de-marker-box{
+
+  transform:translateY(22px);
+
+}
+
+
+#deHorizontalHistory
+.de-history-bottom
+.de-marker-box{
+
+  transform:translateY(-22px);
+
+}
+
+
+/* =========================================================
+   26 MATCHES ALL OTHERS
+========================================================= */
+
+#deHorizontalHistory .de-marker-26{
+
+  width:56px;
+
+  min-width:56px;
+
+  height:56px;
+
+  padding:0;
+
+  font-size:17px;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1000px){
+
+  #deHorizontalHistory{
+
+    padding:56px 0 72px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-heading{
+
+    margin-bottom:48px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-title{
+
+    font-size:38px !important;
+
+  }
+
+
+  #deHorizontalHistory .de-history-timeline{
+
+    grid-template-columns:
+      repeat(2,minmax(0,1fr));
+
+    gap:36px 24px;
+
+    min-height:auto;
+
+  }
+
+
+  #deHorizontalHistory .de-main-line{
+
+    display:none;
+
+  }
+
+
+  #deHorizontalHistory .de-history-item{
+
+    height:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+  }
+
+
+  #deHorizontalHistory .de-timeline-marker{
+
+    order:1;
+
+    height:66px;
+
+    justify-content:flex-start;
+
+  }
+
+
+  #deHorizontalHistory .de-history-card{
+
+    order:2;
+
+    height:275px;
+
+  }
+
+
+  #deHorizontalHistory
+  .de-history-top
+  .de-marker-box,
+
+  #deHorizontalHistory
+  .de-history-bottom
+  .de-marker-box{
+
+    transform:none;
+
+  }
+
+
+  #deHorizontalHistory .de-card-connector{
+
+    display:none;
+
+  }
+
+
+  #deHorizontalHistory
+  .de-timeline-marker::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:50%;
+
+    left:56px;
+
+    right:0;
+
+    height:2px;
+
+    background:var(--timeline);
+
+    border:0;
+
+    transform:translateY(-50%);
+
+    z-index:0;
+
+  }
+
+
+  #deHorizontalHistory .de-card-inner{
+
+    padding:28px 26px;
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:767px){
+
+  #deHorizontalHistory{
+
+    padding:42px 0 56px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-container{
+
+    width:calc(100% - 32px);
+
+  }
+
+
+  #deHorizontalHistory .de-history-heading{
+
+    margin-bottom:38px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-eyebrow{
+
+    margin-bottom:20px;
+
+    font-size:12px;
+
+    line-height:1;
+
+    letter-spacing:2.5px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-title{
+
+    margin-bottom:20px !important;
+
+    font-size:30px !important;
+
+    line-height:1.18 !important;
+
+    letter-spacing:-1px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-description{
+
+    max-width:620px;
+
+    font-size:14px;
+
+    line-height:22px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-timeline{
+
+    grid-template-columns:1fr;
+
+    gap:28px;
+
+  }
+
+
+  #deHorizontalHistory .de-history-card{
+
+    height:280px;
+
+    border-radius:16px;
+
+  }
+
+
+  #deHorizontalHistory .de-card-inner{
+
+    justify-content:flex-end;
+
+    padding:26px 22px;
+
+  }
+
+
+  #deHorizontalHistory .de-card-year{
+
+    font-size:27px;
+
+  }
+
+
+  #deHorizontalHistory .de-card-inner h3{
+
+    font-size:18px !important;
+
+  }
+
+
+  #deHorizontalHistory .de-card-inner p{
+
+    font-size:13px;
+
+    line-height:1.5;
+
+  }
+
+
+  #deHorizontalHistory .de-timeline-marker{
+
+    height:60px;
+
+  }
+
+
+  #deHorizontalHistory .de-marker-box,
+  #deHorizontalHistory .de-marker-26{
+
+    width:52px;
+
+    min-width:52px;
+
+    height:52px;
+
+    font-size:16px;
+
+  }
+
+
+  #deHorizontalHistory
+  .de-timeline-marker::after{
+
+    left:52px;
+
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:480px){
+
+  #deHorizontalHistory .de-history-container{
+
+    width:calc(100% - 28px);
+
+  }
+
+
+  #deHorizontalHistory .de-history-card{
+
+    height:270px;
+
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+  #deHorizontalHistory .de-history-card,
+  #deHorizontalHistory .de-card-overlay,
+  #deHorizontalHistory .de-card-year,
+  #deHorizontalHistory .de-marker-box{
+
+    transition:none;
+
+  }
+
+}

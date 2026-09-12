@@ -1,0 +1,314 @@
+/* 7-slide horizontal hero — token-styled, self-contained. */
+
+.de-hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 620px;
+  max-height: 860px;
+  overflow: hidden;
+  background: #050617;
+  font-family: "Montserrat", sans-serif;
+}
+
+.de-hero-slider .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.de-hero-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.de-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.de-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.82) 0%,
+    rgba(0, 0, 0, 0.58) 42%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+}
+
+.de-hero-overlay::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 62%;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.de-hero-content {
+  position: absolute;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  width: min(1140px, calc(100% - 48px));
+  padding: 0;
+  bottom: 6%;
+  z-index: 10;
+}
+
+.de-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+  margin: 0 0 14px;
+}
+
+.de-hero-eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: var(--de-blue);
+  box-shadow: 0 0 10px rgba(49, 111, 247, 0.9);
+}
+
+.de-hero-content h2 {
+  margin: 0 0 13px;
+  color: #ffffff;
+  font-size: clamp(38px, 3.35vw, 54px);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -1.1px;
+  max-width: 900px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.de-hero-content p {
+  margin: 0 0 22px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  line-height: 1.62;
+  font-weight: 300;
+  letter-spacing: 0.2px;
+  max-width: 920px;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+
+.de-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 12px;
+  background: var(--de-blue);
+  color: #fff;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(49, 111, 247, 0.38);
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.de-hero-cta:hover {
+  background: #2459d6;
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(49, 111, 247, 0.5);
+}
+
+.de-hero-cta .de-hero-cta-arrow {
+  font-size: 15px;
+  line-height: 1;
+}
+
+/* Right-side 1px vertical tab rail */
+.de-hero-rail {
+  position: absolute;
+  right: max(24px, calc(50% - 570px));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.de-hero-tab {
+  position: relative;
+  display: block;
+  width: 24px;
+  height: 25px;
+  margin: 0;
+  padding: 0 0 0 23px;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.de-hero-tab-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 25px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.de-hero-tab.active .de-hero-tab-line {
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.de-hero-tab-progress {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  animation: deHeroTabProgress 6s linear forwards;
+}
+
+@keyframes deHeroTabProgress {
+  from {
+    top: 100%;
+  }
+  to {
+    top: 0%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .de-hero-content {
+    left: 5%;
+    right: 5%;
+    width: auto;
+    transform: none;
+    bottom: 5%;
+  }
+
+  .de-hero-content h2 {
+    font-size: 38px;
+  }
+
+  .de-hero-content p {
+    font-size: 13px;
+  }
+
+  .de-hero-rail {
+    right: 5%;
+  }
+}
+
+@media (max-width: 767px) {
+  .de-hero-slider {
+    height: 100svh;
+    min-height: 620px;
+  }
+
+  .de-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0.3) 100%
+    );
+  }
+
+  .de-hero-overlay::after {
+    height: 68%;
+    background: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.76) 0%,
+      rgba(0, 0, 0, 0.05) 100%
+    );
+  }
+
+  .de-hero-content {
+    left: 20px;
+    right: 20px;
+    width: auto;
+    transform: none;
+    bottom: 28px;
+    max-width: none;
+  }
+
+  .de-hero-content h2 {
+    font-size: 28px;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+
+  .de-hero-content p {
+    font-size: 12px;
+    line-height: 1.55;
+    margin-bottom: 17px;
+  }
+
+  .de-hero-cta {
+    min-height: 39px;
+    padding: 9px 22px;
+    font-size: 9px;
+  }
+
+  .de-hero-rail {
+    right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .de-hero-slider {
+    min-height: 590px;
+  }
+
+  .de-hero-content {
+    left: 17px;
+    right: 17px;
+    width: auto;
+    transform: none;
+    bottom: 22px;
+  }
+
+  .de-hero-content h2 {
+    font-size: 24px;
+  }
+
+  .de-hero-content p {
+    font-size: 11px;
+    line-height: 1.52;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .de-hero-tab-progress {
+    animation: none;
+    top: 0;
+  }
+}

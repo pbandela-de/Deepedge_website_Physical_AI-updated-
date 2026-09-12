@@ -1,0 +1,858 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+.de-career-why,
+.de-career-why *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-career-why{
+
+    --dark:#111827;
+    --body:#475569;
+
+    /* BLUE USED ONLY FOR ICONS */
+    --icon-color:#111827;
+
+    /* NEUTRAL ICON BACKGROUND */
+    --icon-bg:#F1F3F7;
+    --icon-bg-hover:#E9EDF3;
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    padding:60px 0 40px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+
+    color:var(--dark);
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+.de-career-why-inner{
+
+    width:calc(100% - 48px);
+
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.de-career-why-heading{
+
+    max-width:760px;
+
+    margin:0 auto 52px;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.de-career-why-heading h2{
+
+    margin:0 0 16px !important;
+
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:36px !important;
+    line-height:1.15 !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:-1.1px;
+
+    color:#111827 !important;
+}
+
+
+/* =========================================================
+   HEADING DESCRIPTION
+========================================================= */
+
+.de-career-why-heading p{
+
+    max-width:650px;
+
+    margin:0 auto !important;
+
+    padding:0;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:16px;
+    line-height:1.7;
+
+    font-weight:400;
+
+    color:#475569;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.de-career-why-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:44px;
+}
+
+
+/* =========================================================
+   FEATURE ITEM
+========================================================= */
+
+.de-career-why-item{
+
+    min-width:0;
+
+    text-align:left;
+}
+
+
+/* =========================================================
+   ICON BOX
+========================================================= */
+
+.de-career-why-icon{
+
+    width:48px;
+    height:48px;
+
+    margin-bottom:20px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:12px;
+
+    /* NEUTRAL BACKGROUND */
+    background:var(--icon-bg);
+
+    /* BLUE APPLIES ONLY TO ICON */
+    color:var(--icon-color);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+
+/* =========================================================
+   SVG ICONS
+========================================================= */
+
+.de-career-why-icon svg{
+
+    display:block;
+
+    width:20px;
+    height:20px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.7;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   ICON HOVER
+========================================================= */
+
+.de-career-why-item:hover
+.de-career-why-icon{
+
+    transform:translateY(-3px);
+
+    /* REMAINS NEUTRAL — NO BLUE BACKGROUND */
+    background:var(--icon-bg-hover);
+
+    box-shadow:
+        0 8px 18px rgba(15,23,42,.07);
+}
+
+
+/* =========================================================
+   FEATURE TITLE
+========================================================= */
+
+.de-career-why-item h3{
+
+    margin:0 0 10px !important;
+
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:15px !important;
+    line-height:1.4 !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:-.2px;
+
+    /* REMAINS DARK */
+    color:#111827 !important;
+}
+
+
+/* =========================================================
+   FEATURE DESCRIPTION
+========================================================= */
+
+.de-career-why-item p{
+
+    margin:0 !important;
+
+    padding:0;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:11px;
+    line-height:1.75;
+
+    font-weight:400;
+
+    /* REMAINS NEUTRAL */
+    color:#475569;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-career-why{
+
+        padding:54px 0 64px;
+    }
+
+
+    .de-career-why-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:40px 32px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:767px){
+
+    .de-career-why{
+
+        padding:42px 0 40px;
+    }
+
+
+    .de-career-why-inner{
+
+        width:calc(100% - 32px);
+    }
+
+
+    .de-career-why-heading{
+
+        margin-bottom:38px;
+    }
+
+
+    .de-career-why-heading h2{
+
+        font-size:30px !important;
+
+        line-height:1.18 !important;
+
+        letter-spacing:-1px;
+    }
+
+
+    .de-career-why-heading p{
+
+        font-size:13px;
+
+        line-height:1.65;
+    }
+
+
+    .de-career-why-grid{
+
+        grid-template-columns:1fr;
+
+        gap:30px;
+    }
+
+
+    .de-career-why-item{
+
+        display:grid;
+
+        grid-template-columns:
+            48px
+            minmax(0,1fr);
+
+        column-gap:16px;
+
+        align-items:start;
+    }
+
+
+    .de-career-why-icon{
+
+        grid-row:
+            1 / span 2;
+
+        margin-bottom:0;
+    }
+
+
+    .de-career-why-item h3{
+
+        margin-bottom:8px !important;
+    }
+
+
+    .de-career-why-item p{
+
+        font-size:12px;
+
+        line-height:1.65;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:480px){
+
+    .de-career-why-inner{
+
+        width:calc(100% - 28px);
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    .de-career-why-icon{
+
+        transition:none;
+    }
+
+}
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.de-benefits,
+.de-benefits *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-benefits{
+
+    --blue:#316FF7;
+
+    --dark:#111827;
+    --body:#64748B;
+
+    --background:#F7F9FB;
+    --card:#FFFFFF;
+    --border:#D9E0E8;
+
+    --icon-bg:#F3F4F8;
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    padding:30px 0 76px;
+
+    background:var(--background);
+
+    font-family:"Montserrat",sans-serif;
+
+    color:var(--dark);
+
+    overflow:hidden;
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+.de-benefits-inner{
+
+    width:calc(100% - 48px);
+
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.de-benefits-heading{
+
+    max-width:760px;
+
+    margin:0 auto 42px;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.de-benefits-heading h2{
+
+    margin:0 0 14px !important;
+
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:36px !important;
+    line-height:1.15 !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:-1.1px;
+
+    color:#111827 !important;
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.de-benefits-heading p{
+
+    margin:0 auto !important;
+
+    padding:0;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:16px;
+    line-height:1.7;
+
+    font-weight:400;
+
+    color:#475569;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.de-benefits-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap:22px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.de-benefit-card{
+
+    min-width:0;
+
+    min-height:300px;
+
+    padding:26px 26px 28px;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 7px 20px rgba(15,23,42,.04);
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.de-benefit-card-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:26px;
+}
+
+
+/* =========================================================
+   ICON BOX
+========================================================= */
+
+.de-benefit-icon{
+
+    width:44px;
+    height:44px;
+
+    flex:0 0 44px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:11px;
+
+    background:var(--icon-bg);
+
+    /* ONE COLOR ONLY */
+    color:var(--blue);
+}
+
+
+/* =========================================================
+   ICON SVG
+========================================================= */
+
+.de-benefit-icon svg{
+
+    display:block;
+
+    width:20px;
+    height:20px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.de-benefit-card-header h3{
+
+    margin:0 !important;
+
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:17px !important;
+    line-height:1.35 !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:-.2px;
+
+    color:#111827 !important;
+}
+
+
+/* =========================================================
+   LIST
+========================================================= */
+
+.de-benefit-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+
+/* =========================================================
+   LIST ITEM
+========================================================= */
+
+.de-benefit-item{
+
+    display:grid;
+
+    grid-template-columns:
+        18px
+        minmax(0,1fr);
+
+    gap:10px;
+
+    align-items:start;
+}
+
+
+/* =========================================================
+   CHECK
+========================================================= */
+
+.de-benefit-check{
+
+    width:15px;
+    height:15px;
+
+    margin-top:3px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#111827;
+
+    color:#FFFFFF;
+
+    font-family:Arial,sans-serif;
+
+    font-size:9px;
+    line-height:1;
+
+    font-weight:700;
+}
+
+
+/* =========================================================
+   LIST TITLE
+   INCREASED
+========================================================= */
+
+.de-benefit-copy h4{
+
+    margin:0 0 4px !important;
+
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:13px !important;
+    line-height:1.45 !important;
+
+    font-weight:700 !important;
+
+    color:#111827 !important;
+}
+
+
+/* =========================================================
+   LIST DESCRIPTION
+   INCREASED
+========================================================= */
+
+.de-benefit-copy p{
+
+    margin:0 !important;
+
+    padding:0;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:11.5px;
+    line-height:1.55;
+
+    font-weight:400;
+
+    color:#64748B;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-benefits{
+
+        padding:52x 0 64px;
+    }
+
+
+    .de-benefits-grid{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+    }
+
+
+    .de-benefit-card{
+
+        min-height:auto;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:767px){
+
+    .de-benefits{
+
+        padding:42px 0 52px;
+    }
+
+
+    .de-benefits-inner{
+
+        width:calc(100% - 32px);
+    }
+
+
+    .de-benefits-heading{
+
+        margin-bottom:34px;
+    }
+
+
+    .de-benefits-heading h2{
+
+        font-size:30px !important;
+
+        line-height:1.18 !important;
+
+        letter-spacing:-1px;
+    }
+
+
+    .de-benefits-heading p{
+
+        font-size:13px;
+
+        line-height:1.65;
+    }
+
+
+    .de-benefit-card{
+
+        padding:24px 20px;
+
+        border-radius:12px;
+    }
+
+
+    .de-benefit-card-header h3{
+
+        font-size:16px !important;
+    }
+
+
+    .de-benefit-copy h4{
+
+        font-size:13px !important;
+    }
+
+
+    .de-benefit-copy p{
+
+        font-size:11.5px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:480px){
+
+    .de-benefits-inner{
+
+        width:calc(100% - 28px);
+    }
+
+}

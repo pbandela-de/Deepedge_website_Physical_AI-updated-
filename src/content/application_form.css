@@ -1,0 +1,842 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+.de-application,
+.de-application *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.de-application{
+
+    --blue:#316FF7;
+    --blue-hover:#2458D6;
+
+    --dark:#111827;
+    --body:#64748B;
+
+    --background:#F7F9FB;
+    --surface:#FFFFFF;
+
+    --border:#DCE3EC;
+    --border-focus:#8FB0FF;
+
+    width:100%;
+    min-height:100vh;
+
+    padding:60px 0 80px;
+
+    background:var(--background);
+
+    font-family:"Montserrat",sans-serif;
+
+    color:var(--dark);
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+.de-application-container{
+
+    width:calc(100% - 48px);
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.de-application-heading{
+
+    max-width:820px;
+
+    margin:0 auto 42px;
+
+    text-align:center;
+}
+
+
+/* EYEBROW */
+
+.de-application-eyebrow{
+
+    display:block;
+
+    margin:0 0 20px;
+
+    font-size:12px;
+    line-height:1;
+
+    font-weight:700;
+
+    letter-spacing:2.5px;
+
+    text-transform:uppercase;
+
+    color:var(--blue);
+}
+
+
+/* TITLE */
+
+.de-application-heading h1{
+
+    margin:0 0 20px !important;
+    padding:0 !important;
+
+    font-family:"Montserrat",sans-serif !important;
+
+    font-size:42px !important;
+    line-height:1.15 !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:-1.1px;
+
+    color:var(--dark) !important;
+}
+
+
+/* BODY */
+
+.de-application-heading p{
+
+    max-width:720px;
+
+    margin:0 auto !important;
+
+    font-size:16px;
+    line-height:24px;
+
+    font-weight:400;
+
+    color:var(--body);
+}
+
+
+/* =========================================================
+   MAIN FORM CARD
+========================================================= */
+
+.de-application-card{
+
+    max-width:920px;
+
+    margin:0 auto;
+
+    padding:38px 38px 40px;
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+    border-radius:14px;
+
+    box-shadow:
+        0 8px 28px rgba(15,23,42,.055);
+}
+
+
+/* =========================================================
+   FORM SECTION
+========================================================= */
+
+.de-form-section{
+
+    padding-bottom:32px;
+
+    margin-bottom:32px;
+
+    border-bottom:1px solid #E7EBF0;
+}
+
+
+.de-form-section:last-of-type{
+
+    margin-bottom:28px;
+}
+
+
+.de-form-section-title{
+
+    margin:0 0 22px;
+
+    font-size:18px;
+    line-height:1.35;
+
+    font-weight:700;
+
+    color:var(--dark);
+}
+
+
+.de-form-section-description{
+
+    margin:-12px 0 22px;
+
+    font-size:13px;
+    line-height:1.6;
+
+    color:var(--body);
+}
+
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.de-form-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:22px;
+}
+
+
+.de-form-field{
+
+    min-width:0;
+}
+
+
+.de-form-field-full{
+
+    grid-column:1 / -1;
+}
+
+
+/* =========================================================
+   LABELS
+========================================================= */
+
+.de-form-label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:13px;
+    line-height:1.4;
+
+    font-weight:600;
+
+    color:#1F2937;
+}
+
+
+.de-required{
+
+    color:#DC2626;
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.de-form-input,
+.de-form-select,
+.de-form-textarea{
+
+    width:100%;
+
+    border:1px solid #D5DDE7;
+    border-radius:8px;
+
+    background:#FFFFFF;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+    line-height:1.5;
+
+    font-weight:400;
+
+    color:#111827;
+
+    outline:none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+
+.de-form-input,
+.de-form-select{
+
+    height:48px;
+
+    padding:0 14px;
+}
+
+
+.de-form-textarea{
+
+    min-height:150px;
+
+    padding:13px 14px;
+
+    resize:vertical;
+}
+
+
+.de-form-input::placeholder,
+.de-form-textarea::placeholder{
+
+    color:#94A3B8;
+}
+
+
+.de-form-input:focus,
+.de-form-select:focus,
+.de-form-textarea:focus{
+
+    border-color:var(--border-focus);
+
+    box-shadow:
+        0 0 0 3px rgba(49,111,247,.08);
+
+    background:#FFFFFF;
+}
+
+
+/* =========================================================
+   JOB TITLE DISPLAY
+========================================================= */
+
+.de-job-input{
+
+    font-weight:600;
+
+    background:#F8FAFC;
+}
+
+
+/* =========================================================
+   RESUME UPLOAD
+========================================================= */
+
+.de-resume-upload{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+
+    min-height:170px;
+
+    padding:26px;
+
+    border:1.5px dashed #B8C5D4;
+    border-radius:10px;
+
+    background:#FAFBFC;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:
+        border-color .22s ease,
+        background .22s ease,
+        box-shadow .22s ease;
+}
+
+
+.de-resume-upload:hover{
+
+    border-color:#94A3B8;
+
+    background:#F8FAFC;
+
+    box-shadow:
+        0 8px 20px rgba(15,23,42,.04);
+}
+
+
+.de-resume-upload input{
+
+    position:absolute;
+
+    width:1px;
+    height:1px;
+
+    opacity:0;
+
+    pointer-events:none;
+}
+
+
+.de-upload-icon{
+
+    width:44px;
+    height:44px;
+
+    margin-bottom:13px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:10px;
+
+    background:#F1F3F7;
+
+    color:#111827;
+}
+
+
+.de-upload-icon svg{
+
+    width:21px;
+    height:21px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+.de-upload-title{
+
+    margin-bottom:6px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    color:#111827;
+}
+
+
+.de-upload-help{
+
+    font-size:12px;
+    line-height:1.6;
+
+    color:#64748B;
+}
+
+
+.de-selected-file{
+
+    display:none;
+
+    margin-top:13px;
+
+    padding:10px 12px;
+
+    border-radius:7px;
+
+    background:#F3F5F8;
+
+    font-size:12px;
+    line-height:1.5;
+
+    color:#334155;
+}
+
+
+/* =========================================================
+   CONSENT
+========================================================= */
+
+.de-consent{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+}
+
+
+.de-consent input{
+
+    width:16px;
+    height:16px;
+
+    margin-top:2px;
+
+    accent-color:var(--blue);
+}
+
+
+.de-consent label{
+
+    font-size:12px;
+    line-height:1.6;
+
+    color:#64748B;
+}
+
+
+/* =========================================================
+   SUBMIT
+========================================================= */
+
+.de-form-actions{
+
+    display:flex;
+
+    align-items:center;
+    justify-content:space-between;
+
+    gap:20px;
+}
+
+
+.de-form-note{
+
+    max-width:470px;
+
+    margin:0;
+
+    font-size:11px;
+    line-height:1.6;
+
+    color:#64748B;
+}
+
+
+.de-submit-button{
+
+    min-width:180px;
+    min-height:48px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:9px;
+
+    padding:0 24px;
+
+    border:0;
+    border-radius:7px;
+
+    background:var(--blue);
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:13px;
+    line-height:1;
+
+    font-weight:700;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    transition:
+        background .22s ease,
+        transform .22s ease,
+        box-shadow .22s ease;
+}
+
+
+.de-submit-button:hover{
+
+    background:var(--blue-hover);
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(49,111,247,.20);
+}
+
+
+.de-submit-button svg{
+
+    width:17px;
+    height:17px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:2;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   SUCCESS / ERROR
+========================================================= */
+
+.de-form-message{
+
+    display:none;
+
+    margin-top:22px;
+
+    padding:13px 15px;
+
+    border-radius:8px;
+
+    font-size:13px;
+    line-height:1.5;
+}
+
+
+.de-form-message.success{
+
+    display:block;
+
+    background:#ECFDF3;
+
+    border:1px solid #BBE9CF;
+
+    color:#166534;
+}
+
+
+.de-form-message.error{
+
+    display:block;
+
+    background:#FEF2F2;
+
+    border:1px solid #FECACA;
+
+    color:#991B1B;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-application{
+
+        padding:52px 0 64px;
+    }
+
+
+    .de-application-heading h1{
+
+        font-size:38px !important;
+    }
+
+
+    .de-application-card{
+
+        padding:32px 28px 34px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:767px){
+
+    .de-application{
+
+        padding:40px 0 48px;
+    }
+
+
+    .de-application-container{
+
+        width:calc(100% - 32px);
+    }
+
+
+    .de-application-heading{
+
+        margin-bottom:32px;
+    }
+
+
+    .de-application-eyebrow{
+
+        margin-bottom:20px;
+
+        font-size:12px;
+
+        letter-spacing:2.5px;
+    }
+
+
+    .de-application-heading h1{
+
+        margin-bottom:20px !important;
+
+        font-size:30px !important;
+        line-height:1.18 !important;
+
+        letter-spacing:-1px;
+    }
+
+
+    .de-application-heading p{
+
+        font-size:14px;
+        line-height:22px;
+    }
+
+
+    .de-application-card{
+
+        padding:26px 20px 28px;
+
+        border-radius:12px;
+    }
+
+
+    .de-form-grid{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+    }
+
+
+    .de-form-field-full{
+
+        grid-column:auto;
+    }
+
+
+    .de-form-section{
+
+        padding-bottom:26px;
+
+        margin-bottom:26px;
+    }
+
+
+    .de-form-actions{
+
+        flex-direction:column;
+
+        align-items:stretch;
+    }
+
+
+    .de-submit-button{
+
+        width:100%;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:480px){
+
+    .de-application-container{
+
+        width:calc(100% - 28px);
+    }
+
+
+    .de-application-card{
+
+        padding:24px 17px 26px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    .de-form-input,
+    .de-form-select,
+    .de-form-textarea,
+    .de-resume-upload,
+    .de-submit-button{
+
+        transition:none;
+    }
+
+}
+
+
+/* =========================================================
+   BACK TO CAREERS
+========================================================= */
+
+.de-back-wrap{
+    width:100%;
+    max-width:920px;
+    margin:0 auto 22px;
+}
+
+.de-back-button{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    color:#111827;
+    text-decoration:none !important;
+    font-family:"Montserrat",sans-serif;
+    font-size:14px;
+    line-height:1;
+    font-weight:600;
+    transition:color .2s ease, transform .2s ease;
+}
+
+.de-back-button svg{
+    width:18px;
+    height:18px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    transition:transform .2s ease;
+}
+
+.de-back-button:hover{
+    color:var(--blue);
+}
+
+.de-back-button:hover svg{
+    transform:translateX(-4px);
+}
+
+@media(max-width:767px){
+    .de-back-wrap{ margin-bottom:20px; }
+    .de-back-button{ font-size:13px; }
+}

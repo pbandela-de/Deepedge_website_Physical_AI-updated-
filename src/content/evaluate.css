@@ -1,0 +1,7821 @@
+/* =========================================================
+   DEEPEDGE GLOBAL DESIGN SYSTEM
+========================================================= */
+
+.de-section,
+.de-section *{
+    box-sizing:border-box;
+}
+
+
+.de-section{
+
+    /* =====================================================
+       COLORS
+    ===================================================== */
+
+    --de-navy:#0D1630;
+
+    --de-text:#405272;
+
+    --de-muted:#64748B;
+
+
+    --de-blue:#316FF7;
+
+    --de-blue2:#2563EB;
+
+
+    --de-purple:#8B00FF;
+
+    --de-pink:#D946EF;
+
+
+    --de-bg:#F7F9FB;
+
+    --de-bg-alt:#F1F5F9;
+
+
+    --de-white:#FFFFFF;
+
+    --de-border:#D9E2EC;
+
+
+    /* =====================================================
+       FULL WIDTH
+    ===================================================== */
+
+    width:100vw;
+
+    max-width:100vw;
+
+
+    margin-left:calc(50% - 50vw);
+
+    margin-right:calc(50% - 50vw);
+
+
+    overflow:hidden;
+
+
+    /* =====================================================
+       TYPOGRAPHY
+    ===================================================== */
+
+    font-family:"Montserrat",sans-serif;
+
+    color:var(--de-navy);
+}
+
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-inner{
+
+    width:100%;
+
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+
+/* =========================================================
+   BACKGROUNDS
+========================================================= */
+
+.de-light{
+
+    background:#F7F9FB;
+}
+
+
+.de-alt{
+
+    background:#F1F5F9;
+}
+
+
+.de-white{
+
+    background:#FFFFFF;
+}
+
+
+
+/* =========================================================
+   DEFAULT SECTION PADDING
+
+   OLD:
+   80px top/bottom
+
+   NEW:
+   40px top/bottom
+
+   This prevents oversized gaps when .de-padding
+   is still used on individual sections.
+========================================================= */
+
+.de-padding{
+
+    padding:
+        40px
+        24px;
+}
+
+
+
+/* =========================================================
+   OPTIONAL SMALL PADDING
+========================================================= */
+
+.de-padding-sm{
+
+    padding:
+        25px
+        24px;
+}
+
+
+
+/* =========================================================
+   OPTIONAL LARGE PADDING
+========================================================= */
+
+.de-padding-lg{
+
+    padding:
+        56px
+        24px;
+}
+
+
+
+/* =========================================================
+   CENTER ALIGNMENT
+========================================================= */
+
+.de-center{
+
+    text-align:center;
+}
+
+
+
+/* =========================================================
+   GLOBAL TITLE
+========================================================= */
+
+.de-title{
+
+    margin:0;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:clamp(30px,2.7vw,38px);
+
+    line-height:1.2;
+
+    font-weight:700;
+
+    letter-spacing:-0.025em;
+}
+
+
+
+/* =========================================================
+   GLOBAL SUBTITLE
+========================================================= */
+
+.de-subtitle{
+
+    max-width:760px;
+
+    margin:
+        15px
+        auto
+        0;
+
+    color:#405272;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+    font-weight:400;
+}
+
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.de-button{
+
+    min-height:48px;
+
+    padding:
+        0
+        24px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:26px;
+
+    text-decoration:none;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        background-color .2s ease,
+        border-color .2s ease;
+}
+
+
+.de-button:hover{
+
+    transform:translateY(-1px);
+}
+
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.de-button-primary{
+
+    background:#316FF7;
+
+    color:#FFFFFF;
+}
+
+
+
+/* =========================================================
+   WHITE BUTTON
+========================================================= */
+
+.de-button-white{
+
+    border:1px solid #D9E2EC;
+
+    background:#FFFFFF;
+
+    color:#0D1630;
+}
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1024px){
+
+
+    .de-padding{
+
+        padding:
+            32px
+            20px;
+    }
+
+
+    .de-padding-sm{
+
+        padding:
+            24px
+            20px;
+    }
+
+
+    .de-padding-lg{
+
+        padding:
+            48px
+            20px;
+    }
+
+
+    .de-title{
+
+        font-size:34px;
+    }
+
+
+    .de-subtitle{
+
+        font-size:14px;
+    }
+
+}
+
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:767px){
+
+
+    .de-padding{
+
+        padding:
+            28px
+            15px;
+    }
+
+
+    .de-padding-sm{
+
+        padding:
+            20px
+            15px;
+    }
+
+
+    .de-padding-lg{
+
+        padding:
+            40px
+            15px;
+    }
+
+
+    .de-title{
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-subtitle{
+
+        margin-top:13px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-button{
+
+        min-height:46px;
+
+        padding:
+            0
+            20px;
+
+        font-size:12px;
+    }
+
+}
+
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+
+    .de-padding{
+
+        padding:
+            24px
+            15px;
+    }
+
+
+    .de-padding-sm{
+
+        padding:
+            18px
+            15px;
+    }
+
+
+    .de-padding-lg{
+
+        padding:
+            36px
+            15px;
+    }
+
+
+    .de-title{
+
+        font-size:27px;
+    }
+
+}
+
+/* =========================================================
+   DEEPEDGE — DATASET MANAGEMENT HERO
+   Font: Montserrat
+   Primary Blue: #316FF7
+   Background: #F7F9FB
+========================================================= */
+
+.de-data-hero,
+.de-data-hero *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.de-data-hero{
+    width:100%;
+
+    /* KEEP BACK LINK FULLY VISIBLE */
+    margin-top:0;
+
+    padding:
+        18px
+        24px
+        20px;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-data-hero .de-inner{
+    width:min(1180px,100%);
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   BACK TO PLATFORM
+========================================================= */
+
+.de-back{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:7px;
+
+    /* SMALL GAP BEFORE HERO CONTENT */
+    margin-bottom:12px;
+
+    color:#316FF7;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    line-height:1.4;
+
+    text-decoration:none;
+
+    transition:
+        opacity .2s ease,
+        transform .2s ease;
+}
+
+
+.de-back:hover{
+    opacity:.8;
+
+    transform:translateX(-2px);
+
+    color:#316FF7;
+
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   HERO GRID
+========================================================= */
+
+.de-data-hero-grid{
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:64px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   EYEBROW / DATA LABEL
+========================================================= */
+
+.de-module{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-bottom:18px;
+
+    padding:7px 12px;
+
+    border:1px solid #C9DAFF;
+
+    border-radius:999px;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:10px;
+
+    font-weight:700;
+
+    line-height:1;
+
+    letter-spacing:.04em;
+}
+
+
+.de-module::before{
+    content:"";
+
+    width:7px;
+    height:7px;
+
+    flex:0 0 7px;
+
+    border-radius:50%;
+
+    background:#316FF7;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.de-data-hero h1{
+    margin:0;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(42px,4.2vw,56px);
+
+    font-weight:700;
+
+    line-height:1.06;
+
+    letter-spacing:-0.03em;
+}
+
+
+.de-accent{
+    display:block;
+
+    color:#316FF7;
+}
+
+
+.de-accent-inline{
+    display:inline;
+}
+
+
+/* =========================================================
+   SUPPORTING HEADLINE
+========================================================= */
+
+.de-hero-kicker{
+    max-width:560px;
+
+    margin:22px 0 0;
+
+    color:#344054;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    line-height:1.5;
+
+    letter-spacing:-0.01em;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.de-hero-copy{
+    max-width:540px;
+
+    margin:15px 0 0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   BUTTON AREA
+========================================================= */
+
+.de-hero-buttons{
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin-top:28px;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.de-button{
+    min-height:46px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:0 20px;
+
+    border:1px solid transparent;
+
+    border-radius:8px;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    line-height:1;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        background-color .2s ease,
+        border-color .2s ease;
+}
+
+
+.de-button:hover{
+    transform:translateY(-1px);
+
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.de-button-primary{
+    color:#FFFFFF;
+
+    background:#316FF7;
+
+    border-color:#316FF7;
+
+    box-shadow:
+        0 8px 18px
+        rgba(49,111,247,.18);
+}
+
+
+.de-button-primary:hover{
+    color:#FFFFFF;
+
+    background:#2865E9;
+
+    border-color:#2865E9;
+
+    box-shadow:
+        0 10px 22px
+        rgba(49,111,247,.22);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.de-button-white{
+    color:#344054;
+
+    background:#FFFFFF;
+
+    border-color:#D0D5DD;
+}
+
+
+.de-button-white:hover{
+    color:#344054;
+
+    background:#FAFBFC;
+
+    border-color:#BFC7D2;
+}
+
+
+.de-play{
+    margin-right:8px;
+
+    color:#316FF7;
+
+    font-size:11px;
+}
+
+
+/* =========================================================
+   DASHBOARD WRAPPER
+========================================================= */
+
+.de-window-wrap{
+    position:relative;
+
+    width:100%;
+}
+
+
+/* =========================================================
+   DASHBOARD WINDOW
+========================================================= */
+
+.de-window{
+    overflow:hidden;
+
+    width:100%;
+
+    border:1px solid #E4E7EC;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 24px 60px rgba(16,24,40,.10),
+        0 4px 12px rgba(16,24,40,.04);
+}
+
+
+/* =========================================================
+   WINDOW TOP BAR
+========================================================= */
+
+.de-window-top{
+    height:44px;
+
+    padding:0 15px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    background:#FAFBFC;
+
+    border-bottom:1px solid #EAECF0;
+}
+
+
+.de-window-dots{
+    display:flex;
+
+    gap:6px;
+}
+
+
+.de-window-dots span{
+    width:9px;
+    height:9px;
+
+    border-radius:50%;
+}
+
+
+.de-window-dots span:nth-child(1){
+    background:#FF5F57;
+}
+
+
+.de-window-dots span:nth-child(2){
+    background:#FFBD2E;
+}
+
+
+.de-window-dots span:nth-child(3){
+    background:#28C840;
+}
+
+
+.de-window-name{
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:10px;
+
+    font-weight:600;
+
+    line-height:1;
+}
+
+
+.de-window-control{
+    width:42px;
+    height:7px;
+
+    border-radius:999px;
+
+    background:#EAECF0;
+}
+
+
+/* =========================================================
+   WINDOW BODY
+========================================================= */
+
+.de-window-body{
+    min-height:390px;
+
+    display:grid;
+
+    grid-template-columns:
+        31%
+        69%;
+}
+
+
+/* =========================================================
+   WINDOW SIDEBAR
+========================================================= */
+
+.de-window-side{
+    padding:18px 14px;
+
+    background:#F9FAFB;
+
+    border-right:1px solid #EAECF0;
+}
+
+
+.de-window-side span{
+    display:block;
+
+    height:34px;
+
+    margin-bottom:11px;
+
+    border-radius:6px;
+
+    background:#EEF1F5;
+}
+
+
+.de-window-side span:first-child{
+    border:1px solid #AFC8FF;
+
+    background:#EDF3FF;
+}
+
+
+/* =========================================================
+   WINDOW MAIN CONTENT
+========================================================= */
+
+.de-window-main{
+    position:relative;
+
+    min-width:0;
+
+    padding:20px;
+}
+
+
+/* =========================================================
+   TOP CARDS
+========================================================= */
+
+.de-window-thumbs{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap:12px;
+}
+
+
+.de-window-thumbs div{
+    height:84px;
+
+    border:1px solid #EAECF0;
+
+    border-radius:10px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #FAFBFC 0%,
+            #F7F9FC 100%
+        );
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.de-window-chart{
+    position:absolute;
+
+    left:20px;
+    right:20px;
+    bottom:20px;
+
+    height:205px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:10px;
+
+    overflow:hidden;
+
+    padding:22px 14px 14px;
+
+    border:1px solid #EAECF0;
+
+    border-radius:11px;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            transparent,
+            transparent 43px,
+            #EEF2F6 44px
+        ),
+        #FFFFFF;
+}
+
+
+.de-window-chart span{
+    flex:1;
+
+    min-width:8px;
+
+    border-radius:4px 4px 0 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            #6F9CFA 0%,
+            #BDD2FF 100%
+        );
+}
+
+
+/* =========================================================
+   VALIDATION FLOATING CARD
+========================================================= */
+
+.de-validation{
+    position:absolute;
+
+    top:96px;
+
+    right:-28px;
+
+    z-index:5;
+
+    min-width:190px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    padding:13px 15px;
+
+    border:1px solid #EAECF0;
+
+    border-radius:10px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 12px 30px
+        rgba(16,24,40,.10);
+}
+
+
+.de-validation-icon{
+    width:34px;
+    height:34px;
+
+    flex:0 0 34px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#DDF7E8;
+
+    color:#12B76A;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:17px;
+
+    font-weight:800;
+}
+
+
+.de-validation strong{
+    display:block;
+
+    margin-bottom:3px;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:10px;
+
+    font-weight:700;
+
+    line-height:1.2;
+}
+
+
+.de-validation small{
+    display:block;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:8px;
+
+    font-weight:500;
+
+    line-height:1.2;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1000px){
+
+    .de-data-hero-grid{
+        gap:42px;
+    }
+
+
+    .de-data-hero h1{
+        font-size:46px;
+    }
+
+
+    .de-validation{
+        right:10px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-data-hero{
+        margin-top:0;
+
+        padding:
+            16px
+            22px
+            58px;
+    }
+
+
+    .de-data-hero-grid{
+        grid-template-columns:1fr;
+
+        gap:42px;
+    }
+
+
+    .de-hero-copy{
+        max-width:620px;
+    }
+
+
+    .de-window-wrap{
+        max-width:700px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-data-hero{
+        margin-top:0;
+
+        padding:
+            14px
+            16px
+            44px;
+    }
+
+
+    .de-back{
+        margin-bottom:12px;
+    }
+
+
+    .de-module{
+        margin-bottom:15px;
+    }
+
+
+    .de-data-hero h1{
+        font-size:36px;
+
+        line-height:1.08;
+
+        letter-spacing:-0.03em;
+    }
+
+
+    .de-hero-kicker{
+        margin-top:18px;
+
+        font-size:16px;
+
+        line-height:1.5;
+    }
+
+
+    .de-hero-copy{
+        margin-top:12px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-hero-buttons{
+        margin-top:24px;
+
+        flex-direction:column;
+    }
+
+
+    .de-button{
+        width:100%;
+    }
+
+
+    .de-window-body{
+        min-height:320px;
+
+        grid-template-columns:
+            28%
+            72%;
+    }
+
+
+    .de-window-side{
+        padding:13px 10px;
+    }
+
+
+    .de-window-side span{
+        height:27px;
+
+        margin-bottom:9px;
+    }
+
+
+    .de-window-main{
+        padding:14px;
+    }
+
+
+    .de-window-thumbs{
+        gap:7px;
+    }
+
+
+    .de-window-thumbs div{
+        height:60px;
+    }
+
+
+    .de-window-chart{
+        left:14px;
+        right:14px;
+        bottom:14px;
+
+        height:170px;
+
+        gap:6px;
+
+        padding:
+            18px
+            9px
+            10px;
+    }
+
+
+    .de-validation{
+        top:78px;
+
+        right:7px;
+
+        min-width:160px;
+
+        padding:10px 11px;
+    }
+
+
+    .de-validation-icon{
+        width:30px;
+        height:30px;
+
+        flex-basis:30px;
+
+        font-size:15px;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-data-hero{
+        padding:
+            12px
+            15px
+            42px;
+    }
+
+
+    .de-data-hero h1{
+        font-size:32px;
+    }
+
+
+    .de-window-name{
+        display:none;
+    }
+
+
+    .de-validation{
+        min-width:145px;
+    }
+
+}
+
+
+
+/* =========================================================
+   EVALUATION DASHBOARD — REFERENCE DESIGN
+========================================================= */
+
+.de-eval-dashboard,
+.de-eval-dashboard *{box-sizing:border-box}
+
+.de-eval-dashboard{
+    position:relative;
+    width:100%;
+    overflow:hidden;
+    border:1px solid #292E45;
+    border-radius:14px;
+    background:#111321;
+    box-shadow:0 28px 58px rgba(15,23,42,.20),18px 20px 50px rgba(49,111,247,.08);
+    font-family:"Montserrat",sans-serif;
+}
+
+.de-eval-topbar{
+    height:44px;
+    padding:0 14px;
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    align-items:center;
+    gap:14px;
+    border-bottom:1px solid #30354A;
+    background:#151827;
+}
+
+.de-eval-dots{display:flex;gap:6px;align-items:center}
+.de-eval-dots span{width:10px;height:10px;display:block;border-radius:50%}
+.de-eval-dots span:nth-child(1){background:#E44B4B}
+.de-eval-dots span:nth-child(2){background:#E4A11B}
+.de-eval-dots span:nth-child(3){background:#2DB66D}
+
+.de-eval-status{
+    padding-left:14px;
+    border-left:1px solid #34394B;
+    color:#E9ECF5;
+    font-size:9px;
+    font-weight:600;
+}
+.de-eval-status strong{color:#3E86FF;font-weight:700}
+
+.de-eval-complete{
+    padding:6px 8px;
+    border:1px solid #2854A4;
+    border-radius:3px;
+    background:#14284D;
+    color:#4E8FFF;
+    font-size:7px;
+    font-weight:700;
+    line-height:1;
+}
+
+.de-eval-body{
+    min-height:360px;
+    display:grid;
+    grid-template-columns:34% 66%;
+}
+
+.de-eval-sidebar{
+    padding:18px 14px;
+    border-right:1px solid #30354A;
+    background:#0D0F1B;
+}
+
+.de-eval-side-title{
+    margin-bottom:11px;
+    color:#7F9AC7;
+    font-size:8px;
+    font-weight:600;
+    letter-spacing:.03em;
+}
+
+.de-eval-metric,.de-eval-hardware{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    margin-bottom:9px;
+    color:#F0F3FA;
+    font-size:9px;
+    font-weight:500;
+}
+
+.de-eval-metric strong,.de-eval-hardware strong{font-size:9px;font-weight:700}
+.de-eval-hardware strong{color:#E9EDF7;font-weight:500}
+.de-eval-green{color:#2CE982}
+.de-eval-blue{color:#4C96FF}
+.de-eval-yellow{color:#FFD229}
+.de-eval-purple{color:#D15BFF}
+
+.de-eval-divider{height:1px;margin:16px 0;background:#2A3042}
+
+.de-eval-main{
+    position:relative;
+    min-width:0;
+    padding:20px;
+    background:#171A2A;
+}
+
+.de-pr-card{
+    height:232px;
+    padding:15px;
+    border:1px solid #343A50;
+    border-radius:10px;
+    background:#1D2032;
+}
+
+.de-pr-title{color:#F3F5FA;font-size:10px;font-weight:600}
+
+.de-pr-chart{
+    position:relative;
+    height:180px;
+    margin-top:12px;
+    overflow:hidden;
+}
+
+.de-pr-grid{
+    position:absolute;
+    inset:0;
+    background:
+        repeating-linear-gradient(to right,transparent 0,transparent 47px,#334057 48px,#334057 49px),
+        repeating-linear-gradient(to bottom,transparent 0,transparent 35px,#334057 36px,#334057 37px);
+    opacity:.85;
+}
+
+.de-pr-chart svg{position:absolute;inset:0;width:100%;height:100%}
+.de-pr-chart polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.de-pr-model{stroke:#3E86FF;stroke-width:4}
+.de-pr-baseline{stroke:#71809B;stroke-width:4;stroke-dasharray:10 8}
+
+.de-pr-tooltip{
+    position:absolute;
+    top:46px;
+    left:40%;
+    padding:8px 9px;
+    border:1px solid #35659B;
+    border-radius:4px;
+    background:#17314C;
+    box-shadow:0 5px 14px rgba(0,0,0,.16);
+}
+
+.de-pr-tooltip span{display:block;color:#75B8FF;font-size:7px;line-height:1.55}
+.de-pr-tooltip span:last-child{color:#B6C2D6}
+
+.de-eval-bottom{
+    margin-top:13px;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px;
+    padding:13px;
+    border:1px solid #343A50;
+    border-radius:10px;
+    background:#1D2032;
+}
+
+.de-resource-label{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    margin-bottom:11px;
+    color:#B6C0D5;
+    font-size:7px;
+    font-weight:500;
+}
+.de-resource-label strong{font-size:8px;font-weight:700}
+
+.de-resource-bar{
+    height:7px;
+    overflow:hidden;
+    border-radius:999px;
+    background:#424A5F;
+}
+.de-resource-bar span{height:100%;display:block;border-radius:inherit}
+.de-resource-green{background:#27C879}
+.de-resource-blue{background:#3E86FF}
+
+.de-benchmark-card{
+    position:absolute;
+    right:27px;
+    bottom:1px;
+    min-width:220px;
+    padding:10px 12px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:1px solid #424A65;
+    border-radius:9px;
+    background:#1B2031;
+    box-shadow:0 8px 22px rgba(0,0,0,.22);
+}
+
+.de-benchmark-icon{
+    width:28px;height:28px;
+    display:flex;align-items:center;justify-content:center;
+    flex:0 0 28px;
+    border-radius:50%;
+    background:#35204C;
+    color:#B84FFF;
+    font-size:18px;
+    font-weight:700;
+}
+
+.de-benchmark-card strong{
+    display:block;margin-bottom:3px;color:#E7EBF5;font-size:8px;font-weight:600;
+}
+.de-benchmark-card span{display:block;color:#AEB7CA;font-size:7px;line-height:1.4}
+
+@media(max-width:1000px){
+    .de-eval-body{min-height:350px}
+    .de-eval-main{padding:17px}
+    .de-benchmark-card{right:20px}
+}
+
+@media(max-width:900px){
+    .de-eval-dashboard{max-width:700px}
+}
+
+@media(max-width:600px){
+    .de-eval-topbar{height:42px;padding:0 10px;gap:8px}
+    .de-eval-status{padding-left:8px;font-size:7px}
+    .de-eval-complete{padding:5px 6px;font-size:6px}
+    .de-eval-body{min-height:315px;grid-template-columns:32% 68%}
+    .de-eval-sidebar{padding:14px 9px}
+    .de-eval-metric,.de-eval-hardware{font-size:7px}
+    .de-eval-metric strong,.de-eval-hardware strong{font-size:7px}
+    .de-eval-main{padding:12px}
+    .de-pr-card{height:195px;padding:11px}
+    .de-pr-chart{height:145px;margin-top:10px}
+    .de-pr-tooltip{left:34%;top:38px}
+    .de-eval-bottom{gap:8px;padding:10px}
+    .de-benchmark-card{right:12px;bottom:-4px;min-width:175px;padding:8px 9px}
+}
+
+@media(max-width:400px){
+    .de-eval-status{font-size:6px}
+    .de-benchmark-card{min-width:160px}
+}
+
+/* =========================================================
+   DEEPEDGE — WHY AI PROJECTS FAIL
+
+   DESKTOP:
+   Top:    56px
+   Bottom: 80px
+
+   TABLET:
+   Top:    48px
+   Bottom: 68px
+
+   MOBILE:
+   Top:    40px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   FORCE FULL SECTION BACKGROUND
+========================================================= */
+
+.de-fail-outer{
+    width:100%;
+
+    margin:0;
+
+    padding:0 !important;
+
+    background:#F7F9FB !important;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-fail-section,
+.de-fail-section *{
+    box-sizing:border-box;
+}
+
+
+.de-fail-section{
+    width:100%;
+
+    /*
+       TOP | LEFT/RIGHT | BOTTOM
+
+       Previous hero already has generous bottom padding,
+       so we keep this section's top spacing controlled.
+    */
+
+    padding: 0px 24px 20px;
+
+    background:#F7F9FB !important;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.de-fail-section .de-inner{
+    width:min(1180px, 100%);
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.de-fail-section .de-center{
+    max-width:760px;
+
+    margin:0 auto;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.de-fail-section .de-title{
+    margin:0;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.de-fail-section .de-subtitle{
+    max-width:680px;
+
+    margin:15px auto 0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   CARD GRID
+========================================================= */
+
+.de-fail-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap:18px;
+
+    margin-top:40px;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.de-fail-card{
+    min-height:224px;
+
+    padding:24px;
+
+    border:1px solid #E4E7EC;
+
+    border-radius:12px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 1px 2px
+        rgba(16,24,40,.02);
+
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+.de-fail-card:hover{
+    transform:translateY(-2px);
+
+    border-color:#C9DAFF;
+
+    box-shadow:
+        0 8px 24px
+        rgba(16,24,40,.05);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.de-fail-icon{
+    width:40px;
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #D8E5FF;
+
+    border-radius:9px;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+}
+
+
+.de-fail-icon svg{
+    width:19px;
+    height:19px;
+
+    display:block;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.de-fail-card h3{
+    margin:18px 0 9px;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    line-height:1.4;
+
+    letter-spacing:-0.01em;
+}
+
+
+/* =========================================================
+   CARD DESCRIPTION
+========================================================= */
+
+.de-fail-card p{
+    margin:0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:14px;
+
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-fail-section{
+
+        padding:
+            48px
+            22px
+            68px;
+    }
+
+
+    .de-fail-grid{
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap:18px;
+
+        margin-top:36px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-fail-section{
+
+        padding:
+            40px
+            16px
+            56px;
+    }
+
+
+    /* TITLE */
+
+    .de-fail-section .de-title{
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    /* SUBTITLE */
+
+    .de-fail-section .de-subtitle{
+
+        margin-top:13px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    /* GRID */
+
+    .de-fail-grid{
+
+        grid-template-columns:1fr;
+
+        gap:14px;
+
+        margin-top:30px;
+    }
+
+
+    /* CARD */
+
+    .de-fail-card{
+
+        min-height:auto;
+
+        padding:21px;
+    }
+
+
+    /* CARD TITLE */
+
+    .de-fail-card h3{
+
+        margin-top:16px;
+
+        font-size:16px;
+    }
+
+
+    /* BODY */
+
+    .de-fail-card p{
+
+        font-size:14px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-fail-section{
+
+        padding:
+            36px
+            15px
+            52px;
+    }
+
+
+    .de-fail-section .de-title{
+
+        font-size:27px;
+    }
+
+}
+
+/* =========================================================
+   DEEPEDGE — GARBAGE IN / GARBAGE OUT
+   Primary Blue: #316FF7
+   Heading:      #101828
+   Strong:       #344054
+   Body:         #667085
+   Border:       #E4E7EC
+   Light Blue:   #EEF4FF
+   Background:   #F7F9FB
+   Font:         Montserrat
+========================================================= */
+
+.de-garbage-section,
+.de-garbage-section *{
+    box-sizing:border-box;
+}
+
+.de-garbage-section{
+    width:100%;
+    padding:0px 24px 0px;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+.de-garbage-section .de-inner{
+    width:min(1180px, 100%);
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.de-garbage-grid{
+    display:grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap:64px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.de-garbage-section .de-title{
+    margin:0;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+    font-weight:700;
+
+    line-height:1.2;
+    letter-spacing:-0.025em;
+}
+
+
+/* =========================================================
+   MAIN COPY
+========================================================= */
+
+.de-garbage-copy{
+    max-width:560px;
+
+    margin:16px 0 0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   FEATURE LIST
+========================================================= */
+
+.de-garbage-list{
+    margin-top:26px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.de-garbage-item{
+    display:grid;
+
+    grid-template-columns:
+        40px
+        minmax(0, 1fr);
+
+    gap:13px;
+
+    align-items:start;
+}
+
+
+/* =========================================================
+   FEATURE ICONS
+========================================================= */
+
+.de-garbage-icon{
+    width:40px;
+    height:40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #D8E5FF;
+    border-radius:9px;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+}
+
+.de-garbage-icon svg{
+    width:19px;
+    height:19px;
+
+    display:block;
+
+    fill:none;
+    stroke:currentColor;
+
+    stroke-width:1.8;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   LIST TYPOGRAPHY
+========================================================= */
+
+.de-garbage-item strong{
+    display:block;
+
+    margin-bottom:5px;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:600;
+
+    line-height:1.4;
+    letter-spacing:-0.01em;
+}
+
+.de-garbage-item p{
+    max-width:480px;
+
+    margin:0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+    font-weight:400;
+
+    line-height:1.65;
+}
+
+
+/* =========================================================
+   FLOW CARD
+========================================================= */
+
+.de-flow-card{
+    min-height:330px;
+
+    padding:34px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #E4E7EC;
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 12px 32px
+        rgba(16,24,40,.06);
+}
+
+
+/* =========================================================
+   FLOW
+========================================================= */
+
+.de-flow{
+    width:100%;
+    max-width:300px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+}
+
+
+/* =========================================================
+   FLOW BOX
+========================================================= */
+
+.de-flow-box{
+    min-width:180px;
+
+    padding:13px 18px;
+
+    border:1px solid #E4E7EC;
+    border-radius:8px;
+
+    background:#F9FAFB;
+
+    color:#344054;
+
+    font-family:"Montserrat", sans-serif;
+
+    text-align:center;
+
+    font-size:12px;
+    font-weight:600;
+
+    line-height:1.4;
+}
+
+
+/* =========================================================
+   ACTIVE PLATFORM BOX
+========================================================= */
+
+.de-flow-active{
+    min-width:230px;
+
+    padding:15px 18px;
+
+    border-color:#BFD3FF;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+
+    box-shadow:
+        0 6px 18px
+        rgba(49,111,247,.10);
+}
+
+.de-flow-active small{
+    display:block;
+
+    margin-top:6px;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:9px;
+    font-weight:500;
+
+    line-height:1.45;
+}
+
+
+/* =========================================================
+   ARROWS
+========================================================= */
+
+.de-down{
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    color:#98A2B3;
+
+    font-size:20px;
+
+    line-height:1;
+}
+
+
+
+/* =========================================================
+   REAL-WORLD VALIDATION FLOW
+   Keep multi-color coding inside the workflow only.
+========================================================= */
+
+.de-validation-flow-card{
+    min-height:342px;
+
+    padding:26px;
+
+    box-shadow:
+        0 18px 38px rgba(16,24,40,.10),
+        18px 20px 46px rgba(49,111,247,.05);
+}
+
+
+.de-validation-flow{
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:7px;
+}
+
+
+.de-validation-box{
+    width:100%;
+
+    min-height:34px;
+
+    padding:8px 14px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:7px;
+
+    border-radius:7px;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:9px;
+    line-height:1.3;
+
+    font-weight:500;
+
+    text-align:center;
+
+    transition:
+        transform .22s ease,
+        box-shadow .22s ease;
+}
+
+
+.de-validation-neutral{
+    border:1px solid #D9E2EC;
+
+    background:#F8FAFC;
+
+    color:#344054;
+}
+
+
+.de-validation-two{
+    width:100%;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:8px;
+}
+
+
+/* Reference-image colors inside the visual */
+
+.de-validation-performance{
+    border:1px solid #A9CCFF;
+
+    background:#EEF6FF;
+
+    color:#2563EB;
+}
+
+
+.de-validation-hardware{
+    border:1px solid #DEC6FF;
+
+    background:#F8F1FF;
+
+    color:#9333EA;
+}
+
+
+.de-validation-comparison{
+    min-height:38px;
+
+    border:1px solid #F6D75B;
+
+    background:#FFFBE8;
+
+    color:#B76E00;
+
+    font-weight:600;
+}
+
+
+.de-validation-symbol{
+    color:#B76E00;
+
+    font-size:11px;
+
+    line-height:1;
+}
+
+
+.de-validation-production{
+    min-height:38px;
+
+    border:1px solid #9EE6B5;
+
+    background:#EFFCF3;
+
+    color:#07913A;
+
+    font-weight:600;
+
+    box-shadow:
+        0 5px 12px rgba(16,169,78,.06);
+}
+
+
+.de-validation-check{
+    width:13px;
+    height:13px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 13px;
+
+    border-radius:50%;
+
+    background:#16A34A;
+
+    color:#FFFFFF;
+
+    font-size:7px;
+
+    line-height:1;
+
+    font-weight:700;
+}
+
+
+.de-validation-arrow{
+    height:18px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    color:#8FA7C7;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:17px;
+
+    line-height:1;
+
+    font-weight:500;
+}
+
+
+.de-validation-box:hover{
+    transform:translateY(-1px);
+
+    box-shadow:
+        0 5px 12px rgba(15,23,42,.07);
+}
+
+
+/* Left-side icons remain DeepEdge blue */
+.de-garbage-icon{
+    background:#EEF4FF !important;
+
+    border-color:#D8E5FF !important;
+
+    color:#316FF7 !important;
+}
+
+
+@media(max-width:800px){
+
+    .de-validation-flow-card{
+        min-height:320px;
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .de-validation-flow-card{
+        min-height:auto;
+
+        padding:22px 18px;
+    }
+
+
+    .de-validation-box{
+        min-height:37px;
+
+        padding:9px;
+
+        font-size:8.5px;
+    }
+
+
+    .de-validation-two{
+        gap:7px;
+    }
+
+
+    .de-validation-arrow{
+        height:17px;
+
+        font-size:16px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-garbage-section{
+        padding:56px 22px 64px;
+    }
+
+    .de-garbage-grid{
+        gap:42px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE / SMALL TABLET
+========================================================= */
+
+@media(max-width:800px){
+
+    .de-garbage-grid{
+        grid-template-columns:1fr;
+    }
+
+    .de-flow-card{
+        min-height:300px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-garbage-section{
+        padding:44px 16px 50px;
+    }
+
+    .de-garbage-section .de-title{
+        font-size:28px;
+
+        line-height:1.22;
+        letter-spacing:-0.02em;
+    }
+
+    .de-garbage-copy{
+        margin-top:13px;
+
+        font-size:14px;
+        line-height:1.7;
+    }
+
+    .de-garbage-list{
+        margin-top:24px;
+
+        gap:18px;
+    }
+
+    .de-garbage-item{
+        grid-template-columns:
+            38px
+            1fr;
+
+        gap:12px;
+    }
+
+    .de-garbage-icon{
+        width:38px;
+        height:38px;
+    }
+
+    .de-garbage-item p{
+        font-size:13px;
+    }
+
+    .de-flow-card{
+        min-height:280px;
+
+        padding:26px 20px;
+    }
+
+    .de-flow-active{
+        min-width:210px;
+    }
+
+}
+
+/* =========================================================
+   DEEPEDGE — ONE PLATFORM FOR EVERY DATASET
+
+   Font:         Montserrat
+   Primary:      #316FF7
+   Heading:      #101828
+   Strong Text:  #344054
+   Body:         #667085
+   Border:       #E4E7EC
+   Background:   #F7F9FB
+   Surface:      #FFFFFF
+========================================================= */
+
+
+/* =========================================================
+   FULL SECTION
+========================================================= */
+
+.de-platform-section{
+    width:100%;
+    margin:0;
+    padding:0 !important;
+
+    background:#F7F9FB !important;
+}
+
+.de-platform-wrap,
+.de-platform-wrap *{
+    box-sizing:border-box;
+}
+
+.de-platform-wrap{
+    width:100%;
+
+    padding:0px 24px 0px;
+
+    background:#F7F9FB !important;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-platform-wrap .de-inner{
+    width:min(1180px, 100%);
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.de-platform-wrap .de-center{
+    max-width:760px;
+    margin:0 auto;
+
+    text-align:center;
+}
+
+
+/* TITLE */
+
+.de-platform-wrap .de-title{
+    margin:0;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+    font-weight:700;
+
+    line-height:1.2;
+    letter-spacing:-0.025em;
+}
+
+
+/* SUBTITLE */
+
+.de-platform-wrap .de-subtitle{
+    max-width:680px;
+
+    margin:15px auto 0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   PLATFORM LAYOUT
+========================================================= */
+
+.de-platform-layout{
+    display:grid;
+
+    grid-template-columns:
+        320px
+        minmax(0, 1fr);
+
+    gap:38px;
+
+    align-items:start;
+
+    margin-top:40px;
+}
+
+
+/* =========================================================
+   LEFT TABS
+========================================================= */
+
+.de-platform-tabs{
+    width:100%;
+    min-width:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+}
+
+
+/* =========================================================
+   TAB
+
+   Explicit resets prevent global website button styles
+   from forcing text outside the card.
+========================================================= */
+
+.de-platform-tab{
+    display:block;
+
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    height:auto;
+    min-height:0;
+
+    margin:0;
+    padding:17px 18px;
+
+    border:1px solid transparent;
+    border-radius:10px;
+
+    background:transparent;
+
+    color:inherit;
+
+    font-family:"Montserrat", sans-serif;
+
+    text-align:left;
+
+    white-space:normal !important;
+
+    overflow:visible;
+
+    appearance:none;
+    -webkit-appearance:none;
+
+    cursor:pointer;
+
+    box-sizing:border-box;
+
+    transition:
+        background-color .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* REMOVE POSSIBLE THEME PSEUDO ELEMENTS */
+
+.de-platform-tab::before,
+.de-platform-tab::after{
+    display:none !important;
+    content:none !important;
+}
+
+
+/* =========================================================
+   TAB HOVER
+========================================================= */
+
+.de-platform-tab:hover{
+    background:rgba(255,255,255,.55);
+}
+
+
+/* =========================================================
+   TAB TITLE
+========================================================= */
+
+.de-platform-tab strong{
+    display:block;
+
+    width:100%;
+    max-width:100%;
+    min-width:0;
+
+    margin:0 0 6px;
+
+    color:#344054;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:600;
+
+    line-height:1.4;
+
+    letter-spacing:-0.01em;
+
+    white-space:normal !important;
+
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   TAB DESCRIPTION
+========================================================= */
+
+.de-platform-tab span{
+    display:block;
+
+    width:100%;
+    max-width:100%;
+    min-width:0;
+
+    margin:0;
+    padding:0;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+    font-weight:400;
+
+    line-height:1.6;
+
+    letter-spacing:0;
+
+    text-transform:none;
+
+    white-space:normal !important;
+
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   ACTIVE TAB
+
+   NO ICON
+   NO VERTICAL LINE
+========================================================= */
+
+.de-platform-tab.active{
+    border-color:#C9DAFF;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 6px 18px
+        rgba(16,24,40,.05);
+}
+
+
+/* ACTIVE TITLE */
+
+.de-platform-tab.active strong{
+    color:#316FF7;
+}
+
+
+/* ACTIVE DESCRIPTION */
+
+.de-platform-tab.active span{
+    color:#667085;
+}
+
+
+/* =========================================================
+   KEYBOARD FOCUS
+========================================================= */
+
+.de-platform-tab:focus{
+    outline:none;
+}
+
+.de-platform-tab:focus-visible{
+    outline:2px solid rgba(49,111,247,.28);
+
+    outline-offset:2px;
+}
+
+
+/* =========================================================
+   RIGHT PREVIEW IMAGE
+========================================================= */
+
+.de-platform-image{
+    align-self:start;
+    position:relative;
+
+    width:100%;
+    min-width:0;
+    height:470px;
+
+    overflow:hidden;
+
+    border:1px solid #E4E7EC;
+
+    border-radius:14px;
+
+    background-image:
+        url("/images/unsplash/photo-1477959858617-67f85cf4f1df.jpg");
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+    box-shadow:
+        0 12px 32px
+        rgba(16,24,40,.07);
+
+    transition:
+        opacity .18s ease,
+        background-image .35s ease;
+}
+
+
+/* SUBTLE IMAGE OVERLAY */
+
+.de-platform-image::after{
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(16,24,40,0),
+            rgba(16,24,40,.04)
+        );
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-platform-wrap{
+        padding:56px 22px 64px;
+    }
+
+    .de-platform-layout{
+        grid-template-columns:
+            290px
+            minmax(0,1fr);
+
+        gap:28px;
+
+        margin-top:36px;
+    }
+
+    .de-platform-image{
+        height:450px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media(max-width:800px){
+
+    .de-platform-layout{
+        grid-template-columns:
+            270px
+            minmax(0,1fr);
+
+        gap:24px;
+    }
+
+    .de-platform-tabs{
+        display:flex;
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .de-platform-tab{
+        min-width:0;
+    }
+
+    .de-platform-image{
+        height:430px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-platform-wrap{
+        padding:44px 16px 50px;
+    }
+
+
+    /* TITLE */
+
+    .de-platform-wrap .de-title{
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    /* SUBTITLE */
+
+    .de-platform-wrap .de-subtitle{
+        margin-top:13px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    /* LAYOUT */
+
+    .de-platform-layout{
+        grid-template-columns:1fr;
+
+        margin-top:30px;
+
+        gap:20px;
+    }
+
+
+    /* TABS */
+
+    .de-platform-tabs{
+        grid-template-columns:1fr;
+
+        gap:7px;
+    }
+
+
+    /* TAB */
+
+    .de-platform-tab{
+        width:100%;
+
+        padding:15px 16px;
+
+        white-space:normal !important;
+    }
+
+
+    /* TAB TITLE */
+
+    .de-platform-tab strong{
+        margin-bottom:4px;
+
+        font-size:14px;
+
+        white-space:normal !important;
+    }
+
+
+    /* TAB DESCRIPTION */
+
+    .de-platform-tab span{
+        font-size:13px;
+
+        line-height:1.6;
+
+        white-space:normal !important;
+    }
+
+
+    /* IMAGE */
+
+    .de-platform-image{
+        height:310px;
+
+        border-radius:12px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-platform-wrap .de-title{
+        font-size:27px;
+    }
+
+}
+
+/* =========================================================
+   EVALUATION WORKFLOW
+   BG: #F7F9FB
+   MAX CONTENT WIDTH: 1140PX
+========================================================= */
+
+.de-evaluation-workflow,
+.de-evaluation-workflow *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-evaluation-workflow{
+    width:100%;
+
+    margin:0;
+
+    background:#F7F9FB !important;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   1140PX CENTERED CONTAINER
+========================================================= */
+
+.de-evaluation-workflow .de-inner{
+    width:100%;
+
+    max-width:1140px;
+
+    margin-left:auto;
+    margin-right:auto;
+
+    padding-left:0;
+    padding-right:0;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.de-life-section-system .de-center{
+    width:100%;
+
+    max-width:1140px;
+
+    margin:0 auto;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.de-life-section-system .de-title{
+    width:100%;
+
+    margin:0 auto;
+
+    color:#0D1630;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px,2.7vw,38px);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.de-life-section-system .de-subtitle{
+    max-width:650px;
+
+    margin:15px auto 0;
+
+    color:#405272;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    line-height:1.7;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   WORKFLOW
+========================================================= */
+
+.de-life{
+    position:relative;
+
+    width:100%;
+
+    max-width:1140px;
+
+    margin:
+        42px
+        auto
+        0;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(8,minmax(0,1fr));
+
+    align-items:start;
+
+    justify-content:center;
+}
+
+
+/* =========================================================
+   CONNECTING LINE
+========================================================= */
+
+.de-life::before{
+    content:"";
+
+    position:absolute;
+
+    z-index:0;
+
+    top:43px;
+
+    /* CENTER TO CENTER OF FIRST/LAST ITEMS */
+    left:6.25%;
+    right:6.25%;
+
+    height:4px;
+
+    background:#DDE6EF;
+}
+
+
+/* =========================================================
+   WORKFLOW ITEM
+========================================================= */
+
+.de-life-item{
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.de-life-card{
+    width:100%;
+
+    min-height:120px;
+
+    margin:0;
+
+    padding:17px 4px;
+
+    background:#F7F9FB;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.de-life-icon{
+    width:52px;
+    height:52px;
+
+    margin:
+        0
+        auto
+        15px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:3px solid #F7F9FB;
+
+    border-radius:50%;
+
+    background:#EAF1FF;
+
+    color:#316FF7;
+
+    box-shadow:
+        0 5px 12px rgba(15,23,42,.10);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.de-life-item:hover .de-life-icon{
+    transform:translateY(-2px);
+
+    background:#DFE9FF;
+
+    box-shadow:
+        0 8px 18px rgba(49,111,247,.14);
+}
+
+
+/* =========================================================
+   SVG
+========================================================= */
+
+.de-life-icon svg{
+    width:20px;
+    height:20px;
+
+    display:block;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:2;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.de-life-card strong{
+    display:block;
+
+    width:100%;
+
+    color:#0D1630;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    line-height:1.4;
+
+    text-align:center;
+
+    white-space:nowrap;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1188px){
+
+    .de-evaluation-workflow .de-inner{
+        padding-left:24px;
+        padding-right:24px;
+    }
+
+}
+
+
+@media(max-width:1000px){
+
+    .de-life{
+        grid-template-columns:
+            repeat(4,minmax(0,1fr));
+
+        gap:22px 10px;
+    }
+
+
+    .de-life::before{
+        display:none;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-evaluation-workflow .de-inner{
+        padding-left:16px;
+        padding-right:16px;
+    }
+
+
+    .de-life-section-system .de-title{
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-life-section-system .de-subtitle{
+        max-width:500px;
+
+        margin-top:13px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-life{
+        margin-top:32px;
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:14px 8px;
+    }
+
+
+    .de-life-card{
+        min-height:110px;
+
+        padding:14px 4px;
+    }
+
+
+    .de-life-icon{
+        width:48px;
+        height:48px;
+
+        margin-bottom:12px;
+    }
+
+
+    .de-life-icon svg{
+        width:18px;
+        height:18px;
+    }
+
+
+    .de-life-card strong{
+        font-size:12px;
+
+        white-space:normal;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:380px){
+
+    .de-life{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* =========================================================
+   DEEPEDGE — CORE EVALUATION CAPABILITIES
+
+   DESKTOP:
+   Top:    16px
+   Bottom: 96px
+
+   TABLET:
+   Top:    20px
+   Bottom: 80px
+
+   MOBILE:
+   Top:    20px
+   Bottom: 64px
+========================================================= */
+
+
+/* =========================================================
+   SECTION BACKGROUND + SPACING
+========================================================= */
+
+.de-cap-section{
+    background:#F7F9FB !important;
+
+    /* top | left/right | bottom */
+    padding:16px 24px 96px;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.de-cap-section .de-title{
+    margin:0 auto;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECTION SUBTITLE
+========================================================= */
+
+.de-cap-section .de-subtitle{
+    max-width:620px;
+
+    margin:15px auto 0 !important;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:400;
+
+    line-height:1.7;
+
+    text-align:center !important;
+}
+
+
+/* =========================================================
+   CORE CAPABILITIES GRID
+========================================================= */
+
+.de-cap-grid{
+    margin-top:46px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap:20px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.de-cap-card{
+    min-height:190px;
+
+    padding:26px 28px;
+
+    border:1px solid #DDE5EE;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 2px 5px rgba(15,23,42,.02);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.de-cap-card:hover{
+    transform:translateY(-4px);
+
+    border-color:#CBD8E6;
+
+    box-shadow:
+        0 12px 28px rgba(15,23,42,.07);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.de-cap-icon{
+    width:42px;
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:10px;
+
+    background:#EFF4F8;
+
+    color:#23466F;
+
+    transition:
+        transform .25s ease,
+        background .25s ease;
+}
+
+
+.de-cap-icon svg{
+    width:19px;
+    height:19px;
+
+    display:block;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+.de-cap-card:hover .de-cap-icon{
+    transform:scale(1.05);
+
+    background:#E8F0F8;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.de-cap-card h3{
+    margin:20px 0 9px;
+
+    color:#0D1630;
+
+    font-size:16px;
+    line-height:1.35;
+
+    font-weight:700;
+
+    letter-spacing:-0.2px;
+}
+
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+.de-cap-card p{
+    margin:0;
+
+    color:#405272;
+
+    font-size:11px;
+    line-height:1.65;
+
+    font-weight:600;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-cap-section{
+        padding:20px 22px 80px;
+    }
+
+
+    .de-cap-grid{
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:18px;
+
+        margin-top:40px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-cap-section{
+        padding:20px 16px 64px;
+    }
+
+
+    .de-cap-section .de-title{
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-cap-section .de-subtitle{
+        margin-top:13px !important;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-cap-grid{
+        grid-template-columns:1fr;
+
+        gap:14px;
+
+        margin-top:35px;
+    }
+
+
+    .de-cap-card{
+        min-height:auto;
+
+        padding:23px;
+    }
+
+
+    .de-cap-card h3{
+        margin-top:17px;
+
+        font-size:16px;
+    }
+
+
+    .de-cap-card p{
+        font-size:11px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-cap-section{
+        padding:18px 15px 60px;
+    }
+
+
+    .de-cap-section .de-title{
+        font-size:27px;
+    }
+
+}
+
+/* =========================================================
+   DEEP FEATURE SHOWCASE
+
+   SECTION TOP:
+   Desktop: 0px
+   Tablet:  0px
+   Mobile:  0px
+
+   TITLE → CONTENT GAP:
+   Desktop: 32px
+   Tablet:  30px
+   Mobile:  26px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-workflow-analytics,
+.de-workflow-analytics *{
+    box-sizing:border-box;
+}
+
+
+.de-workflow-analytics{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:0 24px 86px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.de-workflow-analytics .de-workflow-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.de-workflow-analytics .de-workflow-heading{
+
+    /* GAP BETWEEN TITLE AND TWO-COLUMN CONTENT */
+    margin:0 0 32px;
+
+    text-align:center;
+}
+
+
+.de-workflow-analytics .de-workflow-heading h2{
+
+    margin:0;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:clamp(30px,2.7vw,38px);
+
+    line-height:1.2;
+
+    font-weight:700;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   WORKFLOW ROW
+========================================================= */
+
+.de-workflow-analytics .de-workflow-row{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:58px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   IMAGE CONTAINER
+========================================================= */
+
+.de-workflow-analytics .de-workflow-image{
+
+    height:292px;
+
+    padding:7px;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 24px 42px rgba(15,23,42,.15),
+        22px 20px 52px rgba(37,99,235,.07);
+}
+
+
+.de-workflow-analytics .de-workflow-image img{
+
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:9px;
+}
+
+
+/* =========================================================
+   CONTENT HEADING
+========================================================= */
+
+.de-workflow-analytics .de-workflow-copy h3{
+
+    margin:0 0 20px;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:24px;
+
+    line-height:1.3;
+
+    font-weight:600;
+
+    letter-spacing:-0.02em;
+}
+
+
+/* =========================================================
+   BODY COPY
+========================================================= */
+
+.de-workflow-analytics .de-workflow-copy p{
+
+    margin:0;
+
+    color:#405272;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    font-weight:400;
+}
+
+
+/* =========================================================
+   BUSINESS IMPACT
+========================================================= */
+
+.de-workflow-analytics .de-business-impact{
+
+    margin-top:28px;
+
+    padding:20px 22px;
+
+    border:1px solid #D9E2EC;
+
+    border-radius:10px;
+
+    background:rgba(255,255,255,.45);
+}
+
+
+/* =========================================================
+   BUSINESS IMPACT TITLE
+========================================================= */
+
+.de-workflow-analytics .de-business-impact strong{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:12px;
+
+    line-height:1.4;
+
+    font-weight:600;
+}
+
+
+/* =========================================================
+   BUSINESS IMPACT TEXT
+========================================================= */
+
+.de-workflow-analytics .de-business-impact span{
+
+    display:block;
+
+    color:#405272;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:12px;
+
+    line-height:1.65;
+
+    font-weight:400;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-workflow-analytics{
+
+        padding:
+            0
+            20px
+            72px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-heading{
+
+        margin-bottom:30px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-heading h2{
+
+        font-size:34px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-row{
+
+        grid-template-columns:1fr;
+
+        gap:38px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-workflow-analytics{
+
+        padding:
+            0
+            15px
+            60px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-heading{
+
+        margin-bottom:26px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-heading h2{
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-workflow-analytics .de-workflow-row{
+
+        gap:32px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-image{
+
+        height:230px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-copy h3{
+
+        margin-bottom:16px;
+
+        font-size:21px;
+
+        line-height:1.35;
+    }
+
+
+    .de-workflow-analytics .de-workflow-copy p{
+
+        font-size:13px;
+    }
+
+
+    .de-workflow-analytics .de-business-impact{
+
+        margin-top:24px;
+
+        padding:18px;
+    }
+
+
+    .de-workflow-analytics .de-business-impact strong{
+
+        font-size:12px;
+    }
+
+
+    .de-workflow-analytics .de-business-impact span{
+
+        font-size:11px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-workflow-analytics{
+
+        padding:
+            0
+            15px
+            56px;
+    }
+
+
+    .de-workflow-analytics .de-workflow-heading{
+
+        margin-bottom:24px;
+    }
+
+}
+
+/* =========================================================
+   MODEL BENCHMARKING
+
+   DESKTOP:
+   Top:    0px
+   Bottom: 78px
+
+   TABLET:
+   Top:    0px
+   Bottom: 68px
+
+   MOBILE:
+   Top:    0px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-version-section,
+.de-version-section *{
+    box-sizing:border-box;
+}
+
+
+.de-version-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:0 24px 78px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   CONTAINER — 1140PX
+========================================================= */
+
+.de-version-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.de-version-row{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:58px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.de-version-copy{
+
+    width:100%;
+}
+
+
+/* =========================================================
+   TEXT HEADING
+========================================================= */
+
+.de-version-copy h3{
+
+    margin:0 0 20px;
+
+    color:#101828;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:24px;
+
+    line-height:1.3;
+
+    font-weight:600;
+
+    letter-spacing:-0.02em;
+}
+
+
+/* =========================================================
+   BODY TEXT
+========================================================= */
+
+.de-version-copy p{
+
+    margin:0;
+
+    color:#667085;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    font-weight:400;
+}
+
+
+/* =========================================================
+   CHECKS
+========================================================= */
+
+.de-version-checks{
+
+    margin-top:27px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+
+/* =========================================================
+   CHECK ITEM
+========================================================= */
+
+.de-version-checks div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    color:#344054;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    line-height:1.5;
+}
+
+
+/* =========================================================
+   BLUE CHECK ICON
+========================================================= */
+
+.de-version-checks span{
+
+    width:15px;
+    height:15px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 15px;
+
+    border-radius:50%;
+
+    background:#316FF7;
+
+    color:#FFFFFF;
+
+    font-size:9px;
+
+    font-weight:800;
+}
+
+
+/* =========================================================
+   IMAGE CONTAINER
+========================================================= */
+
+.de-version-image{
+
+    width:100%;
+    height:292px;
+
+    padding:7px;
+
+    overflow:hidden;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 24px 42px rgba(15,23,42,.15),
+        24px 22px 55px rgba(49,111,247,.08);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.de-version-image img{
+
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:9px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-version-section{
+
+        padding:
+            0
+            20px
+            68px;
+    }
+
+
+    .de-version-row{
+
+        grid-template-columns:1fr;
+
+        gap:36px;
+    }
+
+
+    .de-version-image{
+
+        width:100%;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-version-section{
+
+        padding:
+            0
+            15px
+            56px;
+    }
+
+
+    .de-version-row{
+
+        gap:30px;
+    }
+
+
+    /* HEADING */
+
+    .de-version-copy h3{
+
+        margin-bottom:16px;
+
+        font-size:21px;
+
+        line-height:1.35;
+    }
+
+
+    /* BODY */
+
+    .de-version-copy p{
+
+        font-size:13px;
+    }
+
+
+    /* CHECKS */
+
+    .de-version-checks{
+
+        margin-top:23px;
+
+        gap:13px;
+    }
+
+
+    .de-version-checks div{
+
+        font-size:12px;
+    }
+
+
+    /* IMAGE */
+
+    .de-version-image{
+
+        height:230px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-version-section{
+
+        padding:
+            0
+            15px
+            52px;
+    }
+
+}
+
+/* =========================================================
+   HARDWARE VALIDATION
+
+   DESKTOP
+   Top:    50px
+   Bottom: 78px
+
+   TABLET
+   Top:    42px
+   Bottom: 68px
+
+   MOBILE
+   Top:    36px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-semantic-section,
+.de-semantic-section *{
+    box-sizing:border-box;
+}
+
+
+.de-semantic-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:50px 24px 78px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+.de-semantic-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.de-semantic-row{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:58px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.de-semantic-image{
+
+    height:292px;
+
+    padding:7px;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 24px 42px rgba(15,23,42,.15),
+        -20px 20px 50px rgba(49,111,247,.06);
+}
+
+
+.de-semantic-image img{
+
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:9px;
+}
+
+
+/* =========================================================
+   CONTENT TITLE
+========================================================= */
+
+.de-semantic-copy h3{
+
+    margin:0 0 20px;
+
+    color:#101828;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    line-height:1.3;
+
+    letter-spacing:-0.02em;
+}
+
+
+/* =========================================================
+   BODY COPY
+========================================================= */
+
+.de-semantic-copy p{
+
+    margin:0;
+
+    color:#667085;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   TECHNICAL CAPABILITY BOX
+========================================================= */
+
+.de-semantic-impact{
+
+    margin-top:28px;
+
+    padding:20px 22px;
+
+    border:1px solid #D9E2EC;
+
+    border-radius:10px;
+
+    background:rgba(255,255,255,.50);
+}
+
+
+/* =========================================================
+   TECHNICAL CAPABILITY TITLE
+========================================================= */
+
+.de-semantic-impact strong{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#101828;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    line-height:1.4;
+}
+
+
+/* =========================================================
+   TECHNICAL CAPABILITY TEXT
+========================================================= */
+
+.de-semantic-impact span{
+
+    display:block;
+
+    color:#667085;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:12px;
+
+    font-weight:400;
+
+    line-height:1.65;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-semantic-section{
+
+        padding:
+            42px
+            20px
+            68px;
+    }
+
+
+    .de-semantic-row{
+
+        grid-template-columns:1fr;
+
+        gap:36px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-semantic-section{
+
+        padding:
+            36px
+            15px
+            56px;
+    }
+
+
+    .de-semantic-row{
+
+        gap:30px;
+    }
+
+
+    .de-semantic-image{
+
+        height:230px;
+    }
+
+
+    .de-semantic-copy h3{
+
+        margin-bottom:16px;
+
+        font-size:21px;
+
+        line-height:1.35;
+    }
+
+
+    .de-semantic-copy p{
+
+        font-size:13px;
+    }
+
+
+    .de-semantic-impact{
+
+        margin-top:24px;
+
+        padding:18px;
+    }
+
+
+    .de-semantic-impact strong{
+
+        font-size:12px;
+    }
+
+
+    .de-semantic-impact span{
+
+        font-size:11px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-semantic-section{
+
+        padding:
+            32px
+            15px
+            52px;
+    }
+
+}
+
+/* =========================================================
+   ERROR ANALYSIS
+
+   DESKTOP:
+   Top:    0px
+   Bottom: 78px
+
+   TABLET:
+   Top:    0px
+   Bottom: 68px
+
+   MOBILE:
+   Top:    0px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-version-section,
+.de-version-section *{
+    box-sizing:border-box;
+}
+
+
+.de-version-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:0 24px 78px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   CONTAINER — 1140PX
+========================================================= */
+
+.de-version-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.de-version-row{
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:58px;
+
+    align-items:center;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.de-version-copy{
+
+    width:100%;
+}
+
+
+/* =========================================================
+   TEXT HEADING
+========================================================= */
+
+.de-version-copy h3{
+
+    margin:0 0 20px;
+
+    color:#101828;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:24px;
+
+    line-height:1.3;
+
+    font-weight:600;
+
+    letter-spacing:-0.02em;
+}
+
+
+/* =========================================================
+   BODY TEXT
+========================================================= */
+
+.de-version-copy p{
+
+    margin:0;
+
+    color:#667085;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    font-weight:400;
+}
+
+
+/* =========================================================
+   CHECKS
+========================================================= */
+
+.de-version-checks{
+
+    margin-top:27px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+
+/* =========================================================
+   CHECK ITEM
+========================================================= */
+
+.de-version-checks div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    color:#344054;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    line-height:1.5;
+}
+
+
+/* =========================================================
+   BLUE CHECK ICON
+========================================================= */
+
+.de-version-checks span{
+
+    width:15px;
+    height:15px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 15px;
+
+    border-radius:50%;
+
+    background:#316FF7;
+
+    color:#FFFFFF;
+
+    font-size:9px;
+
+    font-weight:800;
+}
+
+
+/* =========================================================
+   IMAGE CONTAINER
+========================================================= */
+
+.de-version-image{
+
+    width:100%;
+    height:292px;
+
+    padding:7px;
+
+    overflow:hidden;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 24px 42px rgba(15,23,42,.15),
+        24px 22px 55px rgba(49,111,247,.08);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.de-version-image img{
+
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:9px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-version-section{
+
+        padding:
+            0
+            20px
+            68px;
+    }
+
+
+    .de-version-row{
+
+        grid-template-columns:1fr;
+
+        gap:36px;
+    }
+
+
+    .de-version-image{
+
+        width:100%;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-version-section{
+
+        padding:
+            0
+            15px
+            56px;
+    }
+
+
+    .de-version-row{
+
+        gap:30px;
+    }
+
+
+    /* HEADING */
+
+    .de-version-copy h3{
+
+        margin-bottom:16px;
+
+        font-size:21px;
+
+        line-height:1.35;
+    }
+
+
+    /* BODY */
+
+    .de-version-copy p{
+
+        font-size:13px;
+    }
+
+
+    /* CHECKS */
+
+    .de-version-checks{
+
+        margin-top:23px;
+
+        gap:13px;
+    }
+
+
+    .de-version-checks div{
+
+        font-size:12px;
+    }
+
+
+    /* IMAGE */
+
+    .de-version-image{
+
+        height:230px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-version-section{
+
+        padding:
+            0
+            15px
+            52px;
+    }
+
+}
+
+/* =========================================================
+   UNDERSTAND WHY MODELS FAIL
+
+   DESKTOP
+   Top:    25px
+   Bottom: 80px
+
+   TABLET
+   Top:    24px
+   Bottom: 68px
+
+   MOBILE
+   Top:    22px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-enterprise-section,
+.de-enterprise-section *{
+    box-sizing:border-box;
+}
+
+
+.de-enterprise-section{
+    background:#F7F9FB !important;
+
+    padding:25px 24px 80px;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-enterprise-section .de-inner{
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.de-enterprise-section .de-center{
+    width:100%;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.de-enterprise-section .de-title{
+    margin:0 auto;
+
+    color:#0D1630;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECTION SUBTITLE
+========================================================= */
+
+.de-enterprise-section .de-subtitle{
+    max-width:620px;
+
+    margin:15px auto 0 !important;
+
+    color:#405272;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+    font-weight:400;
+
+    line-height:1.7;
+
+    text-align:center !important;
+}
+
+
+/* =========================================================
+   ENTERPRISE GRID
+========================================================= */
+
+.de-enterprise-grid{
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0,1fr));
+
+    gap:20px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.de-enterprise-card{
+    min-height:82px;
+
+    padding:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    border:1px solid #D9E2EC;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.de-enterprise-card:hover{
+    transform:translateY(-3px);
+
+    border-color:#C7D5E5;
+
+    box-shadow:
+        0 10px 25px rgba(15,23,42,.06);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.de-enterprise-icon{
+    width:38px;
+    height:38px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 38px;
+
+    border-radius:50%;
+
+    background:#EFF5FF;
+
+    color:#316FF7;
+
+    transition:
+        transform .25s ease,
+        background .25s ease;
+}
+
+
+.de-enterprise-icon svg{
+    width:18px;
+    height:18px;
+
+    display:block;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+
+.de-enterprise-card:hover .de-enterprise-icon{
+    transform:scale(1.05);
+
+    background:#E7F0FF;
+}
+
+
+/* =========================================================
+   CARD TEXT
+========================================================= */
+
+.de-enterprise-card strong{
+    color:#0D1630;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    line-height:1.4;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-enterprise-section{
+        padding:24px 20px 68px;
+    }
+
+
+    .de-enterprise-grid{
+        grid-template-columns:
+            repeat(2, minmax(0,1fr));
+
+        gap:18px;
+
+        margin-top:36px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-enterprise-section{
+        padding:22px 15px 56px;
+    }
+
+
+    .de-enterprise-section .de-title{
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-enterprise-section .de-subtitle{
+        margin-top:13px !important;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-enterprise-grid{
+        margin-top:30px;
+
+        gap:14px;
+    }
+
+
+    .de-enterprise-card{
+        padding:18px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:500px){
+
+    .de-enterprise-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+@media(max-width:400px){
+
+    .de-enterprise-section{
+        padding:20px 15px 52px;
+    }
+
+}
+
+/* =========================================================
+   SUPPORTED METRICS + HARDWARE
+   ENTERPRISE SECURITY & GOVERNANCE
+
+   BACKGROUND: #F7F9FB
+   BRAND BLUE: #316FF7
+   CONTAINER: 1140PX
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.de-eval-meta-section,
+.de-eval-meta-section *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-eval-meta-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    padding:
+        54px
+        24px
+        72px;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   INNER CONTAINER — 1140PX
+========================================================= */
+
+.de-eval-meta-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   TOP GRID
+========================================================= */
+
+.de-eval-meta-top{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:70px;
+
+    align-items:start;
+}
+
+
+/* =========================================================
+   BLOCK
+========================================================= */
+
+.de-meta-block{
+
+    width:100%;
+}
+
+
+/* =========================================================
+   BLOCK TITLE
+========================================================= */
+
+.de-meta-block h3{
+
+    margin:
+        0
+        0
+        22px;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:18px;
+
+    line-height:1.35;
+
+    font-weight:700;
+
+    letter-spacing:-0.02em;
+}
+
+
+/* =========================================================
+   TAG LIST
+========================================================= */
+
+.de-meta-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+}
+
+
+/* =========================================================
+   METRIC / HARDWARE TAG
+========================================================= */
+
+.de-meta-tags span{
+
+    min-height:34px;
+
+    padding:
+        0
+        14px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #D9E2EC;
+
+    border-radius:7px;
+
+    background:#F1F5F9;
+
+    color:#344054;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:11px;
+
+    line-height:1;
+
+    font-weight:500;
+
+    box-shadow:
+        0 1px 2px
+        rgba(15,23,42,.025);
+
+    transition:
+        transform .22s ease,
+        border-color .22s ease,
+        background .22s ease,
+        color .22s ease;
+}
+
+
+/* =========================================================
+   HARDWARE LABELS
+========================================================= */
+
+.de-meta-hardware span{
+
+    font-weight:600;
+}
+
+
+/* =========================================================
+   TAG HOVER
+========================================================= */
+
+.de-meta-tags span:hover{
+
+    transform:translateY(-1px);
+
+    border-color:#B8CEFD;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+}
+
+
+/* =========================================================
+   SECURITY AREA
+   DIVIDER LINE REMOVED
+========================================================= */
+
+.de-security-area{
+
+    margin-top:66px;
+
+    padding-top:58px;
+
+    border-top:none;
+}
+
+
+/* =========================================================
+   SECURITY HEADING
+========================================================= */
+
+.de-security-heading{
+
+    width:100%;
+
+    max-width:760px;
+
+    margin:
+        0
+        auto
+        38px;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECURITY TITLE
+========================================================= */
+
+.de-security-heading h2{
+
+    margin:
+        0
+        0
+        17px;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:
+        clamp(
+            30px,
+            2.7vw,
+            38px
+        );
+
+    line-height:1.2;
+
+    font-weight:700;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECURITY DESCRIPTION
+========================================================= */
+
+.de-security-heading p{
+
+    max-width:700px;
+
+    margin:0 auto;
+
+    color:#405272;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    font-weight:400;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECURITY TAGS
+========================================================= */
+
+.de-security-tags{
+
+    width:100%;
+
+    max-width:920px;
+
+    margin:0 auto;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:
+        14px
+        14px;
+}
+
+
+/* =========================================================
+   SECURITY TAG
+========================================================= */
+
+.de-security-tag{
+
+    min-height:38px;
+
+    padding:
+        0
+        18px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:9px;
+
+    border:1px solid #D9E2EC;
+
+    border-radius:999px;
+
+    background:#FFFFFF;
+
+    color:#25324A;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:11px;
+
+    line-height:1;
+
+    font-weight:500;
+
+    box-shadow:
+        0 1px 2px
+        rgba(15,23,42,.025);
+
+    transition:
+        transform .22s ease,
+        border-color .22s ease,
+        background .22s ease,
+        color .22s ease,
+        box-shadow .22s ease;
+}
+
+
+/* =========================================================
+   BLUE CHECK ICON
+========================================================= */
+
+.de-security-check{
+
+    width:15px;
+    height:15px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    flex:0 0 15px;
+
+    border-radius:50%;
+
+    background:#E8F0FF;
+
+    color:#316FF7;
+
+    font-size:9px;
+
+    line-height:1;
+
+    font-weight:800;
+}
+
+
+/* =========================================================
+   SECURITY TAG HOVER
+========================================================= */
+
+.de-security-tag:hover{
+
+    transform:translateY(-2px);
+
+    border-color:#B8CEFD;
+
+    background:#F1F5FF;
+
+    color:#245DD9;
+
+    box-shadow:
+        0 6px 16px
+        rgba(49,111,247,.08);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-eval-meta-section{
+
+        padding:
+            50px
+            20px
+            64px;
+    }
+
+
+    .de-eval-meta-top{
+
+        gap:40px;
+    }
+
+
+    .de-security-area{
+
+        margin-top:56px;
+
+        padding-top:50px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media(max-width:760px){
+
+    .de-eval-meta-top{
+
+        grid-template-columns:1fr;
+
+        gap:42px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-eval-meta-section{
+
+        padding:
+            42px
+            16px
+            54px;
+    }
+
+
+    /* TOP GRID */
+
+    .de-eval-meta-top{
+
+        gap:36px;
+    }
+
+
+    /* BLOCK TITLE */
+
+    .de-meta-block h3{
+
+        margin-bottom:18px;
+
+        font-size:17px;
+    }
+
+
+    /* TAGS */
+
+    .de-meta-tags{
+
+        gap:8px;
+    }
+
+
+    .de-meta-tags span{
+
+        min-height:32px;
+
+        padding:
+            0
+            12px;
+
+        font-size:10px;
+    }
+
+
+    /* SECURITY AREA */
+
+    .de-security-area{
+
+        margin-top:46px;
+
+        padding-top:44px;
+    }
+
+
+    /* SECURITY HEADING */
+
+    .de-security-heading{
+
+        margin-bottom:30px;
+    }
+
+
+    .de-security-heading h2{
+
+        margin-bottom:14px;
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-security-heading p{
+
+        font-size:13px;
+
+        line-height:1.7;
+    }
+
+
+    /* SECURITY TAGS */
+
+    .de-security-tags{
+
+        gap:
+            10px
+            8px;
+    }
+
+
+    .de-security-tag{
+
+        min-height:36px;
+
+        padding:
+            0
+            14px;
+
+        font-size:10px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-eval-meta-section{
+
+        padding:
+            38px
+            15px
+            50px;
+    }
+
+
+    .de-security-heading h2{
+
+        font-size:27px;
+    }
+
+}
+
+/* =========================================================
+   DEEPEDGE — EVALUATION SCALE
+
+   BACKGROUND: #F7F9FB
+   BRAND BLUE: #316FF7
+   WIDTH: 1140PX
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.de-scale-section,
+.de-scale-section *{
+    box-sizing:border-box;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-scale-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    padding:
+        25px
+        24px
+        70px;
+
+    overflow:hidden;
+
+    background:#F7F9FB;
+
+    font-family:"Montserrat",sans-serif;
+}
+
+
+/* =========================================================
+   1140PX CONTAINER
+========================================================= */
+
+.de-scale-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   DARK SCALE CARD
+========================================================= */
+
+.de-scale-card{
+
+    width:100%;
+
+    min-height:390px;
+
+    padding:58px;
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        46%;
+
+    gap:64px;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    background:#0D1630;
+
+    box-shadow:
+        0 26px 42px
+        rgba(15,23,42,.16);
+}
+
+
+/* =========================================================
+   LEFT COPY
+========================================================= */
+
+.de-scale-copy p{
+
+    max-width:470px;
+
+    margin:0;
+
+    color:#C7D0E0;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:15px;
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   METRICS
+========================================================= */
+
+.de-scale-metrics{
+
+    margin-top:28px;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:82px;
+}
+
+
+/* =========================================================
+   METRIC VALUE
+========================================================= */
+
+.de-scale-section .de-scale-metric strong{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:31px;
+    font-weight:700;
+
+    line-height:1;
+
+    letter-spacing:-.03em;
+}
+
+
+/* MILLIONS */
+
+.de-scale-section
+.de-scale-metric:nth-child(1) strong{
+
+    color:#316FF7 !important;
+}
+
+
+/* 99.9% */
+
+.de-scale-section
+.de-scale-metric:nth-child(2) strong{
+
+    color:#5B8CFA !important;
+}
+
+
+/* =========================================================
+   METRIC LABEL
+========================================================= */
+
+.de-scale-metric span{
+
+    display:block;
+
+    color:#98A7BC;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:10px;
+    font-weight:500;
+
+    line-height:1.4;
+
+    letter-spacing:.035em;
+}
+
+
+/* =========================================================
+   RIGHT STATUS BOX
+
+   OLD BLUE SERVER BARS REMOVED
+========================================================= */
+
+.de-eval-status-box{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:14px;
+}
+
+
+/* =========================================================
+   STATUS ROW
+========================================================= */
+
+.de-eval-status-row{
+
+    width:100%;
+
+    min-height:62px;
+
+    padding:
+        0
+        18px;
+
+    display:grid;
+
+    grid-template-columns:
+        28px
+        minmax(0,1fr)
+        auto;
+
+    align-items:center;
+
+    gap:14px;
+
+    border:1px solid #17233B;
+
+    border-radius:11px;
+
+    background:#0B1428;
+
+    transition:
+        transform .22s ease,
+        border-color .22s ease,
+        background .22s ease;
+}
+
+
+/* =========================================================
+   STATUS HOVER
+========================================================= */
+
+.de-eval-status-row:hover{
+
+    transform:translateY(-2px);
+
+    border-color:#294267;
+
+    background:#101B31;
+}
+
+
+/* =========================================================
+   STATUS ICON
+========================================================= */
+
+.de-eval-status-icon{
+
+    width:24px;
+    height:24px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:16px;
+    font-weight:700;
+}
+
+
+/* =========================================================
+   ICON COLORS
+========================================================= */
+
+.de-eval-status-blue{
+
+    color:#59A4FF;
+}
+
+
+.de-eval-status-purple{
+
+    color:#B96CFF;
+}
+
+
+.de-eval-status-green{
+
+    color:#38D67A;
+}
+
+
+/* =========================================================
+   STATUS LABEL
+========================================================= */
+
+.de-eval-status-label{
+
+    color:#D7DFEC;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:11px;
+    font-weight:600;
+
+    line-height:1.4;
+}
+
+
+/* =========================================================
+   STATUS VALUE
+========================================================= */
+
+.de-eval-status-value{
+
+    color:#8EA0BA;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:10px;
+    font-weight:500;
+
+    line-height:1.4;
+}
+
+
+/* =========================================================
+   SUPPORTED METRICS / HARDWARE
+========================================================= */
+
+.de-support-grid{
+
+    margin-top:54px;
+
+    display:grid;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+
+    gap:76px;
+}
+
+
+/* =========================================================
+   SUPPORT COLUMN TITLE
+========================================================= */
+
+.de-support-column h3{
+
+    margin:
+        0
+        0
+        24px;
+
+    color:#0D1630;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:20px;
+    font-weight:600;
+
+    line-height:1.3;
+
+    letter-spacing:-.02em;
+}
+
+
+/* =========================================================
+   TAGS
+========================================================= */
+
+.de-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+}
+
+
+/* =========================================================
+   TAG
+========================================================= */
+
+.de-tag{
+
+    min-height:35px;
+
+    padding:
+        0
+        15px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #D6E0EA;
+
+    border-radius:7px;
+
+    background:#FFFFFF;
+
+    color:#13213A;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:10px;
+    font-weight:600;
+
+    line-height:1;
+
+    white-space:nowrap;
+
+    box-shadow:
+        0 1px 2px
+        rgba(15,23,42,.025);
+
+    transition:
+        transform .22s ease,
+        border-color .22s ease,
+        background .22s ease,
+        color .22s ease;
+}
+
+
+/* =========================================================
+   TAG HOVER
+========================================================= */
+
+.de-tag:hover{
+
+    transform:translateY(-1px);
+
+    border-color:#B8CEFD;
+
+    background:#EEF4FF;
+
+    color:#316FF7;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1000px){
+
+    .de-scale-section{
+
+        padding:
+            24px
+            20px
+            64px;
+    }
+
+
+    .de-scale-card{
+
+        padding:
+            44px
+            40px;
+
+        grid-template-columns:
+            minmax(0,1fr)
+            minmax(0,1fr);
+
+        gap:40px;
+    }
+
+
+    .de-scale-metrics{
+
+        gap:45px;
+    }
+
+
+    .de-support-grid{
+
+        margin-top:48px;
+
+        gap:40px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media(max-width:800px){
+
+    .de-scale-card{
+
+        grid-template-columns:1fr;
+
+        min-height:0;
+    }
+
+
+    .de-scale-copy p{
+
+        max-width:100%;
+    }
+
+
+    .de-support-grid{
+
+        grid-template-columns:1fr;
+
+        gap:42px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-scale-section{
+
+        padding:
+            22px
+            15px
+            56px;
+    }
+
+
+    .de-scale-card{
+
+        padding:
+            32px
+            24px;
+
+        gap:32px;
+
+        border-radius:15px;
+    }
+
+
+    /* BODY COPY */
+
+    .de-scale-copy p{
+
+        font-size:13px;
+
+        line-height:1.7;
+    }
+
+
+    /* METRICS */
+
+    .de-scale-metrics{
+
+        gap:34px;
+
+        flex-wrap:wrap;
+    }
+
+
+    .de-scale-section
+    .de-scale-metric strong{
+
+        font-size:26px;
+    }
+
+
+    .de-scale-metric span{
+
+        font-size:8px;
+    }
+
+
+    /* STATUS ROWS */
+
+    .de-eval-status-box{
+
+        gap:10px;
+    }
+
+
+    .de-eval-status-row{
+
+        min-height:56px;
+
+        padding:
+            0
+            14px;
+
+        grid-template-columns:
+            24px
+            minmax(0,1fr)
+            auto;
+
+        gap:10px;
+    }
+
+
+    .de-eval-status-icon{
+
+        width:20px;
+        height:20px;
+
+        font-size:14px;
+    }
+
+
+    .de-eval-status-label{
+
+        font-size:10px;
+    }
+
+
+    .de-eval-status-value{
+
+        font-size:9px;
+    }
+
+
+    /* SUPPORT */
+
+    .de-support-grid{
+
+        margin-top:42px;
+    }
+
+
+    .de-support-column h3{
+
+        margin-bottom:20px;
+
+        font-size:18px;
+    }
+
+
+    .de-tag{
+
+        min-height:33px;
+
+        padding:
+            0
+            12px;
+
+        font-size:9px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-scale-section{
+
+        padding:
+            20px
+            15px
+            52px;
+    }
+
+
+    .de-scale-card{
+
+        padding:
+            28px
+            20px;
+    }
+
+
+    .de-support-grid{
+
+        margin-top:38px;
+    }
+
+}
+
+/* =========================================================
+   FREQUENTLY ASKED QUESTIONS
+
+   DESKTOP
+   Top:    25px
+   Bottom: 70px
+
+   TABLET
+   Top:    24px
+   Bottom: 64px
+
+   MOBILE
+   Top:    22px
+   Bottom: 56px
+
+   TITLE → FAQ GAP
+   Desktop: 40px
+   Mobile:  30px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-faq-section,
+.de-faq-section *{
+    box-sizing:border-box;
+}
+
+
+.de-faq-section{
+
+    width:100vw;
+    max-width:100vw;
+
+    margin-left:calc(50% - 50vw);
+    margin-right:calc(50% - 50vw);
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:25px 24px 70px;
+
+    overflow:hidden;
+
+    background:#F7F9FB !important;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-faq-section .de-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.de-faq-section .de-center{
+
+    width:100%;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.de-faq-section .de-title{
+
+    margin:0 auto;
+
+    color:#101828;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   FAQ LIST
+========================================================= */
+
+.de-faq-list{
+
+    max-width:650px;
+
+    /* TITLE → FAQ CARDS GAP */
+    margin:40px auto 0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:13px;
+}
+
+
+/* =========================================================
+   FAQ CARD
+========================================================= */
+
+.de-faq{
+
+    overflow:hidden;
+
+    border:1px solid #D8E1EA;
+
+    border-radius:13px;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 1px 2px
+        rgba(16,24,40,.02);
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================================
+   FAQ CARD HOVER
+========================================================= */
+
+.de-faq-section .de-faq:hover{
+
+    border-color:#C9DAFF !important;
+
+    background:#FFFFFF !important;
+
+    box-shadow:
+        0 6px 16px
+        rgba(16,24,40,.06);
+}
+
+
+/* =========================================================
+   FAQ QUESTION
+========================================================= */
+
+.de-faq-button{
+
+    width:100%;
+
+    padding:22px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    border:0;
+
+    background:#FFFFFF !important;
+
+    color:#344054 !important;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    line-height:1.5;
+
+    text-align:left;
+
+    cursor:pointer;
+
+    appearance:none;
+
+    -webkit-appearance:none;
+
+    transition:
+        color .2s ease,
+        background-color .2s ease;
+}
+
+
+/* =========================================================
+   REMOVE GLOBAL BUTTON HOVER
+========================================================= */
+
+.de-faq-section .de-faq-button:hover,
+.de-faq-section .de-faq-button:focus,
+.de-faq-section .de-faq-button:active{
+
+    background:#FFFFFF !important;
+
+    color:#344054 !important;
+}
+
+
+/* =========================================================
+   QUESTION TEXT
+========================================================= */
+
+.de-faq-section .de-faq-button > span:first-child{
+
+    color:#344054 !important;
+}
+
+
+.de-faq-section .de-faq-button:hover > span:first-child,
+.de-faq-section .de-faq-button:focus > span:first-child,
+.de-faq-section .de-faq-button:active > span:first-child{
+
+    color:#344054 !important;
+}
+
+
+/* =========================================================
+   FAQ ARROW
+========================================================= */
+
+.de-faq-arrow{
+
+    flex:0 0 auto;
+
+    color:#98A2B3 !important;
+
+    font-size:18px;
+
+    line-height:1;
+
+    transition:
+        transform .2s ease,
+        color .2s ease;
+}
+
+
+/* HOVER ARROW */
+
+.de-faq-section .de-faq-button:hover .de-faq-arrow{
+
+    color:#316FF7 !important;
+}
+
+
+/* =========================================================
+   FAQ ANSWER
+========================================================= */
+
+.de-faq-answer{
+
+    display:none;
+
+    padding:
+        0
+        22px
+        22px;
+
+    color:#667085;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:12px;
+
+    font-weight:400;
+
+    line-height:1.7;
+
+    background:#FFFFFF;
+}
+
+
+/* =========================================================
+   OPEN STATE
+========================================================= */
+
+.de-faq.open{
+
+    border-color:#C9DAFF;
+}
+
+
+.de-faq.open .de-faq-answer{
+
+    display:block;
+}
+
+
+.de-faq.open .de-faq-arrow{
+
+    transform:rotate(180deg);
+
+    color:#316FF7 !important;
+}
+
+
+/* KEEP OPEN QUESTION DARK */
+
+.de-faq.open .de-faq-button,
+.de-faq.open .de-faq-button:hover{
+
+    background:#FFFFFF !important;
+
+    color:#344054 !important;
+}
+
+
+.de-faq.open .de-faq-button > span:first-child{
+
+    color:#344054 !important;
+}
+
+
+/* =========================================================
+   KEYBOARD FOCUS
+========================================================= */
+
+.de-faq-button:focus{
+
+    outline:none;
+}
+
+
+.de-faq-button:focus-visible{
+
+    outline:2px solid rgba(49,111,247,.25);
+
+    outline-offset:-2px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-faq-section{
+
+        padding:
+            24px
+            20px
+            64px;
+    }
+
+
+    .de-faq-list{
+
+        margin-top:36px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-faq-section{
+
+        padding:
+            22px
+            15px
+            56px;
+    }
+
+
+    .de-faq-section .de-title{
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-faq-list{
+
+        margin-top:30px;
+
+        gap:12px;
+    }
+
+
+    .de-faq-button{
+
+        padding:19px;
+
+        font-size:13px;
+    }
+
+
+    .de-faq-answer{
+
+        padding:
+            0
+            19px
+            19px;
+
+        font-size:12px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-faq-section{
+
+        padding:
+            20px
+            15px
+            52px;
+    }
+
+
+    .de-faq-list{
+
+        margin-top:28px;
+    }
+
+}
+
+/* =========================================================
+   FINAL CTA — DEEPEDGE LIGHT BLUE
+
+   DESKTOP:
+   Top:    60px
+   Bottom: 70px
+
+   TABLET:
+   Top:    50px
+   Bottom: 64px
+
+   MOBILE:
+   Top:    42px
+   Bottom: 56px
+========================================================= */
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.de-final-section,
+.de-final-section *{
+    box-sizing:border-box;
+}
+
+
+.de-final-section{
+    position:relative;
+
+    background:#F7F9FB !important;
+
+    font-family:"Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   WRAPPER
+========================================================= */
+
+.de-final-wrap{
+
+    margin-top:0;
+
+    /* TOP | LEFT/RIGHT | BOTTOM */
+    padding:60px 24px 70px;
+}
+
+
+/* =========================================================
+   INNER CONTAINER
+========================================================= */
+
+.de-final-section .de-inner{
+
+    width:100%;
+    max-width:1140px;
+
+    margin:0 auto;
+}
+
+
+/* =========================================================
+   CTA CARD
+========================================================= */
+
+.de-final-cta{
+    position:relative;
+
+    max-width:865px;
+
+    margin:0 auto;
+
+    padding:68px 55px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    border:1px solid #B7CFFF;
+
+    border-radius:20px;
+
+    background:
+        linear-gradient(
+            115deg,
+            #E7F0FF 0%,
+            #D4E4FF 48%,
+            #BFD5FF 100%
+        );
+
+    box-shadow:
+        0 22px 48px
+        rgba(49,111,247,.13);
+}
+
+
+/* =========================================================
+   SUBTLE BLUE GLOW
+========================================================= */
+
+.de-final-cta::before{
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    top:-190px;
+    right:-100px;
+
+    border-radius:50%;
+
+    background:
+        rgba(49,111,247,.11);
+
+    filter:blur(20px);
+
+    pointer-events:none;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.de-final-cta h2{
+    position:relative;
+
+    z-index:1;
+
+    margin:0;
+
+    color:#101828 !important;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:clamp(30px, 2.7vw, 38px);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    letter-spacing:-0.025em;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.de-final-cta p{
+    position:relative;
+
+    z-index:1;
+
+    max-width:650px;
+
+    margin:20px auto 0;
+
+    color:#52637A !important;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   BUTTON GROUP
+========================================================= */
+
+.de-final-buttons{
+    position:relative;
+
+    z-index:1;
+
+    margin-top:32px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:14px;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.de-final-section .de-button-white{
+    min-height:46px;
+
+    padding:0 22px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #316FF7 !important;
+
+    border-radius:8px;
+
+    background:#316FF7 !important;
+
+    color:#FFFFFF !important;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    line-height:1;
+
+    text-decoration:none;
+
+    box-shadow:
+        0 5px 12px
+        rgba(49,111,247,.18);
+
+    transition:
+        background-color .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON HOVER
+========================================================= */
+
+.de-final-section .de-button-white:hover,
+.de-final-section .de-button-white:focus,
+.de-final-section .de-button-white:active{
+
+    border-color:#2864E8 !important;
+
+    background:#2864E8 !important;
+
+    color:#FFFFFF !important;
+
+    box-shadow:
+        0 7px 16px
+        rgba(49,111,247,.22);
+
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.de-final-section .de-final-outline{
+    min-height:46px;
+
+    padding:0 22px;
+
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid #9FBCF5 !important;
+
+    border-radius:8px;
+
+    background:
+        rgba(255,255,255,.62) !important;
+
+    color:#316FF7 !important;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    line-height:1;
+
+    text-decoration:none;
+
+    transition:
+        background-color .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON HOVER
+========================================================= */
+
+.de-final-section .de-final-outline:hover,
+.de-final-section .de-final-outline:focus,
+.de-final-section .de-final-outline:active{
+
+    border-color:#7FA7F4 !important;
+
+    background:#FFFFFF !important;
+
+    color:#316FF7 !important;
+
+    box-shadow:
+        0 5px 14px
+        rgba(49,111,247,.10);
+
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   PREVENT GLOBAL HOVER STYLES
+========================================================= */
+
+.de-final-section .de-final-cta a:hover,
+.de-final-section .de-final-cta a:focus,
+.de-final-section .de-final-cta a:active{
+
+    text-decoration:none;
+}
+
+
+.de-final-section .de-button-white:hover,
+.de-final-section .de-button-white:focus,
+.de-final-section .de-button-white:active{
+
+    color:#FFFFFF !important;
+}
+
+
+.de-final-section .de-final-outline:hover,
+.de-final-section .de-final-outline:focus,
+.de-final-section .de-final-outline:active{
+
+    color:#316FF7 !important;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:900px){
+
+    .de-final-wrap{
+
+        margin-top:0;
+
+        /* TOP | LEFT/RIGHT | BOTTOM */
+        padding:
+            50px
+            20px
+            64px;
+    }
+
+
+    .de-final-cta{
+
+        padding:
+            58px
+            40px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+    .de-final-wrap{
+
+        margin-top:0;
+
+        /* TOP | LEFT/RIGHT | BOTTOM */
+        padding:
+            42px
+            15px
+            56px;
+    }
+
+
+    .de-final-cta{
+
+        padding:
+            48px
+            22px;
+
+        border-radius:16px;
+    }
+
+
+    .de-final-cta h2{
+
+        font-size:28px;
+
+        line-height:1.22;
+
+        letter-spacing:-0.02em;
+    }
+
+
+    .de-final-cta p{
+
+        margin-top:18px;
+
+        font-size:14px;
+
+        line-height:1.7;
+    }
+
+
+    .de-final-buttons{
+
+        margin-top:28px;
+
+        flex-direction:column;
+
+        gap:12px;
+    }
+
+
+    .de-final-section .de-button-white,
+    .de-final-section .de-final-outline{
+
+        width:100%;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:400px){
+
+    .de-final-wrap{
+
+        margin-top:0;
+
+        padding:
+            38px
+            15px
+            52px;
+    }
+
+
+    .de-final-cta{
+
+        padding:
+            42px
+            18px;
+    }
+
+}

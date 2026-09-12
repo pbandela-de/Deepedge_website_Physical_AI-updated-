@@ -1,0 +1,650 @@
+
+
+/* =========================================================
+   BASE
+========================================================= */
+
+.deepedge-mm-mega,
+.deepedge-mm-mega * {
+    box-sizing: border-box;
+}
+
+.deepedge-mm-mega {
+    --blue: #316FF7;
+    --blue-soft: #EEF4FF;
+    --dark: #111827;
+    --body: #718096;
+    --border: #E2E8F0;
+    --icon-bg: #F1F5F9;
+    --hover-bg: #F8FAFC;
+
+    width: 1050px;
+    max-width: calc(100vw - 30px);
+
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+
+    margin: 0 auto;
+
+    background: #FFFFFF;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow:
+        0 22px 55px rgba(15, 23, 42, 0.10),
+        0 5px 15px rgba(15, 23, 42, 0.04);
+
+    overflow: hidden;
+
+    font-family: "Montserrat", sans-serif;
+    color: var(--dark);
+}
+
+
+/* =========================================================
+   LEFT COLUMN
+========================================================= */
+
+.deepedge-mm-mega-left {
+    padding: 24px 20px;
+
+    border-right: 1px solid var(--border);
+}
+
+
+/* LEFT TAB */
+
+.deepedge-mm-main-tab {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+
+    padding: 17px 15px;
+    margin-bottom: 10px;
+
+    border-radius: 12px;
+
+    color: var(--dark);
+
+    font-size: 14px;
+    line-height: 1.45;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.deepedge-mm-main-tab:hover {
+    background: #F8FAFC;
+}
+
+
+/* ACTIVE LEFT TAB — COMPONENT-SCOPED STATE */
+
+.deepedge-mm-main-tab.deepedge-mm-is-active {
+    background: var(--blue-soft);
+
+    color: var(--blue);
+
+    font-weight: 700;
+}
+
+
+/* ACTIVE BLUE LINE */
+
+.deepedge-mm-main-tab.deepedge-mm-is-active::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    width: 3px;
+    height: 38px;
+
+    transform: translateY(-50%);
+
+    background: var(--blue);
+
+    border-radius: 0 4px 4px 0;
+}
+
+
+/* LEFT ICON */
+
+.deepedge-mm-main-tab-icon {
+    width: 31px;
+    height: 31px;
+
+    flex: 0 0 31px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #7C8CA5;
+
+    font-size: 19px;
+}
+
+.deepedge-mm-main-tab.deepedge-mm-is-active .deepedge-mm-main-tab-icon {
+    color: var(--blue);
+}
+
+
+/* =========================================================
+   RIGHT CONTENT
+========================================================= */
+
+.deepedge-mm-mega-content {
+    min-width: 0;
+
+    padding: 12px 24px 18px;
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.deepedge-mm-category {
+    border-bottom: 1px solid var(--border);
+}
+
+.deepedge-mm-category:last-child {
+    border-bottom: 0;
+}
+
+
+/* =========================================================
+   CATEGORY HEADER
+========================================================= */
+
+.deepedge-mm-category-head {
+    display: grid;
+
+    grid-template-columns:
+        48px
+        minmax(0, 1fr)
+        24px;
+
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+
+    padding: 14px 8px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.deepedge-mm-category-head:hover {
+    background: #FAFCFF;
+}
+
+
+/* CATEGORY ICON */
+
+.deepedge-mm-category-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: var(--icon-bg);
+
+    color: var(--blue);
+
+    font-size: 20px;
+}
+
+
+/* CATEGORY TITLE */
+
+.deepedge-mm-category-title {
+    margin: 0;
+
+    color: var(--dark);
+
+    font-size: 16px;
+    line-height: 1.3;
+
+    font-weight: 700;
+}
+
+
+/* CHEVRON */
+
+.deepedge-mm-category-chevron {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+    transition:
+        transform 0.25s ease,
+        color 0.2s ease;
+}
+
+.deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-category-chevron {
+    transform: rotate(180deg);
+
+    color: var(--blue);
+}
+
+
+/* =========================================================
+   INDUSTRY GRID
+========================================================= */
+
+.deepedge-mm-industry-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    column-gap: 14px;
+    row-gap: 6px;
+
+    max-height: 0;
+
+    opacity: 0;
+
+    overflow: hidden;
+
+    padding:
+        0
+        8px
+        0
+        70px;
+
+    transition:
+        max-height 0.4s ease,
+        opacity 0.25s ease,
+        padding 0.3s ease;
+}
+
+
+/* OPEN — COMPONENT-SCOPED STATE */
+
+.deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
+    max-height: 1200px;
+
+    opacity: 1;
+
+    padding:
+        0
+        8px
+        20px
+        70px;
+}
+
+
+/* =========================================================
+   INDUSTRY CARD
+========================================================= */
+
+.deepedge-mm-industry-card {
+    display: grid;
+
+    grid-template-columns:
+        38px
+        minmax(0, 1fr);
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    min-width: 0;
+
+    padding: 10px;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    color: inherit;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* CARD HOVER */
+
+.deepedge-mm-industry-card:hover {
+    background: var(--hover-bg);
+
+    border-color: var(--border);
+
+    transform: translateY(-1px);
+}
+
+
+/* INDUSTRY ICON */
+
+.deepedge-mm-industry-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: var(--icon-bg);
+
+    color: var(--blue);
+
+    font-size: 14px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.deepedge-mm-industry-card:hover .deepedge-mm-industry-icon {
+    background: var(--blue-soft);
+
+    color: var(--blue);
+}
+
+
+/* INDUSTRY CONTENT */
+
+.deepedge-mm-industry-content {
+    min-width: 0;
+}
+
+
+/* INDUSTRY TITLE */
+
+.deepedge-mm-industry-title {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--dark);
+
+    font-size: 12.5px;
+    line-height: 1.35;
+
+    font-weight: 700;
+}
+
+
+/* INDUSTRY DESCRIPTION */
+
+.deepedge-mm-industry-description {
+    display: block;
+
+    margin: 0;
+
+    color: var(--body);
+
+    font-size: 10.5px;
+    line-height: 1.5;
+
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .deepedge-mm-mega {
+        grid-template-columns:
+            240px
+            minmax(0, 1fr);
+    }
+
+    .deepedge-mm-mega-left {
+        padding: 18px 14px;
+    }
+
+    .deepedge-mm-main-tab {
+        gap: 10px;
+
+        padding: 14px 11px;
+
+        font-size: 12.5px;
+    }
+
+    .deepedge-mm-main-tab-icon {
+        width: 27px;
+        height: 27px;
+
+        flex-basis: 27px;
+
+        font-size: 17px;
+    }
+
+    .deepedge-mm-mega-content {
+        padding:
+            10px
+            14px
+            16px;
+    }
+
+    .deepedge-mm-industry-grid {
+        column-gap: 8px;
+
+        padding-left: 62px;
+    }
+
+    .deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
+        padding-left: 62px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .deepedge-mm-mega {
+        width: 100%;
+        max-width: 100%;
+
+        grid-template-columns: 1fr;
+
+        border-radius: 14px;
+    }
+
+
+    /* LEFT NAV */
+
+    .deepedge-mm-mega-left {
+        display: flex;
+
+        gap: 8px;
+
+        overflow-x: auto;
+
+        padding: 12px;
+
+        border-right: 0;
+
+        border-bottom:
+            1px solid
+            var(--border);
+    }
+
+
+    .deepedge-mm-main-tab {
+        flex: 0 0 auto;
+
+        width: auto;
+
+        margin: 0;
+
+        padding: 10px 12px;
+
+        white-space: nowrap;
+
+        font-size: 12px;
+    }
+
+
+    .deepedge-mm-main-tab.deepedge-mm-is-active::before {
+        display: none;
+    }
+
+
+    .deepedge-mm-main-tab-icon {
+        width: 23px;
+        height: 23px;
+
+        flex-basis: 23px;
+
+        font-size: 15px;
+    }
+
+
+    /* CONTENT */
+
+    .deepedge-mm-mega-content {
+        padding: 8px 10px;
+    }
+
+
+    .deepedge-mm-category-head {
+        grid-template-columns:
+            42px
+            minmax(0, 1fr)
+            20px;
+
+        gap: 10px;
+
+        padding: 12px 6px;
+    }
+
+
+    .deepedge-mm-category-icon {
+        width: 42px;
+        height: 42px;
+
+        font-size: 18px;
+    }
+
+
+    .deepedge-mm-category-title {
+        font-size: 15px;
+    }
+
+
+    /* INDUSTRY GRID */
+
+    .deepedge-mm-industry-grid {
+        grid-template-columns: 1fr;
+
+        column-gap: 0;
+
+        padding-left: 56px;
+        padding-right: 4px;
+    }
+
+
+    .deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
+        padding:
+            0
+            4px
+            15px
+            56px;
+    }
+
+
+    .deepedge-mm-industry-card {
+        padding: 8px;
+    }
+
+
+    .deepedge-mm-industry-title {
+        font-size: 12px;
+    }
+
+
+    .deepedge-mm-industry-description {
+        font-size: 10px;
+    }
+}
+
+
+
+/* =========================================================
+   NATIVE HOVER BRIDGE
+   Creates an invisible hover area above the large Solutions
+   mega menu so the pointer does not lose the Elementor menu
+   while moving down from the SOLUTIONS trigger.
+========================================================= */
+
+.deepedge-mm-hover-zone {
+    width: 1050px;
+    max-width: calc(100vw - 30px);
+    margin: -22px auto 0;
+    padding-top: 22px;
+    background: transparent;
+    pointer-events: auto;
+}
+
+/* The visible menu keeps the exact same size/design. */
+.deepedge-mm-hover-zone > #deepedge-solutions-megamenu-v1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    pointer-events: auto;
+}
+
+@media (max-width: 767px) {
+    .deepedge-mm-hover-zone {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding-top: 0;
+    }
+}
+
+
+/* Tailored Engineering homepage anchor link */
+a.deepedge-mm-main-tab {
+    text-decoration: none !important;
+}
+
+a.deepedge-mm-main-tab:hover,
+a.deepedge-mm-main-tab:focus,
+a.deepedge-mm-main-tab:active,
+a.deepedge-mm-main-tab:visited {
+    text-decoration: none !important;
+}
+

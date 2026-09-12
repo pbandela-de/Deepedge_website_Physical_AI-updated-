@@ -1,0 +1,4914 @@
+/* =========================================
+   DEEPEDGE — CASE STUDY HERO
+   Full-Width Image + 1140px Content
+   Elementor Ready
+========================================= */
+
+.de-agri-hero {
+    width: 100%;
+    max-width: 100%;
+
+    min-height: 680px;
+
+    position: relative;
+
+    display: flex;
+    align-items: flex-end;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    font-family: "Montserrat", sans-serif;
+
+    /* FULL-WIDTH BACKGROUND IMAGE */
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(13, 22, 48, 0.02) 0%,
+            rgba(13, 22, 48, 0.08) 28%,
+            rgba(13, 22, 48, 0.38) 58%,
+            rgba(13, 22, 48, 0.92) 100%
+        ),
+        url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.de-agri-hero,
+.de-agri-hero * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   INNER CONTENT — 1140PX
+========================================= */
+
+.de-agri-hero-inner {
+    width: calc(100% - 48px);
+    max-width: 1140px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-bottom: 64px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================
+   TAG AREA
+========================================= */
+
+.de-agri-hero-tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   BACK TO SOLUTIONS
+========================================= */
+
+.de-agri-hero-back {
+    min-height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 13px;
+
+    border: 1px solid rgba(255, 255, 255, .30);
+    border-radius: 999px;
+
+    background: rgba(13, 22, 48, .28);
+
+    color: #FFFFFF !important;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 600;
+
+    text-decoration: none !important;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    transition:
+        background-color .2s ease,
+        border-color .2s ease;
+}
+
+.de-agri-hero-back:hover {
+    background: rgba(255, 255, 255, .12);
+
+    border-color: rgba(255, 255, 255, .50);
+
+    color: #FFFFFF !important;
+}
+
+
+/* =========================================
+   CASE STUDY LABEL
+========================================= */
+
+.de-agri-hero-label {
+    min-height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 0 13px;
+
+    border: 1px solid rgba(49, 111, 247, .45);
+    border-radius: 999px;
+
+    background: rgba(49, 111, 247, .16);
+
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+
+/* BLUE DOT */
+
+.de-agri-hero-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #316FF7;
+}
+
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+.de-agri-hero-title {
+    max-width: 900px;
+
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(48px, 5vw, 68px);
+    line-height: 1.04;
+    font-weight: 700;
+
+    letter-spacing: -.045em;
+}
+
+
+/* SECOND TITLE LINE */
+
+.de-agri-hero-title span {
+    display: block;
+
+    color: rgba(255, 255, 255, .68);
+}
+
+
+/* =========================================
+   BODY TEXT
+========================================= */
+
+.de-agri-hero-text {
+    max-width: 600px;
+
+    margin: 20px 0 0;
+
+    color: rgba(255, 255, 255, .80);
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.75;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.de-agri-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+
+/* =========================================
+   PRIMARY CTA BUTTON
+========================================= */
+
+.de-agri-hero-primary {
+    min-height: 50px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 24px;
+
+    /* DEEPEDGE BRAND BLUE */
+    background: #316FF7;
+
+    border: 1px solid #316FF7;
+
+    /* 10 / 10 / 10 / 10 */
+    border-radius: 10px;
+
+    color: #FFFFFF !important;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 12px;
+    line-height: 1;
+    font-weight: 700;
+
+    text-decoration: none !important;
+
+    box-shadow:
+        0 12px 28px rgba(49, 111, 247, .24);
+
+    transition:
+        transform .2s ease,
+        background-color .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================
+   CTA HOVER
+========================================= */
+
+.de-agri-hero-primary:hover {
+    transform: translateY(-2px);
+
+    background: #255FDB;
+    border-color: #255FDB;
+
+    color: #FFFFFF !important;
+
+    box-shadow:
+        0 16px 32px rgba(49, 111, 247, .30);
+}
+
+
+/* =========================================
+   BUTTON ARROW
+========================================= */
+
+.de-agri-hero-arrow {
+    margin-left: 10px;
+
+    font-size: 14px;
+
+    transition: transform .2s ease;
+}
+
+.de-agri-hero-primary:hover .de-agri-hero-arrow {
+    transform: translateX(3px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-agri-hero {
+        min-height: 620px;
+
+        background-position: center center;
+    }
+
+    .de-agri-hero-inner {
+        width: calc(100% - 48px);
+        max-width: 1140px;
+
+        padding-bottom: 52px;
+    }
+
+    .de-agri-hero-title {
+        max-width: 800px;
+
+        font-size: 54px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-agri-hero {
+        min-height: 560px;
+
+        background-position: 55% center;
+    }
+
+    .de-agri-hero-inner {
+        width: calc(100% - 30px);
+        max-width: 1140px;
+
+        padding-bottom: 40px;
+    }
+
+    .de-agri-hero-tags {
+        gap: 8px;
+
+        margin-bottom: 18px;
+    }
+
+    .de-agri-hero-back,
+    .de-agri-hero-label {
+        min-height: 32px;
+
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .de-agri-hero-title {
+        max-width: 100%;
+
+        font-size: 40px;
+        line-height: 1.05;
+
+        letter-spacing: -.035em;
+    }
+
+    .de-agri-hero-text {
+        max-width: 500px;
+
+        margin-top: 17px;
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .de-agri-hero-actions {
+        margin-top: 24px;
+    }
+
+    .de-agri-hero-primary {
+        min-height: 48px;
+
+        padding: 0 20px;
+
+        border-radius: 10px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .de-agri-hero {
+        min-height: 530px;
+    }
+
+    .de-agri-hero-inner {
+        width: calc(100% - 30px);
+
+        padding-bottom: 34px;
+    }
+
+    .de-agri-hero-title {
+        font-size: 35px;
+    }
+
+    .de-agri-hero-text {
+        font-size: 13px;
+    }
+
+    .de-agri-hero-primary {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — PROJECT AT A GLANCE
+   1140px Design System
+   Elementor Ready
+========================================= */
+
+.de-glance-section {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 96px 24px 104px;
+    margin: 0;
+
+    /* WEBSITE BACKGROUND */
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-glance-section *,
+.de-glance-section *::before,
+.de-glance-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTENT WIDTH — 1140PX
+========================================= */
+
+.de-glance-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.de-glance-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin: 0 0 38px;
+
+    color: #316FF7;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+/* BLUE DOT */
+
+.de-glance-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #316FF7;
+}
+
+
+/* =========================================
+   STAT CARDS GRID
+========================================= */
+
+.de-glance-stats {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto 52px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+
+/* =========================================
+   STAT CARD
+========================================= */
+
+.de-glance-card {
+    min-width: 0;
+    min-height: 125px;
+
+    padding: 22px 16px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    /* WEBSITE SYSTEM CORNERS */
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.de-glance-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #CFE0FF;
+
+    box-shadow:
+        0 12px 28px rgba(13, 22, 48, .06);
+}
+
+
+/* =========================================
+   STAT NUMBER
+========================================= */
+
+.de-glance-card strong {
+    display: block;
+
+    margin: 0;
+
+    color: #0D1630;
+
+    font-size: 28px;
+    line-height: 1.05;
+    font-weight: 700;
+
+    letter-spacing: -.035em;
+}
+
+
+/* BRAND BLUE FEATURED VALUES */
+
+.de-glance-card:nth-child(1) strong,
+.de-glance-card:nth-child(3) strong {
+    color: #316FF7;
+}
+
+
+/* =========================================
+   STAT LABEL
+========================================= */
+
+.de-glance-card span {
+    display: block;
+
+    margin-top: 9px;
+
+    color: #8B96A9;
+
+    font-size: 8px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: .06em;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.de-glance-copy {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   DESCRIPTION PARAGRAPHS
+========================================= */
+
+.de-glance-copy p {
+    margin: 0;
+}
+
+.de-glance-copy p + p {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-glance-section {
+        padding:
+            82px
+            24px
+            90px;
+    }
+
+    .de-glance-inner {
+        max-width: 1140px;
+    }
+
+    .de-glance-stats {
+        max-width: 820px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-glance-section {
+        padding:
+            68px
+            15px
+            72px;
+    }
+
+    .de-glance-label {
+        margin-bottom: 30px;
+
+        font-size: 9px;
+    }
+
+    .de-glance-stats {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+        margin-bottom: 38px;
+    }
+
+    .de-glance-card {
+        min-height: 110px;
+
+        padding: 18px 12px;
+
+        border-radius: 10px;
+    }
+
+    .de-glance-card strong {
+        font-size: 25px;
+    }
+
+    .de-glance-card span {
+        margin-top: 8px;
+
+        font-size: 7px;
+    }
+
+    .de-glance-copy {
+        max-width: 600px;
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .de-glance-copy p + p {
+        margin-top: 18px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .de-glance-section {
+        padding:
+            60px
+            15px
+            64px;
+    }
+
+    .de-glance-card {
+        min-height: 105px;
+    }
+
+    .de-glance-card strong {
+        font-size: 23px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — CASE STUDY STICKY NAV
+   1140PX WEBSITE SYSTEM
+========================================= */
+
+.de-case-layout {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+
+    padding: 0 24px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        250px;
+
+    gap: 64px;
+
+    align-items: start;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-case-layout *,
+.de-case-layout *::before,
+.de-case-layout *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.de-case-main {
+    min-width: 0;
+}
+
+
+/* =========================================
+   RIGHT SIDEBAR
+========================================= */
+
+.de-case-sidebar {
+    position: sticky;
+
+    top: 100px;
+
+    align-self: start;
+
+    padding: 22px 0;
+
+    border-top: 1px solid #E2E8F0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+
+/* =========================================
+   CASE STUDY LABEL
+========================================= */
+
+.de-case-sidebar-label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #316FF7;
+
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   CASE STUDY TITLE
+========================================= */
+
+.de-case-sidebar-title {
+    margin: 0 0 24px;
+
+    color: #0D1630;
+
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: -.025em;
+}
+
+
+/* =========================================
+   CONTENTS LABEL
+========================================= */
+
+.de-case-sidebar-heading {
+    margin: 0 0 12px;
+
+    color: #8B96A9;
+
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.de-case-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+
+/* =========================================
+   NAV LINKS
+========================================= */
+
+.de-case-nav a {
+    position: relative;
+
+    display: block;
+
+    padding: 9px 0 9px 15px;
+
+    color: #667085 !important;
+
+    font-size: 11px;
+    line-height: 1.4;
+    font-weight: 500;
+
+    text-decoration: none !important;
+
+    border-left: 1px solid #E2E8F0;
+
+    transition:
+        color .2s ease,
+        border-color .2s ease;
+}
+
+
+/* =========================================
+   NAV HOVER
+========================================= */
+
+.de-case-nav a:hover {
+    color: #316FF7 !important;
+
+    border-left-color: #316FF7;
+}
+
+
+/* =========================================
+   ACTIVE LINK
+========================================= */
+
+.de-case-nav a.active {
+    color: #316FF7 !important;
+
+    font-weight: 700;
+
+    border-left: 2px solid #316FF7;
+}
+
+
+/* =========================================
+   SCROLL OFFSET
+========================================= */
+
+.de-case-anchor {
+    scroll-margin-top: 110px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-case-layout {
+        grid-template-columns:
+            minmax(0, 1fr)
+            220px;
+
+        gap: 36px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE — REMOVE STICKY SIDEBAR
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-case-layout {
+        width: 100%;
+
+        padding: 0 15px;
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+
+    .de-case-sidebar {
+        display: none;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — THE CHALLENGE
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-challenge-section {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    background: #F7F9FB;
+    font-family: "Montserrat", sans-serif;
+}
+
+.de-challenge-section,
+.de-challenge-section *,
+.de-challenge-section *::before,
+.de-challenge-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   FULL-WIDTH IMAGE AREA
+========================================= */
+
+.de-challenge-image {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(13,22,48,.03) 0%,
+            rgba(13,22,48,.07) 55%,
+            rgba(13,22,48,.16) 100%
+        ),
+        url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   1140PX OVERLAY WIDTH
+   TAGS STAY INSIDE THIS
+========================================= */
+
+.de-challenge-image-overlay {
+    position: relative;
+
+    width: calc(100% - 48px);
+    max-width: 1140px;
+    height: 100%;
+
+    margin: 0 auto;
+    min-height: 520px;
+}
+
+
+/* =========================================
+   FLOATING TAGS
+========================================= */
+
+.de-challenge-tag {
+    position: absolute;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 40px;
+    padding: 0 16px;
+
+    background: rgba(13,22,48,.84);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 10px;
+
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    line-height: 1;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    box-shadow:
+        0 8px 24px rgba(13,22,48,.16);
+}
+
+
+/* =========================================
+   TAG POSITIONS
+========================================= */
+
+.de-tag-01 {
+    top: 25%;
+    left: 3%;
+}
+
+.de-tag-02 {
+    top: 49%;
+    right: 3%;
+}
+
+.de-tag-03 {
+    bottom: 20%;
+    left: 31%;
+}
+
+
+/* =========================================
+   CONTENT AREA
+========================================= */
+
+.de-challenge-content-wrap {
+    width: 100%;
+    padding: 90px 24px 100px;
+    background: #F7F9FB;
+}
+
+
+/* =========================================
+   1140PX CONTAINER
+========================================= */
+
+.de-challenge-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   TEXT COLUMN
+========================================= */
+
+.de-challenge-content {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.de-challenge-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 0 0 18px;
+    padding: 8px 12px;
+
+    background: #EEF4FF;
+    border: 1px solid #CFE0FF;
+    border-radius: 999px;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.de-challenge-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+    border-radius: 50%;
+
+    background: #316FF7;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.de-challenge-title {
+    max-width: 740px;
+    margin: 0 0 24px;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(32px, 3.4vw, 42px);
+    line-height: 1.12;
+    font-weight: 700;
+
+    letter-spacing: -.04em;
+}
+
+
+/* =========================================
+   BODY TEXT
+========================================= */
+
+.de-challenge-copy {
+    margin: 0;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.de-challenge-copy + .de-challenge-copy {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-challenge-image {
+        min-height: 460px;
+    }
+
+    .de-challenge-image-overlay {
+        width: calc(100% - 48px);
+        min-height: 460px;
+    }
+
+    .de-challenge-content-wrap {
+        padding: 80px 24px 88px;
+    }
+
+    .de-tag-01 {
+        left: 2%;
+    }
+
+    .de-tag-02 {
+        right: 2%;
+    }
+
+    .de-tag-03 {
+        left: 24%;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-challenge-image {
+        min-height: 420px;
+        background-position: center center;
+    }
+
+    .de-challenge-image-overlay {
+        width: calc(100% - 30px);
+        min-height: 420px;
+    }
+
+    .de-challenge-tag {
+        min-height: 34px;
+        padding: 0 11px;
+        border-radius: 10px;
+        font-size: 9px;
+    }
+
+    .de-tag-01 {
+        top: 18%;
+        left: 0;
+    }
+
+    .de-tag-02 {
+        top: 47%;
+        right: 0;
+    }
+
+    .de-tag-03 {
+        bottom: 15%;
+        left: 8%;
+    }
+
+    .de-challenge-content-wrap {
+        padding: 68px 15px 72px;
+    }
+
+    .de-challenge-label {
+        font-size: 9px;
+    }
+
+    .de-challenge-title {
+        margin-bottom: 20px;
+        font-size: 32px;
+        line-height: 1.12;
+    }
+
+    .de-challenge-copy {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .de-challenge-image {
+        min-height: 380px;
+    }
+
+    .de-challenge-image-overlay {
+        min-height: 380px;
+    }
+
+    .de-challenge-tag {
+        min-height: 32px;
+        padding: 0 9px;
+        font-size: 8px;
+    }
+
+    .de-challenge-title {
+        font-size: 29px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — THE DEEPEDGE APPROACH
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-approach-section {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 96px 24px 104px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+}
+
+.de-approach-section,
+.de-approach-section *,
+.de-approach-section *::before,
+.de-approach-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-approach-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.de-approach-header {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto 48px;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.de-approach-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 8px 12px;
+
+    background: #EEF4FF;
+
+    border: 1px solid #CFE0FF;
+    border-radius: 999px;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+
+/* BLUE DOT */
+
+.de-approach-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #316FF7;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.de-approach-title {
+    margin: 18px 0 0;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(32px, 3.4vw, 42px);
+    line-height: 1.12;
+    font-weight: 700;
+
+    letter-spacing: -.04em;
+}
+
+
+/* =========================================
+   PROCESS FLOW
+========================================= */
+
+.de-approach-process {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto 58px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+
+/* =========================================
+   INDIVIDUAL STEP
+========================================= */
+
+.de-approach-step {
+    position: relative;
+
+    width: 120px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   ORIGINAL CIRCULAR NUMBER ICON
+========================================= */
+
+.de-approach-number {
+    position: relative;
+    z-index: 2;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #EAF1FF;
+
+    border: 1px solid #B9D0FF;
+
+    /* KEEP ORIGINAL CIRCLE */
+    border-radius: 50%;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 12px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   STEP NAME
+========================================= */
+
+.de-approach-name {
+    margin-top: 14px;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1.3;
+    font-weight: 700;
+
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   CONNECTING LINE
+========================================= */
+
+.de-approach-line {
+    width: 55px;
+    height: 1px;
+
+    margin-top: 30px;
+
+    background: #C6D1DE;
+
+    flex-shrink: 1;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.de-approach-copy {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    color: #667085;
+
+    text-align: center;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   PARAGRAPHS
+========================================= */
+
+.de-approach-copy p {
+    margin: 0;
+}
+
+.de-approach-copy p + p {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   PRODUCT HIGHLIGHTS
+========================================= */
+
+.de-approach-copy strong {
+    color: #316FF7;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-approach-section {
+        padding: 82px 24px 90px;
+    }
+
+    .de-approach-process {
+        max-width: 760px;
+    }
+
+    .de-approach-step {
+        width: 105px;
+    }
+
+    .de-approach-line {
+        width: 40px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-approach-section {
+        padding: 68px 15px 72px;
+    }
+
+
+    /* HEADER */
+
+    .de-approach-header {
+        margin-bottom: 36px;
+    }
+
+    .de-approach-label {
+        font-size: 9px;
+    }
+
+    .de-approach-title {
+        font-size: 32px;
+    }
+
+
+    /* PROCESS BECOMES VERTICAL */
+
+    .de-approach-process {
+        max-width: 320px;
+
+        margin-bottom: 42px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    .de-approach-step {
+        width: auto;
+
+        flex-direction: row;
+        align-items: center;
+
+        text-align: left;
+    }
+
+
+    /* KEEP CIRCULAR ICON */
+
+    .de-approach-number {
+        width: 52px;
+        height: 52px;
+
+        flex: 0 0 52px;
+
+        border-radius: 50%;
+    }
+
+
+    .de-approach-name {
+        margin-top: 0;
+        margin-left: 18px;
+
+        font-size: 10px;
+    }
+
+
+    /* VERTICAL CONNECTOR */
+
+    .de-approach-line {
+        width: 1px;
+        height: 28px;
+
+        flex: none;
+
+        margin:
+            5px
+            0
+            5px
+            26px;
+    }
+
+
+    /* COPY */
+
+    .de-approach-copy {
+        max-width: 620px;
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .de-approach-section {
+        padding:
+            60px
+            15px
+            64px;
+    }
+
+    .de-approach-title {
+        font-size: 29px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — DATASET ENGINEERING
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-dataset-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 96px 24px 104px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+}
+
+.de-dataset-section,
+.de-dataset-section *,
+.de-dataset-section *::before,
+.de-dataset-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-dataset-inner {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.de-dataset-header {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 0 44px;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.de-dataset-label {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 12px;
+
+    background: #EEF4FF;
+
+    border: 1px solid #CFE0FF;
+    border-radius: 999px;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+
+/* BLUE DOT */
+
+.de-dataset-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #316FF7;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.de-dataset-title {
+    width: 100%;
+    max-width: 720px;
+
+    margin: 18px 0 0;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(32px, 3.4vw, 42px);
+    line-height: 1.12;
+    font-weight: 700;
+
+    letter-spacing: -.04em;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   IMAGE COMPARISON
+========================================= */
+
+.de-dataset-images {
+    position: relative;
+
+    width: 100%;
+
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+
+    margin-bottom: 48px;
+}
+
+
+/* =========================================
+   IMAGE CARD
+========================================= */
+
+.de-dataset-image-card {
+    min-width: 0;
+
+    padding: 14px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    /* WEBSITE SYSTEM */
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   TRAINING READY CARD
+========================================= */
+
+.de-dataset-image-card.de-ready {
+    background: #EEF4FF;
+
+    border-color: #CFE0FF;
+}
+
+
+/* =========================================
+   IMAGE CARD TITLE
+========================================= */
+
+.de-dataset-image-title {
+    padding: 3px 4px 13px;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 9px;
+    line-height: 1.3;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+
+    text-align: left;
+}
+
+
+.de-ready .de-dataset-image-title {
+    color: #316FF7;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.de-dataset-image {
+    display: block;
+
+    width: 100%;
+    height: 310px;
+
+    object-fit: cover;
+
+    /* WEBSITE SYSTEM */
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   CENTER ARROW
+========================================= */
+
+.de-dataset-arrow {
+    position: absolute;
+
+    z-index: 5;
+
+    top: 50%;
+    left: 50%;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: translate(-50%, -35%);
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+    border-radius: 50%;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 700;
+
+    box-shadow:
+        0 6px 18px rgba(13,22,48,.08);
+}
+
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.de-dataset-features {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-bottom: 52px;
+}
+
+
+/* =========================================
+   FEATURE CARD
+========================================= */
+
+.de-dataset-feature {
+    min-width: 0;
+    min-height: 190px;
+
+    padding: 26px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    /* WEBSITE SYSTEM */
+    border-radius: 10px;
+
+    text-align: left;
+
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================
+   FEATURE HOVER
+========================================= */
+
+.de-dataset-feature:hover {
+    transform: translateY(-3px);
+
+    border-color: #CFE0FF;
+
+    box-shadow:
+        0 10px 28px rgba(13,22,48,.06);
+}
+
+
+/* =========================================
+   FEATURE NUMBER
+========================================= */
+
+.de-dataset-feature-number {
+    display: block;
+
+    margin-bottom: 20px;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+}
+
+
+/* =========================================
+   FEATURE TITLE
+========================================= */
+
+.de-dataset-feature h3 {
+    margin: 0 0 11px;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 17px;
+    line-height: 1.3;
+    font-weight: 700;
+
+    letter-spacing: -.02em;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   FEATURE COPY
+========================================= */
+
+.de-dataset-feature p {
+    margin: 0;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 13px;
+    line-height: 1.7;
+    font-weight: 400;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   BOTTOM DESCRIPTION
+========================================= */
+
+.de-dataset-copy {
+    width: 100%;
+    max-width: 760px;
+
+    /* LEFT ALIGNED */
+    margin: 0;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+
+    text-align: left;
+}
+
+
+.de-dataset-copy p {
+    margin: 0;
+
+    text-align: left;
+}
+
+
+.de-dataset-copy p + p {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   TEXT HIGHLIGHT — DARK, NOT BLUE
+========================================= */
+
+.de-dataset-highlight {
+    color: #0D1630;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .de-dataset-section {
+        padding: 82px 24px 90px;
+    }
+
+    .de-dataset-image {
+        height: 270px;
+    }
+
+    .de-dataset-feature {
+        padding: 23px 20px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-dataset-section {
+        padding: 68px 15px 72px;
+    }
+
+
+    /* HEADER */
+
+    .de-dataset-header {
+        max-width: 100%;
+
+        margin-bottom: 34px;
+    }
+
+    .de-dataset-label {
+        font-size: 9px;
+    }
+
+    .de-dataset-title {
+        max-width: 100%;
+
+        font-size: 32px;
+        line-height: 1.12;
+    }
+
+
+    /* =====================================
+       IMAGES STACK
+    ===================================== */
+
+    .de-dataset-images {
+        grid-template-columns: 1fr;
+
+        gap: 52px;
+
+        margin-bottom: 40px;
+    }
+
+
+    .de-dataset-image {
+        height: 250px;
+    }
+
+
+    /* VERTICAL ARROW */
+
+    .de-dataset-arrow {
+        top: 50%;
+        left: 50%;
+
+        transform:
+            translate(-50%, -50%)
+            rotate(90deg);
+    }
+
+
+    /* =====================================
+       FEATURES STACK
+    ===================================== */
+
+    .de-dataset-features {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+        margin-bottom: 40px;
+    }
+
+
+    .de-dataset-feature {
+        min-height: auto;
+
+        padding: 22px;
+
+        border-radius: 10px;
+    }
+
+
+    .de-dataset-feature-number {
+        margin-bottom: 15px;
+    }
+
+
+    /* =====================================
+       COPY
+    ===================================== */
+
+    .de-dataset-copy {
+        max-width: 100%;
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .de-dataset-section {
+        padding: 60px 15px 64px;
+    }
+
+    .de-dataset-title {
+        font-size: 29px;
+    }
+
+    .de-dataset-image {
+        height: 220px;
+    }
+
+}
+
+/* ========================================
+   SECTION 06 — MODEL DEVELOPMENT
+   COMPACT VERSION
+   Elementor Ready
+======================================== */
+
+.de-model-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 48px 24px 52px;
+    margin: 0;
+
+    background: #070210;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-model-section *,
+.de-model-section *::before,
+.de-model-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   MAIN CONTAINER — 1140PX
+======================================== */
+
+.de-model-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   SECTION LABEL
+======================================== */
+
+.de-model-label {
+    margin: 0 0 24px;
+
+    color: #747C94;
+
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   MODEL WINDOW
+======================================== */
+
+.de-model-window {
+    width: 100%;
+
+    overflow: hidden;
+
+    background: #08060B;
+
+    border: 1px solid #292330;
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   WINDOW HEADER
+======================================== */
+
+.de-model-window-top {
+    min-height: 38px;
+
+    padding: 0 15px;
+
+    display: flex;
+    align-items: center;
+
+    background: #151118;
+
+    border-bottom: 1px solid #292330;
+}
+
+
+/* ========================================
+   WINDOW DOTS
+======================================== */
+
+.de-model-dots {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+.de-model-dot {
+    width: 8px;
+    height: 8px;
+
+    display: block;
+
+    border-radius: 50%;
+}
+
+
+.de-dot-red {
+    background: #FF315E;
+}
+
+
+.de-dot-yellow {
+    background: #FFD400;
+}
+
+
+.de-dot-green {
+    background: #00DFA2;
+}
+
+
+/* ========================================
+   WINDOW TITLE
+======================================== */
+
+.de-model-window-title {
+    margin-left: 16px;
+
+    color: #778197;
+
+    font-size: 9px;
+    line-height: 1;
+
+    letter-spacing: .4px;
+}
+
+
+/* ========================================
+   METRICS GRID
+======================================== */
+
+.de-model-metrics {
+    padding: 18px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+/* ========================================
+   METRIC CARD
+======================================== */
+
+.de-model-metric {
+    min-width: 0;
+
+    padding: 15px;
+
+    background: #151118;
+
+    border: 1px solid #292330;
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   METRIC LABEL
+======================================== */
+
+.de-model-metric-label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #8A93A8;
+
+    font-size: 8px;
+    line-height: 1;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   METRIC VALUE
+======================================== */
+
+.de-model-metric-value {
+    display: block;
+
+    font-size: 24px;
+    line-height: 1;
+
+    font-weight: 700;
+
+    letter-spacing: -.02em;
+}
+
+
+/* ========================================
+   METRIC COLORS
+======================================== */
+
+.de-green {
+    color: #00DFA2;
+}
+
+
+.de-blue {
+    color: #478DFF;
+}
+
+
+.de-purple {
+    color: #E447F7;
+}
+
+
+.de-yellow {
+    color: #FFD400;
+}
+
+
+/* ========================================
+   CHART
+======================================== */
+
+.de-model-chart {
+    position: relative;
+
+    height: 185px;
+
+    margin:
+        0
+        18px
+        18px;
+
+    overflow: hidden;
+
+    border: 1px solid #292330;
+    border-radius: 10px;
+
+    background-color: #09070C;
+
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.035) 1px,
+            transparent 1px
+        );
+
+    background-size: 35px 35px;
+}
+
+
+/* ========================================
+   CHART SVG
+======================================== */
+
+.de-model-chart svg {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ========================================
+   CHART LEGEND
+======================================== */
+
+.de-model-chart-legend {
+    position: absolute;
+
+    z-index: 3;
+
+    top: 13px;
+    right: 15px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.de-model-chart-legend span {
+    display: flex;
+    align-items: center;
+
+    color: #778197;
+
+    font-size: 8px;
+    line-height: 1;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+}
+
+
+.de-model-chart-legend i {
+    width: 16px;
+    height: 2px;
+
+    display: block;
+
+    margin-right: 5px;
+}
+
+
+.de-train-line {
+    background: #316FF7;
+}
+
+
+.de-validation-line {
+    background: #00DFA2;
+}
+
+
+/* ========================================
+   MODEL NOTES
+======================================== */
+
+.de-model-notes {
+    margin-top: 28px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ========================================
+   NOTE
+======================================== */
+
+.de-model-note {
+    min-width: 0;
+}
+
+
+/* ========================================
+   NOTE TITLE
+======================================== */
+
+.de-model-note-title {
+    margin: 0 0 8px;
+
+    font-size: 10px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   NOTE COPY
+======================================== */
+
+.de-model-note p {
+    margin: 0;
+
+    color: #B8BCC8;
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    font-weight: 400;
+}
+
+
+/* ========================================
+   NOTE COLORS
+======================================== */
+
+.de-note-green {
+    color: #00DFA2;
+}
+
+
+.de-note-red {
+    color: #FF476C;
+}
+
+
+.de-note-blue {
+    color: #478DFF;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    .de-model-section {
+        padding: 44px 24px 48px;
+
+        border-radius: 10px;
+    }
+
+
+    .de-model-metrics {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .de-model-chart {
+        height: 175px;
+    }
+
+
+    .de-model-notes {
+        gap: 24px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+
+    .de-model-section {
+        padding: 42px 15px 45px;
+
+        border-radius: 10px;
+    }
+
+
+    /* SECTION LABEL */
+
+    .de-model-label {
+        margin-bottom: 20px;
+
+        font-size: 9px;
+    }
+
+
+    /* WINDOW HEADER */
+
+    .de-model-window-top {
+        min-height: 36px;
+
+        padding: 0 12px;
+    }
+
+
+    .de-model-window-title {
+        margin-left: 12px;
+
+        font-size: 8px;
+    }
+
+
+    /* METRICS */
+
+    .de-model-metrics {
+        padding: 12px;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+
+    .de-model-metric {
+        padding: 13px;
+
+        border-radius: 10px;
+    }
+
+
+    .de-model-metric-value {
+        font-size: 21px;
+    }
+
+
+    /* CHART */
+
+    .de-model-chart {
+        height: 165px;
+
+        margin:
+            0
+            12px
+            12px;
+
+        border-radius: 10px;
+    }
+
+
+    .de-model-chart-legend {
+        top: 10px;
+        right: 10px;
+
+        gap: 9px;
+    }
+
+
+    /* NOTES */
+
+    .de-model-notes {
+        margin-top: 24px;
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    .de-model-note p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 420px) {
+
+    .de-model-section {
+        padding: 38px 15px 42px;
+    }
+
+
+    .de-model-metrics {
+        grid-template-columns: 1fr;
+    }
+
+
+    .de-model-chart {
+        height: 155px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — REAL-WORLD VALIDATION
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-validation-section {
+    width: 100%;
+    max-width: 100%;
+
+    /* More compact section height */
+    padding: 68px 24px 72px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-validation-section *,
+.de-validation-section *::before,
+.de-validation-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-validation-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.de-validation-header {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 0 34px;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.de-validation-label {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 12px;
+
+    background: #EEF4FF;
+
+    border: 1px solid #CFE0FF;
+    border-radius: 999px;
+
+    color: #316FF7;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+
+/* BLUE DOT */
+
+.de-validation-label::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    background: #316FF7;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.de-validation-title {
+    width: 100%;
+    max-width: 720px;
+
+    margin: 18px 0 0;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(32px, 3.4vw, 42px);
+    line-height: 1.12;
+    font-weight: 700;
+
+    letter-spacing: -.04em;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   VALIDATION GRID
+========================================= */
+
+.de-validation-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/* =========================================
+   VALIDATION CARD
+========================================= */
+
+.de-validation-card {
+    min-width: 0;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   IMAGE WRAPPER
+========================================= */
+
+.de-validation-image-wrap {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    background: #E9EEF4;
+
+    border: 1px solid #E2E8F0;
+
+    /* WEBSITE SYSTEM */
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.de-validation-image {
+    display: block;
+
+    width: 100%;
+    height: 215px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    transition: transform .35s ease;
+}
+
+
+/* =========================================
+   IMAGE HOVER
+========================================= */
+
+.de-validation-card:hover .de-validation-image {
+    transform: scale(1.025);
+}
+
+
+/* =========================================
+   CAPTION
+========================================= */
+
+.de-validation-caption {
+    margin-top: 11px;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: .07em;
+    text-transform: uppercase;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   BOTTOM DESCRIPTION
+========================================= */
+
+.de-validation-copy {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 36px 0 0;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-validation-section {
+        padding: 60px 24px 64px;
+    }
+
+
+    .de-validation-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 24px 16px;
+    }
+
+
+    .de-validation-image {
+        height: 230px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-validation-section {
+        padding: 54px 15px 58px;
+    }
+
+
+    /* HEADER */
+
+    .de-validation-header {
+        max-width: 100%;
+
+        margin-bottom: 28px;
+    }
+
+
+    .de-validation-label {
+        font-size: 9px;
+    }
+
+
+    .de-validation-title {
+        max-width: 100%;
+
+        font-size: 32px;
+        line-height: 1.12;
+    }
+
+
+    /* GRID */
+
+    .de-validation-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 22px 12px;
+    }
+
+
+    .de-validation-image {
+        height: 190px;
+    }
+
+
+    /* DESCRIPTION */
+
+    .de-validation-copy {
+        max-width: 100%;
+
+        margin-top: 30px;
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .de-validation-section {
+        padding: 48px 15px 52px;
+    }
+
+
+    .de-validation-title {
+        font-size: 29px;
+    }
+
+
+    .de-validation-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+
+    .de-validation-image {
+        height: 240px;
+    }
+
+
+    .de-validation-copy {
+        margin-top: 28px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — DEPLOYMENT ARCHITECTURE
+   Elementor Ready
+========================================= */
+
+.de-deployment-section {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 68px 24px 72px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-deployment-section *,
+.de-deployment-section *::before,
+.de-deployment-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-deployment-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.de-deployment-label {
+    margin: 0 0 38px;
+
+    color: #71829A;
+
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   ARCHITECTURE BOX
+========================================= */
+
+.de-architecture-box {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #EEF3F8;
+
+    border: 1px solid #DCE4EE;
+
+    /* DESIGN SYSTEM CORNERS */
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   ARCHITECTURE NODE
+========================================= */
+
+.de-architecture-node {
+    min-width: 145px;
+    min-height: 64px;
+
+    padding: 13px 18px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+
+    border: 1px solid #DCE4EE;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease;
+}
+
+
+/* Subtle hover */
+
+.de-architecture-node:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(13, 22, 48, .06);
+}
+
+
+/* =========================================
+   NODE ICON
+========================================= */
+
+.de-node-icon {
+    margin-bottom: 7px;
+
+    color: #71829A;
+
+    font-size: 17px;
+    line-height: 1;
+}
+
+
+/* =========================================
+   NODE TITLE
+========================================= */
+
+.de-node-title {
+    color: #0D1630;
+
+    font-size: 10px;
+    line-height: 1.3;
+    font-weight: 700;
+
+    letter-spacing: .6px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   BLUE NODE
+========================================= */
+
+.de-node-blue {
+    background: #EEF4FF;
+
+    border-color: #CFE0FF;
+}
+
+.de-node-blue .de-node-icon,
+.de-node-blue .de-node-title {
+    color: #316FF7;
+}
+
+
+/* =========================================
+   PURPLE AI RUNTIME NODE
+========================================= */
+
+.de-node-purple {
+    background: #FFF1FF;
+
+    border-color: #EAC6F0;
+}
+
+.de-node-purple .de-node-icon,
+.de-node-purple .de-node-title {
+    color: #D93DE8;
+}
+
+
+/* =========================================
+   CONNECTOR ARROWS
+========================================= */
+
+.de-architecture-arrow {
+    position: relative;
+
+    width: 65px;
+    height: 1px;
+
+    margin: 0 9px;
+
+    background: #AEBCCB;
+
+    flex-shrink: 1;
+}
+
+
+/* Arrow head */
+
+.de-architecture-arrow::after {
+    content: "";
+
+    position: absolute;
+
+    right: -1px;
+    top: 50%;
+
+    width: 7px;
+    height: 7px;
+
+    border-top: 1px solid #AEBCCB;
+    border-right: 1px solid #AEBCCB;
+
+    transform:
+        translateY(-50%)
+        rotate(45deg);
+}
+
+
+/* =========================================
+   DEPLOYMENT SPECS
+========================================= */
+
+.de-deployment-specs {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 36px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    border-top: 1px solid #DCE4EE;
+    border-bottom: 1px solid #DCE4EE;
+}
+
+
+/* =========================================
+   SPEC ITEM
+========================================= */
+
+.de-deployment-spec {
+    min-width: 0;
+
+    padding: 22px 16px;
+
+    text-align: center;
+
+    border-right: 1px solid #DCE4EE;
+}
+
+.de-deployment-spec:last-child {
+    border-right: 0;
+}
+
+
+/* =========================================
+   SPEC LABEL
+========================================= */
+
+.de-deployment-spec span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #71829A;
+
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: .5px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   SPEC VALUE
+========================================= */
+
+.de-deployment-spec strong {
+    display: block;
+
+    color: #0D1630;
+
+    font-size: 13px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-deployment-section {
+        padding: 60px 24px 64px;
+    }
+
+
+    .de-architecture-node {
+        min-width: 120px;
+    }
+
+
+    .de-architecture-arrow {
+        width: 40px;
+        margin: 0 7px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-deployment-section {
+        padding: 54px 15px 58px;
+    }
+
+
+    .de-deployment-label {
+        margin-bottom: 30px;
+
+        font-size: 9px;
+    }
+
+
+    /* Architecture becomes vertical */
+
+    .de-architecture-box {
+        max-width: 380px;
+
+        padding: 22px;
+
+        flex-direction: column;
+
+        border-radius: 10px;
+    }
+
+
+    .de-architecture-node {
+        width: 100%;
+
+        min-width: 0;
+        min-height: 62px;
+
+        border-radius: 10px;
+    }
+
+
+    /* Vertical connector */
+
+    .de-architecture-arrow {
+        width: 1px;
+        height: 30px;
+
+        margin: 7px 0;
+    }
+
+
+    .de-architecture-arrow::after {
+        right: auto;
+        left: 50%;
+
+        top: auto;
+        bottom: 0;
+
+        transform:
+            translateX(-50%)
+            rotate(135deg);
+    }
+
+
+    /* Specs */
+
+    .de-deployment-specs {
+        max-width: 380px;
+
+        margin-top: 30px;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .de-deployment-spec {
+        padding: 20px 12px;
+    }
+
+
+    .de-deployment-spec:nth-child(2) {
+        border-right: 0;
+    }
+
+
+    .de-deployment-spec:nth-child(-n+2) {
+        border-bottom: 1px solid #DCE4EE;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .de-deployment-section {
+        padding: 48px 15px 52px;
+    }
+
+
+    .de-deployment-specs {
+        grid-template-columns: 1fr;
+    }
+
+
+    .de-deployment-spec {
+        border-right: 0;
+
+        border-bottom: 1px solid #DCE4EE;
+    }
+
+
+    .de-deployment-spec:last-child {
+        border-bottom: 0;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — RESULTS
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-results-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 68px 24px 72px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+
+.de-results-section *,
+.de-results-section *::before,
+.de-results-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-results-inner {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.de-results-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 0 38px;
+
+    color: #71829A;
+
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   MAIN RESULT
+========================================= */
+
+.de-results-main {
+    width: 100%;
+    text-align: center;
+}
+
+
+/* BIG RESULT NUMBER */
+
+.de-results-number {
+    display: block;
+
+    margin: 0;
+
+    color: #0D1630;
+
+    font-size: clamp(88px, 10vw, 132px);
+    line-height: .82;
+    font-weight: 700;
+
+    letter-spacing: -6px;
+}
+
+
+/* RESULT TITLE */
+
+.de-results-title {
+    display: block;
+
+    margin-top: 30px;
+
+    color: #667085;
+
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   RESULTS GRID
+========================================= */
+
+.de-results-grid {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 52px auto 0;
+
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+}
+
+
+/* =========================================
+   RESULT STAT
+========================================= */
+
+.de-result-stat {
+    min-width: 0;
+
+    padding: 5px 24px;
+
+    text-align: left;
+
+    border-left: 1px solid #DCE4EE;
+}
+
+
+/* STAT NUMBER */
+
+.de-result-stat strong {
+    display: block;
+
+    color: #0D1630;
+
+    font-size: 30px;
+    line-height: 1.05;
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+
+/* STAT DESCRIPTION */
+
+.de-result-stat span {
+    display: block;
+
+    margin-top: 9px;
+
+    color: #71829A;
+
+    font-size: 10px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BRAND ACCENT
+========================================= */
+
+.de-result-stat:nth-child(1) strong {
+    color: #316FF7;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.de-results-copy {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 50px auto 0;
+
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 400;
+
+    text-align: left;
+}
+
+
+.de-results-copy p {
+    margin: 0;
+}
+
+
+.de-results-copy p + p {
+    margin-top: 18px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-results-section {
+        padding: 60px 24px 64px;
+    }
+
+
+    .de-results-number {
+        font-size: 105px;
+        letter-spacing: -5px;
+    }
+
+
+    .de-results-grid {
+        max-width: 700px;
+    }
+
+
+    .de-result-stat {
+        padding: 5px 18px;
+    }
+
+
+    .de-result-stat strong {
+        font-size: 27px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-results-section {
+        padding: 54px 15px 58px;
+    }
+
+
+    .de-results-label {
+        margin-bottom: 32px;
+        font-size: 9px;
+    }
+
+
+    .de-results-number {
+        font-size: 88px;
+        letter-spacing: -4px;
+    }
+
+
+    .de-results-title {
+        margin-top: 24px;
+
+        font-size: 18px;
+    }
+
+
+    /* 2 x 2 stats */
+
+    .de-results-grid {
+        max-width: 500px;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 30px 0;
+
+        margin-top: 42px;
+    }
+
+
+    .de-result-stat {
+        padding: 4px 18px;
+    }
+
+
+    .de-result-stat strong {
+        font-size: 26px;
+    }
+
+
+    .de-result-stat span {
+        font-size: 9px;
+    }
+
+
+    .de-results-copy {
+        max-width: 100%;
+
+        margin-top: 42px;
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .de-results-section {
+        padding: 48px 15px 52px;
+    }
+
+
+    .de-results-number {
+        font-size: 76px;
+        letter-spacing: -3px;
+    }
+
+
+    .de-results-title {
+        font-size: 16px;
+    }
+
+
+    .de-results-grid {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+        margin-top: 38px;
+
+        border-top: 1px solid #DCE4EE;
+    }
+
+
+    .de-result-stat {
+        padding: 18px 0;
+
+        border-left: 0;
+        border-bottom: 1px solid #DCE4EE;
+    }
+
+
+    .de-result-stat strong {
+        font-size: 27px;
+    }
+
+
+    .de-results-copy {
+        margin-top: 34px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — FIELD GALLERY
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-gallery-section {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 32px 24px 72px;
+    margin: 0;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-gallery-section *,
+.de-gallery-section *::before,
+.de-gallery-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER — 1140PX
+========================================= */
+
+.de-gallery-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   GALLERY GRID
+========================================= */
+
+.de-gallery-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.7fr)
+        minmax(0, 1fr);
+
+    gap: 16px;
+
+    align-items: stretch;
+}
+
+
+/* =========================================
+   IMAGE CARD BASE
+========================================= */
+
+.de-gallery-main,
+.de-gallery-side-item {
+    position: relative;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: #E9EEF4;
+
+    border: 1px solid #E2E8F0;
+
+    /* 10 / 10 / 10 / 10 */
+    border-radius: 10px;
+
+    /* Makes corner clipping more reliable */
+    isolation: isolate;
+}
+
+
+/* =========================================
+   LARGE LEFT IMAGE
+========================================= */
+
+.de-gallery-main {
+    width: 100%;
+    height: 470px;
+}
+
+
+/* =========================================
+   RIGHT SIDE
+   SAME TOTAL HEIGHT AS LEFT
+========================================= */
+
+.de-gallery-side {
+    width: 100%;
+    height: 470px;
+
+    display: grid;
+
+    grid-template-rows:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/*
+470px total
+- 16px middle gap
+= 454px
+
+454 / 2
+= 227px each
+*/
+
+.de-gallery-side-item {
+    width: 100%;
+    min-height: 0;
+}
+
+
+/* =========================================
+   ALL GALLERY IMAGES
+========================================= */
+
+.de-gallery-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    /* IMPORTANT:
+       explicit radius fixes image edge issue */
+    border-radius: 10px;
+
+    transition:
+        transform .4s ease;
+}
+
+
+/* =========================================
+   LEFT IMAGE POSITION
+========================================= */
+
+.de-gallery-main .de-gallery-image {
+    object-position: center center;
+}
+
+
+/* =========================================
+   TOP RIGHT IMAGE POSITION
+========================================= */
+
+.de-gallery-side-item:first-child .de-gallery-image {
+    object-position: center center;
+}
+
+
+/* =========================================
+   BOTTOM RIGHT IMAGE POSITION
+========================================= */
+
+.de-gallery-side-item:last-child .de-gallery-image {
+    object-position: center center;
+}
+
+
+/* =========================================
+   IMAGE HOVER
+========================================= */
+
+.de-gallery-main:hover .de-gallery-image,
+.de-gallery-side-item:hover .de-gallery-image {
+    transform: scale(1.025);
+}
+
+
+/* =========================================
+   LEFT IMAGE BADGE ONLY
+========================================= */
+
+.de-gallery-badge {
+    position: absolute;
+
+    z-index: 3;
+
+    left: 16px;
+    bottom: 16px;
+
+    min-height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 12px;
+
+    background: rgba(13, 22, 48, .82);
+
+    border: 1px solid rgba(255, 255, 255, .18);
+
+    border-radius: 10px;
+
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 9px;
+    line-height: 1;
+    font-weight: 700;
+
+    letter-spacing: .06em;
+
+    text-transform: uppercase;
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+
+/* =========================================
+   RIGHT IMAGES
+   FORCE NO TEXT / OVERLAYS
+========================================= */
+
+.de-gallery-side-item .de-gallery-badge,
+.de-gallery-side-item figcaption,
+.de-gallery-side-item .caption,
+.de-gallery-side-item .overlay,
+.de-gallery-side-item .label {
+    display: none !important;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-gallery-section {
+        padding: 30px 24px 64px;
+    }
+
+
+    .de-gallery-main {
+        height: 420px;
+    }
+
+
+    .de-gallery-side {
+        height: 420px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-gallery-section {
+        padding: 24px 15px 56px;
+    }
+
+
+    /* STACK MAIN + RIGHT GROUP */
+
+    .de-gallery-grid {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+
+    /* LARGE IMAGE */
+
+    .de-gallery-main {
+        height: 330px;
+    }
+
+
+    /* RIGHT IMAGES SIDE BY SIDE */
+
+    .de-gallery-side {
+        width: 100%;
+        height: 210px;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        grid-template-rows: 1fr;
+
+        gap: 14px;
+    }
+
+
+    .de-gallery-side-item {
+        height: 210px;
+
+        border-radius: 10px;
+    }
+
+
+    .de-gallery-image {
+        border-radius: 10px;
+    }
+
+
+    .de-gallery-badge {
+        left: 14px;
+        bottom: 14px;
+
+        min-height: 32px;
+
+        padding: 0 10px;
+
+        border-radius: 10px;
+
+        font-size: 8px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .de-gallery-section {
+        padding: 20px 15px 50px;
+    }
+
+
+    /* MAIN IMAGE */
+
+    .de-gallery-main {
+        height: 280px;
+    }
+
+
+    /* STACK RIGHT IMAGES */
+
+    .de-gallery-side {
+        height: auto;
+
+        grid-template-columns: 1fr;
+
+        grid-template-rows:
+            repeat(2, 220px);
+
+        gap: 14px;
+    }
+
+
+    .de-gallery-side-item {
+        height: 220px;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — TESTIMONIAL
+   Elementor Ready
+========================================= */
+
+.de-testimonial-section {
+    width: 100%;
+    padding: 82px 24px;
+    margin: 0;
+
+    /* ORIGINAL BACKGROUND */
+    background: #070210;
+
+    /* NO ROUNDED CORNERS */
+    border-radius: 0;
+
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+
+.de-testimonial-section *,
+.de-testimonial-section *::before,
+.de-testimonial-section *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   1140PX CONTAINER
+========================================= */
+
+.de-testimonial-inner {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   QUOTE ICON
+========================================= */
+
+.de-testimonial-quote-icon {
+    width: 46px;
+    height: 46px;
+
+    margin: 0 auto 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #316FF7;
+
+    font-family: Georgia, serif;
+    font-size: 62px;
+    line-height: 1;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   TESTIMONIAL TEXT
+========================================= */
+
+.de-testimonial-text {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    border: 0;
+
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(24px, 2.5vw, 34px);
+    line-height: 1.42;
+    font-weight: 400;
+    font-style: normal;
+
+    letter-spacing: -0.035em;
+}
+
+
+/* =========================================
+   AUTHOR
+========================================= */
+
+.de-testimonial-author {
+    margin-top: 36px;
+}
+
+
+/* BLUE LINE */
+
+.de-testimonial-author::before {
+    content: "";
+
+    display: block;
+
+    width: 34px;
+    height: 2px;
+
+    margin: 0 auto 20px;
+
+    background: #316FF7;
+
+    border-radius: 999px;
+}
+
+
+/* AUTHOR NAME */
+
+.de-testimonial-author strong {
+    display: block;
+
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+
+/* AUTHOR ROLE */
+
+.de-testimonial-role {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #8EB0FF;
+
+    font-size: 10px;
+    line-height: 1.5;
+    font-weight: 600;
+
+    letter-spacing: .03em;
+}
+
+
+/* COMPANY */
+
+.de-testimonial-company {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #746E7B;
+
+    font-size: 9px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-testimonial-section {
+        padding: 72px 24px;
+        border-radius: 0;
+    }
+
+    .de-testimonial-text {
+        max-width: 760px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-testimonial-section {
+        padding: 60px 20px;
+        border-radius: 0;
+    }
+
+    .de-testimonial-quote-icon {
+        width: 40px;
+        height: 40px;
+
+        margin-bottom: 20px;
+
+        font-size: 54px;
+    }
+
+    .de-testimonial-text {
+        max-width: 100%;
+
+        font-size: 23px;
+        line-height: 1.45;
+
+        letter-spacing: -0.025em;
+    }
+
+    .de-testimonial-author {
+        margin-top: 30px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .de-testimonial-section {
+        padding: 54px 18px;
+        border-radius: 0;
+    }
+
+    .de-testimonial-text {
+        font-size: 21px;
+        line-height: 1.48;
+    }
+
+}
+
+/* =========================================
+   DEEPEDGE — FINAL CTA
+   Website Design System
+   Elementor Ready
+========================================= */
+
+.de-final-cta {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 88px 24px;
+
+    background: #F7F9FB;
+
+    font-family: "Montserrat", sans-serif;
+
+    box-sizing: border-box;
+}
+
+.de-final-cta *,
+.de-final-cta *::before,
+.de-final-cta *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   1140PX CONTAINER
+========================================= */
+
+.de-final-cta-inner {
+    width: 100%;
+    max-width: 1140px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.de-final-cta-title {
+    width: 100%;
+    max-width: 820px;
+
+    margin: 0 auto;
+
+    color: #0D1630;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(36px, 4vw, 50px);
+    line-height: 1.1;
+
+    font-weight: 700;
+
+    letter-spacing: -0.04em;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.de-final-cta-text {
+    width: 100%;
+    max-width: 680px;
+
+    margin: 20px auto 0;
+
+    color: #667085;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.75;
+
+    font-weight: 400;
+}
+
+
+/* =========================================
+   CTA BUTTON
+========================================= */
+
+.de-final-cta-btn {
+    min-height: 50px;
+
+    margin-top: 30px;
+    padding: 0 24px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #316FF7;
+
+    border: 1px solid #316FF7;
+    border-radius: 10px;
+
+    color: #FFFFFF !important;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 12px;
+    line-height: 1;
+
+    font-weight: 700;
+
+    text-decoration: none !important;
+
+    box-shadow:
+        0 10px 24px rgba(49, 111, 247, .20);
+
+    transition:
+        transform .2s ease,
+        background-color .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+
+.de-final-cta-btn:hover {
+    background: #255FDB;
+    border-color: #255FDB;
+
+    color: #FFFFFF !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(49, 111, 247, .26);
+}
+
+
+/* =========================================
+   BUTTON ARROW
+========================================= */
+
+.de-final-cta-arrow {
+    display: inline-block;
+
+    margin-left: 10px;
+
+    font-size: 15px;
+    line-height: 1;
+
+    transition: transform .2s ease;
+}
+
+.de-final-cta-btn:hover .de-final-cta-arrow {
+    transform: translateX(3px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .de-final-cta {
+        padding: 76px 24px;
+    }
+
+    .de-final-cta-title {
+        max-width: 720px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .de-final-cta {
+        padding: 64px 20px;
+    }
+
+    .de-final-cta-title {
+        max-width: 100%;
+
+        font-size: 32px;
+        line-height: 1.14;
+
+        letter-spacing: -0.035em;
+    }
+
+    .de-final-cta-text {
+        max-width: 540px;
+
+        margin-top: 18px;
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .de-final-cta-btn {
+        min-height: 48px;
+
+        margin-top: 26px;
+
+        padding: 0 22px;
+
+        font-size: 12px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .de-final-cta {
+        padding: 56px 18px;
+    }
+
+    .de-final-cta-title {
+        font-size: 29px;
+    }
+
+    .de-final-cta-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}

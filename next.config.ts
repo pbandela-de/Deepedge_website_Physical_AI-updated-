@@ -1,7 +1,30 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "standalone",
+  trailingSlash: true,
+  async redirects() {
+    // WP kept blog posts at root-level URLs; canonical home is /blog/<slug>/.
+    const posts = [
+      "5-techniques-for-optimizing-computer-vision-models-for-edge-devices",
+      "beyond-the-visual-how-audio-ai-is-enabling-predictive-maintenance",
+      "from-academia-to-industry-building-a-career-in-machine-learning",
+      "garbage-in-garbage-out-the-importance-of-high-quality-data-labeling",
+      "the-challenge-of-time-tackling-common-pitfalls-in-time-series-forecasting",
+      "the-future-is-at-the-edge-why-on-device-ai-is-the-next-big-leap",
+    ];
+    const moved = (source: string, destination: string, permanent = true) => [
+      { source, destination, permanent },
+      { source: `${source}/`, destination, permanent },
+    ];
+    return [
+      { source: "/home-aug", destination: "/", permanent: false },
+      ...moved("/construction", "/construction-2/"),
+      ...moved("/contact", "/#contact-form", false),
+      ...moved("/solutions", "/#industry-showcase", false),
+      ...posts.flatMap((s) => moved(`/${s}`, `/blog/${s}/`)),
+    ];
+  },
 };
 
 export default nextConfig;

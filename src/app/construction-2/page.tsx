@@ -1,0 +1,23 @@
+import type { Metadata } from "next";
+import { PAGE_SEO, siteUrl } from "@/lib/seo";
+import WidgetPage from "@/components/WidgetPage";
+import { data } from "@/content/construction_2.data";
+import "@/content/construction_2.css";
+
+const SEO = PAGE_SEO["construction-2"];
+
+export const metadata: Metadata = {
+  title: SEO.title,
+  description: SEO.description,
+  alternates: { canonical: `${siteUrl()}/construction-2/` },
+  openGraph: {
+    title: SEO.title,
+    description: SEO.description,
+    url: `${siteUrl()}/construction-2/`,
+    images: [{ url: SEO.ogImage }],
+  },
+};
+
+export default function Page() {
+  return <WidgetPage data={data} />;
+}

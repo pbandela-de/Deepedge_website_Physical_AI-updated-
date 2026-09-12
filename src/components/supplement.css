@@ -1,0 +1,102 @@
+/* Shared prose wrapper for migrated Elementor content whose original
+   classes were stripped in the handover export. Keeps every page's full
+   text readable, on-brand (Montserrat) and responsive. */
+
+.de-supplement {
+  font-family: "Montserrat", sans-serif;
+  background: var(--de-surface-page);
+  color: #334155;
+  padding: 56px 24px 72px;
+}
+
+.de-supplement-inner {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.de-supplement h1,
+.de-supplement h2,
+.de-supplement h3 {
+  color: var(--de-ink-heading);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 40px 0 16px;
+}
+
+.de-supplement h1 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.de-supplement h2 {
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.de-supplement h3 {
+  font-size: clamp(19px, 2.2vw, 24px);
+}
+
+.de-supplement p,
+.de-supplement li {
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 16px;
+}
+
+.de-supplement a {
+  color: var(--de-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.de-supplement a:hover {
+  text-decoration: underline;
+}
+
+.de-supplement img,
+.de-supplement video,
+.de-supplement iframe {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 24px 0;
+}
+
+.de-supplement video,
+.de-supplement iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.de-supplement button {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--de-surface-card);
+  background: var(--de-blue);
+  border: none;
+  border-radius: 999px;
+  padding: 14px 28px;
+  margin: 12px 12px 12px 0;
+  cursor: pointer;
+}
+
+.de-supplement ul,
+.de-supplement ol {
+  padding-left: 24px;
+  margin: 0 0 20px;
+}
+
+.de-supplement article {
+  background: var(--de-surface-card);
+  border: 1px solid var(--de-surface-border);
+  border-radius: 16px;
+  padding: 28px;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .de-supplement {
+    padding: 40px 20px 56px;
+  }
+}
