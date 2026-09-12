@@ -1,0 +1,29 @@
+/* Central design tokens (Phase 1). Source: design-tokens.json.
+   Import in future components; do not hardcode these values elsewhere. */
+
+:root {
+  --de-blue: #316ff7;
+  --de-blue-soft: #eef4ff;
+  --de-blue-border: #cfe0ff;
+  --de-blue-hover: #5b8cfa;
+
+  --de-ink-heading: #0d1630;
+  --de-ink-body: #344054;
+  --de-ink-muted: #667085;
+  --de-ink-dark-section: #0d152b;
+
+  --de-surface-page: #f7f9fb;
+  --de-surface-card: #ffffff;
+  --de-surface-card-alt: #f9fafb;
+  --de-surface-border: #e2e8f0;
+
+  --de-font-sans: "Montserrat", Arial, sans-serif;
+
+  --de-container: 1140px;
+  --de-container-wide: 1180px;
+
+  --de-radius-sm: 8px;
+  --de-radius-md: 10px;
+  --de-radius-lg: 14px;
+  --de-radius-pill: 999px;
+}
