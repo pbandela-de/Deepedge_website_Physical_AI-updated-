@@ -33,10 +33,12 @@ Developer edits code after migration (no Elementor). Work one-by-one.
   Vision/Audio/TimeSeries/Agentic/Pre-Built/Tailored) → black platform section →
   `PartnersStrip` (Swiper, client-only) → remaining widgets → supplement →
   `ContactSection`. Arthur slider fully replaced.
-- **HeroSlider details**: 1px right rail w/ 6s progress, no arrows, swipe/keyboard,
-  6s autoplay + pause-on-hover, local `public/hero/` videos (intro 720p+poster,
-  rest preload-none), readability pass (scrim, eyebrow, text-shadow, blue CTAs).
-  Snapshots for revert were in `/tmp` (volatile — treat as expired).
+- **HeroSlider details**: 1px right rail w/ 8s progress, no arrows, no keyboard,
+  swipe + tab clicks, 8s **always-advance** autoplay (hover-pause removed — it
+  desynced the CSS progress from slides), local `public/hero/` videos (intro
+  720p+poster, rest preload-none), readability pass (scrim, eyebrow,
+  text-shadow, blue CTAs). Snapshots for revert were in `/tmp` (volatile —
+  treat as expired).
 - **Backend** (`/api/contact/`, `/api/application/`): Zod, Nodemailer SMTP w/
   dev-log fallback, rate limits, JSON logs, `.env.example`. UI: form bridge +
   contact section. SMTP creds NOT yet set (dev mode).
@@ -110,3 +112,10 @@ curl -s http://localhost:3102/ | grep -c deepedgeHero  # expect 0 (new hero)
 - Never leave two servers on one port; Docker is the canonical preview (`:3102`).
 - Fix HANDOVER numbering when inserting sections (headers get eaten by blind edits
   — always re-check `grep ^##`).
+
+## 10. Standing owner rules (always in force)
+- **Git:** stage changes and show diff + message for approval before EVERY commit;
+  never push without explicit "push". Repo: pbandela-de/Deepedge-final-website-convert-wordpress-to-node-js, branch main.
+- **Skills:** apply all installed skills on every task (react-best-practices,
+  web-design-guidelines, frontend-design for net-new, find-skills as needed)
+  and state which lens was used.

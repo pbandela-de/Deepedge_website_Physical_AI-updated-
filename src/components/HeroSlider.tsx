@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Keyboard } from "swiper";
+import { Autoplay } from "swiper";
 import type { Swiper as SwiperType } from "swiper";
 import "swiper/css";
 import "./hero-slider.css";
@@ -105,15 +105,14 @@ export default function HeroSlider() {
   return (
     <section className="de-hero-slider" aria-label="DeepEdge AI journey">
       <Swiper
-        modules={[Autoplay, Keyboard]}
+        modules={[Autoplay]}
         direction="horizontal"
         slidesPerView={1}
         spaceBetween={0}
         speed={700}
         loop
-        keyboard={{ enabled: true }}
         allowTouchMove
-        autoplay={{ delay: 6000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+        autoplay={{ delay: 8000, disableOnInteraction: false }}
         onSwiper={(s: SwiperType) => {
           swiperRef.current = s;
         }}

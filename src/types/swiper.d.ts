@@ -3,8 +3,7 @@
 // This shim keeps type checking green; runtime behavior is unaffected.
 declare module "swiper" {
   const Autoplay: unknown;
-  const Keyboard: unknown;
-  export { Autoplay, Keyboard };
+  export { Autoplay };
   export interface Swiper {
     realIndex: number;
     autoplay: { start: () => void; stop: () => void };
