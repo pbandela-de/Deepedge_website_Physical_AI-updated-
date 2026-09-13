@@ -7,6 +7,8 @@ import "@/components/supplement.css";
 import "@/components/header.css";
 import "./site-chrome.css";
 import Header from "@/components/Header";
+import HashNav from "@/components/HashNav";
+import RouteFade from "@/components/RouteFade";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -57,7 +59,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         suppressHydrationWarning
       >
         <Header />
-        <div className="de-site-body">{children}</div>
+        <HashNav />
+        <div className="de-site-body">
+          <RouteFade>{children}</RouteFade>
+        </div>
         <ContactSection />
         <Footer />
       </body>

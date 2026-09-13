@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import "./footer.css";
+import { rememberHash, scrollToIdWhenReady } from "@/lib/scrollToHash";
 
 const LOGO_URL = "/deepedge-logo.png";
 
 export default function Footer() {
   const scrollToPlatform = (e: React.MouseEvent) => {
-    e.preventDefault();
+    rememberHash("platform");
     const el = document.getElementById("platform");
     if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
+      e.preventDefault();
+      scrollToIdWhenReady("platform");
     }
   };
 

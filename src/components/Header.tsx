@@ -2,9 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import "./mega-menu.css";
 import "./header.css";
 import { megaPanelHtml } from "./megaPanel";
+import {
+  clearPendingHash,
+  rememberHash,
+  scrollToIdWhenReady,
+  scrollToLocationHash,
+} from "@/lib/scrollToHash";
 
 const LOGO_URL = "/deepedge-logo.png";
 
@@ -21,6 +28,7 @@ const megaPanelMobileHtml = megaPanelHtml.replaceAll(
  */
 export default function Header() {
   const rootRef = useRef<HTMLElement>(null);
+  const pathname = usePathname();
   const [solutionsOpen, setSolutionsOpen] = useState(false);
   const [resourceOpen, setResourceOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
@@ -63,11 +71,10 @@ export default function Header() {
               window.location.pathname === "";
             setSolutionsOpen(false);
             setMobileOpen(false);
+            rememberHash("pmProcess");
             if (onHome) {
               event.preventDefault();
-              document
-                .getElementById("pmProcess")
-                ?.scrollIntoView({ behavior: "smooth" });
+              scrollToIdWhenReady("pmProcess");
             }
           }
         };
@@ -96,6 +103,13 @@ export default function Header() {
     return () => cleanups.forEach((fn) => fn());
   }, []);
 
+  // App Router often strips or delays the hash; home widgets paint after Header.
+  useEffect(() => {
+    scrollToLocationHash();
+    window.addEventListener("hashchange", scrollToLocationHash);
+    return () => window.removeEventListener("hashchange", scrollToLocationHash);
+  }, [pathname]);
+
   const openSolutions = () => {
     if (closeTimer.current) window.clearTimeout(closeTimer.current);
     setSolutionsOpen(true);
@@ -113,11 +127,12 @@ export default function Header() {
   };
 
   const scrollToPlatform = (e: React.MouseEvent) => {
-    e.preventDefault();
     closeAll();
+    rememberHash("platform");
     const el = document.getElementById("platform");
     if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
+      e.preventDefault();
+      scrollToIdWhenReady("platform");
     }
   };
 
@@ -133,7 +148,14 @@ export default function Header() {
   return (
     <header ref={rootRef} className="de-header">
       <div className="de-header-inner">
-        <Link href="/" className="de-header-logo" onClick={closeAll}>
+        <Link
+          href="/"
+          className="de-header-logo"
+          onClick={() => {
+            clearPendingHash();
+            closeAll();
+          }}
+        >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={LOGO_URL} alt="DeepEdge.ai" height={46} />
         </Link>

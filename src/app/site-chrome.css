@@ -5,6 +5,37 @@
   min-height: 40vh;
 }
 
+html.de-hash-pending .de-site-body {
+  opacity: 0;
+}
+
+.de-route-fade {
+  opacity: 1;
+}
+
+.de-route-fade.is-in {
+  animation: de-route-in 280ms ease;
+}
+
+@keyframes de-route-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .de-route-fade.is-in {
+    animation: none;
+  }
+
+  html.de-hash-pending .de-site-body {
+    opacity: 1;
+  }
+}
+
 /* Kill 100vw bleed that causes horizontal scroll vs the 1140px header grid. */
 .de-site-body .pm-process,
 .de-site-body .de-section,
@@ -30,6 +61,60 @@
   max-width: 1140px !important;
 }
 
+/* Platform pages (Data, Label, Train, Evaluate, Deploy, Device Farm):
+   same 1140px + 24px gutter as Market .mp-container. */
+.de-site-body .de-data-hero,
+.de-site-body .de-fail-section,
+.de-site-body .de-fail-outer,
+.de-site-body .de-garbage-section,
+.de-site-body .de-platform-wrap,
+.de-site-body .de-platform-section,
+.de-site-body .de-workflow-section,
+.de-site-body .de-workflow-analytics,
+.de-site-body .de-version-section,
+.de-site-body .de-semantic-section,
+.de-site-body .de-scale-section,
+.de-site-body .de-cap-section,
+.de-site-body .de-enterprise-section,
+.de-site-body .de-outcome-section,
+.de-site-body .de-faq-section,
+.de-site-body .de-final-section,
+.de-site-body .de-evaluation-workflow,
+.de-site-body .de-padding,
+.de-site-body .de-padding-sm,
+.de-site-body .de-padding-lg {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.de-site-body .de-data-hero {
+  padding-top: 18px !important;
+  padding-bottom: 72px !important;
+}
+
+.de-site-body .de-inner,
+.de-site-body .de-workflow-inner,
+.de-site-body .de-version-inner,
+.de-site-body .de-semantic-inner,
+.de-site-body .de-scale-inner,
+.de-site-body .de-eval-meta-inner,
+.de-site-body .de-lab-inner,
+.de-site-body .de-security-inner,
+.de-site-body .de-scale-metrics-inner,
+.de-site-body .de-deploy-cta-inner {
+  width: 100% !important;
+  max-width: 1140px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  box-sizing: border-box;
+}
+
 @media (max-width: 768px) {
   .de-site-nav {
     display: none;
@@ -38,5 +123,24 @@
   .de-site-body .pm-process {
     padding-left: 16px !important;
     padding-right: 16px !important;
+  }
+
+  .de-site-body .de-inner,
+  .de-site-body .de-workflow-inner,
+  .de-site-body .de-version-inner,
+  .de-site-body .de-semantic-inner,
+  .de-site-body .de-scale-inner,
+  .de-site-body .de-eval-meta-inner,
+  .de-site-body .de-lab-inner,
+  .de-site-body .de-security-inner,
+  .de-site-body .de-scale-metrics-inner,
+  .de-site-body .de-deploy-cta-inner {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .de-site-body .de-data-hero {
+    padding-top: 14px !important;
+    padding-bottom: 52px !important;
   }
 }

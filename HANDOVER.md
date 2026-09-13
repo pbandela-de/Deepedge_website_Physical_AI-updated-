@@ -41,9 +41,19 @@ working, SMTP configured, production domain deployed, WP retired.
 - `Header.tsx` + `header.css`: local logo (36px), 80/75/70px height breakpoints
 - Uppercase 500 nav, full Solutions mega menu, Resource/About dropdowns
 - CONNECT CTA, hamburger ≤900px
-- `scrollToPlatform` targets `#platform` (smooth scroll)
+- **PLATFORM** (header, footer, in-page “Back to Platform”) uses `HashNav` + `src/lib/scrollToHash.ts`: remembers `#platform`, waits until the node exists, then **instant-snaps** (fights App Router scroll-to-top). Do not `preventDefault` only on home and hope the hash survives. Logo click clears a pending hash.
+- CONNECT still scrolls to layout `#contact-form` on the current page.
 
-### Homepage Sections (11 total)
+### Global chrome
+- **ContactSection** + **Footer** live in `layout.tsx` (every route). Homepage `page.tsx` must not render a second footer or contact block.
+- **RouteFade** — short opacity animation on pathname change (`prefers-reduced-motion` respected).
+- **No emojis** — Font Awesome / SVG only (`.cursor/rules/no-emojis.mdc`).
+
+### Platform inner pages (Data, Label, Train, Evaluate, Deploy, Device Farm, Market)
+- Shared **1140px + 24px gutters + 72px section padding** via `src/content/platform-rhythm.css` (imported after each page CSS). Match Market `.mp-container` / `.mp-section`.
+- **Tabs:** `WidgetPage` runs `initMigratedTabs` after mount. Do not rely on migrated IIFEs that call `document.currentScript.closest(...)` (scripts are injected on the page root). Right-hand preview height tracks the tab column.
+
+### Homepage Sections (10 on-page + global chrome)
 1. **HeroSlider** — 7-slide horizontal slider (intro + Vision/Audio/TimeSeries/Agentic/Pre-Built/Tailored)
 2. **PartnersStrip** — logos 72px desktop / 56px mobile
 3. **Platform Intro** — `.de-platform-intro` section, `deepedge-container`, `id="platform"`
@@ -54,7 +64,8 @@ working, SMTP configured, production domain deployed, WP retired.
 8. **CTA** — call to action
 9. **Customer Success** — testimonials carousel (4 case studies), auto-slide, touch swipe, keyboard nav
 10. **Blog Carousel** — latest posts
-11. **ContactSection + Footer** — form + footer
+
+Contact + Footer are **not** homepage-only; they come from `layout.tsx`.
 
 ### Widget-Script Alignment
 - `page.tsx` does `slice(1)` on both `widgets[]` and `scripts[]` (skips hero)
@@ -88,21 +99,25 @@ working, SMTP configured, production domain deployed, WP retired.
 
 ```
 deepedge-react/
-  src/app/page.tsx               # home: HeroSlider → PartnersStrip → WidgetPage → ContactSection
+  src/app/page.tsx               # home: HeroSlider → PartnersStrip → WidgetPage
   src/app/<slug>/page.tsx        # 34 routes (metadata via PAGE_SEO)
   src/app/blog/[slug]/page.tsx   # markdown posts
   src/app/api/{contact,application}/route.ts
-  src/app/layout.tsx             # local fonts, FA, SiteHeader/Header, footer
+  src/app/layout.tsx             # fonts, Header, HashNav, RouteFade, ContactSection, Footer
+  src/app/site-chrome.css        # 1140 grid, hash-pending hide, route fade
   src/components/
     HeroSlider.tsx (+Client) / hero-slider.css
     Header.tsx / header.css / mega-menu.css / megaPanel.ts
+    HashNav.tsx / RouteFade.tsx
     PartnersStrip(.tsx/Client) / WidgetPage.tsx / ContactSection.tsx
     ApplicationFormBridge.tsx / supplement.css / contact-section.css
+    Footer.tsx / footer.css
   src/content/
     home_aug.data.ts             # HOME: widgets[], scripts[]
     home_aug.css                 # HOME: all section CSS including customer success
+    platform-rhythm.css          # Data-family + Device Farm + Market section rhythm
     <slug>.css + .data.ts (35)
-  src/lib/{seo,blog,validation,mailer,rate-limit,logger}.ts
+  src/lib/{seo,blog,validation,mailer,rate-limit,logger,unwrapHtml,scrollToHash,initMigratedTabs}.ts
   src/types/swiper.d.ts
   scripts/{localize.py,download_media.py,media-mapping.json}
   content/blog/*.md
@@ -124,7 +139,7 @@ deepedge-react/
 | 4 | Mobile QA pass | Screenshot verification | Hero readability pending |
 | 5 | Production domain | `NEXT_PUBLIC_SITE_URL`, DNS, WP retirement | Not started |
 | 6 | Widget 3/4/5 HTML wrappers | Clean `<html>/<body>` tags | Like Widget 2 cleanup |
-| 7 | Script execution verification | All carousels/tabs work in browser | Spot-check needed |
+| 7 | Script execution verification | FAQ IIFEs still use `currentScript`; platform tabs use `initMigratedTabs` | Spot-check FAQ |
 
 ---
 
@@ -176,8 +191,7 @@ deepedge-react/
 
 ## 9. Standing Owner Rules (always in force)
 
-- **Git:** stage changes and show diff + message for approval before EVERY commit;
-  never push without explicit "push". Repo: `pbandela-de/Deepedge-final-website-convert-wordpress-to-node-js`, branch `main`.
+- **Git:** commit/push only when the owner asks. This session: commit + push requested. Repo: `pbandela-de/Deepedge-final-website-convert-wordpress-to-node-js`, branch `main`. Never force-push.
 - **Skills:** apply all installed skills on every task and state which lens was used.
 - **Responsive:** every CSS/component change MUST include responsive styles for
   all breakpoints (desktop ≥1024px, tablet 768–1023px, mobile <768px). Test at

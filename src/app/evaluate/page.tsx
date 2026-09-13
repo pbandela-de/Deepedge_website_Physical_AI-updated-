@@ -3,6 +3,7 @@ import { PAGE_SEO, siteUrl } from "@/lib/seo";
 import WidgetPage from "@/components/WidgetPage";
 import { data } from "@/content/evaluate.data";
 import "@/content/evaluate.css";
+import "@/content/platform-rhythm.css";
 
 const SEO = PAGE_SEO["evaluate"];
 

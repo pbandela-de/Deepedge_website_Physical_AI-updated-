@@ -19,13 +19,16 @@ docker run -d -p 3102:3102 --env-file .env --name deepedge-web deepedge-web
 ## Project Structure
 
 ```
-src/app/page.tsx                     # Home: HeroSlider → PartnersStrip → WidgetPage → ContactSection
+src/app/page.tsx                     # Home: HeroSlider → PartnersStrip → WidgetPage
+src/app/layout.tsx                   # Header, HashNav, RouteFade, Contact, Footer
 src/app/<slug>/page.tsx              # 34 content routes
 src/app/blog/[slug]/page.tsx         # 6 markdown blog posts
 src/components/HeroSlider.tsx        # 7-slide video hero (local videos)
-src/components/WidgetPage.tsx        # Migrated WordPress widgets + scripts
+src/components/WidgetPage.tsx        # Migrated widgets + initMigratedTabs
 src/content/home_aug.data.ts         # Home page widgets (7) + scripts (6)
 src/content/home_aug.css             # Home page styles
+src/content/platform-rhythm.css      # Shared inner-page 1140/72px rhythm
+src/lib/scrollToHash.ts              # PLATFORM hash after client navigations
 ```
 
 ## Key Details

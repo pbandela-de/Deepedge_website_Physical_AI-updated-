@@ -43,10 +43,13 @@ src/app/page.tsx                    # Home page orchestrator
 src/app/<slug>/page.tsx             # 34 content routes
 src/content/home_aug.data.ts        # Home widgets[] + scripts[]
 src/content/home_aug.css            # Home section CSS
-src/components/WidgetPage.tsx       # Renders widgets from data files
+src/components/WidgetPage.tsx       # Widgets + initMigratedTabs
 src/components/HeroSlider.tsx       # Hero slider (client component)
 src/components/Header.tsx           # Header with mega menu
+src/components/HashNav.tsx          # /#platform after inner-page navigations
 src/lib/seo.ts                      # PAGE_SEO metadata
+src/lib/scrollToHash.ts             # pending hash + snap-to-section
+src/content/platform-rhythm.css     # Data-family section padding/gutters
 design-tokens.css                   # CSS custom properties
 ```
 
@@ -56,6 +59,7 @@ design-tokens.css                   # CSS custom properties
 - `globals.css` — base styles, Tailwind imports
 - `home_aug.css` — ALL homepage section CSS (14K+ lines)
 - Section-specific CSS in `src/content/<slug>.css`
+- `platform-rhythm.css` — shared inner-page 1140/72px (import after page CSS)
 - **No Tailwind utility classes in JSX** — use CSS classes
 
 ## Widget-Script Alignment
