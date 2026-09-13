@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DeepEdge.ai — WordPress → Next.js Migration
 
-## Getting Started
+35-page WordPress/Elementor site rebuilt as a Next.js 16 + TypeScript app.
 
-First, run the development server:
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Docker (canonical preview)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+docker build -t deepedge-web .
+docker run -d -p 3102:3102 --env-file .env --name deepedge-web deepedge-web
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+src/app/page.tsx                     # Home: HeroSlider → PartnersStrip → WidgetPage → ContactSection
+src/app/<slug>/page.tsx              # 34 content routes
+src/app/blog/[slug]/page.tsx         # 6 markdown blog posts
+src/components/HeroSlider.tsx        # 7-slide video hero (local videos)
+src/components/WidgetPage.tsx        # Migrated WordPress widgets + scripts
+src/content/home_aug.data.ts         # Home page widgets (7) + scripts (6)
+src/content/home_aug.css             # Home page styles
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Key Details
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Font:** Montserrat only (300–800)
+- **Container:** 1140px max-width, 24px gutters
+- **Page background:** `#F7F9FB`
+- **Brand blue:** `#316FF7`
+- **Logo:** `/deepedge-logo.png` (local, 36px header)
+- **Media:** all local in `public/` (~37MB), 720p videos
+- **Backend:** `/api/contact/` + `/api/application/` (Zod + Nodemailer, SMTP not configured)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Remaining Work
 
-## Deploy on Vercel
+1. SMTP credentials for real form email
+2. Extract 2MB base64 blobs in `train`/`label` pages
+3. Clean up remaining `<html>/<body>` wrappers in widgets 3/4/5
+4. Mobile QA pass
+5. Production domain setup
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## See Also
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `HANDOVER.md` — full agent handover doc
+- `docs/INVENTORY.md` — 35-page inventory
+- `design-tokens.json` — design system tokens

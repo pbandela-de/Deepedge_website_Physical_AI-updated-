@@ -30,15 +30,21 @@ Developer edits code after migration (no Elementor). Work one-by-one.
   uppercase 500 nav, full Solutions mega menu (verbatim CSS + `megaPanel.ts`),
   Resource/About dropdowns, CONNECT, hamburger ≤900px. FA via npm, fonts local.
 - **Home**: custom 7-slide horizontal `HeroSlider` (owner copy verbatim; intro +
-  Vision/Audio/TimeSeries/Agentic/Pre-Built/Tailored) → black platform section →
-  `PartnersStrip` (Swiper, client-only) → remaining widgets → supplement →
-  `ContactSection`. Arthur slider fully replaced.
+  Vision/Audio/TimeSeries/Agentic/Pre-Built/Tailored) → PartnersStrip (logos
+  72px desktop/56px mobile) → platform section → Industry Showcase (working
+  carousel with tab switching) → Process Management → Advantage → Customer
+  Success → Blog Carousel → ContactSection.
 - **HeroSlider details**: 1px right rail w/ 8s progress, no arrows, no keyboard,
   swipe + tab clicks, 8s **always-advance** autoplay (hover-pause removed — it
   desynced the CSS progress from slides), local `public/hero/` videos (intro
   720p+poster, rest preload-none), readability pass (scrim, eyebrow,
   text-shadow, blue CTAs). Snapshots for revert were in `/tmp` (volatile —
   treat as expired).
+- **Industry Showcase carousel**: fully functional — Script 2 uses self-executing
+  IIFE (not DOMContentLoaded), Widget 2 HTML clean (no `<html>/<body>` wrapper).
+  4 tabs (Vision 5 cards, Audio 2, Time 1, Agentic 1), arrow nav, dot nav,
+  5s autoplay, touch swipe. All images local (`/images/unsplash/`). Verified
+  via Playwright: cards render, tabs switch, arrows navigate (commit `3ec3566`).
 - **Backend** (`/api/contact/`, `/api/application/`): Zod, Nodemailer SMTP w/
   dev-log fallback, rate limits, JSON logs, `.env.example`. UI: form bridge +
   contact section. SMTP creds NOT yet set (dev mode).
@@ -58,7 +64,7 @@ Developer edits code after migration (no Elementor). Work one-by-one.
 ## 5. Files (hand-editable; content files edited directly)
 ```
 deepedge-react/
-  src/app/page.tsx               # home: HeroSlider + widgets[1:] + strip + contact
+  src/app/page.tsx               # home: HeroSlider → PartnersStrip → WidgetPage → ContactSection
   src/app/<slug>/page.tsx        # 34 routes (metadata via PAGE_SEO)
   src/app/blog/[slug]/page.tsx   # markdown posts
   src/app/api/{contact,application}/route.ts
@@ -71,6 +77,10 @@ deepedge-react/
   src/types/swiper.d.ts | scripts/{localize.py,download_media.py,media-mapping.json}
   content/blog/*.md | design-tokens.{json,css} | Dockerfile | .env(.example)
 ```
+- **Script patterns in `.data.ts`**: All scripts must be self-executing IIFEs
+  `(function(){...})()` — NOT wrapped in `document.addEventListener("DOMContentLoaded")`.
+  WidgetPage injects scripts via `useEffect` (after DOMContentLoaded), so
+  DOMContentLoaded listeners never fire.
 - Deleted/retired: `megaMenuJs.ts`, `home-hero-tweak.css`, `home-hero-fullscreen.css`,
   `SiteHeader.tsx`, `public/journey/`. `home_aug` route skipped (redirect).
 - `scripts/localize.py` encodes all bulk rules (URL localize, title strip, YT→links,
@@ -90,6 +100,7 @@ curl -s http://localhost:3102/ | grep -c deepedgeHero  # expect 0 (new hero)
 3. `case-study-new-design` placeholder (empty in handover).
 4. Mobile QA pass on newest hero readability changes (screenshots pending owner).
 5. Production domain: set `NEXT_PUBLIC_SITE_URL`, DNS cutover plan, WP retirement.
+6. Widget 3/4/5 HTML wrappers (`<html>/<body>`) still present — clean up like Widget 2.
 
 ## 8. Installed agent skills (`skills/`, `.agents/skills/`)
 - **vercel-react-best-practices** — active on all React/Next work. Applied:
