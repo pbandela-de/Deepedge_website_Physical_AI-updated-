@@ -1,6 +1,8 @@
 # DeepEdge.ai — WordPress → Next.js Migration (Agent Handover)
 
-> Progress: ~85%. Site live in Docker on :3102. Owner reviews each change.
+> Progress: ~88%. Site live in Docker on :3102. Owner reviews each change.
+> **SESSION STARTUP:** Every new session MUST read this file, `AGENTS.md`, `docs/INVENTORY.md`,
+> `design-tokens.json`, and scan `.agents/skills/` before making any changes.
 > Single source for agents: this file → `docs/INVENTORY.md` → `design-tokens.json` → specific files.
 
 ## 1. Objective
@@ -31,9 +33,10 @@ Developer edits code after migration (no Elementor). Work one-by-one.
   Resource/About dropdowns, CONNECT, hamburger ≤900px. FA via npm, fonts local.
 - **Home**: custom 7-slide horizontal `HeroSlider` (owner copy verbatim; intro +
   Vision/Audio/TimeSeries/Agentic/Pre-Built/Tailored) → PartnersStrip (logos
-  72px desktop/56px mobile) → platform section → Industry Showcase (working
-  carousel with tab switching) → Process Management → Advantage → Customer
-  Success → Blog Carousel → ContactSection.
+  72px desktop/56px mobile) → Platform intro → Platform Slider → Industry
+  Showcase (working carousel with tab switching) → Process Management →
+  Advantage → CTA → **Customer Success** (testimonials, new) → Blog Carousel →
+  ContactSection → Footer. Supplement section removed (was redundant).
 - **HeroSlider details**: 1px right rail w/ 8s progress, no arrows, no keyboard,
   swipe + tab clicks, 8s **always-advance** autoplay (hover-pause removed — it
   desynced the CSS progress from slides), local `public/hero/` videos (intro
@@ -47,6 +50,12 @@ Developer edits code after migration (no Elementor). Work one-by-one.
   padding (24px tablet, 20px mobile, 16px small), tab heights scaled (120px
   desktop → 85px small), dots 16px below carousel, description left-aligned
   at container edge (commit `4b74780`).
+- **Customer Success**: testimonials carousel (4 case studies) with tab switching,
+  auto-slide (5s), hover pause, touch swipe, keyboard nav. CSS in `home_aug.css`
+  (`.deepedge-customer-success`). Script injected via WidgetPage scripts array.
+- **WidgetScript alignment**: page.tsx slices both `widgets[0]` and `scripts[0]`
+  (hero is replaced by HeroSlider). Widget N → Script N mapping must stay aligned.
+  Customer success JS MUST be in `scripts` array, NOT as a widget entry.
 - **Backend** (`/api/contact/`, `/api/application/`): Zod, Nodemailer SMTP w/
   dev-log fallback, rate limits, JSON logs, `.env.example`. UI: form bridge +
   contact section. SMTP creds NOT yet set (dev mode).
@@ -75,10 +84,20 @@ deepedge-react/
   src/components/Header.tsx / header.css / mega-menu.css / megaPanel.ts
   src/components/PartnersStrip(.tsx/Client) / WidgetPage.tsx / ContactSection.tsx
   src/components/ApplicationFormBridge.tsx / supplement.css / contact-section.css
+  src/content/home_aug.data.ts   # HOME: widgets[], scripts[], supplement (see structure note)
+  src/content/home_aug.css       # HOME: all section CSS including customer success
   src/content/<slug>.css + .data.ts (35) | src/lib/{seo,blog,validation,mailer,rate-limit,logger}.ts
   src/types/swiper.d.ts | scripts/{localize.py,download_media.py,media-mapping.json}
   content/blog/*.md | design-tokens.{json,css} | Dockerfile | .env(.example)
 ```
+- **Home data file structure** (`home_aug.data.ts`):
+  - `widgets[]`: HTML strings for each section. Top-level `<section>` tags only.
+  - `scripts[]`: IIFE JavaScript strings. Each must target a specific widget's DOM.
+  - `supplement`: empty string (removed — was redundant content).
+  - **page.tsx does `slice(1)`** on both arrays (skips hero widget/script).
+  - **Widget N ↔ Script N alignment**: adding a widget means adding a script (or
+    placeholder) in the SAME position. Customer success HTML is widget[6], its JS
+    is scripts[6]. NEVER put `<script>` tags in the widgets array.
 - **Script patterns in `.data.ts`**: All scripts must be self-executing IIFEs
   `(function(){...})()` — NOT wrapped in `document.addEventListener("DOMContentLoaded")`.
   WidgetPage injects scripts via `useEffect` (after DOMContentLoaded), so
@@ -96,13 +115,14 @@ curl -s http://localhost:3102/ | grep -c deepedgeHero  # expect 0 (new hero)
 # 41-route check: / + 34 slugs + 6 /blog/<slug>/ (script in shell history / HANDOVER git log)
 ```
 
-## 7. Remaining ~15%
+## 7. Remaining ~12%
 1. **SMTP creds** → real form email (currently dev-log mode).
 2. `train`/`label` 2MB base64 blobs → extract to files.
 3. `case-study-new-design` placeholder (empty in handover).
 4. Mobile QA pass on newest hero readability changes (screenshots pending owner).
 5. Production domain: set `NEXT_PUBLIC_SITE_URL`, DNS cutover plan, WP retirement.
 6. Widget 3/4/5 HTML wrappers (`<html>/<body>`) still present — clean up like Widget 2.
+7. Verify all scripts execute in browser (industry cards, process tabs, customer success carousel).
 
 ## 8. Installed agent skills (`skills/`, `.agents/skills/`)
 - **vercel-react-best-practices** — active on all React/Next work. Applied:
@@ -136,3 +156,17 @@ curl -s http://localhost:3102/ | grep -c deepedgeHero  # expect 0 (new hero)
   all breakpoints (desktop ≥1024px, tablet 768–1023px, mobile <768px). Test at
   1440px, 1024px, 768px, 375px before marking done. No section ships
   desktop-only.
+- **Data file escaping:** `home_aug.data.ts` stores widgets as single-line strings;
+  actual newline bytes (0x0a) break the parser. All line breaks must be literal
+  `\n` (two chars). HTML quotes must be `\"` (backslash-quote).
+
+## 11. Session startup checklist
+Every new agent session MUST execute this before any work:
+1. Read `HANDOVER.md` (this file) — get current state, rules, file map.
+2. Read `AGENTS.md` — get Next.js agent rules and auto-generated guidelines.
+3. Read `docs/INVENTORY.md` — get page inventory and SEO data.
+4. Read `design-tokens.json` — get design tokens.
+5. Scan `.agents/skills/` — load all installed skills (vercel-react-best-practices,
+   web-design-guidelines, frontend-design, find-skills, impeccable, etc.).
+6. Verify Docker is running: `docker ps | grep deepedge-web` (port 3102).
+7. Check git status: `git -C /tmp/deepedge-repo status` (working tree should be clean).
