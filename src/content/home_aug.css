@@ -5490,6 +5490,192 @@ html, body{
 
 }
 
+
+/* =====================================================
+   CTA SECTION
+====================================================== */
+
+.de-cta-section,
+.de-cta-section *{
+    box-sizing:border-box;
+}
+
+
+.de-cta-section{
+    width:100%;
+    padding:0 24px 80px;
+    background:#F7F9FB;
+    font-family:"Montserrat",sans-serif;
+}
+
+
+.de-cta-container{
+    width:100%;
+    max-width:1140px;
+    margin:0 auto;
+}
+
+
+.de-cta-card{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    min-height:360px;
+    padding:60px 64px;
+    border-radius:20px;
+    background:
+        linear-gradient(135deg, rgba(0,0,0,.7), rgba(0,0,0,.6)),
+        url('/wp-content/uploads/2026/07/115400.jpg') center center / cover no-repeat;
+    color:#ffffff;
+}
+
+
+.de-cta-left{
+    flex:1;
+    padding-right:48px;
+}
+
+
+.de-cta-left h2{
+    margin:0;
+    padding:0;
+    color:#F3F3F3;
+    font-family:"Montserrat",sans-serif;
+    font-size:46px;
+    font-weight:600;
+    line-height:52px;
+    letter-spacing:-1.1px;
+    text-align:left;
+}
+
+
+.de-cta-right{
+    flex:1;
+    padding-left:16px;
+}
+
+
+.de-cta-description{
+    margin:0 0 28px;
+    color:#E9E9E9;
+    font-family:"Montserrat",sans-serif;
+    font-size:16px;
+    font-weight:500;
+    line-height:1.6;
+}
+
+
+.de-cta-button{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:48px;
+    padding:14px 28px;
+    border-radius:5px;
+    background:#316FF7;
+    color:#ffffff;
+    text-decoration:none;
+    font-family:"Montserrat",sans-serif;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.3px;
+    transition:
+        background .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.de-cta-button:hover{
+    background:#2557d9;
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(49,111,247,.30);
+}
+
+
+.de-cta-trust{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:24px;
+    color:#94A3B8;
+    font-family:"Montserrat",sans-serif;
+    font-size:12px;
+    font-weight:500;
+    line-height:1.5;
+}
+
+
+.de-cta-trust svg{
+    flex-shrink:0;
+    width:18px;
+    height:18px;
+    fill:#316FF7;
+}
+
+
+/* =====================================================
+   CTA TABLET
+====================================================== */
+
+@media(max-width:900px){
+
+    .de-cta-section{
+        padding:0 20px 64px;
+    }
+
+    .de-cta-card{
+        flex-direction:column;
+        padding:48px 40px;
+        min-height:auto;
+    }
+
+    .de-cta-left{
+        padding-right:0;
+        margin-bottom:24px;
+    }
+
+    .de-cta-left h2{
+        font-size:36px;
+        line-height:42px;
+    }
+
+    .de-cta-right{
+        padding-left:0;
+    }
+}
+
+
+/* =====================================================
+   CTA MOBILE
+====================================================== */
+
+@media(max-width:600px){
+
+    .de-cta-section{
+        padding:0 15px 52px;
+    }
+
+    .de-cta-card{
+        padding:36px 24px;
+        border-radius:16px;
+    }
+
+    .de-cta-left h2{
+        font-size:28px;
+        line-height:1.2;
+    }
+
+    .de-cta-description{
+        font-size:14px;
+    }
+
+    .de-cta-trust{
+        font-size:11px;
+    }
+}
+
+
 /* =========================================================
    RESET
 ========================================================= */
