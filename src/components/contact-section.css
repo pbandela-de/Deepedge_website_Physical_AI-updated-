@@ -142,9 +142,11 @@
 
 
 .de-contact-card{
-    background:#0F172A;
+    background:#ffffff;
+    border:1px solid var(--de-surface-border, #E2E8F0);
     border-radius:20px;
     padding:48px 40px;
+    box-shadow:0 4px 24px rgba(13,22,48,.06);
 }
 
 
@@ -170,7 +172,7 @@
     display:flex;
     flex-direction:column;
     gap:8px;
-    color:#94A3B8;
+    color:#344054;
     font-family:"Montserrat",sans-serif;
     font-size:11px;
     font-weight:700;
@@ -274,7 +276,7 @@
 .de-contact-response{
     margin:0;
     text-align:center;
-    color:#64748B;
+    color:#667085;
     font-family:"Montserrat",sans-serif;
     font-size:11px;
     font-weight:600;
@@ -320,10 +322,10 @@
 
 
 /* =====================================================
-   TABLET
+   TABLET (≤1024px)
 ====================================================== */
 
-@media(max-width:900px){
+@media(max-width:1024px){
 
     .de-contact{
         padding:64px 20px;
@@ -339,20 +341,29 @@
         line-height:42px;
     }
 
+    .de-contact-right{
+        width:100%;
+    }
+
     .de-contact-card{
+        width:100%;
         padding:36px 28px;
     }
 }
 
 
 /* =====================================================
-   MOBILE
+   MOBILE (≤768px)
 ====================================================== */
 
-@media(max-width:600px){
+@media(max-width:768px){
 
     .de-contact{
         padding:52px 15px;
+    }
+
+    .de-contact-inner{
+        gap:32px;
     }
 
     .de-contact h2{
@@ -362,6 +373,7 @@
 
     .de-contact-sub{
         font-size:14px;
+        margin-bottom:28px;
     }
 
     .de-contact-grid{
@@ -369,9 +381,18 @@
         gap:16px;
     }
 
+    .de-contact-right{
+        width:100%;
+    }
+
     .de-contact-card{
+        width:100%;
         padding:28px 20px;
         border-radius:16px;
+    }
+
+    .de-contact-features{
+        gap:20px;
     }
 
     .de-contact-feature-icon{

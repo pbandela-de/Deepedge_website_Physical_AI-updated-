@@ -132,26 +132,129 @@
   padding: 20px 24px;
 }
 
-/* Responsive */
+/* =====================================================
+   TABLET (≤1024px)
+====================================================== */
 @media (max-width: 1024px) {
+  .de-footer {
+    padding-top: 48px;
+  }
+
   .de-footer-inner {
     grid-template-columns: 1fr;
     gap: 40px;
+    padding: 0 20px 32px;
+  }
+
+  .de-footer-brand {
+    text-align: left;
   }
 
   .de-footer-links {
     grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
   }
 }
 
+/* =====================================================
+   MOBILE (≤768px)
+====================================================== */
 @media (max-width: 768px) {
+  .de-footer {
+    padding-top: 40px;
+  }
+
+  .de-footer-inner {
+    gap: 32px;
+    padding: 0 16px 28px;
+  }
+
+  .de-footer-logo img {
+    height: 28px;
+  }
+
+  .de-footer-tagline {
+    font-size: 13px;
+    max-width: 100%;
+  }
+
   .de-footer-links {
     grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .de-footer-col h4 {
+    font-size: 14px;
+    margin: 0 0 12px;
+  }
+
+  .de-footer-col nav a,
+  .de-footer-col a {
+    font-size: 13px;
+  }
+
+  .de-footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .de-footer-social {
+    justify-content: flex-start;
+  }
+
+  .de-footer-social a {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .de-footer-bottom {
+    text-align: center;
+  }
+
+  .de-footer-bottom-inner {
+    padding: 16px;
   }
 }
 
+/* =====================================================
+   SMALL MOBILE (≤480px)
+====================================================== */
 @media (max-width: 480px) {
+  .de-footer-inner {
+    gap: 28px;
+    padding: 0 12px 24px;
+  }
+
   .de-footer-links {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .de-footer-col h4 {
+    font-size: 13px;
+  }
+
+  .de-footer-col nav {
+    gap: 8px;
+  }
+
+  .de-footer-col nav a,
+  .de-footer-col a {
+    font-size: 12px;
+  }
+
+  .de-footer-social {
+    gap: 10px;
+  }
+
+  .de-footer-social a {
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+  }
+
+  .de-footer-bottom-inner {
+    padding: 14px 12px;
+    font-size: 12px;
   }
 }

@@ -132,3 +132,7 @@ curl -s http://localhost:3102/ | grep -c deepedgeHero  # expect 0 (new hero)
 - **Skills:** apply all installed skills on every task (react-best-practices,
   web-design-guidelines, frontend-design for net-new, find-skills as needed)
   and state which lens was used.
+- **Responsive:** every CSS/component change MUST include responsive styles for
+  all breakpoints (desktop ≥1024px, tablet 768–1023px, mobile <768px). Test at
+  1440px, 1024px, 768px, 375px before marking done. No section ships
+  desktop-only.
