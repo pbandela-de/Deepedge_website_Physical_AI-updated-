@@ -48,7 +48,7 @@
   display: flex;
   align-items: stretch;
   min-height: 640px;
-  padding: 28px 0 72px;
+  padding: 48px 0 72px;
 }
 
 .c2-hero-overlay .de-inner {
@@ -70,23 +70,43 @@
 }
 
 .c2-back {
-  display: block;
+  display: inline-flex;
+  align-items: center;
   align-self: flex-start;
-  margin: 0;
+  gap: 8px;
+  margin: 0 0 12px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(13, 22, 48, 0.58);
   color: #ffffff;
-  font-size: 13px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  line-height: 1.3;
+  letter-spacing: 0;
   text-decoration: none;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.7), 0 0 2px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.22);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.c2-back:hover,
+.c2-back:hover {
+  color: #ffffff;
+  background: rgba(13, 22, 48, 0.76);
+  transform: translateX(-2px);
+  text-decoration: none;
+}
+
 .c2-back:focus-visible {
   color: #ffffff;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  outline: none;
+  background: rgba(13, 22, 48, 0.76);
+  transform: translateX(-2px);
+  text-decoration: none;
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
 }
 
 .c2-pill {
@@ -118,7 +138,7 @@
 }
 
 .c2-hero-intro h2 {
-  max-width: 16.5em;
+  max-width: 1140px;
   margin: 0;
   color: #0d1630;
   font-size: clamp(28px, 3.2vw, 40px);
@@ -128,7 +148,7 @@
 }
 
 .c2-hero-intro p {
-  max-width: 62ch;
+  max-width: 1140px;
   margin: 16px 0 0;
   color: #405272;
   font-size: 15px;
@@ -300,7 +320,7 @@
   }
 
   .c2-hero-overlay {
-    padding: 20px 0 56px;
+    padding: 32px 0 56px;
   }
 
   .c2-hero-overlay h1 {

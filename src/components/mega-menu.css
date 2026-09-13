@@ -150,6 +150,11 @@
     min-width: 0;
 
     padding: 12px 24px 18px;
+
+    max-height: min(72vh, 680px);
+
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 
@@ -290,9 +295,11 @@
 /* OPEN — COMPONENT-SCOPED STATE */
 
 .deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
-    max-height: 1200px;
+    max-height: none;
 
     opacity: 1;
+
+    overflow: visible;
 
     padding:
         0

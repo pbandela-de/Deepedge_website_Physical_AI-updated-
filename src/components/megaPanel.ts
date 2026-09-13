@@ -87,6 +87,7 @@ export const megaPanelHtml =
     ],
   }) +
   category({
+    open: true,
     icon: "fa-solid fa-microphone-lines",
     title: "Audio Intelligence",
     cards: [
@@ -107,6 +108,7 @@ export const megaPanelHtml =
     ],
   }) +
   category({
+    open: true,
     icon: "fa-solid fa-chart-line",
     title: "Time Series",
     cards: [
@@ -119,6 +121,7 @@ export const megaPanelHtml =
     ],
   }) +
   category({
+    open: true,
     icon: "fa-solid fa-robot",
     title: "Agentic AI",
     cards: [

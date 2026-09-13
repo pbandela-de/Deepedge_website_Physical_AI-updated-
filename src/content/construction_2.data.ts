@@ -10,7 +10,7 @@ export const data: MigratedPageData = {
     <div class="c2-hero-fade" aria-hidden="true"></div>
     <div class="c2-hero-overlay">
       <div class="de-inner">
-        <a class="c2-back" href="/#industry-showcase">Back to Solutions</a>
+        <a class="c2-back" href="/#industry-showcase"><span aria-hidden="true">←</span><span>Back to Solutions</span></a>
         <div class="c2-hero-copy">
           <span class="c2-pill">AI FOR CONSTRUCTION</span>
           <h1>Smart Construction,<br>Powered by Vision AI</h1>

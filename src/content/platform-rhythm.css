@@ -185,3 +185,263 @@
 .vf-faq article.open h3::after {
   transform: rotate(180deg);
 }
+
+/*
+  Supporting type floors (match Data .de-subtitle ~15px).
+  Does not restyle cards, heroes, CONNECT CTAs, FAQ questions,
+  back links, module pills, or nested product-UI mocks.
+*/
+.de-subtitle,
+.mp-subtitle,
+.de-hero-copy,
+.vf-copy,
+.mp-copy,
+.vf-split > p,
+.vf-split p,
+.mp-split-copy > p,
+.mp-show-copy p,
+.vf-show-copy p,
+.mp-security > p,
+.mp-cta p,
+.vf-cta p,
+.de-faq-answer,
+.mp-faq article p,
+.vf-faq article p,
+.de-version-copy p,
+.de-fail-card p,
+.de-cap-card p,
+.de-garbage-item p,
+.vf-card p,
+.mp-problem p,
+.vf-feature span,
+.mp-feature-row span,
+.vf-tab span,
+.mp-tab span,
+.de-platform-tab span,
+.vf-cap p,
+.mp-category p,
+.vf-show-copy li,
+.mp-show-copy li,
+.vf-impact p,
+.mp-impact p,
+.vf-benefit,
+.mp-benefit,
+.vf-security-copy p,
+.mp-dark-panel p,
+.mp-dark-list span,
+.vf-security-stats span,
+.vf-security-row span,
+.vf-security-row p,
+.mp-scale-card > p,
+.mp-scale-stat span,
+.mp-security-list span,
+.de-workflow-analytics .de-business-impact span,
+.de-semantic-impact span,
+.de-enterprise-card span,
+.de-version-checks span {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+
+.de-subtitle,
+.mp-subtitle,
+.de-hero-copy,
+.vf-copy,
+.mp-copy,
+.de-fail-card p,
+.de-cap-card p,
+.de-garbage-item p,
+.vf-card p,
+.mp-problem p,
+.vf-feature span,
+.mp-feature-row span,
+.vf-tab span,
+.mp-tab span,
+.de-platform-tab span,
+.vf-cap p,
+.mp-category p,
+.vf-show-copy li,
+.mp-show-copy li,
+.vf-impact p,
+.mp-impact p,
+.vf-benefit,
+.mp-benefit,
+.de-faq-answer,
+.mp-faq article p,
+.vf-faq article p,
+.de-version-copy p,
+.mp-scale-card > p,
+.mp-scale-stat span,
+.mp-security-list span,
+.de-workflow-analytics .de-business-impact span,
+.de-semantic-impact span,
+.de-enterprise-card span,
+.de-version-checks span,
+.vf-cta p,
+.mp-cta p {
+  color: #667085 !important;
+}
+
+.vf-benefit,
+.mp-benefit,
+.mp-security-list span,
+.vf-show-copy li,
+.mp-show-copy li {
+  color: #344054 !important;
+}
+
+.de-hero-kicker,
+.vf-kicker,
+.mp-kicker,
+.mp-split-copy > p,
+.mp-show-copy p,
+.vf-show-copy p,
+.vf-split p,
+.mp-security > p {
+  color: #344054 !important;
+}
+
+.de-hero-kicker,
+.vf-kicker,
+.mp-kicker {
+  font-size: 18px !important;
+  line-height: 1.5 !important;
+  font-weight: 600 !important;
+}
+
+.vf-card h3,
+.mp-problem h3,
+.vf-cap h3,
+.mp-category h3,
+.vf-tab strong,
+.mp-tab strong,
+.vf-step strong,
+.mp-step strong,
+.mp-share-card strong,
+.mp-feature-row strong,
+.vf-feature strong,
+.vf-impact strong,
+.mp-impact strong,
+.de-fail-card h3,
+.de-cap-card h3,
+.de-garbage-item strong,
+.de-enterprise-card strong,
+.de-life-card strong,
+.de-workflow-analytics .de-business-impact strong,
+.de-semantic-impact strong,
+.de-platform-tab strong {
+  font-size: 16px !important;
+  line-height: 1.35 !important;
+  color: #0d1630 !important;
+}
+
+.vf-tab.active strong,
+.mp-tab.active strong,
+.de-platform-tab.active strong {
+  color: #316ff7 !important;
+}
+
+.mp-dark-panel p,
+.mp-dark-list span,
+.vf-security-copy p,
+.vf-security-stats span,
+.vf-security-row span,
+.vf-security-row p {
+  color: #98a2b3 !important;
+}
+
+.vf-tags span,
+.mp-type-tags span,
+.vf-security-pills span,
+.vf-flow-item,
+.mp-flow-chips span,
+.mp-market-core,
+.mp-project {
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+
+.de-scale-metric span {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+
+@media (max-width: 767px) {
+  .de-hero-kicker,
+  .vf-kicker,
+  .mp-kicker {
+    font-size: 16px !important;
+  }
+
+  .de-subtitle,
+  .mp-subtitle,
+  .de-hero-copy,
+  .vf-copy,
+  .mp-copy,
+  .vf-split p,
+  .mp-split-copy > p,
+  .mp-show-copy p,
+  .vf-show-copy p,
+  .mp-security > p,
+  .mp-cta p,
+  .vf-cta p,
+  .de-faq-answer,
+  .mp-faq article p,
+  .vf-faq article p,
+  .de-version-copy p,
+  .de-fail-card p,
+  .de-cap-card p,
+  .de-garbage-item p,
+  .vf-card p,
+  .mp-problem p,
+  .vf-feature span,
+  .mp-feature-row span,
+  .vf-tab span,
+  .mp-tab span,
+  .de-platform-tab span,
+  .vf-cap p,
+  .mp-category p,
+  .vf-show-copy li,
+  .mp-show-copy li,
+  .vf-impact p,
+  .mp-impact p,
+  .vf-benefit,
+  .mp-benefit,
+  .vf-security-copy p,
+  .mp-dark-panel p,
+  .mp-dark-list span,
+  .mp-scale-card > p,
+  .mp-scale-stat span,
+  .mp-security-list span,
+  .de-workflow-analytics .de-business-impact span,
+  .de-semantic-impact span,
+  .de-enterprise-card span,
+  .de-version-checks span {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+
+  .vf-card h3,
+  .mp-problem h3,
+  .vf-cap h3,
+  .mp-category h3,
+  .vf-tab strong,
+  .mp-tab strong,
+  .vf-step strong,
+  .mp-step strong,
+  .mp-share-card strong,
+  .mp-feature-row strong,
+  .vf-feature strong,
+  .vf-impact strong,
+  .mp-impact strong,
+  .de-fail-card h3,
+  .de-cap-card h3,
+  .de-garbage-item strong,
+  .de-enterprise-card strong,
+  .de-life-card strong,
+  .de-workflow-analytics .de-business-impact strong,
+  .de-semantic-impact strong,
+  .de-platform-tab strong {
+    font-size: 15px !important;
+  }
+}

@@ -49,9 +49,7 @@ export default function Header() {
         const header = category.querySelector(".deepedge-mm-category-head");
         if (!header) return;
         const onClick = () => {
-          const wasOpen = category.classList.contains("deepedge-mm-is-open");
-          categories.forEach((c) => c.classList.remove("deepedge-mm-is-open"));
-          if (!wasOpen) category.classList.add("deepedge-mm-is-open");
+          category.classList.toggle("deepedge-mm-is-open");
         };
         header.addEventListener("click", onClick);
         catHandlers.push([header, onClick]);
