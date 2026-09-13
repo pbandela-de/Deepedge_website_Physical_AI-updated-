@@ -4788,9 +4788,9 @@ html, body{
 
 .deepedge-advantage{
 
-    --de-bg:#000000;
+    --de-bg:#F7F9FB;
 
-    --de-card:#F7F9FB;
+    --de-card:#ffffff;
     --de-card-hover:#F1F5F9;
 
     --de-border:#E2E8F0;
@@ -4801,10 +4801,10 @@ html, body{
     /* WEBSITE SYSTEM EYEBROW COLOR */
     --de-eyebrow:#316FF7;
 
-    --de-white:#ffffff;
+    --de-white:#0d152b;
 
-    /* BODY TEXT ON BLACK BACKGROUND */
-    --de-text:#FCFDFFB0;
+    /* BODY TEXT ON LIGHT BACKGROUND */
+    --de-text:#687b97;
 
     --de-card-text:#475569;
     --de-muted:#94A3B8;
@@ -5007,8 +5007,8 @@ html, body{
     background:var(--de-card);
 
     box-shadow:
-        0 16px 38px
-        rgba(0,0,0,.18);
+        0 4px 16px
+        rgba(0,0,0,.06);
 
     transition:
         transform .35s ease,
@@ -5098,11 +5098,8 @@ html, body{
     background:var(--de-card-hover);
 
     box-shadow:
-        0 20px 45px
-        rgba(0,0,0,.22),
-
-        0 12px 28px
-        rgba(241,245,249,.08);
+        0 8px 28px
+        rgba(0,0,0,.10);
 }
 
 
@@ -5227,11 +5224,11 @@ html, body{
 
     margin-top:36px;
 
-    color:#8B95A5;
+    color:#0d152b;
 
     font-family:"Montserrat",sans-serif;
 
-    font-size:10px;
+    font-size:14px;
 
     font-weight:600;
 
@@ -5256,7 +5253,7 @@ html, body{
         linear-gradient(
             90deg,
             transparent,
-            #F7F9FB
+            #CBD5E1
         );
 }
 
@@ -5477,7 +5474,7 @@ html, body{
 
         margin-top:30px;
 
-        font-size:9px;
+        font-size:12px;
 
         line-height:1.6;
 
