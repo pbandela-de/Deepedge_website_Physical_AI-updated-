@@ -43,8 +43,10 @@ Developer edits code after migration (no Elementor). Work one-by-one.
 - **Industry Showcase carousel**: fully functional — Script 2 uses self-executing
   IIFE (not DOMContentLoaded), Widget 2 HTML clean (no `<html>/<body>` wrapper).
   4 tabs (Vision 5 cards, Audio 2, Time 1, Agentic 1), arrow nav, dot nav,
-  5s autoplay, touch swipe. All images local (`/images/unsplash/`). Verified
-  via Playwright: cards render, tabs switch, arrows navigate (commit `3ec3566`).
+  5s autoplay, touch swipe. All images local (`/images/unsplash/`). Responsive
+  padding (24px tablet, 20px mobile, 16px small), tab heights scaled (120px
+  desktop → 85px small), dots 16px below carousel, description left-aligned
+  at container edge (commit `4b74780`).
 - **Backend** (`/api/contact/`, `/api/application/`): Zod, Nodemailer SMTP w/
   dev-log fallback, rate limits, JSON logs, `.env.example`. UI: form bridge +
   contact section. SMTP creds NOT yet set (dev mode).
