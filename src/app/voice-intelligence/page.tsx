@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { PAGE_SEO, siteUrl } from "@/lib/seo";
 import WidgetPage from "@/components/WidgetPage";
 import { data } from "@/content/voice_intelligence.data";
-import "@/content/voice_intelligence.css";
+import "@/content/device_farm.css";
+import "@/content/platform-rhythm.css";
+import "@/content/construction_2.css";
 
 const SEO = PAGE_SEO["voice-intelligence"];
 

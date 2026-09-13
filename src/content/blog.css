@@ -1,5 +1,45 @@
 
 
+.de-blog-intro,
+.de-featured-article,
+.de-featured-article *{ box-sizing:border-box; }
+
+.de-blog-intro{
+  width:100%;
+  padding:40px 0 8px;
+  font-family:'Montserrat',sans-serif;
+  color:#111827;
+}
+
+.de-blog-intro-eyebrow{
+  margin:0 0 12px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  color:#316FF7;
+}
+
+.de-blog-intro-title{
+  margin:0 0 16px !important;
+  padding:0 !important;
+  font-family:'Montserrat',sans-serif !important;
+  font-size:clamp(32px,4.5vw,46px) !important;
+  line-height:1.15 !important;
+  font-weight:700 !important;
+  letter-spacing:-1.1px;
+  color:#111827 !important;
+}
+
+.de-blog-intro-copy{
+  max-width:720px;
+  margin:0;
+  font-size:15px;
+  line-height:1.7;
+  font-weight:400;
+  color:#64748B;
+}
+
 .de-featured-article,
 .de-featured-article *{ box-sizing:border-box; }
 

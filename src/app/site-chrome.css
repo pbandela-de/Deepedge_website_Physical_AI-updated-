@@ -152,6 +152,7 @@ html.de-hash-pending .de-site-body {
 .mp-btn-primary,
 .de-cta-button,
 .de-cta-btn,
+.de-featured-article-button,
 .de-submit-button,
 .de-contact button[type="submit"],
 .de-supplement-inner > a:first-of-type {
@@ -182,6 +183,7 @@ html.de-hash-pending .de-site-body {
 .mp-btn-primary:hover,
 .de-cta-button:hover,
 .de-cta-btn:hover,
+.de-featured-article-button:hover,
 .de-submit-button:hover,
 .de-contact button[type="submit"]:hover:not(:disabled),
 .de-supplement-inner > a:first-of-type:hover {
@@ -295,7 +297,14 @@ html.de-hash-pending .de-site-body {
 .de-site-body .c2-section-head .de-subtitle,
 .de-site-body .cs-intro,
 .de-site-body .cs-panel-copy p,
-.de-site-body .de-slide-description {
+.de-site-body .de-slide-description,
+.de-site-body .de-featured-article-description,
+.de-site-body .de-blog-slide-description,
+.de-site-body .de-blog-intro-copy,
+.de-site-body .de-post-carousel-description,
+.de-site-body .de-page .de-prose p,
+.de-site-body .de-page .de-hero-dek,
+.de-site-body .de-page .de-cta-panel p {
   font-size: 15px !important;
   line-height: 1.7 !important;
 }
@@ -304,7 +313,11 @@ html.de-hash-pending .de-site-body {
 .de-site-body .c2-hero-intro p,
 .de-site-body .c2-section-head .de-subtitle,
 .de-site-body .cs-intro,
-.de-site-body .cs-panel-copy p {
+.de-site-body .cs-panel-copy p,
+.de-site-body .de-featured-article-description,
+.de-site-body .de-blog-slide-description,
+.de-site-body .de-blog-intro-copy,
+.de-site-body .de-post-carousel-description {
   color: #667085 !important;
 }
 
@@ -321,7 +334,14 @@ html.de-hash-pending .de-site-body {
   .de-site-body .c2-section-head .de-subtitle,
   .de-site-body .cs-intro,
   .de-site-body .cs-panel-copy p,
-  .de-site-body .de-slide-description {
+  .de-site-body .de-slide-description,
+  .de-site-body .de-featured-article-description,
+  .de-site-body .de-blog-slide-description,
+  .de-site-body .de-blog-intro-copy,
+  .de-site-body .de-post-carousel-description,
+  .de-site-body .de-page .de-prose p,
+  .de-site-body .de-page .de-hero-dek,
+  .de-site-body .de-page .de-cta-panel p {
     font-size: 14px !important;
     line-height: 1.65 !important;
   }

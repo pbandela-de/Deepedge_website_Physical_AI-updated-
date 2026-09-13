@@ -28,7 +28,6 @@ const nextConfig: NextConfig = {
       ...moved("/design2", "/"),
       ...moved("/new-design", "/"),
       ...moved("/mega-menu", "/"),
-      ...moved("/blog-page-pramod", "/blog/"),
       ...moved(
         "/blog-post-page",
         "/blog/the-future-is-at-the-edge-why-on-device-ai-is-the-next-big-leap/"

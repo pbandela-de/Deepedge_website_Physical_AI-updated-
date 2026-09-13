@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { PAGE_SEO, siteUrl } from "@/lib/seo";
 import WidgetPage from "@/components/WidgetPage";
 import { data } from "@/content/predictive_analytics.data";
-import "@/content/predictive_analytics.css";
+import "@/content/device_farm.css";
+import "@/content/platform-rhythm.css";
+import "@/content/construction_2.css";
 
 const SEO = PAGE_SEO["predictive-analytics"];
 

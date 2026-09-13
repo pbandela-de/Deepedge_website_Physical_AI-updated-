@@ -21,19 +21,19 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'blog': {
-    title: "Blog",
-    description: "Cloud-based AI has dominated the last decade, but a new paradigm is emerging. Discover why Edge AI is set to revolutionize industries by bringing",
+    title: "Insights from the Edge",
+    description: "Explore Edge AI, computer vision, and intelligent systems analysis from the DeepEdge team.",
     ogImage: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif",
   },
   'blog-page-pramod': {
-    title: "Blog Page Pramod",
+    title: "Object Tracking and Re-Identification in the Wild",
     description: "From high-speed hit detection in a gaming arena to 3-pixel drones in wartime infrared feeds — how we engineer tracking systems that hold their identity",
     ogImage: "/wp-content/uploads/2026/08/Gaming-arena.jpg",
   },
   'blog-post-page': {
-    title: "Blog Post Page",
-    description: "DeepEdge.ai — edge AI platform for vision, audio and time-series intelligence.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+    title: "The Future is at the Edge: Why On-Device AI is the Next Big Leap",
+    description: "Why Edge AI is moving intelligence onto devices instead of relying only on the cloud.",
+    ogImage: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif",
   },
   'careers': {
     title: "Careers",
