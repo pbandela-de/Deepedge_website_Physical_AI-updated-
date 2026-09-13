@@ -1,3 +1,111 @@
 import type { MigratedPageData } from "@/components/WidgetPage";
 
-export const data: MigratedPageData = {"widgets": ["<html lang=\"en\"><head></head><body>\n\n\n<section id=\"deHorizontalHistory\">\n\n\n  <div class=\"de-history-container\">\n\n\n    \n\n    <div class=\"de-history-heading\">\n\n\n      <div class=\"de-history-eyebrow\">\n        Our Story\n      </div>\n\n\n      <h2 class=\"de-history-title\">\n\n        The Evolution of\n\n        <span>\n          Edge Intelligence\n        </span>\n\n      </h2>\n\n\n      <p class=\"de-history-description\">\n\n        From a conceptual whitepaper to a global infrastructure,\n        our journey has been defined by a relentless focus on solving\n        the hardest problems at the edge.\n\n      </p>\n\n\n    </div>\n\n\n\n    \n\n    <div class=\"de-history-timeline\">\n\n\n      <div class=\"de-main-line\"></div>\n\n\n\n      \n\n      <article class=\"de-history-item de-history-top\">\n\n\n        <div class=\"de-history-card de-history-card-2019\">\n\n\n          <div class=\"de-card-overlay\"></div>\n\n\n          <div class=\"de-card-inner\">\n\n\n            <div class=\"de-card-year\">\n              2019\n            </div>\n\n\n            <h3>\n              Founding Pulse\n            </h3>\n\n\n            <p>\n\n              deAllabs launched in a garage with a radical idea:\n              that AI computation must shift from centralized clouds\n              to the autonomous edge.\n\n            </p>\n\n\n          </div>\n\n\n        </div>\n\n\n\n        <div class=\"de-timeline-marker\">\n\n\n          <span class=\"de-card-connector\"></span>\n\n\n          <span class=\"de-marker-box\">\n            19\n          </span>\n\n\n        </div>\n\n\n      </article>\n\n\n\n      \n\n      <article class=\"de-history-item de-history-bottom\">\n\n\n        <div class=\"de-timeline-marker\">\n\n\n          <span class=\"de-marker-box\">\n            21\n          </span>\n\n\n          <span class=\"de-card-connector\"></span>\n\n\n        </div>\n\n\n\n        <div class=\"de-history-card de-history-card-2021\">\n\n\n          <div class=\"de-card-overlay\"></div>\n\n\n          <div class=\"de-card-inner\">\n\n\n            <div class=\"de-card-year\">\n              2021\n            </div>\n\n\n            <h3>\n              Platform V1 Launch\n            </h3>\n\n\n            <p>\n\n              Released our core engine, allowing developers to deploy\n              computer vision models to ARM devices in minutes,\n              not weeks.\n\n            </p>\n\n\n          </div>\n\n\n        </div>\n\n\n      </article>\n\n\n\n      \n\n      <article class=\"de-history-item de-history-top\">\n\n\n        <div class=\"de-history-card de-history-card-2023\">\n\n\n          <div class=\"de-card-overlay\"></div>\n\n\n          <div class=\"de-card-inner\">\n\n\n            <div class=\"de-card-year\">\n              2023\n            </div>\n\n\n            <h3>\n              10k Edge Milestone\n            </h3>\n\n\n            <p>\n\n              Achieved a global footprint of 10,000+ active edge nodes\n              across manufacturing, retail, and security sectors.\n\n            </p>\n\n\n          </div>\n\n\n        </div>\n\n\n\n        <div class=\"de-timeline-marker\">\n\n\n          <span class=\"de-card-connector\"></span>\n\n\n          <span class=\"de-marker-box\">\n            23\n          </span>\n\n\n        </div>\n\n\n      </article>\n\n\n\n      \n\n      <article class=\"de-history-item de-history-bottom\">\n\n\n        <div class=\"de-timeline-marker\">\n\n\n          <span class=\"de-marker-box de-marker-26\">\n            26\n          </span>\n\n\n          <span class=\"de-card-connector\"></span>\n\n\n        </div>\n\n\n\n        <div class=\"de-history-card de-history-card-present\">\n\n\n          <div class=\"de-card-overlay\"></div>\n\n\n          <div class=\"de-card-inner\">\n\n\n            <div class=\"de-card-year\">\n              Present\n            </div>\n\n\n            <h3>\n              Agentic Evolution\n            </h3>\n\n\n            <p>\n\n              Expanding into Agentic AI, building autonomous systems\n              that don't just predict, but act with reason and intent.\n\n            </p>\n\n\n          </div>\n\n\n        </div>\n\n\n      </article>\n\n\n    </div>\n\n\n  </div>\n\n\n</section>\n\n\n</body></html>"], "scripts": [], "supplement": "<div class=\"de-supplement-inner\"><h2>Our DNA & Mission</h2><h2>Pioneering Intelligence at the Edge</h2><p>At deAIlabs, we are driven by a single conviction: intelligence belongs where the action happens. We build the infrastructure that empowers machines to see, hear, and think locally.</p><p>\n\t\t\t\t\t\tTo democratize high-performance AI by providing an integrated platform that simplifies the entire MLOps lifecycle—making deep learning accessible on any hardware, anywhere.\n\t\t\t\t\t</p><p>\n\t\t\t\t\t\tTo create a world where intelligence is ubiquitous and seamless, embedded into the fabric of our daily lives to enhance safety, efficiency, and human potential.\t\t\t\t\t</p><h2>Core Principles</h2><h2>Values that Drive Impact</h2><p>Our culture is built on a foundation of technical excellence and human integrity. We believe in building technology that empowers rather than replaces.</p><h3>\n\t\t\t\t\t\t\tRadical Innovation\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tWe don't just follow trends; we define them. Our research team explores the boundaries of neural architecture to find the impossible.\t\t\t\t\t</p><h3>\n\t\t\t\t\t\t\tUnified Collaboration\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tThe best ideas are forged through open dialogue. We treat our clients as partners, building shared success through technical transparency.\t\t\t\t\t</p><h3>\n\t\t\t\t\t\t\tExtreme Ownership\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tWe take full responsibility for our code and our impact. Our \"Client Owns IP\" policy ensures your innovations remain yours forever.\t\t\t\t\t</p><h3>\n\t\t\t\t\t\t\tEthical Integrity\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tAs AI grows in power, our responsibility grows with it. We build with a focus on privacy, safety, and human-centric design.\t\t\t\t\t</p><h2>Meet the Pioneers</h2><p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p><h2>Marcus Holloway</h2><p>CHIEF TECHNOLOGY OFFICER</p><p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p><h2>Marcus Holloway</h2><p>CHIEF TECHNOLOGY OFFICER</p><p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p><h2>Marcus Holloway</h2><p>CHIEF TECHNOLOGY OFFICER</p><p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p><h2>Marcus Holloway</h2><p>CHIEF TECHNOLOGY OFFICER</p><p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p><p style=\"text-align: left;\">Looking for more than a job? We are always hiring extraordinary talent.</p><h2>Help Us Shape the  Next Decade</h2><p>We're looking for extraordinary problem-solvers to join our mission. If you're excited by the challenge of building the first global operating system for the edge, let's talk.</p><a href=\"/careers/\">Explore Opportunities</a><a href=\"#contact-form1\">Contact Talent Team</a><h2>Let's build your next AI product together</h2><p>Ready to accelerate your AI journey? Get started with deAIlabs today and transform your ideas into production-ready solutions.</p><h3>\n\t\t\t\t\t\t\tSpecialized AI Advisory\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tGet direct access to our core researchers to scope your vision.\t\t\t\t\t</p><h3>\n\t\t\t\t\t\t\tConfidential & Secure\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tAll initial consultations are protected by standard deAI NDA protocols.\n\t\t\t\t\t</p><h3>\n\t\t\t\t\t\t\tRapid Technical Scoping\t\t\t\t\t\t\n\t\t\t\t\t</h3><p>\n\t\t\t\t\t\tMove from inquiry to architecture validation in under 48 hours.\t\t\t\t\t</p></div>"};
+export const data: MigratedPageData = {
+  widgets: [
+    `<section id="deHorizontalHistory">
+  <div class="de-history-container">
+    <div class="de-history-heading">
+      <div class="de-history-eyebrow">Our Story</div>
+      <h2 class="de-history-title">
+        The Evolution of
+        <span>Edge Intelligence</span>
+      </h2>
+      <p class="de-history-description">
+        From a conceptual whitepaper to a production platform, our journey has
+        been defined by a relentless focus on solving the hardest problems at
+        the edge.
+      </p>
+    </div>
+    <div class="de-history-timeline">
+      <div class="de-main-line"></div>
+      <article class="de-history-item de-history-top">
+        <div class="de-history-card de-history-card-2019">
+          <div class="de-card-overlay"></div>
+          <div class="de-card-inner">
+            <div class="de-card-year">2019</div>
+            <h3>Founding Pulse</h3>
+            <p>
+              DeepEdge launched with a radical idea: AI computation must shift
+              from centralized clouds to the autonomous edge.
+            </p>
+          </div>
+        </div>
+        <div class="de-timeline-marker">
+          <span class="de-card-connector"></span>
+          <span class="de-marker-box">19</span>
+        </div>
+      </article>
+      <article class="de-history-item de-history-bottom">
+        <div class="de-timeline-marker">
+          <span class="de-marker-box">21</span>
+          <span class="de-card-connector"></span>
+        </div>
+        <div class="de-history-card de-history-card-2021">
+          <div class="de-card-overlay"></div>
+          <div class="de-card-inner">
+            <div class="de-card-year">2021</div>
+            <h3>Platform V1 Launch</h3>
+            <p>
+              Released our core engine, allowing teams to deploy computer vision
+              models to ARM devices in minutes, not weeks.
+            </p>
+          </div>
+        </div>
+      </article>
+      <article class="de-history-item de-history-top">
+        <div class="de-history-card de-history-card-2023">
+          <div class="de-card-overlay"></div>
+          <div class="de-card-inner">
+            <div class="de-card-year">2023</div>
+            <h3>10k Edge Milestone</h3>
+            <p>
+              Achieved a global footprint of 10,000+ active edge nodes across
+              manufacturing, retail, and security sectors.
+            </p>
+          </div>
+        </div>
+        <div class="de-timeline-marker">
+          <span class="de-card-connector"></span>
+          <span class="de-marker-box">23</span>
+        </div>
+      </article>
+      <article class="de-history-item de-history-bottom">
+        <div class="de-timeline-marker">
+          <span class="de-marker-box de-marker-26">26</span>
+          <span class="de-card-connector"></span>
+        </div>
+        <div class="de-history-card de-history-card-present">
+          <div class="de-card-overlay"></div>
+          <div class="de-card-inner">
+            <div class="de-card-year">Present</div>
+            <h3>Agentic Evolution</h3>
+            <p>
+              Expanding into Agentic AI, building autonomous systems that don't
+              just predict, but act with reason and intent.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>`,
+  ],
+  scripts: [],
+  supplement: `<div class="de-supplement-inner">
+<h2>Intelligence belongs where the action happens</h2>
+<p>DeepEdge builds the platform that lets machines see, hear, and decide locally — on cameras, sensors, and devices at the edge of the network.</p>
+<p>We simplify the full MLOps lifecycle so high-performance AI can run on any hardware, anywhere, without shipping sensitive data to a distant cloud.</p>
+<h2>What we stand for</h2>
+<h3>Radical innovation</h3>
+<p>We explore neural architecture and deployment constraints together, so models that look good in a lab still hold up on real devices.</p>
+<h3>Partnership, not lock-in</h3>
+<p>Clients own their IP. We treat engineering teams as partners and keep the path from prototype to production transparent.</p>
+<h3>Extreme ownership</h3>
+<p>We take responsibility for the stack we ship: data, training, evaluation, and deployment on the hardware that actually runs the job.</p>
+<h3>Privacy by design</h3>
+<p>Edge inference keeps video, audio, and industrial telemetry on-site. That is a product requirement, not a slogan.</p>
+<h2>Help us shape the next decade</h2>
+<p>If you want to build the operating system for the edge, we want to talk.</p>
+<p><a href="/careers/">Explore opportunities</a> · <a href="/#contact-form">Contact us</a></p>
+</div>`,
+};

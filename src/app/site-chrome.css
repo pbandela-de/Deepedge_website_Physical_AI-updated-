@@ -1,7 +1,42 @@
 /* Site chrome (header lives in src/components/Header.tsx + header.css). */
 
+.de-site-body {
+  overflow-x: clip;
+  min-height: 40vh;
+}
+
+/* Kill 100vw bleed that causes horizontal scroll vs the 1140px header grid. */
+.de-site-body .pm-process,
+.de-site-body .de-section,
+.de-site-body .mp-page,
+.de-site-body .de-terms-page,
+.de-site-body .de-privacy-page,
+.de-site-body .de-cookie-page {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.de-site-body .pm-process {
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+.de-site-body .pm-process-inner,
+.de-site-body .pm-heading,
+.de-site-body .uniform-process-inner,
+.de-site-body .up-inner {
+  max-width: 1140px !important;
+}
+
 @media (max-width: 768px) {
   .de-site-nav {
     display: none;
+  }
+
+  .de-site-body .pm-process {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
   }
 }

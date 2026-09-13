@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
   trailingSlash: true,
+  agentRules: false,
   async redirects() {
     // WP kept blog posts at root-level URLs; canonical home is /blog/<slug>/.
     const posts = [
@@ -22,6 +23,17 @@ const nextConfig: NextConfig = {
       ...moved("/construction", "/construction-2/"),
       ...moved("/contact", "/#contact-form", false),
       ...moved("/solutions", "/#industry-showcase", false),
+      ...moved("/2356-2", "/"),
+      ...moved("/design-backup", "/"),
+      ...moved("/design2", "/"),
+      ...moved("/new-design", "/"),
+      ...moved("/mega-menu", "/"),
+      ...moved("/blog-page-pramod", "/blog/"),
+      ...moved(
+        "/blog-post-page",
+        "/blog/the-future-is-at-the-edge-why-on-device-ai-is-the-next-big-leap/"
+      ),
+      ...moved("/case-study-new-design", "/case-study-2/"),
       ...posts.flatMap((s) => moved(`/${s}`, `/blog/${s}/`)),
     ];
   },

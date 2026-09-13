@@ -939,12 +939,16 @@ html, body{
 }
 
 
-@media(max-width:1100px){
+@media(max-width:1150px){
+
+    .de-platform-intro{
+        padding-left:24px;
+        padding-right:24px;
+    }
 
     .de-platform-intro-inner{
+        width:100%;
         max-width:100%;
-
-        padding:0;
     }
 
 
@@ -955,12 +959,17 @@ html, body{
 }
 
 
-@media(max-width:767px){
+@media(max-width:850px){
 
-    .de-platform-intro-inner{
-        padding:0;
+    .de-platform-intro{
+        padding-left:20px;
+        padding-right:20px;
     }
 
+}
+
+
+@media(max-width:767px){
 
     .de-platform-intro h2{
         margin-bottom:16px;
@@ -3121,6 +3130,8 @@ html, body{
     padding:24px 30px 80px;
 
     overflow:hidden;
+
+    scroll-margin-top:80px;
 
     background:
         radial-gradient(

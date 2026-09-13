@@ -53,9 +53,23 @@ export default function Header() {
       );
       const tabHandlers: Array<[Element, () => void]> = [];
       tabs.forEach((tab) => {
-        const onClick = () => {
+        const onClick = (event: Event) => {
           tabs.forEach((t) => t.classList.remove("deepedge-mm-is-active"));
           tab.classList.add("deepedge-mm-is-active");
+          const href = tab instanceof HTMLAnchorElement ? tab.getAttribute("href") : null;
+          if (href?.includes("pmProcess")) {
+            const onHome =
+              window.location.pathname === "/" ||
+              window.location.pathname === "";
+            setSolutionsOpen(false);
+            setMobileOpen(false);
+            if (onHome) {
+              event.preventDefault();
+              document
+                .getElementById("pmProcess")
+                ?.scrollIntoView({ behavior: "smooth" });
+            }
+          }
         };
         tab.addEventListener("click", onClick);
         tabHandlers.push([tab, onClick]);

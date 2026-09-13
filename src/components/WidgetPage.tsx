@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { unwrapMigratedHtml } from "@/lib/unwrapHtml";
 
 export interface MigratedPageData {
   widgets: string[];
@@ -49,7 +50,9 @@ export default function WidgetPage({
     <div ref={rootRef}>
       {data.widgets.map((html, i) => (
         <div key={i}>
-          <div dangerouslySetInnerHTML={{ __html: html }} />
+          <div
+            dangerouslySetInnerHTML={{ __html: unwrapMigratedHtml(html) }}
+          />
           {insert !== undefined && insertAfter === i ? insert : null}
         </div>
       ))}

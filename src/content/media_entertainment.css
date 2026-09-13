@@ -68,7 +68,7 @@
 
     width:100%;
 
-    max-width:1390px;
+    max-width:1140px;
 
     margin:
         0
@@ -86,7 +86,7 @@
 
     width:100%;
 
-    max-width:1180px;
+    max-width:1140px;
 
     margin-bottom:105px;
 
@@ -366,7 +366,7 @@
 
     width:100%;
 
-    max-width:1190px;
+    max-width:1140px;
 
     height:420px;
 
@@ -997,14 +997,14 @@ When slider moved:
 
     .pm-process-inner{
 
-        max-width:1450px;
+        max-width:1140px;
 
     }
 
 
     .pm-card-stage{
 
-        max-width:1240px;
+        max-width:1140px;
 
     }
 
@@ -1690,7 +1690,7 @@ When slider moved:
 
 .uniform-process__inner{
     width:100%;
-    max-width:1400px;
+    max-width:1140px;
     margin:auto;
 }
 
@@ -1840,7 +1840,7 @@ When slider moved:
     position:relative;
 
     width:100%;
-    max-width:1210px;
+    max-width:1140px;
     height:420px;
 
     margin:auto;

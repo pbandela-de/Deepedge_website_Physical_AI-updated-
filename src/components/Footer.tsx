@@ -129,7 +129,7 @@ export default function Footer() {
 
       <div className="de-footer-bottom">
         <div className="de-footer-bottom-inner">
-          <span>© 2026 deAllabs. All rights reserved.</span>
+          <span>© 2026 DeepEdge AI. All rights reserved.</span>
         </div>
       </div>
     </footer>

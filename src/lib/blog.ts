@@ -25,7 +25,7 @@ function readPost(slug: string): BlogPost | null {
     title: String(data.title ?? slug),
     description: String(data.description ?? ""),
     category: String(data.category ?? "Blog"),
-    author: String(data.author ?? "deAIlabs Team"),
+    author: String(data.author ?? "DeepEdge Team"),
     cover: String(data.cover ?? ""),
     html: marked.parse(content, { async: false }) as string,
   };
