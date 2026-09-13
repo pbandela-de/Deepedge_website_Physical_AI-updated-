@@ -56,7 +56,7 @@ export default function ContactSection() {
             Let&apos;s build your next <span className="de-contact-accent">AI product</span> together
           </h2>
           <p className="de-contact-sub">
-            Ready to accelerate your AI journey? Get started with deAIlabs today
+            Ready to accelerate your AI journey? Get started with DeepEdge today
             and transform your ideas into production-ready solutions.
           </p>
           <div className="de-contact-features">
@@ -82,7 +82,7 @@ export default function ContactSection() {
               </div>
               <div className="de-contact-feature-text">
                 <h3>Confidential &amp; Secure</h3>
-                <p>All initial consultations are protected by standard deAI NDA protocols.</p>
+                <p>All initial consultations are protected by standard DeepEdge NDA protocols.</p>
               </div>
             </div>
             <div className="de-contact-feature">

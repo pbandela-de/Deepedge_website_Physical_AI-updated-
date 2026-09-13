@@ -28,6 +28,7 @@ Before ANY work, read in this order:
 - **Edit, don't rewrite.** Use `edit` tool with `oldString`/`newString`.
 - **Batch operations.** Group related changes into single tool calls.
 - **No speculative code.** Follow ponytail rules. Do exactly what's asked.
+- **No emojis.** Use Font Awesome or SVG icons. See `.cursor/rules/no-emojis.mdc`.
 - **Stop when done.** Don't refactor unrelated code or add features not requested.
 
 ### Verification

@@ -14,6 +14,14 @@ export default function Footer() {
     }
   };
 
+  const scrollToContact = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const el = document.getElementById("contact-form");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <footer className="de-footer">
       <div className="de-footer-inner">
@@ -55,7 +63,7 @@ export default function Footer() {
               <Link href="/about-us/">About Us</Link>
               <Link href="/blog/">Blog</Link>
               <Link href="/careers/">Careers</Link>
-              <Link href="/#contact-form">Contact Us</Link>
+              <Link href="#contact-form" onClick={scrollToContact}>Contact Us</Link>
             </nav>
           </div>
 
@@ -71,7 +79,7 @@ export default function Footer() {
           <div className="de-footer-col de-footer-contact">
             <h4>Contact Us</h4>
             <address>
-              <span className="de-footer-address-icon">📍</span>
+              <i className="fas fa-location-dot de-footer-address-icon" aria-hidden="true" />
               DeepEdge AI
               <br />
               6701 Koll Center Parkway Suite 250
@@ -79,7 +87,8 @@ export default function Footer() {
               Pleasanton, CA, 94566
             </address>
             <a href="mailto:Info@deepedge.io" className="de-footer-email">
-              <span className="de-footer-email-icon">✉</span> Info@deepedge.io
+              <i className="fas fa-envelope de-footer-email-icon" aria-hidden="true" />
+              Info@deepedge.io
             </a>
             <div className="de-footer-social">
               <a

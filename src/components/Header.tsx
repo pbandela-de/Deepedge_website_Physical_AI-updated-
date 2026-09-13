@@ -121,6 +121,15 @@ export default function Header() {
     }
   };
 
+  const scrollToContact = (e: React.MouseEvent) => {
+    e.preventDefault();
+    closeAll();
+    const el = document.getElementById("contact-form");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <header ref={rootRef} className="de-header">
       <div className="de-header-inner">
@@ -208,7 +217,7 @@ export default function Header() {
           </div>
         </nav>
 
-        <Link href="/#contact-form" className="de-header-connect">
+        <Link href="#contact-form" className="de-header-connect" onClick={scrollToContact}>
           CONNECT
         </Link>
 
@@ -259,7 +268,7 @@ export default function Header() {
           <Link href="/careers/" onClick={closeAll}>
             Careers
           </Link>
-          <Link href="/#contact-form" onClick={closeAll}>
+          <Link href="#contact-form" onClick={scrollToContact}>
             CONNECT
           </Link>
           <div

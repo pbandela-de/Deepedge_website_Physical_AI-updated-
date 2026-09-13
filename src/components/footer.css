@@ -82,7 +82,10 @@
 }
 
 .de-footer-address-icon {
-  margin-right: 6px;
+  margin-right: 8px;
+  width: 14px;
+  color: #94a3b8;
+  font-size: 13px;
 }
 
 .de-footer-email {
@@ -93,7 +96,8 @@
 }
 
 .de-footer-email-icon {
-  font-size: 16px;
+  font-size: 13px;
+  color: #94a3b8;
 }
 
 /* Social icons */

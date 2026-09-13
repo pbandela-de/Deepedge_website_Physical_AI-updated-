@@ -7,6 +7,7 @@ import "@/components/supplement.css";
 import "@/components/header.css";
 import "./site-chrome.css";
 import Header from "@/components/Header";
+import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 const montserrat = localFont({
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         <Header />
         <div className="de-site-body">{children}</div>
+        <ContactSection />
         <Footer />
       </body>
     </html>

@@ -1,0 +1,20 @@
+---
+description: Do not use emojis in UI, copy, CSS, or comments
+alwaysApply: true
+---
+
+# No emojis
+
+Never use emoji pictographs anywhere in this project: UI copy, placeholders, CSS `content`, alt text, comments, commit messages, or docs we author.
+
+Use Font Awesome (already loaded) or inline SVG for icons. Match existing stroke/fill style in the file you are editing.
+
+```tsx
+// Incorrect
+<span>📍 Pleasanton, CA</span>
+
+// Correct
+<i className="fas fa-location-dot" aria-hidden="true" />
+```
+
+Do not replace existing typographic marks in migrated WordPress dumps (`✓`, `←`, `★`) unless you are already redesigning that control. New work must not add pictographs such as 📍 🚀 🔒 📧.

@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import WidgetPage from "@/components/WidgetPage";
 import HeroSlider from "@/components/HeroSliderClient";
 import PartnersStrip from "@/components/PartnersStripClient";
-import ContactSection from "@/components/ContactSection";
-import Footer from "@/components/Footer";
 import { data } from "@/content/home_aug.data";
 import "@/content/home_aug.css";
 
@@ -34,8 +32,6 @@ export default function Home() {
       <HeroSlider />
       <PartnersStrip />
       <WidgetPage data={rest} />
-      <ContactSection />
-      <Footer />
     </>
   );
 }
