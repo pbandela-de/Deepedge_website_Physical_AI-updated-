@@ -2005,7 +2005,7 @@ html, body{
     position:relative;
 
     width:190px;
-    height:105px;
+    height:120px;
 
     overflow:hidden;
 
@@ -2592,7 +2592,7 @@ html, body{
 
     min-height:13px;
 
-    margin-top:0;
+    margin-top:16px;
 }
 
 
@@ -2664,7 +2664,7 @@ html, body{
 @media(max-width:1150px){
 
     .deepedge-industries{
-        padding:64px 0;
+        padding:64px 24px;
     }
 
     .deepedge-container{
@@ -2686,7 +2686,7 @@ html, body{
 
     .deepedge-tab{
         width:170px;
-        height:96px;
+        height:110px;
     }
 
     .deepedge-tab-title{
@@ -2740,7 +2740,7 @@ html, body{
 @media(max-width:850px){
 
     .deepedge-industries{
-        padding:56px 0;
+        padding:56px 20px;
     }
 
     .deepedge-main-heading{
@@ -2805,7 +2805,7 @@ html, body{
         width:145px;
         min-width:145px;
 
-        height:88px;
+        height:100px;
 
         border-radius:13px;
     }
@@ -2897,7 +2897,7 @@ html, body{
 @media(max-width:560px){
 
     .deepedge-industries{
-        padding:52px 0;
+        padding:52px 16px;
     }
 
     .deepedge-main-heading{
@@ -2943,7 +2943,7 @@ html, body{
         width:118px;
         min-width:118px;
 
-        height:74px;
+        height:85px;
     }
 
     .deepedge-tab-title{
