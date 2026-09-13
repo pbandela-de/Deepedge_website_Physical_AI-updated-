@@ -858,8 +858,9 @@ html, body{
 .de-platform-intro{
     width:100%;
     margin:0;
-    padding:0;
+    padding:42px 0 12px;
     scroll-margin-top:80px;
+    overflow:hidden;
 
     background:#F7F9FB;
 
@@ -872,10 +873,8 @@ html, body{
 .de-platform-intro-inner{
     width:100%;
     max-width:1140px;
-
     margin:0 auto;
-
-    padding:42px 0 12px;
+    padding:0;
 }
 
 
@@ -945,7 +944,7 @@ html, body{
     .de-platform-intro-inner{
         max-width:100%;
 
-        padding:38px 24px 28px;
+        padding:0;
     }
 
 
@@ -959,7 +958,7 @@ html, body{
 @media(max-width:767px){
 
     .de-platform-intro-inner{
-        padding:32px 20px 26px;
+        padding:0;
     }
 
 
@@ -1166,7 +1165,7 @@ html, body{
 
     font-family:"Montserrat",sans-serif !important;
 
-    font-size:40px !important;
+    font-size:38px !important;
     line-height:1.15 !important;
 
     font-weight:700 !important;
@@ -1199,7 +1198,7 @@ html, body{
 
     font-family:"Montserrat",sans-serif !important;
 
-    font-size:14px !important;
+    font-size:12px !important;
     line-height:22px !important;
 
     font-weight:400 !important;
@@ -1602,7 +1601,7 @@ html, body{
 
         max-width:100%;
 
-        font-size:38px !important;
+        font-size:36px !important;
     }
 
 
@@ -1610,7 +1609,7 @@ html, body{
 
         max-width:100%;
 
-        font-size:15px !important;
+        font-size:13px !important;
 
         line-height:23px !important;
     }
@@ -1708,7 +1707,7 @@ html, body{
             0
             10px !important;
 
-        font-size:22px !important;
+        font-size:20px !important;
 
         line-height:1.18 !important;
 
@@ -1725,7 +1724,7 @@ html, body{
             0
             12px !important;
 
-        font-size:12px !important;
+        font-size:10px !important;
 
         line-height:19px !important;
 
@@ -1817,7 +1816,7 @@ html, body{
 @media(max-width:390px){
 
     .de-slide-title{
-        font-size:20px !important;
+        font-size:18px !important;
     }
 
 
