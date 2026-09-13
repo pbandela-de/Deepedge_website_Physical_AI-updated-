@@ -1019,15 +1019,18 @@ html, body{
 
     overflow:hidden;
 
-    background:transparent !important;
-
     color:var(--de-text);
 
     font-family:"Montserrat",sans-serif;
+}
 
+
+/* Platform slider only — don't touch video hero height */
+#deHeroSlider{
     height:auto !important;
     min-height:0 !important;
     max-height:none !important;
+    background:transparent !important;
 }
 
 
