@@ -842,11 +842,7 @@
 html, body{
     margin:0;
     padding:0;
-    background:#000000 !important;
-}
-
-.de-platform-intro{
-    background:#000000 !important;
+    background:#F7F9FB !important;
 }
 
 /* =========================================================
@@ -864,9 +860,9 @@ html, body{
     margin:0;
     padding:0;
 
-    background:#111827;
+    background:#F7F9FB;
 
-    color:#FFFFFF;
+    color:#111827;
 
     font-family:"Montserrat",sans-serif;
 }
@@ -882,20 +878,43 @@ html, body{
 }
 
 
-.de-platform-intro h1{
+.de-platform-eyebrow{
+    display:block;
+
     margin:0 0 20px;
     padding:0;
 
-    color:#FFFFFF;
+    color:#316FF7;
 
     font-family:"Montserrat",sans-serif;
 
-    font-size:44px;
+    font-size:12px;
+    line-height:1;
+
+    font-weight:700;
+
+    letter-spacing:2.5px;
+
+    text-transform:uppercase;
+
+    text-align:left;
+}
+
+
+.de-platform-intro h2{
+    margin:0 0 20px;
+    padding:0;
+
+    color:#111827;
+
+    font-family:"Montserrat",sans-serif;
+
+    font-size:42px;
     line-height:1.15;
 
-    font-weight:600;
+    font-weight:700;
 
-    letter-spacing:-1.3px;
+    letter-spacing:-1.1px;
 
     text-align:left;
 }
@@ -905,7 +924,7 @@ html, body{
     margin:0;
     padding:0;
 
-    color:rgba(255,255,255,.78);
+    color:#5d6677;
 
     font-family:"Montserrat",sans-serif;
 
@@ -925,11 +944,11 @@ html, body{
     .de-platform-intro-inner{
         max-width:100%;
 
-        padding:38px 24px 28px;
+        padding:38px 0 28px;
     }
 
 
-    .de-platform-intro h1{
+    .de-platform-intro h2{
         font-size:38px;
     }
 
@@ -939,11 +958,11 @@ html, body{
 @media(max-width:767px){
 
     .de-platform-intro-inner{
-        padding:32px 20px 26px;
+        padding:32px 0 26px;
     }
 
 
-    .de-platform-intro h1{
+    .de-platform-intro h2{
         margin-bottom:16px;
 
         font-size:30px;
@@ -985,13 +1004,13 @@ html, body{
     --de-primary:#316FF7;
     --de-primary-hover:#1D4ED8;
 
-    --de-background:#000000;
+    --de-background:transparent;
 
-    --de-text:#FFFFFF;
-    --de-description:#FCFDFFB0;
+    --de-text:#111827;
+    --de-description:#5d6677;
 
-    --de-nav-muted:#A2A2A2;
-    --de-line:#3D3D3D;
+    --de-nav-muted:#5d6677;
+    --de-line:#e2e8f0;
 
     width:100%;
 
@@ -1000,11 +1019,15 @@ html, body{
 
     overflow:hidden;
 
-    background:var(--de-background);
+    background:transparent !important;
 
     color:var(--de-text);
 
     font-family:"Montserrat",sans-serif;
+
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
 }
 
 
@@ -1264,7 +1287,7 @@ html, body{
 
     overflow:hidden;
 
-    background:transparent;
+    background:#e2e8f0;
 
     border-radius:10px;
 }
@@ -1515,7 +1538,7 @@ html, body{
 
 
 .de-nav-item.active .de-nav-title{
-    color:#FFFFFF !important;
+    color:#111827 !important;
 }
 
 
@@ -1529,7 +1552,7 @@ html, body{
 
 
 .de-nav-item:hover .de-nav-title{
-    color:#FFFFFF !important;
+    color:#111827 !important;
 }
 
 
