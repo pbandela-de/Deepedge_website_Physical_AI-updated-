@@ -1,4 +1,9 @@
 /* Pilot globals — keep minimal so original widget CSS stays pixel-perfect */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 html,
 body {
   margin: 0;

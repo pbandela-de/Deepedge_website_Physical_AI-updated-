@@ -1,9 +1,19 @@
+"use client";
+
 import Link from "next/link";
 import "./footer.css";
 
 const LOGO_URL = "/deepedge-logo.png";
 
 export default function Footer() {
+  const scrollToPlatform = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const el = document.getElementById("platform");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <footer className="de-footer">
       <div className="de-footer-inner">
@@ -22,20 +32,20 @@ export default function Footer() {
           <div className="de-footer-col">
             <h4>Solutions</h4>
             <nav>
-              <Link href="/#platform">Features</Link>
-              <Link href="/#platform">Solutions</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Features</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Solutions</Link>
               <Link href="/pricing/">Pricing</Link>
-              <Link href="/#platform">Partners</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Partners</Link>
             </nav>
           </div>
 
           <div className="de-footer-col">
             <h4>Platform</h4>
             <nav>
-              <Link href="/#platform">Features</Link>
-              <Link href="/#platform">Solutions</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Features</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Solutions</Link>
               <Link href="/pricing/">Pricing</Link>
-              <Link href="/#platform">Partners</Link>
+              <Link href="/#platform" onClick={scrollToPlatform}>Partners</Link>
             </nav>
           </div>
 

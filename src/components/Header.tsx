@@ -98,6 +98,15 @@ export default function Header() {
     setMobileOpen(false);
   };
 
+  const scrollToPlatform = (e: React.MouseEvent) => {
+    e.preventDefault();
+    closeAll();
+    const el = document.getElementById("platform");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <header ref={rootRef} className="de-header">
       <div className="de-header-inner">
@@ -122,7 +131,7 @@ export default function Header() {
             </button>
           </div>
           <div className="de-nav-item">
-            <Link href="/#platform" className="de-nav-link">
+            <Link href="/#platform" className="de-nav-link" onClick={scrollToPlatform}>
               Platform
             </Link>
           </div>
@@ -221,7 +230,7 @@ export default function Header() {
 
       {mobileOpen && (
         <div className="de-mobile-menu">
-          <Link href="/#platform" onClick={closeAll}>
+          <Link href="/#platform" onClick={(e) => { scrollToPlatform(e); }}>
             Platform
           </Link>
           <Link href="/pricing/" onClick={closeAll}>
