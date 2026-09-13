@@ -152,6 +152,7 @@ html.de-hash-pending .de-site-body {
 .mp-btn-primary,
 .de-cta-button,
 .de-cta-btn,
+.de-submit-button,
 .de-contact button[type="submit"],
 .de-supplement-inner > a:first-of-type {
   display: inline-flex !important;
@@ -181,6 +182,7 @@ html.de-hash-pending .de-site-body {
 .mp-btn-primary:hover,
 .de-cta-button:hover,
 .de-cta-btn:hover,
+.de-submit-button:hover,
 .de-contact button[type="submit"]:hover:not(:disabled),
 .de-supplement-inner > a:first-of-type:hover {
   background: #2459d6 !important;

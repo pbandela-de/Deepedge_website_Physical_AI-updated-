@@ -102,6 +102,32 @@ export function initMigratedTabs(root: HTMLElement): () => void {
     });
   });
 
+  root.querySelectorAll(".cs-cases").forEach((layout) => {
+    const tabs = Array.from(layout.querySelectorAll(".cs-tab"));
+    const panels = Array.from(layout.querySelectorAll(".cs-panel"));
+    if (!tabs.length || !panels.length) return;
+
+    const select = (index: number) => {
+      activate(tabs, index, "aria-selected");
+      panels.forEach((panel, i) => {
+        const on = i === index;
+        panel.classList.toggle("active", on);
+        panel.hidden = !on;
+        panel.setAttribute("aria-hidden", on ? "false" : "true");
+      });
+    };
+
+    tabs.forEach((tab, index) => {
+      on(tab, "click", () => select(index), cleanups);
+    });
+
+    const current = Math.max(
+      0,
+      tabs.findIndex((t) => t.classList.contains("active"))
+    );
+    select(current);
+  });
+
   root.querySelectorAll(".vf-platform-grid").forEach((layout) => {
     const tabs = Array.from(layout.querySelectorAll(".vf-tab"));
     const visual = layout.querySelector<HTMLElement>(".vf-platform-visual");

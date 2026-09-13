@@ -57,8 +57,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   'construction-2': {
     title: "Construction",
-    description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+    description:
+      "Transform construction operations with computer vision: hazard detection, worker protection, progress tracking, and quality control.",
+    ogImage: "/wp-content/uploads/2026/07/316.jpg",
   },
   'cookie-policy': {
     title: "Cookie policy",

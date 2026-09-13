@@ -1027,3 +1027,389 @@
   }
 
 }
+
+
+/* =========================================================
+   ABOUT PAGE SECTIONS (DNA, VALUES, TEAM, CAREERS)
+========================================================= */
+
+.de-about,
+.de-about *{
+  box-sizing:border-box;
+}
+
+.de-about{
+  --blue:#316FF7;
+  width:100%;
+  background:#F7F9FB;
+  font-family:'Montserrat',sans-serif;
+  color:#111827;
+}
+
+.de-about-inner{
+  width:calc(100% - 48px);
+  max-width:1140px;
+  margin:0 auto;
+}
+
+.de-about-eyebrow{
+  margin:0 0 20px;
+  font-size:12px;
+  line-height:16px;
+  font-weight:700;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  color:var(--blue);
+  text-align:center;
+}
+
+.de-about-title{
+  margin:0 auto 20px;
+  max-width:940px;
+  font-size:42px;
+  line-height:52px;
+  font-weight:700;
+  letter-spacing:-1.1px;
+  color:#111827;
+  text-align:center;
+}
+
+.de-about-title-lg{
+  font-size:52px;
+  line-height:58px;
+}
+
+.de-about-title span{
+  color:var(--blue);
+}
+
+.de-about-lead{
+  max-width:70%;
+  margin:0 auto 32px;
+  font-size:16px;
+  line-height:24px;
+  font-weight:400;
+  color:rgba(0,0,0,.6);
+  text-align:center;
+}
+
+.de-about-dna{
+  padding:96px 0 6px;
+}
+
+.de-about-split{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:20px;
+  padding:10px 30px 30px;
+}
+
+.de-about-photo-card{
+  position:relative;
+  min-height:320px;
+  border-radius:20px;
+  overflow:hidden;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+}
+
+.de-about-photo-mission{
+  background-image:url("/images/about/mission.jpg");
+}
+
+.de-about-photo-vision{
+  background-image:url("/images/about/vision.jpg");
+}
+
+.de-about-photo-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.85);
+}
+
+.de-about-photo-body{
+  position:relative;
+  z-index:1;
+  padding:30px;
+  color:#fff;
+}
+
+.de-about-photo-body i{
+  display:inline-flex;
+  width:48px;
+  height:48px;
+  margin-bottom:12px;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  background:var(--blue);
+  font-size:24px;
+  color:#fff;
+}
+
+.de-about-photo-body h3{
+  margin:0 0 12px;
+  font-size:30px;
+  line-height:1.2;
+  font-weight:700;
+  letter-spacing:-.6px;
+  color:#fff;
+}
+
+.de-about-photo-body p{
+  margin:0;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:600;
+  color:rgba(255,255,255,.82);
+}
+
+.de-about-values{
+  padding:0 0 96px;
+}
+
+.de-about-values-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:24px;
+}
+
+.de-about-value{
+  padding:20px;
+  background:#fff;
+  border:1px solid #D9E2EC;
+  border-radius:16px;
+  color:#111827;
+  display:flex;
+  flex-direction:column;
+  transition:transform .25s ease;
+}
+
+.de-about-value:hover{
+  transform:translateY(-5px);
+}
+
+.de-about-value i{
+  display:inline-flex;
+  width:44px;
+  height:44px;
+  margin-bottom:12px;
+  align-items:center;
+  justify-content:center;
+  border-radius:10px;
+  background:var(--blue);
+  font-size:20px;
+  color:#fff;
+}
+
+.de-about-value h3{
+  margin:0 0 12px;
+  font-size:20px;
+  font-weight:600;
+  color:#111827;
+}
+
+.de-about-value p{
+  margin:0;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:400;
+  color:rgba(0,0,0,.6);
+}
+
+.de-about-team{
+  padding:0 0 72px;
+}
+
+.de-about-team-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+  min-height:420px;
+}
+
+.de-about-person{
+  min-height:320px;
+  padding:20px;
+  border-radius:20px;
+  background:#181B23 url("/images/about/pioneer.jpg") center/cover no-repeat;
+  box-shadow:inset 0 0 0 2000px rgba(0,0,0,.55);
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  text-align:center;
+  color:#fff;
+}
+
+.de-about-person h3{
+  margin:0;
+  font-size:20px;
+  line-height:1.3;
+  font-weight:700;
+  color:#fff;
+}
+
+.de-about-role{
+  margin:8px 0 0;
+  font-size:12px;
+  font-weight:500;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:var(--blue);
+}
+
+.de-about-person hr{
+  width:48px;
+  margin:10px auto;
+  border:0;
+  border-top:1px solid rgba(255,255,255,.6);
+}
+
+.de-about-person p:last-child{
+  margin:0;
+  font-size:12px;
+  line-height:1.5;
+  font-weight:600;
+  color:#fff;
+}
+
+.de-about-hiring{
+  margin:28px 0 0;
+  font-size:16px;
+  font-weight:500;
+  color:rgba(0,0,0,.6);
+  text-align:center;
+}
+
+.de-about-hiring span{
+  color:var(--blue);
+}
+
+.de-about-careers{
+  padding:0 0 96px;
+}
+
+.de-about-cta-row{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+  margin:40px 0 0;
+}
+
+.de-about-cta-ghost{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:42px;
+  padding:12px 30px;
+  border-radius:999px;
+  background:rgba(156,163,175,.39);
+  color:#111827;
+  font-family:'Montserrat',sans-serif;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.04em;
+  text-decoration:none;
+}
+
+.de-about-cta-ghost:hover{
+  background:#2563EB;
+  color:#fff;
+}
+
+.de-about-perks{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+  width:76%;
+  margin:40px auto 0;
+  padding:0;
+  list-style:none;
+}
+
+.de-about-perks li{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  font-size:14px;
+  font-weight:700;
+  color:rgba(0,0,0,.6);
+  text-align:center;
+}
+
+.de-about-perks i{
+  font-size:20px;
+  color:rgba(0,0,0,.6);
+}
+
+@media(max-width:1000px){
+  .de-about-title,
+  .de-about-title-lg{
+    font-size:38px;
+    line-height:1.18;
+  }
+
+  .de-about-lead{
+    max-width:100%;
+  }
+
+  .de-about-split,
+  .de-about-values-grid,
+  .de-about-team-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    padding-left:0;
+    padding-right:0;
+  }
+
+  .de-about-perks{
+    width:100%;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:767px){
+  .de-about-inner{
+    width:calc(100% - 32px);
+  }
+
+  .de-about-dna{
+    padding:56px 0 6px;
+  }
+
+  .de-about-eyebrow{
+    font-size:12px;
+  }
+
+  .de-about-title,
+  .de-about-title-lg{
+    font-size:28px;
+    line-height:1.2;
+  }
+
+  .de-about-photo-body h3{
+    font-size:24px;
+  }
+
+  .de-about-split,
+  .de-about-values-grid,
+  .de-about-team-grid,
+  .de-about-perks{
+    grid-template-columns:1fr;
+  }
+
+  .de-about-value h3{
+    font-size:24px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .de-about-value{
+    transition:none;
+  }
+}
