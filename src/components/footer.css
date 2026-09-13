@@ -1,0 +1,157 @@
+/* Footer component */
+
+.de-footer {
+  background: #0a0a0f;
+  color: #94a3b8;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  padding-top: 60px;
+}
+
+.de-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  display: grid;
+  grid-template-columns: 1.5fr 4fr;
+  gap: 60px;
+}
+
+/* Brand column */
+.de-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.de-footer-logo {
+  display: inline-block;
+}
+
+.de-footer-logo img {
+  height: 32px;
+  width: auto;
+}
+
+.de-footer-tagline {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 260px;
+  margin: 0;
+}
+
+/* Links grid */
+.de-footer-links {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+}
+
+.de-footer-col h4 {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.de-footer-col nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.de-footer-col nav a,
+.de-footer-col a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.de-footer-col nav a:hover,
+.de-footer-col a:hover {
+  color: #fff;
+}
+
+/* Contact column */
+.de-footer-contact address {
+  font-style: normal;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.de-footer-address-icon {
+  margin-right: 6px;
+}
+
+.de-footer-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.de-footer-email-icon {
+  font-size: 16px;
+}
+
+/* Social icons */
+.de-footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.de-footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #94a3b8;
+  font-size: 16px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.de-footer-social a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+/* Bottom bar */
+.de-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.de-footer-bottom-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .de-footer-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .de-footer-links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .de-footer-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .de-footer-links {
+    grid-template-columns: 1fr;
+  }
+}

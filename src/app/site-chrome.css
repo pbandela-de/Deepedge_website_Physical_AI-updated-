@@ -1,37 +1,4 @@
-/* Footer chrome (header lives in src/components/Header.tsx + header.css). */
-
-.de-site-footer {
-  background: var(--de-ink-heading);
-  color: #94a3b8;
-  font-family: "Montserrat", sans-serif;
-  font-size: 13px;
-}
-
-.de-site-footer-inner {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 24px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.de-site-footer nav {
-  display: flex;
-  gap: 16px;
-  margin-left: auto;
-  flex-wrap: wrap;
-}
-
-.de-site-footer a {
-  color: #cbd5e1;
-  text-decoration: none;
-}
-
-.de-site-footer a:hover {
-  color: var(--de-surface-card);
-}
+/* Site chrome (header lives in src/components/Header.tsx + header.css). */
 
 @media (max-width: 768px) {
   .de-site-nav {

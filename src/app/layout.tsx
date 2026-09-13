@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import localFont from "next/font/local";
 import "./globals.css";
 import "../../design-tokens.css";
@@ -8,6 +7,7 @@ import "@/components/supplement.css";
 import "@/components/header.css";
 import "./site-chrome.css";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const montserrat = localFont({
   variable: "--font-montserrat",
@@ -57,16 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         <Header />
         <div className="de-site-body">{children}</div>
-        <footer className="de-site-footer">
-          <div className="de-site-footer-inner">
-            <span>© 2026 DeepEdge.ai, Inc.</span>
-            <nav>
-              <Link href="/privacy-policy/">Privacy Policy</Link>
-              <Link href="/terms-conditions/">Terms &amp; Conditions</Link>
-              <Link href="/cookie-policy/">Cookie Policy</Link>
-            </nav>
-          </div>
-        </footer>
+        <Footer />
       </body>
     </html>
   );
