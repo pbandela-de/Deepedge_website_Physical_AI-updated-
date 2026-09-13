@@ -9,7 +9,6 @@ type Status =
   | { kind: "success" }
   | { kind: "error"; message: string; issues?: Record<string, string> };
 
-/** Contact form (new React section) → POST /api/contact. */
 export default function ContactSection() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
 
@@ -51,60 +50,151 @@ export default function ContactSection() {
   return (
     <section className="de-contact" id="contact-form">
       <div className="de-contact-inner">
-        <p className="de-contact-eyebrow">Contact Us</p>
-        <h2>Let&apos;s build your next AI product together</h2>
-        <p className="de-contact-sub">
-          Ready to accelerate your AI journey? Get started today — typical
-          response time under 24 hours.
-        </p>
-        {status.kind === "success" ? (
-          <div className="de-contact-success" role="status">
-            <strong>Message sent successfully.</strong>
-            <p>
-              Thanks for reaching out — our team will get back to you shortly.
-            </p>
-          </div>
-        ) : (
-          <form className="de-contact-form" onSubmit={onSubmit}>
-            <div className="de-contact-grid">
-              <label>
-                Full name
-                <input name="name" autoComplete="name" required minLength={2} maxLength={100} />
-                {fieldError("name") && <small>{fieldError("name")}</small>}
-              </label>
-              <label>
-                Work email
-                <input name="email" type="email" autoComplete="email" required />
-                {fieldError("email") && <small>{fieldError("email")}</small>}
-              </label>
+        <div className="de-contact-left">
+          <p className="de-contact-eyebrow">CONTACT US</p>
+          <h2>
+            Let&apos;s build your next <span className="de-contact-accent">AI product</span> together
+          </h2>
+          <p className="de-contact-sub">
+            Ready to accelerate your AI journey? Get started with deAIlabs today
+            and transform your ideas into production-ready solutions.
+          </p>
+          <div className="de-contact-features">
+            <div className="de-contact-feature">
+              <div className="de-contact-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93L12 22" />
+                  <path d="M8 6a4 4 0 0 1 8 0" />
+                  <circle cx="12" cy="6" r="1" />
+                </svg>
+              </div>
+              <div className="de-contact-feature-text">
+                <h3>Specialized AI Advisory</h3>
+                <p>Get direct access to our core researchers to scope your vision.</p>
+              </div>
             </div>
-            <label>
-              Company
-              <input name="company" autoComplete="organization" maxLength={200} />
-              {fieldError("company") && <small>{fieldError("company")}</small>}
-            </label>
-            <label>
-              Project requirements
-              <textarea name="message" rows={5} required minLength={10} maxLength={5000} />
-              {fieldError("message") && <small>{fieldError("message")}</small>}
-            </label>
-            <input
-              name="website"
-              className="de-contact-honeypot"
-              tabIndex={-1}
-              autoComplete="off"
-              aria-hidden="true"
-            />
-            {status.kind === "error" && (
-              <p className="de-contact-error" role="alert">
-                {status.message}
-              </p>
+            <div className="de-contact-feature">
+              <div className="de-contact-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <div className="de-contact-feature-text">
+                <h3>Confidential &amp; Secure</h3>
+                <p>All initial consultations are protected by standard deAI NDA protocols.</p>
+              </div>
+            </div>
+            <div className="de-contact-feature">
+              <div className="de-contact-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div className="de-contact-feature-text">
+                <h3>Rapid Technical Scoping</h3>
+                <p>Move from inquiry to architecture validation in under 48 hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="de-contact-right">
+          <div className="de-contact-card">
+            {status.kind === "success" ? (
+              <div className="de-contact-success" role="status">
+                <strong>Message sent successfully.</strong>
+                <p>
+                  Thanks for reaching out — our team will get back to you shortly.
+                </p>
+              </div>
+            ) : (
+              <form className="de-contact-form" onSubmit={onSubmit}>
+                <div className="de-contact-grid">
+                  <label>
+                    FULL NAME
+                    <input
+                      name="name"
+                      autoComplete="name"
+                      placeholder="John Doe"
+                      required
+                      minLength={2}
+                      maxLength={100}
+                    />
+                    {fieldError("name") && <small>{fieldError("name")}</small>}
+                  </label>
+                  <label>
+                    WORK EMAIL
+                    <input
+                      name="email"
+                      type="email"
+                      autoComplete="email"
+                      placeholder="john@company.ai"
+                      required
+                    />
+                    {fieldError("email") && <small>{fieldError("email")}</small>}
+                  </label>
+                </div>
+                <div className="de-contact-grid">
+                  <label>
+                    COMPANY
+                    <input
+                      name="company"
+                      autoComplete="organization"
+                      placeholder="Tech Innovation Ltd"
+                      maxLength={200}
+                    />
+                    {fieldError("company") && <small>{fieldError("company")}</small>}
+                  </label>
+                  <label>
+                    JOB TITLE
+                    <input
+                      name="jobtitle"
+                      placeholder="CTO/ Lead Engineer"
+                      maxLength={200}
+                    />
+                  </label>
+                </div>
+                <label>
+                  INDUSTRY
+                  <input
+                    name="industry"
+                    placeholder="e.g. Robotics, Healthcare, Logistics"
+                    maxLength={200}
+                  />
+                </label>
+                <label>
+                  PROJECT REQUIREMENTS
+                  <textarea
+                    name="message"
+                    rows={4}
+                    placeholder="Tell us briefly about your use case and technical constraints..."
+                    required
+                    minLength={10}
+                    maxLength={5000}
+                  />
+                  {fieldError("message") && <small>{fieldError("message")}</small>}
+                </label>
+                <input
+                  name="website"
+                  className="de-contact-honeypot"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                />
+                {status.kind === "error" && (
+                  <p className="de-contact-error" role="alert">
+                    {status.message}
+                  </p>
+                )}
+                <button type="submit" disabled={status.kind === "sending"}>
+                  {status.kind === "sending" ? "Sending…" : "Contact Sales"}
+                </button>
+                <p className="de-contact-response">RESPONSE TIME: &lt; 24 HOURS</p>
+              </form>
             )}
-            <button type="submit" disabled={status.kind === "sending"}>
-              {status.kind === "sending" ? "Sending…" : "Contact Sales"}
-            </button>
-          </form>
-        )}
+          </div>
+        </div>
       </div>
     </section>
   );
