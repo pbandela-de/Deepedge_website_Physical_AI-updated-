@@ -944,7 +944,7 @@ html, body{
     .de-platform-intro-inner{
         max-width:100%;
 
-        padding:38px 0 28px;
+        padding:38px 24px 28px;
     }
 
 
@@ -958,14 +958,14 @@ html, body{
 @media(max-width:767px){
 
     .de-platform-intro-inner{
-        padding:32px 0 26px;
+        padding:32px 20px 26px;
     }
 
 
     .de-platform-intro h2{
         margin-bottom:16px;
 
-        font-size:30px;
+        font-size:28px;
         line-height:1.18;
 
         letter-spacing:-1px;
@@ -1573,9 +1573,9 @@ html, body{
         margin:0;
 
         padding:
-            52px
+            32px
             24px
-            30px;
+            20px;
     }
 
 
@@ -1616,7 +1616,7 @@ html, body{
 
 
     .de-slide-image-wrap{
-        height:340px;
+        height:280px;
     }
 
 
@@ -1624,15 +1624,21 @@ html, body{
 
         grid-template-columns:
             repeat(
-                3,
+                4,
                 minmax(0,1fr)
             );
 
         gap:
-            26px
-            18px;
+            14px
+            16px;
 
-        margin-top:30px;
+        margin-top:20px;
+    }
+
+
+    .de-nav-title{
+        min-height:30px;
+        font-size:11px !important;
     }
 
 }
@@ -1652,21 +1658,21 @@ html, body{
         margin:0;
 
         padding:
-            40px
+            24px
             20px
-            24px;
+            16px;
     }
 
 
     .de-main-slide{
 
-        display:flex;
+        display:grid;
 
-        flex-direction:column;
+        grid-template-columns:
+            minmax(0,1fr)
+            minmax(0,1fr);
 
-        align-items:stretch;
-
-        gap:22px;
+        gap:16px;
     }
 
 
@@ -1684,11 +1690,11 @@ html, body{
         margin:
             0
             0
-            20px;
+            12px;
 
-        font-size:12px;
+        font-size:11px;
 
-        letter-spacing:2.5px;
+        letter-spacing:2px;
     }
 
 
@@ -1699,13 +1705,13 @@ html, body{
         margin:
             0
             0
-            20px !important;
+            10px !important;
 
-        font-size:30px !important;
+        font-size:22px !important;
 
         line-height:1.18 !important;
 
-        letter-spacing:-1px !important;
+        letter-spacing:-0.8px !important;
     }
 
 
@@ -1716,13 +1722,21 @@ html, body{
         margin:
             0
             0
-            20px !important;
+            12px !important;
 
-        font-size:14px !important;
+        font-size:12px !important;
 
-        line-height:22px !important;
+        line-height:19px !important;
 
         letter-spacing:0 !important;
+
+        display:-webkit-box;
+
+        -webkit-line-clamp:4;
+
+        -webkit-box-orient:vertical;
+
+        overflow:hidden;
     }
 
 
@@ -1731,13 +1745,13 @@ html, body{
     .de-slide-button:focus,
     .de-slide-button:active{
 
-        min-height:40px;
+        min-height:36px;
 
         padding:
-            11px
-            17px;
+            9px
+            14px;
 
-        font-size:12px !important;
+        font-size:11px !important;
     }
 
 
@@ -1745,7 +1759,8 @@ html, body{
 
         width:100%;
 
-        height:260px;
+        height:100%;
+        min-height:180px;
     }
 
 
@@ -1759,19 +1774,19 @@ html, body{
                 minmax(0,1fr)
             );
 
-        gap:8px;
+        gap:6px;
 
         width:100%;
 
         margin:
-            18px
+            10px
             0
             0;
 
         padding:
             0
             0
-            22px;
+            8px;
     }
 
 
@@ -1801,12 +1816,12 @@ html, body{
 @media(max-width:390px){
 
     .de-slide-title{
-        font-size:28px !important;
+        font-size:20px !important;
     }
 
 
     .de-slide-image-wrap{
-        height:225px;
+        min-height:150px;
     }
 
 }
