@@ -25,21 +25,23 @@
 .de-supplement-inner > a:first-of-type {
   display: inline-flex;
   align-items: center;
-  min-height: 48px;
-  padding: 0 28px;
+  justify-content: center;
+  min-height: 42px;
+  padding: 12px 30px;
   margin: 8px 0 32px;
+  border: none;
   border-radius: 999px;
   background: #316ff7;
   color: #fff;
   font-size: 14px;
   font-weight: 700;
-  box-shadow: 0 8px 20px rgba(49, 111, 247, 0.22);
+  letter-spacing: 0.04em;
+  box-shadow: none;
 }
 
 .de-supplement-inner > a:first-of-type:hover {
   text-decoration: none;
-  filter: brightness(0.92);
-  transform: translateY(-1px);
+  background: #2459d6;
 }
 
 .de-supplement button[role="tab"] {

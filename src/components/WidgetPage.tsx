@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 import { unwrapMigratedHtml } from "@/lib/unwrapHtml";
+import { initMigratedFaqs } from "@/lib/initMigratedFaqs";
 import { initMigratedTabs } from "@/lib/initMigratedTabs";
 
 export interface MigratedPageData {
@@ -43,7 +44,9 @@ export default function WidgetPage({
       injected.push(s);
     }
     const stopTabs = initMigratedTabs(root);
+    const stopFaqs = initMigratedFaqs(root);
     return () => {
+      stopFaqs();
       stopTabs();
       injected.forEach((s) => s.remove());
     };

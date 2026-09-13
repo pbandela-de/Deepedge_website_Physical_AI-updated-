@@ -144,3 +144,85 @@ html.de-hash-pending .de-site-body {
     padding-bottom: 52px !important;
   }
 }
+
+/* Primary CTAs match header CONNECT (pill, type, fill, hover). */
+.de-hero-cta,
+.de-button-primary,
+.de-btn-primary,
+.mp-btn-primary,
+.de-cta-button,
+.de-cta-btn,
+.de-contact button[type="submit"],
+.de-supplement-inner > a:first-of-type {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 42px !important;
+  padding: 12px 30px !important;
+  border: none !important;
+  border-radius: 999px !important;
+  background: var(--de-blue) !important;
+  color: #ffffff !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+  white-space: nowrap;
+}
+
+.de-hero-cta:hover,
+.de-button-primary:hover,
+.de-btn-primary:hover,
+.mp-btn-primary:hover,
+.de-cta-button:hover,
+.de-cta-btn:hover,
+.de-contact button[type="submit"]:hover:not(:disabled),
+.de-supplement-inner > a:first-of-type:hover {
+  background: #2459d6 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  transform: none !important;
+  filter: none !important;
+  text-decoration: none !important;
+}
+
+.de-contact button[type="submit"] {
+  width: 100% !important;
+  white-space: normal;
+}
+
+.de-button-white,
+.de-btn-white,
+.mp-btn-white,
+.de-btn-light,
+.de-final-outline {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 42px !important;
+  padding: 12px 30px !important;
+  border-radius: 999px !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.de-button-white:hover,
+.de-btn-white:hover,
+.mp-btn-white:hover,
+.de-btn-light:hover,
+.de-final-outline:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}

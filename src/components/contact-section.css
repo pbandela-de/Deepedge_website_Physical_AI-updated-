@@ -239,28 +239,23 @@
 
 .de-contact button[type="submit"]{
     width:100%;
-    min-height:52px;
-    padding:14px 28px;
+    min-height:42px;
+    padding:12px 30px;
     border:none;
-    border-radius:8px;
+    border-radius:999px;
     background:#316FF7;
     color:#ffffff;
     font-family:"Montserrat",sans-serif;
-    font-size:15px;
-    font-weight:600;
-    letter-spacing:.3px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.04em;
     cursor:pointer;
-    transition:
-        background .25s ease,
-        transform .25s ease,
-        box-shadow .25s ease;
+    transition: background .25s ease;
 }
 
 
 .de-contact button[type="submit"]:hover:not(:disabled){
-    background:#2557d9;
-    transform:translateY(-1px);
-    box-shadow:0 6px 20px rgba(49,111,247,.30);
+    background:#2459d6;
 }
 
 

@@ -77,12 +77,18 @@
 
 .de-header-connect {
   flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin-left: auto;
+  min-height: 42px;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
+  line-height: 1;
   color: var(--de-surface-card);
   background: var(--de-blue);
+  border: none;
   border-radius: 999px;
   padding: 12px 30px;
   text-decoration: none;
