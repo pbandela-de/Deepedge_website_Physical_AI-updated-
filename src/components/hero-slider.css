@@ -253,10 +253,10 @@
 
   .de-hero-content {
     left: 20px;
-    right: 20px;
+    right: 52px;
     width: auto;
     transform: none;
-    bottom: 28px;
+    bottom: 96px;
     max-width: none;
   }
 
@@ -290,10 +290,10 @@
 
   .de-hero-content {
     left: 17px;
-    right: 17px;
+    right: 46px;
     width: auto;
     transform: none;
-    bottom: 22px;
+    bottom: 88px;
   }
 
   .de-hero-content h2 {
@@ -303,6 +303,38 @@
   .de-hero-content p {
     font-size: 11px;
     line-height: 1.52;
+  }
+}
+
+@media (max-height: 850px) {
+  .de-hero-content {
+    bottom: 96px;
+  }
+}
+
+@media (max-height: 700px) {
+  .de-hero-content {
+    bottom: 100px;
+  }
+
+  .de-hero-eyebrow {
+    margin-bottom: 8px;
+  }
+
+  .de-hero-content h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+
+  .de-hero-content p {
+    font-size: 11.5px;
+    line-height: 1.45;
+    margin-bottom: 10px;
+  }
+
+  .de-hero-cta {
+    min-height: 36px;
+    padding: 7px 18px;
   }
 }
 

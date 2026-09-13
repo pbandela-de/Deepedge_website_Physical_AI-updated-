@@ -31,7 +31,8 @@ export default function Home() {
   return (
     <>
       <HeroSlider />
-      <WidgetPage data={rest} insert={<PartnersStrip />} insertAfter={0} />
+      <PartnersStrip />
+      <WidgetPage data={rest} />
       <ContactSection />
     </>
   );

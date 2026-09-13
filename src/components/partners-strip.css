@@ -8,7 +8,7 @@
 .de-partners-inner {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 42px 24px;
+  padding: 48px 24px;
   overflow: hidden;
 }
 
@@ -17,12 +17,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 64px;
+  height: 80px;
 }
 
 .de-partner-slide img {
-  max-height: 56px;
-  max-width: 150px;
+  max-height: 72px;
+  max-width: 200px;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -35,11 +35,11 @@
   }
 
   .de-partner-slide {
-    height: 52px;
+    height: 64px;
   }
 
   .de-partner-slide img {
-    max-height: 44px;
-    max-width: 120px;
+    max-height: 56px;
+    max-width: 160px;
   }
 }
