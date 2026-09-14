@@ -162,13 +162,17 @@ export default function HeroSlider() {
                     onClick={beginJourney}
                   >
                     Explore Physical AI Journey
-                    <span className="de-hero-cta-arrow" aria-hidden="true">→</span>
+                    <span className="de-hero-cta-arrow" aria-hidden="true">
+                      <i className="fas fa-arrow-right" />
+                    </span>
                   </button>
                 ) : (
                   slide.buttonText && (
                     <a className="de-hero-cta" href={slide.buttonHref}>
                       {slide.buttonText}
-                      <span className="de-hero-cta-arrow" aria-hidden="true">→</span>
+                      <span className="de-hero-cta-arrow" aria-hidden="true">
+                        <i className="fas fa-arrow-right" />
+                      </span>
                     </a>
                   )
                 )}

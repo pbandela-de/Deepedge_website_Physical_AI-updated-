@@ -21,13 +21,14 @@ function category(opts: {
   cards: ReturnType<typeof industryCard>[];
 }) {
   const openClass = opts.open ? " deepedge-mm-is-open" : "";
+  const expanded = opts.open ? "true" : "false";
   return (
     `<div class="deepedge-mm-category${openClass}">` +
-    `<div class="deepedge-mm-category-head">` +
+    `<button type="button" class="deepedge-mm-category-head" aria-expanded="${expanded}">` +
     `<span class="deepedge-mm-category-icon"><i class="${opts.icon}"></i></span>` +
     `<div><h4 class="deepedge-mm-category-title"> ${opts.title} </h4></div>` +
     `<span class="deepedge-mm-category-chevron"><i class="fa-solid fa-chevron-down"></i></span>` +
-    `</div>` +
+    `</button>` +
     `<div class="deepedge-mm-industry-grid">${opts.cards.join("")}</div>` +
     `</div>`
   );
@@ -87,7 +88,6 @@ export const megaPanelHtml =
     ],
   }) +
   category({
-    open: true,
     icon: "fa-solid fa-microphone-lines",
     title: "Audio Intelligence",
     cards: [
@@ -108,8 +108,7 @@ export const megaPanelHtml =
     ],
   }) +
   category({
-    open: true,
-    icon: "fa-solid fa-chart-line",
+    icon: "fa-solid fa-clock",
     title: "Time Series",
     cards: [
       industryCard({
@@ -121,7 +120,6 @@ export const megaPanelHtml =
     ],
   }) +
   category({
-    open: true,
     icon: "fa-solid fa-robot",
     title: "Agentic AI",
     cards: [

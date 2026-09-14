@@ -849,20 +849,36 @@ html, body{
    PLATFORM INTRO
 ========================================================= */
 
+.de-platform-block,
+.de-platform-block *{
+    box-sizing:border-box;
+}
+
 .de-platform-intro,
 .de-platform-intro *{
     box-sizing:border-box;
 }
 
+/* Fill remaining viewport below sticky header so Industry Showcase
+   does not peek under the tab row (same pattern as the video hero). */
+.de-platform-block{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    min-height:calc(100vh - var(--de-header-height, 80px));
+    min-height:calc(100dvh - var(--de-header-height, 80px));
+    scroll-margin-top:var(--de-header-height, 80px);
+    background:#F1F5F9;
+}
 
 .de-platform-intro{
     width:100%;
     margin:0;
     padding:42px 0 12px;
-    scroll-margin-top:80px;
+    flex-shrink:0;
     overflow:hidden;
 
-    background:#F7F9FB;
+    background:#F1F5F9;
 
     color:#111827;
 
@@ -1036,8 +1052,11 @@ html, body{
 
 /* Platform slider only — don't touch video hero height */
 #deHeroSlider{
+    flex:1 1 auto;
+    display:flex;
+    flex-direction:column;
+    min-height:0;
     height:auto !important;
-    min-height:0 !important;
     max-height:none !important;
     background:transparent !important;
 }
@@ -1055,13 +1074,16 @@ html, body{
     margin:0 auto;
 
     padding:
-        28px
+        20px
         0
-        32px;
+        20px;
 
     display:flex;
 
     flex-direction:column;
+
+    flex:1 1 auto;
+    min-height:0;
 }
 
 
@@ -1084,7 +1106,10 @@ html, body{
 
     gap:48px;
 
-    align-items:center;
+    align-items:start;
+
+    flex:1 1 auto;
+    min-height:0;
 }
 
 
@@ -1100,11 +1125,19 @@ html, body{
     margin:0;
     padding:0;
 
+    min-height:0;
+    align-self:start;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    padding-top:0;
+
     text-align:left;
 
     opacity:1;
 
-    transform:translateY(8px);
+    transform:none;
 
     transition:
         opacity .3s ease,
@@ -1174,7 +1207,7 @@ html, body{
 
     font-family:"Montserrat",sans-serif !important;
 
-    font-size:38px !important;
+    font-size:44px !important;
     line-height:1.15 !important;
 
     font-weight:700 !important;
@@ -1182,6 +1215,8 @@ html, body{
     letter-spacing:-1.1px !important;
 
     text-align:left !important;
+
+    min-height:calc(1.15em * 2);
 }
 
 
@@ -1207,8 +1242,10 @@ html, body{
 
     font-family:"Montserrat",sans-serif !important;
 
-    font-size:12px !important;
-    line-height:22px !important;
+    font-size:16px !important;
+    line-height:26px !important;
+
+    min-height:calc(26px * 3);
 
     font-weight:400 !important;
 
@@ -1223,34 +1260,42 @@ html, body{
 ========================================================= */
 
 .de-slide-button,
+#deButton,
 .de-slide-button:hover,
 .de-slide-button:focus,
-.de-slide-button:active{
+.de-slide-button:active,
+#deButton:hover,
+#deButton:focus,
+#deButton:active{
 
     display:inline-flex;
 
     align-items:center;
     justify-content:center;
+    align-self:flex-start;
 
-    min-height:44px;
+    width:auto;
+    max-width:none;
+
+    min-height:42px;
 
     margin:0;
 
     padding:
         12px
-        20px;
+        30px;
 
     border:0 !important;
 
-    border-radius:10px !important;
+    border-radius:999px !important;
 
     outline:none !important;
 
     box-shadow:none !important;
 
-    background:var(--de-primary) !important;
+    background:#316FF7 !important;
 
-    background-color:var(--de-primary) !important;
+    background-color:#316FF7 !important;
 
     background-image:none !important;
 
@@ -1263,23 +1308,27 @@ html, body{
 
     font-weight:700 !important;
 
-    letter-spacing:0 !important;
+    letter-spacing:0.04em !important;
 
     text-decoration:none !important;
 
+    white-space:nowrap;
+
+    transform:none;
+
     transition:
-        background-color .25s ease,
-        transform .25s ease;
+        background-color .25s ease;
 }
 
 
-.de-slide-button:hover{
+.de-slide-button:hover,
+#deButton:hover{
 
-    background:var(--de-primary-hover) !important;
+    background:#2459d6 !important;
 
-    background-color:var(--de-primary-hover) !important;
+    background-color:#2459d6 !important;
 
-    transform:translateY(-2px);
+    transform:none;
 }
 
 
@@ -1292,7 +1341,8 @@ html, body{
     position:relative;
 
     width:100%;
-    height:340px;
+    height:100%;
+    min-height:420px;
 
     margin:0;
     padding:0;
@@ -1302,6 +1352,7 @@ html, body{
     background:#e2e8f0;
 
     border-radius:10px;
+    align-self:stretch;
 }
 
 
@@ -1355,11 +1406,13 @@ html, body{
     gap:18px;
 
     margin:
-        30px
+        22px
         0
         0;
 
     padding:0;
+
+    flex-shrink:0;
 }
 
 
@@ -1595,6 +1648,8 @@ html, body{
             minmax(0,1.1fr);
 
         gap:36px;
+
+        min-height:0;
     }
 
 
@@ -1602,7 +1657,10 @@ html, body{
 
         max-width:100%;
 
-        transform:translateY(4px);
+        min-height:0;
+        align-self:start;
+
+        transform:none;
     }
 
 
@@ -1610,7 +1668,7 @@ html, body{
 
         max-width:100%;
 
-        font-size:36px !important;
+        font-size:40px !important;
     }
 
 
@@ -1618,14 +1676,15 @@ html, body{
 
         max-width:100%;
 
-        font-size:13px !important;
+        font-size:16px !important;
 
-        line-height:23px !important;
+        line-height:26px !important;
     }
 
 
     .de-slide-image-wrap{
-        height:280px;
+        height:100%;
+        min-height:360px;
     }
 
 
@@ -1682,6 +1741,9 @@ html, body{
             minmax(0,1fr);
 
         gap:16px;
+
+        min-height:0;
+        align-items:stretch;
     }
 
 
@@ -1689,6 +1751,9 @@ html, body{
 
         width:100%;
         max-width:100%;
+
+        min-height:0;
+        align-self:start;
 
         transform:none;
     }
@@ -1716,7 +1781,7 @@ html, body{
             0
             10px !important;
 
-        font-size:20px !important;
+        font-size:22px !important;
 
         line-height:1.18 !important;
 
@@ -1733,9 +1798,11 @@ html, body{
             0
             12px !important;
 
-        font-size:10px !important;
+        font-size:15px !important;
 
-        line-height:19px !important;
+        line-height:24px !important;
+
+        min-height:calc(24px * 4);
 
         letter-spacing:0 !important;
 
@@ -1750,17 +1817,22 @@ html, body{
 
 
     .de-slide-button,
+    #deButton,
     .de-slide-button:hover,
     .de-slide-button:focus,
-    .de-slide-button:active{
+    .de-slide-button:active,
+    #deButton:hover,
+    #deButton:focus,
+    #deButton:active{
 
-        min-height:36px;
-
+        width:auto;
+        align-self:flex-start;
+        min-height:42px;
         padding:
-            9px
-            14px;
-
-        font-size:11px !important;
+            12px
+            30px;
+        font-size:14px !important;
+        border-radius:999px !important;
     }
 
 
@@ -1769,7 +1841,7 @@ html, body{
         width:100%;
 
         height:100%;
-        min-height:180px;
+        min-height:200px;
     }
 
 
@@ -1852,7 +1924,7 @@ html, body{
 
     --de-dark:#111827;
     --de-text:#5d6677;
-    --de-bg:#F7F9FB;
+    --de-bg:#ffffff;
     --de-white:#ffffff;
 
     width:100%;

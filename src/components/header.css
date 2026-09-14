@@ -1,6 +1,10 @@
 /* Header bar matching the live Elementor header: white, sticky,
-   80px desktop / 75px tablet / 70px mobile — the hero's
-   calc(100vh - 80px) math depends on these heights. */
+   80px desktop / 75px tablet / 70px mobile. Hero uses
+   calc(100dvh - var(--de-header-height)). */
+
+:root {
+  --de-header-height: 80px;
+}
 
 .de-header {
   position: sticky;
@@ -73,6 +77,10 @@
 .de-caret {
   font-size: 11px;
   margin-left: 3px;
+}
+
+.de-caret i {
+  font-size: inherit;
 }
 
 .de-header-connect {
@@ -185,6 +193,10 @@
 }
 
 @media (max-width: 1024px) {
+  :root {
+    --de-header-height: 75px;
+  }
+
   .de-header-inner {
     height: 75px;
     gap: 20px;
@@ -196,6 +208,10 @@
 }
 
 @media (max-width: 767px) {
+  :root {
+    --de-header-height: 70px;
+  }
+
   .de-header-inner {
     height: 70px;
     padding: 0 20px;

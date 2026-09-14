@@ -28,6 +28,7 @@ export default function PartnersStrip() {
       aria-label="Partners"
     >
       <div className="de-partners-inner">
+        <span className="de-partners-eyebrow">Trusted partners</span>
         <Swiper
           modules={[Autoplay]}
           slidesPerView={5}

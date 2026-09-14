@@ -3,15 +3,18 @@
 .de-hero-slider {
   position: relative;
   width: 100%;
-  height: 100vh;
+  /* Header is in-flow (solid white). Fill the remaining viewport — no
+     max-height, or the partners strip peeks in on tall Chrome/Brave windows. */
+  height: calc(100vh - var(--de-header-height, 80px));
+  height: calc(100dvh - var(--de-header-height, 80px));
   min-height: 620px;
-  max-height: 860px;
   overflow: hidden;
   background: #050617;
   font-family: "Montserrat", sans-serif;
 }
 
-.de-hero-slider .swiper {
+.de-hero-slider .swiper,
+.de-hero-slider .swiper-slide {
   width: 100%;
   height: 100%;
 }
@@ -20,6 +23,7 @@
   position: relative;
   width: 100%;
   height: 100%;
+  overflow: hidden;
 }
 
 .de-hero-video {
@@ -228,7 +232,9 @@
 
 @media (max-width: 767px) {
   .de-hero-slider {
-    height: 100svh;
+    height: calc(100vh - var(--de-header-height, 70px));
+    height: calc(100svh - var(--de-header-height, 70px));
+    height: calc(100dvh - var(--de-header-height, 70px));
     min-height: 620px;
   }
 

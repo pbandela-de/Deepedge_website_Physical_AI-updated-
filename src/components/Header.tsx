@@ -35,59 +35,50 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeTimer = useRef<number | null>(null);
 
-  // Accordion + tab active-state inside every mega panel (ports original JS).
+  // Accordion + tab state. Delegate from the header so listeners survive
+  // {solutionsOpen && …} mounts (querySelector on [] never saw the panel).
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return;
-    const cleanups: Array<() => void> = [];
-    root.querySelectorAll(".deepedge-mm-mega").forEach((menuRoot) => {
-      const categories = Array.from(
-        menuRoot.querySelectorAll(".deepedge-mm-category")
-      );
-      const catHandlers: Array<[Element, () => void]> = [];
-      categories.forEach((category) => {
-        const header = category.querySelector(".deepedge-mm-category-head");
-        if (!header) return;
-        const onClick = () => {
-          category.classList.toggle("deepedge-mm-is-open");
-        };
-        header.addEventListener("click", onClick);
-        catHandlers.push([header, onClick]);
-      });
-      const tabs = Array.from(
-        menuRoot.querySelectorAll(".deepedge-mm-main-tab")
-      );
-      const tabHandlers: Array<[Element, () => void]> = [];
-      tabs.forEach((tab) => {
-        const onClick = (event: Event) => {
-          tabs.forEach((t) => t.classList.remove("deepedge-mm-is-active"));
-          tab.classList.add("deepedge-mm-is-active");
-          const href = tab instanceof HTMLAnchorElement ? tab.getAttribute("href") : null;
-          if (href?.includes("pmProcess")) {
-            const onHome =
-              window.location.pathname === "/" ||
-              window.location.pathname === "";
-            setSolutionsOpen(false);
-            setMobileOpen(false);
-            rememberHash("pmProcess");
-            if (onHome) {
-              event.preventDefault();
-              scrollToIdWhenReady("pmProcess");
-            }
-          }
-        };
-        tab.addEventListener("click", onClick);
-        tabHandlers.push([tab, onClick]);
-      });
-      cleanups.push(() => {
-        catHandlers.forEach(([el, fn]) =>
-          el.removeEventListener("click", fn)
-        );
-        tabHandlers.forEach(([el, fn]) =>
-          el.removeEventListener("click", fn)
-        );
-      });
-    });
+
+    const onPanelClick = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target) return;
+
+      const head = target.closest(".deepedge-mm-category-head");
+      if (head && root.contains(head)) {
+        const category = head.closest(".deepedge-mm-category");
+        if (category) {
+          const nextOpen = !category.classList.contains("deepedge-mm-is-open");
+          category.classList.toggle("deepedge-mm-is-open", nextOpen);
+          head.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+        }
+        return;
+      }
+
+      const tab = target.closest(".deepedge-mm-main-tab");
+      if (!tab || !root.contains(tab)) return;
+      const menuRoot = tab.closest(".deepedge-mm-mega");
+      menuRoot
+        ?.querySelectorAll(".deepedge-mm-main-tab")
+        .forEach((t) => t.classList.remove("deepedge-mm-is-active"));
+      tab.classList.add("deepedge-mm-is-active");
+      const href =
+        tab instanceof HTMLAnchorElement ? tab.getAttribute("href") : null;
+      if (href?.includes("pmProcess")) {
+        const onHome =
+          window.location.pathname === "/" || window.location.pathname === "";
+        setSolutionsOpen(false);
+        setMobileOpen(false);
+        rememberHash("pmProcess");
+        if (onHome) {
+          event.preventDefault();
+          scrollToIdWhenReady("pmProcess");
+        }
+      }
+    };
+
+    root.addEventListener("click", onPanelClick);
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setSolutionsOpen(false);
@@ -97,8 +88,10 @@ export default function Header() {
       }
     };
     document.addEventListener("keydown", onKey);
-    cleanups.push(() => document.removeEventListener("keydown", onKey));
-    return () => cleanups.forEach((fn) => fn());
+    return () => {
+      root.removeEventListener("click", onPanelClick);
+      document.removeEventListener("keydown", onKey);
+    };
   }, []);
 
   // App Router often strips or delays the hash; home widgets paint after Header.
@@ -170,7 +163,10 @@ export default function Header() {
               aria-expanded={solutionsOpen}
               onClick={() => setSolutionsOpen((v) => !v)}
             >
-              Solutions <span className="de-caret">▾</span>
+              Solutions{" "}
+              <span className="de-caret" aria-hidden="true">
+                <i className="fa-solid fa-chevron-down" />
+              </span>
             </button>
           </div>
           <div className="de-nav-item">
@@ -194,7 +190,10 @@ export default function Header() {
               aria-expanded={resourceOpen}
               onClick={() => setResourceOpen((v) => !v)}
             >
-              Resource <span className="de-caret">▾</span>
+              Resource{" "}
+              <span className="de-caret" aria-hidden="true">
+                <i className="fa-solid fa-chevron-down" />
+              </span>
             </button>
             {resourceOpen && (
               <div className="de-dropdown">
@@ -220,7 +219,10 @@ export default function Header() {
               aria-expanded={aboutOpen}
               onClick={() => setAboutOpen((v) => !v)}
             >
-              About Us <span className="de-caret">▾</span>
+              About Us{" "}
+              <span className="de-caret" aria-hidden="true">
+                <i className="fa-solid fa-chevron-down" />
+              </span>
             </button>
             {aboutOpen && (
               <div className="de-dropdown">

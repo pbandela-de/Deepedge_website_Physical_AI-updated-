@@ -51,6 +51,6 @@ src/lib/scrollToHash.ts              # PLATFORM hash after client navigations
 
 ## See Also
 
-- `HANDOVER.md` — full agent handover doc
+- `HANDOVER.md` — agent handover, recent rebuild notes, and navigation map (header/footer/page CTAs)
 - `docs/INVENTORY.md` — 35-page inventory
 - `design-tokens.json` — design system tokens

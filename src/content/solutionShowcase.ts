@@ -12,6 +12,18 @@ export type SolutionHeroMedia =
   | { kind: "video"; src: string; poster: string }
   | { kind: "image"; src: string; alt: string };
 
+const SOLUTION_PILL_ICON: Record<string, string> = {
+  construction: "fas fa-helmet-safety",
+  manufacturing: "fas fa-industry",
+  "smart-cities": "fas fa-city",
+  "security-surveillance": "fas fa-shield-halved",
+  "media-entertainment": "fas fa-film",
+  "voice-intelligence": "fas fa-headset",
+  "industrial-acoustic-monitoring": "fas fa-wave-square",
+  "predictive-analytics": "fas fa-chart-line",
+  "enterprise-ai-agents": "fas fa-robot",
+};
+
 export type SolutionPageContent = {
   slug: string;
   pill: string;
@@ -60,9 +72,13 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
     <div class="c2-hero-fade" aria-hidden="true"></div>
     <div class="c2-hero-overlay">
       <div class="de-inner">
-        <a class="c2-back" href="/#industry-showcase"><span aria-hidden="true">←</span><span>Back to Solutions</span></a>
+        <a class="c2-back" href="/#industry-showcase"><i class="fas fa-arrow-left" aria-hidden="true"></i><span>Back to Solutions</span></a>
         <div class="c2-hero-copy">
-          <span class="c2-pill">${page.pill}</span>
+          <span class="c2-pill">${
+            SOLUTION_PILL_ICON[page.slug]
+              ? `<i class="${SOLUTION_PILL_ICON[page.slug]}" aria-hidden="true"></i>`
+              : ""
+          }${page.pill}</span>
           <h1>${page.titleHtml}</h1>
           <a href="/#contact-form" class="de-btn de-btn-primary">Request Technical Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>

@@ -8,8 +8,21 @@
 .de-partners-inner {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 36px 24px 48px;
   overflow: hidden;
+}
+
+.de-partners-eyebrow {
+  display: block;
+  margin: 0 0 20px;
+  padding: 0;
+  color: #316ff7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
 }
 
 .de-partner-slide {
@@ -31,7 +44,7 @@
 
 @media (max-width: 767px) {
   .de-partners-inner {
-    padding: 30px 16px;
+    padding: 24px 16px 30px;
   }
 
   .de-partner-slide {

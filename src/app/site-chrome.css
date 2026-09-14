@@ -155,7 +155,9 @@ html.de-hash-pending .de-site-body {
 .de-featured-article-button,
 .de-submit-button,
 .de-contact button[type="submit"],
-.de-supplement-inner > a:first-of-type {
+.de-supplement-inner > a:first-of-type,
+.de-slide-button,
+#deButton {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -186,13 +188,21 @@ html.de-hash-pending .de-site-body {
 .de-featured-article-button:hover,
 .de-submit-button:hover,
 .de-contact button[type="submit"]:hover:not(:disabled),
-.de-supplement-inner > a:first-of-type:hover {
+.de-supplement-inner > a:first-of-type:hover,
+.de-slide-button:hover,
+#deButton:hover {
   background: #2459d6 !important;
   color: #ffffff !important;
   box-shadow: none !important;
   transform: none !important;
   filter: none !important;
   text-decoration: none !important;
+}
+
+.de-slide-button,
+#deButton {
+  width: auto !important;
+  align-self: flex-start !important;
 }
 
 .de-contact button[type="submit"] {
