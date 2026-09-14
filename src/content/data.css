@@ -486,7 +486,7 @@
 ========================================================= */
 
 .de-back{
-    display:flex;
+    display:inline-flex;
 
     align-items:center;
 
@@ -538,27 +538,6 @@
     gap:64px;
 
     align-items:center;
-}
-
-
-/* Keep title-column layout in-flow (do not inherit homepage slider overlay). */
-.de-data-hero .de-hero-content{
-    position:static;
-    left:auto;
-    right:auto;
-    bottom:auto;
-    width:auto;
-    transform:none;
-    z-index:auto;
-    padding:0;
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-}
-
-.de-data-hero .de-hero-buttons{
-    align-self:stretch;
-    width:100%;
 }
 
 
@@ -666,22 +645,20 @@
    DESCRIPTION
 ========================================================= */
 
-.de-data-hero .de-hero-copy{
+.de-hero-copy{
     max-width:540px;
 
     margin:15px 0 0;
 
-    color:#667085 !important;
+    color:#667085;
 
     font-family:"Montserrat", sans-serif;
 
-    font-size:13px !important;
+    font-size:15px;
 
-    font-weight:400 !important;
+    font-weight:400;
 
     line-height:1.7;
-
-    text-shadow:none;
 }
 
 
@@ -1253,10 +1230,10 @@
     }
 
 
-    .de-data-hero .de-hero-copy{
+    .de-hero-copy{
         margin-top:12px;
 
-        font-size:12px !important;
+        font-size:14px;
 
         line-height:1.7;
     }
@@ -3109,17 +3086,15 @@
    CARD BODY
 ========================================================= */
 
-.de-cap-section .de-cap-card p{
+.de-cap-card p{
     margin:0;
 
     color:#405272;
 
-    font-size:13px !important;
+    font-size:11px;
     line-height:1.65;
 
-    font-weight:400 !important;
-
-    text-wrap:pretty;
+    font-weight:600;
 }
 
 
@@ -3210,8 +3185,8 @@
 
     /* CARD BODY */
 
-    .de-cap-section .de-cap-card p{
-        font-size:12px !important;
+    .de-cap-card p{
+        font-size:11px;
     }
 
 }

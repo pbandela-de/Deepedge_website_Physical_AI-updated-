@@ -24,10 +24,12 @@ export default function WidgetPage({
   data,
   insert,
   insertAfter,
+  className,
 }: {
   data: MigratedPageData;
   insert?: ReactNode;
   insertAfter?: number;
+  className?: string;
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const scriptsRef = useRef<string[]>(data.scripts);
@@ -53,7 +55,7 @@ export default function WidgetPage({
   }, []);
 
   return (
-    <div ref={rootRef}>
+    <div ref={rootRef} className={className}>
       {data.widgets.map((html, i) => (
         <div key={i}>
           <div

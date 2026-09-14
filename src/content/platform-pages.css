@@ -1,0 +1,296 @@
+/* Shared visual system for /data /label /train /evaluate /deploy /market.
+   Source of truth: Data problem cards (title 16/600, body 14/400/1.7, 40px icon wells). */
+
+.de-platform-page {
+  font-family: var(--de-font-sans, "Montserrat", sans-serif);
+  color: var(--de-type-heading, #0d1630);
+}
+
+/* ----- Section H2 + dek ----- */
+
+.de-platform-page .de-title,
+.de-platform-page .mp-title,
+.de-platform-page .de-fail-section .de-title,
+.de-platform-page .de-cap-section .de-title,
+.de-platform-page .de-garbage-section .de-title,
+.de-platform-page .de-platform-wrap .de-title,
+.de-platform-page .de-life-section-system .de-title {
+  color: var(--de-type-heading, #0d1630) !important;
+  font-family: var(--de-font-sans, "Montserrat", sans-serif) !important;
+  font-size: var(--de-type-heading-size, clamp(30px, 2.7vw, 38px)) !important;
+  font-weight: var(--de-type-heading-weight, 700) !important;
+  line-height: var(--de-type-heading-lh, 1.2) !important;
+  letter-spacing: -0.025em !important;
+}
+
+.de-platform-page .de-center .de-title,
+.de-platform-page .mp-center .mp-title {
+  text-align: center;
+}
+
+.de-platform-page .de-subtitle,
+.de-platform-page .mp-subtitle {
+  max-width: 760px;
+  color: var(--de-ink-muted, #667085) !important;
+  font-size: var(--de-type-body-size, 15px) !important;
+  font-weight: var(--de-type-body-weight, 400) !important;
+  line-height: var(--de-type-body-lh, 1.7) !important;
+}
+
+/* ----- Cards (problem + capability families) ----- */
+
+.de-platform-page .de-fail-card,
+.de-platform-page .de-cap-card,
+.de-platform-page .mp-problem,
+.de-platform-page .mp-category,
+.de-platform-page .vf-card,
+.de-platform-page .vf-cap {
+  background: var(--de-surface-card, #fff);
+  border: 1px solid var(--de-card-border, #e4e7ec);
+  border-radius: var(--de-card-radius, 12px);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.02);
+}
+
+.de-platform-page .de-fail-card h3,
+.de-platform-page .de-cap-card h3,
+.de-platform-page .mp-problem h3,
+.de-platform-page .mp-category h3,
+.de-platform-page .vf-card h3,
+.de-platform-page .vf-cap h3 {
+  color: var(--de-type-card-title-color, #101828) !important;
+  font-family: var(--de-font-sans, "Montserrat", sans-serif) !important;
+  font-size: var(--de-type-card-title-size, 16px) !important;
+  font-weight: var(--de-type-card-title-weight, 600) !important;
+  line-height: var(--de-type-card-title-lh, 1.4) !important;
+  letter-spacing: -0.01em !important;
+}
+
+.de-platform-page .de-fail-card p,
+.de-platform-page .de-cap-card p,
+.de-platform-page .mp-problem p,
+.de-platform-page .mp-category p,
+.de-platform-page .vf-card p,
+.de-platform-page .vf-cap p {
+  color: var(--de-ink-muted, #667085) !important;
+  font-family: var(--de-font-sans, "Montserrat", sans-serif) !important;
+  font-size: var(--de-type-body-size-sm, 14px) !important;
+  font-weight: 400 !important;
+  line-height: var(--de-type-body-lh, 1.7) !important;
+}
+
+/* ----- Icon wells (match Data problem cards) ----- */
+
+.de-platform-page .de-fail-icon,
+.de-platform-page .de-cap-icon,
+.de-platform-page .mp-icon,
+.de-platform-page .mp-cat-icon,
+.de-platform-page .vf-card-icon,
+.de-platform-page .vf-cap .icon {
+  width: var(--de-icon-well, 40px) !important;
+  height: var(--de-icon-well, 40px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--de-icon-well-border, #d8e5ff) !important;
+  border-radius: var(--de-icon-well-radius, 9px) !important;
+  background: var(--de-icon-well-bg, #eef4ff) !important;
+  color: var(--de-icon-well-color, #316ff7) !important;
+  font-size: var(--de-icon-well-fa, 16px) !important;
+  font-weight: 600 !important;
+}
+
+.de-platform-page .de-fail-icon i,
+.de-platform-page .de-cap-icon i,
+.de-platform-page .mp-icon i,
+.de-platform-page .mp-cat-icon i,
+.de-platform-page .vf-card-icon i,
+.de-platform-page .vf-cap .icon i,
+.de-platform-page .de-fail-icon svg,
+.de-platform-page .de-cap-icon svg {
+  font-size: var(--de-icon-well-fa, 16px) !important;
+  width: 19px;
+  height: 19px;
+  line-height: 1;
+}
+
+.de-platform-page .de-cap-card:hover .de-cap-icon {
+  background: var(--de-icon-well-bg, #eef4ff) !important;
+}
+
+/* ----- CONNECT-style pills ----- */
+
+.de-platform-page .de-button,
+.de-platform-page .mp-btn,
+.de-platform-page .de-deploy-cta-button {
+  min-height: 48px;
+  padding: 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--de-radius-pill, 999px);
+  font-family: var(--de-font-sans, "Montserrat", sans-serif);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.de-platform-page .de-button-primary,
+.de-platform-page .mp-btn-primary,
+.de-platform-page .de-deploy-cta-primary,
+.de-platform-page .de-final-cta .de-button-white:first-child,
+.de-platform-page .de-final-buttons .de-button-white:first-child {
+  background: var(--de-blue, #316ff7) !important;
+  border: none !important;
+  color: #fff !important;
+  box-shadow: none;
+}
+
+.de-platform-page .de-button-primary:hover,
+.de-platform-page .mp-btn-primary:hover,
+.de-platform-page .de-deploy-cta-primary:hover,
+.de-platform-page .de-final-cta .de-button-white:first-child:hover,
+.de-platform-page .de-final-buttons .de-button-white:first-child:hover {
+  background: #2459d6 !important;
+  color: #fff !important;
+}
+
+.de-platform-page .de-button-white,
+.de-platform-page .mp-btn-white {
+  background: #fff !important;
+  border: 1px solid #d0d5dd;
+  color: var(--de-ink-heading, #0d1630) !important;
+}
+
+/* ----- Banding: #fff / #F7F9FB / #F1F5F9 ----- */
+
+.de-platform-page > div:nth-child(3n + 1) > div > :is(
+    section,
+    .de-workflow-section,
+    .de-version-section,
+    .de-semantic-section,
+    .de-scale-section,
+    .de-lab-section,
+    .de-workflow,
+    .de-eval-meta-section,
+    .de-security-section,
+    .de-scale-metrics-section,
+    .de-deploy-cta
+  ),
+.de-platform-page > div:nth-child(3n + 1) :is(
+    .de-fail-outer,
+    .de-fail-section,
+    .de-garbage-section,
+    .de-platform-wrap
+  ) {
+  background-color: var(--de-band-mist, #f7f9fb) !important;
+}
+
+.de-platform-page > div:nth-child(3n + 2) > div > :is(
+    section,
+    .de-workflow-section,
+    .de-version-section,
+    .de-semantic-section,
+    .de-scale-section,
+    .de-lab-section,
+    .de-workflow,
+    .de-eval-meta-section,
+    .de-security-section,
+    .de-scale-metrics-section,
+    .de-deploy-cta
+  ),
+.de-platform-page > div:nth-child(3n + 2) :is(
+    .de-fail-outer,
+    .de-fail-section,
+    .de-garbage-section,
+    .de-platform-wrap
+  ) {
+  background-color: var(--de-band-white, #fff) !important;
+}
+
+.de-platform-page > div:nth-child(3n + 3) > div > :is(
+    section,
+    .de-workflow-section,
+    .de-version-section,
+    .de-semantic-section,
+    .de-scale-section,
+    .de-lab-section,
+    .de-workflow,
+    .de-eval-meta-section,
+    .de-security-section,
+    .de-scale-metrics-section,
+    .de-deploy-cta
+  ),
+.de-platform-page > div:nth-child(3n + 3) :is(
+    .de-fail-outer,
+    .de-fail-section,
+    .de-garbage-section,
+    .de-platform-wrap
+  ) {
+  background-color: var(--de-band-slate, #f1f5f9) !important;
+}
+
+.de-platform-page .mp-page > section:nth-of-type(3n + 1) {
+  background-color: var(--de-band-mist, #f7f9fb) !important;
+}
+
+.de-platform-page .mp-page > section:nth-of-type(3n + 2) {
+  background-color: var(--de-band-white, #fff) !important;
+}
+
+.de-platform-page .mp-page > section:nth-of-type(3n + 3) {
+  background-color: var(--de-band-slate, #f1f5f9) !important;
+}
+
+.de-platform-page > div:not(:first-child) > div > :is(
+    section,
+    .de-workflow-section,
+    .de-version-section,
+    .de-semantic-section,
+    .de-scale-section,
+    .de-lab-section,
+    .de-workflow,
+    .de-eval-meta-section,
+    .de-security-section,
+    .de-scale-metrics-section,
+    .de-deploy-cta
+  ) {
+  border-top: 1px solid var(--de-band-hairline, #e2e8f0);
+}
+
+.de-platform-page .mp-page > section:not(:first-of-type) {
+  border-top: 1px solid var(--de-band-hairline, #e2e8f0);
+}
+
+/* Keep Market hero wash; do not flatten nested product chrome. */
+.de-platform-page > div:first-child .mp-hero {
+  background: radial-gradient(
+      circle at 80% 38%,
+      rgba(139, 0, 255, 0.11),
+      transparent 28%
+    ),
+    radial-gradient(circle at 68% 70%, rgba(49, 111, 247, 0.08), transparent 34%),
+    var(--de-band-mist, #f7f9fb) !important;
+}
+
+.de-platform-page .mp-market-ui,
+.de-platform-page .mp-dark-panel,
+.de-platform-page .de-window-wrap,
+.de-platform-page .mp-show-visual,
+.de-platform-page .mp-browser,
+.de-platform-page .mp-flow-box {
+  background-color: revert;
+}
+
+@media (max-width: 767px) {
+  .de-platform-page .de-subtitle,
+  .de-platform-page .mp-subtitle,
+  .de-platform-page .de-fail-card p,
+  .de-platform-page .de-cap-card p,
+  .de-platform-page .mp-problem p,
+  .de-platform-page .mp-category p,
+  .de-platform-page .vf-card p,
+  .de-platform-page .vf-cap p {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+}

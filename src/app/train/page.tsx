@@ -4,6 +4,7 @@ import WidgetPage from "@/components/WidgetPage";
 import { data } from "@/content/train.data";
 import "@/content/train.css";
 import "@/content/platform-rhythm.css";
+import "@/content/platform-pages.css";
 
 const SEO = PAGE_SEO["train"];
 
@@ -20,5 +21,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <WidgetPage data={data} />;
+  return <WidgetPage data={data} className="de-platform-page" />;
 }

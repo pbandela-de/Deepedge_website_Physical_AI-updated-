@@ -32,4 +32,30 @@
   --de-radius-md: 10px;
   --de-radius-lg: 14px;
   --de-radius-pill: 999px;
+
+  /* Platform inner pages (Data problem cards = source of truth). */
+  --de-type-heading: #0d1630;
+  --de-type-heading-size: clamp(30px, 2.7vw, 38px);
+  --de-type-heading-weight: 700;
+  --de-type-heading-lh: 1.2;
+  --de-type-body-size: 15px;
+  --de-type-body-size-sm: 14px;
+  --de-type-body-weight: 400;
+  --de-type-body-lh: 1.7;
+  --de-type-card-title-size: 16px;
+  --de-type-card-title-weight: 600;
+  --de-type-card-title-lh: 1.4;
+  --de-type-card-title-color: #101828;
+  --de-icon-well: 40px;
+  --de-icon-well-radius: 9px;
+  --de-icon-well-bg: #eef4ff;
+  --de-icon-well-border: #d8e5ff;
+  --de-icon-well-color: #316ff7;
+  --de-icon-well-fa: 16px;
+  --de-card-radius: 12px;
+  --de-card-border: #e4e7ec;
+  --de-band-white: #ffffff;
+  --de-band-mist: #f7f9fb;
+  --de-band-slate: #f1f5f9;
+  --de-band-hairline: #e2e8f0;
 }
