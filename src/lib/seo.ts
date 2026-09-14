@@ -68,7 +68,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   'data': {
     title: "Data",
-    description: "DeepEdge AI centralizes enterprise AI datasets, metadata, versioning, and governance into a single platform built for production-scale",
+    description: "DeepData by DeepEdge AI centralizes enterprise edge AI dataset management, metadata search, strict versioning, and governance into a single platform built for production-scale machine learning.",
     ogImage: "/images/unsplash/photo-1496181133206-80ce9b88a853.jpg",
   },
   'deploy': {
