@@ -5,6 +5,23 @@
   min-height: 40vh;
 }
 
+/* Contact is global (layout). Collapse stacked pad after the last page band. */
+.de-site-body + .de-contact {
+  padding-top: var(--de-section-gap, 48px);
+}
+
+@media (max-width: 1024px) {
+  .de-site-body + .de-contact {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .de-site-body + .de-contact {
+    padding-top: 32px;
+  }
+}
+
 html.de-hash-pending .de-site-body {
   opacity: 0;
 }

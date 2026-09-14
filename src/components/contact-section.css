@@ -10,8 +10,9 @@
 
 .de-contact{
     width:100%;
-    padding:80px 24px;
-    background:#F7F9FB;
+    padding:var(--de-section-y, 72px) 24px;
+    background:#ffffff;
+    border-top:1px solid var(--de-surface-border, #E2E8F0);
     font-family:"Montserrat",sans-serif;
     scroll-margin-top:80px;
 }
@@ -324,7 +325,7 @@
 @media(max-width:1024px){
 
     .de-contact{
-        padding:64px 20px;
+        padding:var(--de-section-y-md, 56px) 20px;
     }
 
     .de-contact-inner{
@@ -355,7 +356,7 @@
 @media(max-width:768px){
 
     .de-contact{
-        padding:52px 15px;
+        padding:var(--de-section-y-sm, 52px) 15px;
     }
 
     .de-contact-inner{

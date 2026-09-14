@@ -36,7 +36,7 @@
 .de-deploy-cta,
 .vf-cta {
   margin-top: 0 !important;
-  padding: 72px 0 !important;
+  padding: var(--de-section-y, 72px) 0 !important;
 }
 
 /* Tab column drives preview height (4 vs 7 tabs). */
@@ -135,8 +135,8 @@
   .de-scale-metrics-section,
   .de-deploy-cta,
   .vf-cta {
-    padding-top: 52px !important;
-    padding-bottom: 52px !important;
+    padding-top: var(--de-section-y-sm, 52px) !important;
+    padding-bottom: var(--de-section-y-sm, 52px) !important;
   }
 
   .de-inner,

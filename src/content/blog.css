@@ -312,7 +312,7 @@
   background:#F7F9FB;
 
   /* WEBSITE SECTION SPACING */
-  padding:48px 0 80px;
+  padding:var(--de-section-y, 72px) 0;
 
   font-family:'Montserrat',sans-serif;
   color:#111827;
@@ -845,7 +845,7 @@
 @media(max-width:900px){
 
   .de-post-carousel{
-    padding:48px 0 64px;
+    padding:var(--de-section-y-md, 56px) 0;
   }
 
 
@@ -888,7 +888,7 @@
 @media(max-width:767px){
 
   .de-post-carousel{
-    padding:40px 0 52px;
+    padding:var(--de-section-y-sm, 52px) 0;
   }
 
 

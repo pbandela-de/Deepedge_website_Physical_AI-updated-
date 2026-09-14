@@ -22,6 +22,12 @@
   --de-container: 1140px;
   --de-container-wide: 1180px;
 
+  /* Vertical rhythm for consecutive page bands (home + inner). */
+  --de-section-y: 72px;
+  --de-section-y-md: 56px;
+  --de-section-y-sm: 52px;
+  --de-section-gap: 48px;
+
   --de-radius-sm: 8px;
   --de-radius-md: 10px;
   --de-radius-lg: 14px;

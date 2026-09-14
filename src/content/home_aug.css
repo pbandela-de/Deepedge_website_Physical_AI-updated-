@@ -1930,7 +1930,7 @@ html, body{
     width:100%;
     overflow:hidden;
 
-    padding:80px 0;
+    padding:var(--de-section-y, 72px) 0;
 
     scroll-margin-top:100px;
 
@@ -2745,7 +2745,7 @@ html, body{
 @media(max-width:1150px){
 
     .deepedge-industries{
-        padding:64px 24px;
+        padding:var(--de-section-y-md, 56px) 24px;
     }
 
     .deepedge-container{
@@ -2978,7 +2978,7 @@ html, body{
 @media(max-width:560px){
 
     .deepedge-industries{
-        padding:52px 16px;
+        padding:var(--de-section-y-sm, 52px) 16px;
     }
 
     .deepedge-main-heading{
@@ -3199,7 +3199,7 @@ html, body{
     margin-right:calc(50% - 50vw);
 
     /* TOP PADDING REDUCED TO 24PX */
-    padding:24px 30px 80px;
+    padding:24px 30px var(--de-section-y, 72px);
 
     overflow:hidden;
 
@@ -4012,7 +4012,7 @@ html, body{
     .pm-process{
 
         /* TOP REMAINS 24PX */
-        padding:24px 40px 80px;
+        padding:24px 40px var(--de-section-y, 72px);
     }
 
 
@@ -4122,7 +4122,7 @@ html, body{
     .pm-process{
 
         /* TOP REMAINS 24PX */
-        padding:24px 25px 64px;
+        padding:24px 25px var(--de-section-y-md, 56px);
     }
 
 
@@ -4246,7 +4246,7 @@ html, body{
     .pm-process{
 
         /* TOP REMAINS 24PX */
-        padding:24px 15px 52px;
+        padding:24px 15px var(--de-section-y-sm, 52px);
     }
 
 
@@ -4871,7 +4871,7 @@ html, body{
 
 .deepedge-advantage{
 
-    --de-bg:#F7F9FB;
+    --de-bg:#ffffff;
 
     --de-card:#ffffff;
     --de-card-hover:#F1F5F9;
@@ -4898,11 +4898,10 @@ html, body{
 
     overflow:hidden;
 
-    /* TOP PADDING REDUCED TO 24PX */
     padding:
-        80px
+        var(--de-section-y, 72px)
         24px
-        80px;
+        var(--de-section-y, 72px);
 
     background:var(--de-bg);
 
@@ -5390,9 +5389,9 @@ html, body{
     .deepedge-advantage{
 
         padding:
-            64px
+            var(--de-section-y-md, 56px)
             20px
-            64px;
+            var(--de-section-y-md, 56px);
     }
 
 
@@ -5439,9 +5438,9 @@ html, body{
     .deepedge-advantage{
 
         padding:
-            52px
+            var(--de-section-y-sm, 52px)
             15px
-            52px;
+            var(--de-section-y-sm, 52px);
     }
 
 
@@ -5586,8 +5585,8 @@ html, body{
 
 .de-cta-section{
     width:100%;
-    padding:0 24px 80px;
-    background:#F7F9FB;
+    padding:48px 24px var(--de-section-y, 72px);
+    background:#F1F5F9;
     font-family:"Montserrat",sans-serif;
 }
 
@@ -5618,6 +5617,19 @@ html, body{
     padding-right:48px;
 }
 
+
+.de-cta-eyebrow{
+    display:block;
+    margin:0 0 20px;
+    padding:0;
+    color:#316FF7;
+    font-family:"Montserrat",sans-serif;
+    font-size:12px;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+}
 
 .de-cta-left h2{
     margin:0;
@@ -5704,7 +5716,7 @@ html, body{
 @media(max-width:900px){
 
     .de-cta-section{
-        padding:0 20px 64px;
+        padding:40px 20px var(--de-section-y-md, 56px);
     }
 
     .de-cta-card{
@@ -5736,7 +5748,7 @@ html, body{
 @media(max-width:600px){
 
     .de-cta-section{
-        padding:0 15px 52px;
+        padding:32px 16px var(--de-section-y-sm, 52px);
     }
 
     .de-cta-card{
@@ -5787,9 +5799,9 @@ html, body{
 
     width:100%;
 
-    padding:40px 0 80px;
+    padding:40px 24px var(--de-section-y, 72px);
 
-    background:#F7F9FB;
+    background:#ffffff;
 
     font-family:"Montserrat",sans-serif;
 }
@@ -6537,7 +6549,7 @@ html, body{
         padding:
             36px
             20px
-            64px;
+            var(--de-section-y-md, 56px);
     }
 
 
@@ -6621,7 +6633,7 @@ html, body{
         padding:
             32px
             15px
-            52px;
+            var(--de-section-y-sm, 52px);
     }
 
 
@@ -6905,7 +6917,7 @@ html, body{
   background:#F7F9FB;
 
   /* WEBSITE SECTION SPACING */
-  padding:48px 0 80px;
+  padding:var(--de-section-y, 72px) 0;
 
   font-family:'Montserrat',sans-serif;
   color:#111827;
@@ -7438,7 +7450,7 @@ html, body{
 @media(max-width:900px){
 
   .de-post-carousel{
-    padding:48px 0 64px;
+    padding:var(--de-section-y-md, 56px) 0;
   }
 
 
@@ -7481,7 +7493,7 @@ html, body{
 @media(max-width:767px){
 
   .de-post-carousel{
-    padding:40px 0 52px;
+    padding:var(--de-section-y-sm, 52px) 0;
   }
 
 
