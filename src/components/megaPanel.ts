@@ -51,7 +51,7 @@ export const megaPanelHtml =
     title: "Computer Vision",
     cards: [
       industryCard({
-        href: "/construction/",
+        href: "/construction-2/",
         icon: "fa-solid fa-helmet-safety",
         title: "Construction",
         description:

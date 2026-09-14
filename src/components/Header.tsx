@@ -239,7 +239,7 @@ export default function Header() {
           </div>
         </nav>
 
-        <Link href="#contact-form" className="de-header-connect" onClick={scrollToContact}>
+        <Link href="/#contact-form" className="de-header-connect" onClick={scrollToContact}>
           CONNECT
         </Link>
 
@@ -290,7 +290,7 @@ export default function Header() {
           <Link href="/careers/" onClick={closeAll}>
             Careers
           </Link>
-          <Link href="#contact-form" onClick={scrollToContact}>
+          <Link href="/#contact-form" onClick={scrollToContact}>
             CONNECT
           </Link>
           <div

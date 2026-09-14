@@ -203,7 +203,7 @@ export const data: MigratedPageData = {
     </p>
     <div class="de-about-cta-row">
       <a class="de-button-primary" href="/careers/">Explore Opportunities <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      <a class="de-about-cta-ghost" href="#contact-form">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
+      <a class="de-about-cta-ghost" href="/#contact-form">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
     </div>
     <ul class="de-about-perks">
       <li><i class="fas fa-globe" aria-hidden="true"></i> Global Remote</li>
