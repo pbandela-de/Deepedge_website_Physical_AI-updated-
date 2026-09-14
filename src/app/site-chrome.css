@@ -66,6 +66,18 @@ html.de-hash-pending .de-site-body {
   margin-right: 0 !important;
 }
 
+.de-site-body .pm-process,
+.de-site-body .de-post-carousel,
+.de-site-body .de-career-why,
+.de-site-body .de-benefits,
+.de-site-body .de-career-hero,
+.de-site-body .de-career-openings {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
 .de-site-body .pm-process {
   padding-left: 24px !important;
   padding-right: 24px !important;
@@ -355,6 +367,27 @@ html.de-hash-pending .de-site-body {
 }
 
 @media (max-width: 767px) {
+  .de-hero-cta,
+  .de-button-primary,
+  .de-btn-primary,
+  .mp-btn-primary,
+  .de-cta-button,
+  .de-cta-btn,
+  .de-featured-article-button,
+  .de-submit-button,
+  .de-contact button[type="submit"],
+  .de-supplement-inner > a:first-of-type,
+  .de-slide-button,
+  #deButton,
+  .de-header-connect,
+  .de-button-white,
+  .de-btn-white,
+  .mp-btn-white,
+  .de-btn-light,
+  .de-final-outline {
+    min-height: 48px !important;
+  }
+
   .de-site-body .de-about-value p,
   .de-site-body #deHorizontalHistory .de-card-inner p,
   .de-site-body .c2-hero-intro p,

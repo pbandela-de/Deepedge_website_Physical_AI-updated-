@@ -866,9 +866,14 @@ html, body{
     flex-direction:column;
     width:100%;
     min-height:calc(100vh - var(--de-header-height, 80px));
-    min-height:calc(100dvh - var(--de-header-height, 80px));
     scroll-margin-top:var(--de-header-height, 80px);
     background:#F1F5F9;
+}
+
+@supports (height: 100dvh) {
+    .de-platform-block{
+        min-height:calc(100dvh - var(--de-header-height, 80px));
+    }
 }
 
 .de-platform-intro{
@@ -876,7 +881,7 @@ html, body{
     margin:0;
     padding:42px 0 12px;
     flex-shrink:0;
-    overflow:hidden;
+    overflow:visible;
 
     background:#F1F5F9;
 
@@ -925,14 +930,15 @@ html, body{
 
     font-family:"Montserrat",sans-serif;
 
-    font-size:42px;
+    font-size:clamp(26px, 4.4vw, 42px);
     line-height:1.15;
 
     font-weight:700;
 
-    letter-spacing:-1.1px;
+    letter-spacing:-0.03em;
 
     text-align:left;
+    overflow-wrap:break-word;
 }
 
 
@@ -969,7 +975,7 @@ html, body{
 
 
     .de-platform-intro h2{
-        font-size:38px;
+        font-size:clamp(28px, 3.4vw, 38px);
     }
 
 }
@@ -990,10 +996,10 @@ html, body{
     .de-platform-intro h2{
         margin-bottom:16px;
 
-        font-size:28px;
+        font-size:clamp(24px, 7vw, 28px);
         line-height:1.18;
 
-        letter-spacing:-1px;
+        letter-spacing:-0.03em;
     }
 
 
@@ -1021,10 +1027,11 @@ html, body{
 
 
 /* =========================================================
-   SECTION
+   SECTION (platform #deHeroSlider only — not the video hero)
 ========================================================= */
 
-.de-hero-slider{
+#deHeroSlider.de-hero-slider,
+#deHeroSlider{
 
     --de-primary:#316FF7;
     --de-primary-hover:#1D4ED8;
@@ -1420,10 +1427,10 @@ html, body{
    NAV BUTTON RESET
 ========================================================= */
 
-.de-hero-slider .de-nav-item,
-.de-hero-slider .de-nav-item:hover,
-.de-hero-slider .de-nav-item:focus,
-.de-hero-slider .de-nav-item:active{
+#deHeroSlider .de-nav-item,
+#deHeroSlider .de-nav-item:hover,
+#deHeroSlider .de-nav-item:focus,
+#deHeroSlider .de-nav-item:active{
 
     position:relative;
 
@@ -1893,6 +1900,16 @@ html, body{
 /* =========================================================
    SMALL MOBILE
 ========================================================= */
+
+@media(max-width:560px){
+    .de-main-slide{
+        grid-template-columns:1fr;
+    }
+
+    .de-slider-nav{
+        grid-template-columns:1fr 1fr;
+    }
+}
 
 @media(max-width:390px){
 

@@ -1,8 +1,8 @@
 ---
 title: "5 Techniques for Optimizing Computer Vision Models for Edge Devices"
-description: "Make your models smaller, faster, and smarter for real-world edge deployment.\n\nSo you've trained a state-of-the-art computer vision model that achieve..."
-category: "Edge AI"
-author: "deAIlabs Team"
+description: "Make your models smaller, faster, and smarter for real-world edge deployment."
+category: "Computer Vision"
+author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg"
 ---
 
@@ -17,7 +17,7 @@ The massive, power-hungry models that live in the cloud simply won't fit on a sm
 
 ## Why Optimization is Non-Negotiable
 
-Edge devices have limited memory (RAM), storage, and computational power. They also often operate on battery power. Deploying an unoptimized model leads to slow inference times, high energy consumption, and a poor user experience. Here are five key techniques we use at deAIlabs to ensure our models are lean, mean, and ready for the edge.
+Edge devices have limited memory (RAM), storage, and computational power. They also often operate on battery power. Deploying an unoptimized model leads to slow inference times, high energy consumption, and a poor user experience. Here are five key techniques we use at DeepEdge to ensure our models are lean, mean, and ready for the edge.
 
 This is one of the most effective optimization techniques. Most deep learning models are trained using 32-bit floating-point numbers (FP32). Quantization is the process of converting these numbers to a lower-precision format, such as 8-bit integers (INT8). This can reduce the model size by up to 4x and significantly speed up computation, especially on hardware with native INT8 support, often with a negligible drop in accuracy.
 

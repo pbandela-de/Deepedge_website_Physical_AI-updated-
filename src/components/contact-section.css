@@ -186,12 +186,13 @@
 .de-contact input:not(.de-contact-honeypot),
 .de-contact textarea{
     font-family:"Montserrat",sans-serif;
-    font-size:15px;
+    font-size:16px;
     color:#0d152b;
     background:#ffffff;
     border:1px solid #E2E8F0;
     border-radius:8px;
     padding:14px 16px;
+    min-height:48px;
     width:100%;
     transition:border-color .2s ease;
 }
@@ -240,7 +241,7 @@
 
 .de-contact button[type="submit"]{
     width:100%;
-    min-height:42px;
+    min-height:48px;
     padding:12px 30px;
     border:none;
     border-radius:999px;
@@ -378,6 +379,13 @@
         gap:16px;
     }
 
+    .de-contact input:not(.de-contact-honeypot),
+    .de-contact textarea,
+    .de-contact button[type="submit"]{
+        min-height:48px;
+        font-size:16px;
+    }
+
     .de-contact-right{
         width:100%;
     }
@@ -393,8 +401,8 @@
     }
 
     .de-contact-feature-icon{
-        width:40px;
-        height:40px;
+        width:48px;
+        height:48px;
         border-radius:10px;
     }
 

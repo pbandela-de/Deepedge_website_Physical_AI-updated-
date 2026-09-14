@@ -3,7 +3,7 @@ import { siteUrl } from "@/lib/seo";
 import { listPostSlugs } from "@/lib/blog";
 
 const PAGE_SLUGS = [
-  "privacy-policy", "blog", "about-us", "careers", "blog-page-pramod",
+  "privacy-policy", "blog", "about-us", "careers",
   "pricing", "construction-2", "application-form", "mega-menu",
   "manufacturing", "smart-cities", "security-surveillance",
   "media-entertainment", "voice-intelligence",

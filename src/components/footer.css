@@ -62,7 +62,8 @@
 }
 
 .de-footer-col nav a,
-.de-footer-col a {
+.de-footer-col a,
+.de-footer-bottom a {
   color: #94a3b8;
   text-decoration: none;
   font-size: 14px;
@@ -70,7 +71,8 @@
 }
 
 .de-footer-col nav a:hover,
-.de-footer-col a:hover {
+.de-footer-col a:hover,
+.de-footer-bottom a:hover {
   color: #fff;
 }
 
@@ -206,8 +208,8 @@
   }
 
   .de-footer-social a {
-    width: 36px;
-    height: 36px;
+    width: 44px;
+    height: 44px;
     font-size: 15px;
   }
 
@@ -252,8 +254,8 @@
   }
 
   .de-footer-social a {
-    width: 34px;
-    height: 34px;
+    width: 44px;
+    height: 44px;
     font-size: 14px;
   }
 

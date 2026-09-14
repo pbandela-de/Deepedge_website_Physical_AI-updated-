@@ -1,8 +1,8 @@
 ---
 title: "Garbage In, Garbage Out: The Importance of High-Quality Data Labeling"
-description: "Why accurate, consistent annotation is the foundation of reliable AI.\n\nIn the world of AI, it\u2019s easy to get excited about complex model architectures ..."
-category: "Edge AI"
-author: "deAIlabs Team"
+description: "Why accurate, consistent annotation is the foundation of reliable AI."
+category: "Data Engineering"
+author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/07/photo-1677442136019-21780ecad995.webp"
 ---
 
@@ -40,7 +40,7 @@ To minimize individual bias and error, have multiple annotators label the same s
 
 ### The Right Tools for the Job
 
-A good labeling tool can dramatically increase efficiency and accuracy. Our platform at deAIlabs integrates AI-powered features like auto-labeling to assist human annotators, significantly speeding up the process while maintaining high quality.
+A good labeling tool can dramatically increase efficiency and accuracy. Our platform at DeepEdge integrates AI-powered features like auto-labeling to assist human annotators, significantly speeding up the process while maintaining high quality.
 
 
 ## High-Quality Labeling is a Continuous Process

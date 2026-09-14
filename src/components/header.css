@@ -31,12 +31,36 @@
   align-items: center;
   text-decoration: none;
   flex: 0 0 auto;
+  background: transparent;
+  border-radius: 4px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.de-header-logo:focus,
+.de-header-logo:hover,
+.de-header-logo:active {
+  background: transparent;
+  box-shadow: none;
+}
+
+.de-header-logo:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.de-header-logo:focus-visible {
+  outline: 2px solid var(--de-blue);
+  outline-offset: 4px;
+  background: transparent;
+  box-shadow: none;
 }
 
 .de-header-logo img {
   height: 36px;
   width: auto;
   display: block;
+  background: transparent;
+  outline: none;
+  box-shadow: none;
 }
 
 .de-header-nav {
@@ -110,10 +134,14 @@
 .de-hamburger {
   display: none;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   gap: 5px;
   background: none;
   border: none;
   cursor: pointer;
+  min-width: 48px;
+  min-height: 48px;
   padding: 8px;
   margin-left: auto;
 }
@@ -245,6 +273,9 @@
     font-weight: 700;
     color: #111827;
     text-decoration: none;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
     padding: 12px 8px;
     border-bottom: 1px solid #f1f5f9;
   }

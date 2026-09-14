@@ -338,5 +338,6 @@
 
   .cs-tab {
     flex: 1 1 calc(50% - 10px);
+    min-height: 48px;
   }
 }

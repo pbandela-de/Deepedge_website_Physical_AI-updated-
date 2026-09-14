@@ -32,6 +32,10 @@ const nextConfig: NextConfig = {
         "/blog-post-page",
         "/blog/the-future-is-at-the-edge-why-on-device-ai-is-the-next-big-leap/"
       ),
+      ...moved(
+        "/blog-page-pramod",
+        "/blog/object-tracking-and-re-identification-in-the-wild/"
+      ),
       ...moved("/case-study-new-design", "/case-study-2/"),
       ...posts.flatMap((s) => moved(`/${s}`, `/blog/${s}/`)),
     ];

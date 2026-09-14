@@ -1,8 +1,8 @@
 ---
 title: "From Academia to Industry: Building a Career in Machine Learning"
-description: "Insights and practical advice for students and researchers making the transition from theoretical research to impactful, real-world AI solutions.\n\nMan..."
-category: "Edge AI"
-author: "deAIlabs Team"
+description: "Insights and practical advice for students and researchers making the transition from theoretical research to impactful, real-world AI solutions."
+category: "Machine Learning"
+author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/07/photo-1555066931-4365d14bab8c.webp"
 ---
 

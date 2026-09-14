@@ -3,17 +3,26 @@
 .de-hero-slider {
   position: relative;
   width: 100%;
-  /* Header is in-flow (solid white). Fill the remaining viewport — no
-     max-height, or the partners strip peeks in on tall Chrome/Brave windows. */
+  /* Fill remaining viewport. Do not follow vh with a dvh override in the
+     same rule — a 0 dvh (some headless/engine cases) would collapse the hero
+     and skip Trusted Partners. Do not use a px min-height larger than the
+     leftover viewport or the video bleeds into partners. */
   height: calc(100vh - var(--de-header-height, 80px));
-  height: calc(100dvh - var(--de-header-height, 80px));
-  min-height: 620px;
+  min-height: calc(100vh - var(--de-header-height, 80px));
   overflow: hidden;
   background: #050617;
-  font-family: "Montserrat", sans-serif;
+  font-family: var(--de-font-sans, "Montserrat", sans-serif);
+}
+
+@supports (height: 100dvh) {
+  .de-hero-slider {
+    height: calc(100dvh - var(--de-header-height, 80px));
+    min-height: calc(100dvh - var(--de-header-height, 80px));
+  }
 }
 
 .de-hero-slider .swiper,
+.de-hero-slider .swiper-wrapper,
 .de-hero-slider .swiper-slide {
   width: 100%;
   height: 100%;
@@ -99,10 +108,10 @@
 .de-hero-content h2 {
   margin: 0 0 13px;
   color: #ffffff;
-  font-size: clamp(38px, 3.35vw, 54px);
+  font-size: clamp(28px, 3.35vw, 54px);
   line-height: 1.12;
   font-weight: 400;
-  letter-spacing: -1.1px;
+  letter-spacing: -0.03em;
   max-width: 900px;
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
@@ -111,11 +120,16 @@
   margin: 0 0 22px;
   color: rgba(255, 255, 255, 0.85);
   font-size: 15px;
-  line-height: 1.62;
+  line-height: 1.7;
   font-weight: 300;
   letter-spacing: 0.2px;
   max-width: 920px;
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+
+.de-hero-tab {
+  min-width: 44px;
+  min-height: 44px;
 }
 
 .de-hero-cta {
@@ -165,10 +179,11 @@
 .de-hero-tab {
   position: relative;
   display: block;
-  width: 24px;
-  height: 25px;
+  width: 44px;
+  min-height: 32px;
+  height: 32px;
   margin: 0;
-  padding: 0 0 0 23px;
+  padding: 3px 0 4px 23px;
   cursor: pointer;
   background: transparent;
   border: 0;
@@ -218,11 +233,12 @@
   }
 
   .de-hero-content h2 {
-    font-size: 38px;
+    font-size: clamp(28px, 4vw, 38px);
   }
 
   .de-hero-content p {
-    font-size: 13px;
+    font-size: 15px;
+    line-height: 1.65;
   }
 
   .de-hero-rail {
@@ -233,11 +249,20 @@
 @media (max-width: 767px) {
   .de-hero-slider {
     height: calc(100vh - var(--de-header-height, 70px));
-    height: calc(100svh - var(--de-header-height, 70px));
-    height: calc(100dvh - var(--de-header-height, 70px));
-    min-height: 620px;
+    min-height: calc(100vh - var(--de-header-height, 70px));
   }
+}
 
+@supports (height: 100dvh) {
+  @media (max-width: 767px) {
+    .de-hero-slider {
+      height: calc(100dvh - var(--de-header-height, 70px));
+      min-height: calc(100dvh - var(--de-header-height, 70px));
+    }
+  }
+}
+
+@media (max-width: 767px) {
   .de-hero-overlay {
     background: linear-gradient(
       90deg,
@@ -256,48 +281,46 @@
   }
 
   .de-hero-content {
-    left: 20px;
-    right: 52px;
+    left: 16px;
+    right: 16px;
     width: auto;
     transform: none;
-    bottom: 96px;
+    bottom: 72px;
     max-width: none;
   }
 
   .de-hero-content h2 {
-    font-size: 28px;
-    line-height: 1.15;
+    font-size: clamp(22px, 6.4vw, 26px);
+    line-height: 1.18;
+    letter-spacing: -0.03em;
     margin-bottom: 10px;
+    overflow-wrap: break-word;
   }
 
   .de-hero-content p {
-    font-size: 12px;
-    line-height: 1.55;
+    font-size: 15px;
+    line-height: 1.65;
     margin-bottom: 17px;
   }
 
   .de-hero-cta {
-    min-height: 42px;
-    padding: 12px 30px;
+    min-height: 48px;
+    padding: 14px 28px;
     font-size: 14px;
   }
 
   .de-hero-rail {
-    right: 20px;
+    right: 8px;
   }
 }
 
 @media (max-width: 480px) {
-  .de-hero-slider {
-    min-height: 590px;
-  }
-
   .de-hero-content {
-    left: 17px;
-    right: 46px;
+    left: 16px;
+    right: 48px;
     width: auto;
     transform: none;
-    bottom: 88px;
+    bottom: 72px;
   }
 
   .de-hero-content h2 {
@@ -305,8 +328,8 @@
   }
 
   .de-hero-content p {
-    font-size: 11px;
-    line-height: 1.52;
+    font-size: 15px;
+    line-height: 1.65;
   }
 }
 
@@ -326,19 +349,19 @@
   }
 
   .de-hero-content h2 {
-    font-size: 22px;
+    font-size: clamp(22px, 4.2vh, 28px);
     margin-bottom: 6px;
   }
 
   .de-hero-content p {
-    font-size: 11.5px;
-    line-height: 1.45;
+    font-size: 15px;
+    line-height: 1.55;
     margin-bottom: 10px;
   }
 
   .de-hero-cta {
-    min-height: 42px;
-    padding: 12px 30px;
+    min-height: 48px;
+    padding: 12px 24px;
   }
 }
 

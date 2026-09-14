@@ -1,8 +1,8 @@
 ---
 title: "Beyond the Visual: How Audio AI is Enabling Predictive Maintenance"
-description: "How acoustic intelligence can detect machine failures before they become costly downtime.\n\nOn a bustling factory floor, the visual signs of a problem\u2014..."
-category: "Edge AI"
-author: "deAIlabs Team"
+description: "How acoustic intelligence can detect machine failures before they become costly downtime."
+category: "Audio AI"
+author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/07/16964.jpg"
 ---
 

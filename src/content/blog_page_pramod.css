@@ -1,6 +1,16 @@
 
+/* HUD tokens and chrome stay inside .de-page. Site footer / contact must not inherit. */
+footer.de-footer,
+footer.de-footer .de-footer-inner,
+#contact-form,
+.de-contact {
+  /* revert any accidental HUD cascade; component CSS owns these */
+  font-family: "Montserrat", sans-serif;
+}
 
-:root{
+
+
+.de-page{
   --feed:#0B131E;
   --feed-2:#111D2C;
   --feed-line:#22344A;
@@ -2329,12 +2339,12 @@
   }
 }
 
-.de-footer{
+.de-page .de-hud-footer{
   background:var(--paper);
   border-top:1px solid var(--line);
 }
 
-.de-footer-inner{
+.de-page .de-hud-footer-inner{
   padding:28px 0 40px;
   text-align:center;
   font-family:var(--mono);
@@ -2345,7 +2355,7 @@
 
 
 
-:root{
+.de-page{
 
   --feed:#0B131E;
 
@@ -5914,7 +5924,7 @@
 }
 
 
-.de-footer{
+.de-page .de-hud-footer{
 
   background:var(--paper);
 
@@ -5922,7 +5932,7 @@
 
 }
 
-.de-footer-inner{
+.de-page .de-hud-footer-inner{
 
   padding:28px 0 40px;
 

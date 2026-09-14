@@ -3,17 +3,24 @@
 .de-partners {
   background: var(--de-surface-card);
   font-family: "Montserrat", sans-serif;
+  margin-top: 0;
 }
 
 .de-partners-inner {
-  max-width: 1140px;
+  display: block;
+  width: 100%;
+  /* Match .de-header-inner: 1140px content + 24px gutters = 1188px */
+  max-width: 1188px;
   margin: 0 auto;
   padding: 36px 24px 48px;
   overflow: hidden;
+  box-sizing: border-box;
+  text-align: left;
 }
 
 .de-partners-eyebrow {
   display: block;
+  width: 100%;
   margin: 0 0 20px;
   padding: 0;
   color: #316ff7;
@@ -23,6 +30,9 @@
   font-weight: 700;
   letter-spacing: 2.5px;
   text-transform: uppercase;
+  text-align: left;
+  white-space: nowrap;
+  transform: none;
 }
 
 .de-partner-slide {
@@ -42,9 +52,25 @@
   display: block;
 }
 
+@media (min-width: 1024px) {
+  .de-partners-inner {
+    width: 100%;
+    max-width: 1188px;
+    padding: 36px 24px 48px;
+  }
+
+  .de-partners-eyebrow {
+    display: block;
+    width: 100%;
+    letter-spacing: 2.5px;
+    text-align: left;
+    transform: none;
+  }
+}
+
 @media (max-width: 767px) {
   .de-partners-inner {
-    padding: 24px 16px 30px;
+    padding: 24px 20px 30px;
   }
 
   .de-partner-slide {
