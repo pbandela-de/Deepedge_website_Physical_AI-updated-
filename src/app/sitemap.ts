@@ -4,14 +4,13 @@ import { listPostSlugs } from "@/lib/blog";
 
 const PAGE_SLUGS = [
   "privacy-policy", "blog", "about-us", "careers",
-  "pricing", "construction-2", "application-form", "mega-menu",
+  "pricing", "construction-2", "application-form",
   "manufacturing", "smart-cities", "security-surveillance",
   "media-entertainment", "voice-intelligence",
   "industrial-acoustic-monitoring", "predictive-analytics",
   "enterprise-ai-agents", "train", "terms-conditions", "deploy", "label",
-  "evaluate", "data", "2356-2", "new-design", "design2", "cookie-policy",
-  "device-farm", "market", "case-study-2", "design-backup", "case-study-3",
-  "case-study-new-design",
+  "evaluate", "data", "cookie-policy",
+  "device-farm", "market", "case-study-2", "case-study-3",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

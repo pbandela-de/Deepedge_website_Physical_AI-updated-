@@ -1,4 +1,3 @@
-import { NextResponse } from "next/server";
 import {
   applicationSchema,
   MAX_RESUME_BYTES,
@@ -7,18 +6,22 @@ import {
 import { sendMail } from "@/lib/mailer";
 import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { logRequest } from "@/lib/logger";
+import { apiJson } from "@/lib/api-response";
 
 export async function POST(req: Request) {
   const started = Date.now();
   const ip = clientIp(req);
-  const finish = (status: number, body: unknown) => {
+  const finish = (
+    status: number,
+    body: Parameters<typeof apiJson>[1]
+  ) => {
     logRequest({
       route: "POST /api/application",
       ip,
       status,
       ms: Date.now() - started,
     });
-    return NextResponse.json(body, { status });
+    return apiJson(status, body);
   };
 
   const rl = rateLimit(`application:${ip}`, 3, 60_000);
@@ -119,9 +122,9 @@ export async function POST(req: Request) {
       ms: Date.now() - started,
       error: err instanceof Error ? err.message : "mail failed",
     });
-    return NextResponse.json(
-      { ok: false, error: "Could not submit your application. Please try again later." },
-      { status: 500 }
-    );
+    return apiJson(500, {
+      ok: false,
+      error: "Could not submit your application. Please try again later.",
+    });
   }
 }

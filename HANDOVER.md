@@ -1,8 +1,10 @@
 # DeepEdge.ai — WordPress → Next.js Migration (Agent Handover)
 
 > Progress: ~88%. Site live in Docker on :3102. Owner reviews each change.
-> **SESSION STARTUP:** Every new session MUST read this file, `AGENTS.md`, `docs/page-section-inventory.csv`,
-> and scan `.agents/skills/` before making any changes.
+> **SESSION STARTUP:** Every new session MUST read this file, `AGENTS.md`, `docs/ARCHITECTURE.md`,
+> `docs/page-section-inventory.csv`, and scan `.agents/skills/` before making any changes.
+>
+> Humans: `README.md` is the runbook (dev, Docker, env, health). `docs/ARCHITECTURE.md` is the data flow.
 
 ## 1. Objective
 
@@ -141,7 +143,7 @@ deepedge-react/
 |---|------|--------|--------|
 | 1 | SMTP credentials | Real form email delivery | Dev-log mode |
 | 2 | `train`/`label` base64 blobs | Extract to separate files | ~2MB wasted in data |
-| 3 | `case-study-new-design` placeholder | Fill with real content | Empty in handover |
+| 3 | Case study dumps `/case-study-2/`, `/case-study-3/` | Real case studies | `/case-study-new-design/` redirects to `/case-study-2/` |
 | 4 | Mobile QA pass | Screenshot verification | Hero readability pending |
 | 5 | Production domain | `NEXT_PUBLIC_SITE_URL`, DNS, WP retirement | Not started |
 | 6 | Widget 3/4/5 HTML wrappers | Clean `<html>/<body>` tags | Like Widget 2 cleanup |
@@ -424,4 +426,4 @@ Status is from current files (not a live click-through). **Changed** means React
 | Legal Terms `/terms-conditions/` | Hero, numbered terms sections | Leftover dump | `terms_conditions.data.ts`. |
 | Contact (layout) | `#contact-form` two-column info + form on every route | Changed | `ContactSection.tsx` + `contact-section.css` in `layout.tsx`. `/contact/` redirects to `/#contact-form`. No standalone contact page. |
 
-Unused dump routes still in the app tree (`/2356-2`, `/design-backup`, `/design2`, `/new-design`, `/mega-menu`, `/blog-page-pramod`, `/blog-post-page`, `/case-study-2`, `/case-study-3`, `/case-study-new-design`) are leftover Elementor pages; several redirect in `next.config.ts`.
+Prototype dump **pages** (`/2356-2`, `/design-backup`, `/design2`, `/new-design`, `/mega-menu`, `/blog-page-pramod`, `/blog-post-page`, `/case-study-new-design`) were removed from `src/app`; `next.config.ts` still redirects those URLs. `/case-study-2/` and `/case-study-3/` remain as dumps.

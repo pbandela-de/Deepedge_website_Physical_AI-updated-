@@ -5,11 +5,6 @@
 export interface PageSeo { title: string; description: string; ogImage: string }
 
 export const PAGE_SEO: Record<string, PageSeo> = {
-  '2356-2': {
-    title: "2356",
-    description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
-    ogImage: "/images/unsplash/photo-1551288049-bebda4e38f71.jpg",
-  },
   'about-us': {
     title: "About Us",
     description: "From a conceptual whitepaper to a global infrastructure, our journey has been defined by a relentless focus on solving the hardest problems at the",
@@ -23,16 +18,6 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   'blog': {
     title: "Insights from the Edge",
     description: "Explore Edge AI, computer vision, and intelligent systems analysis from the DeepEdge team.",
-    ogImage: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif",
-  },
-  'blog-page-pramod': {
-    title: "Object Tracking and Re-Identification in the Wild",
-    description: "From high-speed hit detection in a gaming arena to 3-pixel drones in wartime infrared feeds — how we engineer tracking systems that hold their identity",
-    ogImage: "/wp-content/uploads/2026/08/Gaming-arena.jpg",
-  },
-  'blog-post-page': {
-    title: "The Future is at the Edge: Why On-Device AI is the Next Big Leap",
-    description: "Why Edge AI is moving intelligence onto devices instead of relying only on the cloud.",
     ogImage: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif",
   },
   'careers': {
@@ -49,11 +34,6 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Case Study",
     description: "Turning field imagery into actionable intelligence with computer",
     ogImage: "/wp-content/uploads/2026/08/raw-field-data.png",
-  },
-  'case-study-new-design': {
-    title: "Case Study New Design",
-    description: "DeepEdge.ai — edge AI platform for vision, audio and time-series intelligence.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'construction-2': {
     title: "Construction",
@@ -76,16 +56,6 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description: "DeepEdge AI streamlines the deployment of AI models across cloud, edge, embedded, and on-premise environments. Package, optimize, version, monitor, and",
     ogImage: "/images/unsplash/photo-1558494949-ef010cbdcc31.jpg",
   },
-  'design-backup': {
-    title: "Design Backup",
-    description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
-  },
-  'design2': {
-    title: "Design2",
-    description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
-  },
   'device-farm': {
     title: "Device Farm",
     description: "Collect, organize, annotate, validate, and version visual datasets from one unified",
@@ -100,11 +70,6 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Evaluate",
     description: "Validate, Benchmark, and Optimize AI Models with Complete",
     ogImage: "/images/unsplash/photo-1496181133206-80ce9b88a853.jpg",
-  },
-  'home-aug': {
-    title: "Home Aug",
-    description: "Transform images and video into actionable intelligence with an end-to-end computer vision platform. From data preparation to edge ML pipeline",
-    ogImage: "/images/unsplash/photo-1551288049-bebda4e38f71.jpg",
   },
   'industrial-acoustic-monitoring': {
     title: "Industrial Acoustic Monitoring",
@@ -128,16 +93,6 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   'media-entertainment': {
     title: "Media & Entertainment",
-    description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
-  },
-  'mega-menu': {
-    title: "Mega Menu",
-    description: "DeepEdge.ai — edge AI platform for vision, audio and time-series intelligence.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
-  },
-  'new-design': {
-    title: "Design1",
     description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },

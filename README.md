@@ -1,56 +1,75 @@
-# DeepEdge.ai — WordPress → Next.js Migration
+# DeepEdge.ai — WordPress → Next.js
 
-35-page WordPress/Elementor site rebuilt as a Next.js 16 + TypeScript app.
+Marketing site (Next.js 16, TypeScript). Content pages are migrated Elementor HTML rendered through `WidgetPage`. Blog posts are markdown.
 
-## Quick Start
+## Quick start
 
 ```bash
+cd deepedge-react
+cp .env.example .env   # optional; forms work without SMTP
 npm install
-npm run dev          # localhost:3000
+npm run dev -- -p 3011
 ```
 
-## Docker (canonical preview)
+Open http://localhost:3011
+
+Health: `GET http://localhost:3011/api/health/` → `{ "ok": true, "service": "deepedge-web" }`
+
+## Commands
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Next.js dev server (default :3000) |
+| `npm run dev -- -p 3011` | Same, port used in local QA |
+| `npm run lint` | ESLint |
+| `npm run build` | Production build (`output: "standalone"`) |
+| `npm start` | Serve the production build |
+
+There is **no test suite** in `package.json` yet.
+
+## Environment
+
+See `.env.example`.
+
+| Variable | Role |
+|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL for sitemap and Open Graph |
+| `MAIL_TO` | Inbox for contact and job applications |
+| `MAIL_FROM` | From address (falls back to `SMTP_USER`) |
+| `SMTP_HOST` | If empty, submissions are logged and the API returns `dev: true` |
+| `SMTP_PORT` | Default `587` |
+| `SMTP_SECURE` | `true` for TLS-on-connect |
+| `SMTP_USER` / `SMTP_PASS` | SMTP auth |
+
+Never commit a filled `.env`.
+
+## Docker
 
 ```bash
 docker build -t deepedge-web .
 docker run -d -p 3102:3102 --env-file .env --name deepedge-web deepedge-web
+curl -s http://localhost:3102/api/health/
 ```
 
-## Project Structure
+Image listens on **3102** (`Dockerfile` `PORT=3102`).
+
+## Layout
 
 ```
-src/app/page.tsx                     # Home: HeroSlider → PartnersStrip → WidgetPage
-src/app/layout.tsx                   # Header, HashNav, RouteFade, Contact, Footer
-src/app/<slug>/page.tsx              # 34 content routes
-src/app/blog/[slug]/page.tsx         # 6 markdown blog posts
-src/components/HeroSlider.tsx        # 7-slide video hero (local videos)
-src/components/WidgetPage.tsx        # Migrated widgets + initMigratedTabs
-src/content/home_aug.data.ts         # Home page widgets (7) + scripts (6)
-src/content/home_aug.css             # Home page styles
-src/content/platform-rhythm.css      # Shared inner-page 1140/72px rhythm
-src/lib/scrollToHash.ts              # PLATFORM hash after client navigations
+src/app/            routes, layout, api/contact, api/application, api/health
+src/components/     Header, Footer, ContactSection, WidgetPage, hero
+src/content/        migrated page HTML + CSS
+src/lib/            mailer, validation, rate-limit, blog, hash nav
+content/blog/       markdown posts
+public/             static assets
 ```
 
-## Key Details
+## Docs
 
-- **Font:** Montserrat only (300–800)
-- **Container:** 1140px max-width, 24px gutters
-- **Page background:** `#F7F9FB`
-- **Brand blue:** `#316FF7`
-- **Logo:** `/deepedge-logo.png` (local, 36px header)
-- **Media:** all local in `public/` (~37MB), 720p videos
-- **Backend:** `/api/contact/` + `/api/application/` (Zod + Nodemailer, SMTP not configured)
+- `docs/ARCHITECTURE.md` — request path, forms, blog, assets
+- `HANDOVER.md` — design rules, nav map, page checklist (agents)
+- `docs/INVENTORY.md` — live page inventory
 
-## Remaining Work
+## Brand
 
-1. SMTP credentials for real form email
-2. Extract 2MB base64 blobs in `train`/`label` pages
-3. Clean up remaining `<html>/<body>` wrappers in widgets 3/4/5
-4. Mobile QA pass
-5. Production domain setup
-
-## See Also
-
-- `HANDOVER.md` — agent handover, recent rebuild notes, and navigation map (header/footer/page CTAs)
-- `docs/INVENTORY.md` — 35-page inventory
-- `design-tokens.json` — design system tokens
+Montserrat; content max-width 1140px + 24px gutters; page `#F7F9FB`; CONNECT `#316FF7`. No emoji pictographs (Font Awesome / SVG).

@@ -1,21 +1,15 @@
 Route,Page Name,Type,Data File,CSS File,Widgets,Sections/IDs,Has Scripts,HTML Wrapper,Extra Components,Status,Notes
 /,Homepage,Custom + WidgetPage,home_aug.data.ts,home_aug.css,9,"platform-intro, hero-slider, industries, process, advantage, cta, customer-success, blog-carousel",Yes,No,"HeroSlider, PartnersStrip, ContactSection, Footer",Complete,Custom components + WidgetPage; supplement removed
-/2356-2,2356 2,WidgetPage,2356_2.data.ts,-,1,"videoModal, modalDemoPlay, pmProcess, inlineDemoProgress, roiPerEngineer, roiHoursOut, inlineDemoPlay, roiEngineersOut",Yes,Yes,,Built,Needs HTML/body cleanup
 /about-us,About Us,WidgetPage,about_us.data.ts,-,1,deHorizontalHistory,Yes,Yes,,Built,Needs HTML/body cleanup
 /application-form,Application Form,WidgetPage + ApplicationFormBridge,application_form.data.ts,-,1,"linkedin, portfolio, deSelectedFile, deFormMessage, phone, deJobApplication, coverNote, lastName",Yes,Yes,ApplicationFormBridge,Built,Needs HTML/body cleanup
 /blog,Blog,WidgetPage,blog.data.ts,-,1,(1 widget(s)),Yes,No,,Built,
-/blog-page-pramod,Blog Page Pramod,WidgetPage,blog_page_pramod.data.ts,-,1,"road-ahead, demos, case-2, case-1, demo, solutions, intro, challenges",Yes,No,,Built,
-/blog-post-page,Blog Post Page,WidgetPage,blog_post_page.data.ts,-,1,(1 widget(s)),No,No,,Built,
 /careers,Careers,WidgetPage,careers.data.ts,-,1,(1 widget(s)),Yes,No,,Built,
 /case-study-2,Case Study 2,WidgetPage,case_study_2.data.ts,-,1,"de03RoiEngineersOut, featured-case, de03RoiGain, de03RoiAnnual, de03RoiHours, de03DemoProgress, de03RoiHoursOut, de03RoiSaved",Yes,No,,Built,
 /case-study-3,Case Study 3,WidgetPage,case_study_3.data.ts,-,1,(1 widget(s)),Yes,No,,Built,
-/case-study-new-design,Case Study New Design,WidgetPage,case_study_new_design.data.ts,-,1,(1 widget(s)),No,No,,Built,
 /construction-2,Construction 2,WidgetPage,construction_2.data.ts,-,1,pmProcess,Yes,Yes,,Built,Needs HTML/body cleanup
 /cookie-policy,Cookie Policy,WidgetPage,cookie_policy.data.ts,-,1,"cookie-9, cookie-6, cookie-10, cookie-8, cookie-2, cookie-5, cookie-11, cookie-3",Yes,No,,Built,
 /data,Data,WidgetPage,data.data.ts,-,1,dePlatformImage,Yes,No,,Built,
 /deploy,Deploy,WidgetPage,deploy.data.ts,-,1,dePlatformImage,Yes,No,,Built,
-/design-backup,Design Backup,WidgetPage,design_backup.data.ts,-,1,pmProcess,Yes,Yes,,Built,Needs HTML/body cleanup
-/design2,Design2,WidgetPage,design2.data.ts,-,1,pmProcess,Yes,Yes,,Built,Needs HTML/body cleanup
 /device-farm,Device Farm,WidgetPage,device_farm.data.ts,-,1,"showcase, features",Yes,Yes,,Built,Needs HTML/body cleanup
 /enterprise-ai-agents,Enterprise Ai Agents,WidgetPage,enterprise_ai_agents.data.ts,-,1,"pmProcess, uniformProcess",Yes,No,,Built,
 /evaluate,Evaluate,WidgetPage,evaluate.data.ts,-,1,dePlatformImage,Yes,No,,Built,
@@ -24,8 +18,6 @@ Route,Page Name,Type,Data File,CSS File,Widgets,Sections/IDs,Has Scripts,HTML Wr
 /manufacturing,Manufacturing,WidgetPage,manufacturing.data.ts,-,1,"pmProcess, uniformProcess",Yes,No,,Built,
 /market,Market,WidgetPage,market.data.ts,-,1,market-explore,Yes,No,,Built,
 /media-entertainment,Media Entertainment,WidgetPage,media_entertainment.data.ts,-,1,"pmProcess, uniformProcess",Yes,No,,Built,
-/mega-menu,Mega Menu,WidgetPage,mega_menu.data.ts,-,1,"timeseries, vision, agentic, audio",Yes,No,,Built,
-/new-design,New Design,WidgetPage,new_design.data.ts,-,1,pmProcess,Yes,Yes,,Built,Needs HTML/body cleanup
 /predictive-analytics,Predictive Analytics,WidgetPage,predictive_analytics.data.ts,-,1,"pmProcess, uniformProcess",Yes,No,,Built,
 /pricing,Pricing,WidgetPage,pricing.data.ts,-,1,(1 widget(s)),Yes,No,,Built,
 /privacy-policy,Privacy Policy,WidgetPage,privacy_policy.data.ts,-,1,"privacy-5, privacy-6, privacy-7, privacy-8, privacy-14, privacy-9, privacy-10, privacy-12",Yes,No,,Built,
