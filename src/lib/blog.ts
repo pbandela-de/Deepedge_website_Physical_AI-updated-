@@ -221,6 +221,34 @@ export function listPosts(): BlogPost[] {
     .filter((p): p is BlogPost => p !== null);
 }
 
+/** Blog listing order: featured article, then Recent Articles. */
+const BLOG_INDEX_ORDER = [
+  "the-future-is-at-the-edge-why-on-device-ai-is-the-next-big-leap",
+  "the-challenge-of-time-tackling-common-pitfalls-in-time-series-forecasting",
+  "from-academia-to-industry-building-a-career-in-machine-learning",
+  "beyond-the-visual-how-audio-ai-is-enabling-predictive-maintenance",
+  "garbage-in-garbage-out-the-importance-of-high-quality-data-labeling",
+  "5-techniques-for-optimizing-computer-vision-models-for-edge-devices",
+  "object-tracking-and-re-identification-in-the-wild",
+  "person-tracking-across-multiple-cameras",
+] as const;
+
+export function listIndexPosts(): BlogPost[] {
+  const bySlug = new Map(listPosts().map((post) => [post.slug, post]));
+  const seen = new Set<string>();
+  const ordered: BlogPost[] = [];
+  for (const slug of BLOG_INDEX_ORDER) {
+    const post = bySlug.get(slug);
+    if (!post) continue;
+    ordered.push(post);
+    seen.add(slug);
+  }
+  for (const post of bySlug.values()) {
+    if (!seen.has(post.slug)) ordered.push(post);
+  }
+  return ordered;
+}
+
 export function getPost(slug: string): BlogPost | null {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
   return readPost(slug);

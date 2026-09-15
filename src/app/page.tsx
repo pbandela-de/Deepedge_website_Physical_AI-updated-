@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import WidgetPage from "@/components/WidgetPage";
 import HeroSlider from "@/components/HeroSliderClient";
 import PartnersStrip from "@/components/PartnersStripClient";
+import PostCarousel from "@/components/PostCarousel";
 import { data } from "@/content/home_aug.data";
+import { listIndexPosts } from "@/lib/blog";
 import "@/content/home_aug.css";
 
 export const metadata: Metadata = {
@@ -24,14 +26,24 @@ export default function Home() {
   // platform section stays first below it, then the partners strip.
   const rest = {
     ...data,
-    widgets: data.widgets.slice(1),
-    scripts: data.scripts.slice(1),
+    widgets: data.widgets.slice(1).filter((html) => !html.includes("de-post-carousel")),
+    scripts: data.scripts.slice(1).map((code) =>
+      code.includes("querySelectorAll('.de-post-carousel')") ? "" : code
+    ),
   };
+  const posts = listIndexPosts().map(({ slug, title, description, category, cover }) => ({
+    slug,
+    title,
+    description,
+    category,
+    cover,
+  }));
   return (
     <>
       <HeroSlider />
       <PartnersStrip />
       <WidgetPage data={rest} />
+      <PostCarousel posts={posts} />
     </>
   );
 }
