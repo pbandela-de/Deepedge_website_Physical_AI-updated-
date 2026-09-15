@@ -1,3 +1,293 @@
 import type { MigratedPageData } from "@/components/WidgetPage";
 
-export const data: MigratedPageData = {"widgets": ["<section class=\"de-career-hero\">\n    <div class=\"de-career-hero-inner\">\n        <h2>Shape the Future of Intelligence</h2>\n        <p>Join a passionate team of engineers and researchers who are pushing the boundaries of technology. We're looking for talented, motivated individuals to help us make our vision a reality.</p>\n        <a href=\"#open-positions\" class=\"de-hero-cta\">See Open Roles</a>\n    </div>\n</section>", "<section class=\"de-career-why\">\n\n    <div class=\"de-career-why-inner\">\n\n\n        \n\n        <div class=\"de-career-why-heading\">\n\n            <h2>\n                Why Join DeepEdge AI?\n            </h2>\n\n            <p>\n                We're building the platform that powers the world's most advanced AI.\n                Here's what makes working here different.\n            </p>\n\n        </div>\n\n\n        \n\n        <div class=\"de-career-why-grid\">\n\n\n            \n\n            <article class=\"de-career-why-item\">\n\n                <div class=\"de-career-why-icon\">\n\n                    \n                    <svg\n                        viewBox=\"0 0 24 24\"\n                        aria-hidden=\"true\"\n                    >\n                        <path d=\"M14.5 5.5c2.2-2.2 4.8-2.5 6-2.5 0 1.2-.3 3.8-2.5 6l-5.5 5.5-4-4 6-5z\"/>\n                        <circle cx=\"16\" cy=\"7.5\" r=\"1.5\"/>\n                        <path d=\"M8.5 10.5 5 11l-2 2 5 1\"/>\n                        <path d=\"M12.5 14.5 12 18l-2 2-1-5\"/>\n                        <path d=\"M6.5 17.5c-1.2.2-2.3.8-3 1.5.7.1 1.8 0 2.7-.5.9-.5 1.5-1.3 1.8-2.2\"/>\n                    </svg>\n\n                </div>\n\n                <h3>\n                    Work on Frontier AI\n                </h3>\n\n                <p>\n                    Tackle meaningful problems with real-world impact at massive scale.\n                </p>\n\n            </article>\n\n\n            \n\n            <article class=\"de-career-why-item\">\n\n                <div class=\"de-career-why-icon\">\n\n                    \n                    <svg\n                        viewBox=\"0 0 24 24\"\n                        aria-hidden=\"true\"\n                    >\n                        <circle cx=\"12\" cy=\"8\" r=\"3\"/>\n                        <path d=\"M7 20v-2.2A5 5 0 0 1 12 13a5 5 0 0 1 5 4.8V20\"/>\n                        <path d=\"M9 20h6\"/>\n                        <path d=\"M12 4V2\"/>\n                    </svg>\n\n                </div>\n\n                <h3>\n                    Ownership & Impact\n                </h3>\n\n                <p>\n                    Every voice matters. Take ownership, move fast, and see your work ship.\n                </p>\n\n            </article>\n\n\n            \n\n            <article class=\"de-career-why-item\">\n\n                <div class=\"de-career-why-icon\">\n\n                    \n                    <svg\n                        viewBox=\"0 0 24 24\"\n                        aria-hidden=\"true\"\n                    >\n                        <path d=\"M6 18 18 6\"/>\n                        <path d=\"M11 6h7v7\"/>\n                    </svg>\n\n                </div>\n\n                <h3>\n                    Research to Production\n                </h3>\n\n                <p>\n                    Operate at the intersection of cutting-edge research and production systems.\n                </p>\n\n            </article>\n\n\n            \n\n            <article class=\"de-career-why-item\">\n\n                <div class=\"de-career-why-icon\">\n\n                    \n                    <svg\n                        viewBox=\"0 0 24 24\"\n                        aria-hidden=\"true\"\n                    >\n                        <path d=\"m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.9L12 3z\"/>\n                    </svg>\n\n                </div>\n\n                <h3>\n                    Small, High-Agency Team\n                </h3>\n\n                <p>\n                    Collaborate with exceptional people in a culture of trust and transparency.\n                </p>\n\n            </article>\n\n\n        </div>\n\n    </div>\n\n</section>", "<section class=\"de-benefits\">\n\n    <div class=\"de-benefits-inner\">\n\n\n        \n\n        <div class=\"de-benefits-heading\">\n\n            <h2>\n                Why You'll Love Working Here\n            </h2>\n\n            <p>\n                We invest in our team’s well-being and professional growth with a comprehensive benefits package designed to support a healthy and rewarding life.\n            </p>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-benefits-grid\">\n\n\n            \n\n            <article class=\"de-benefit-card\">\n\n                <div class=\"de-benefit-card-header\">\n\n                    <div class=\"de-benefit-icon\">\n\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n                            <path d=\"M12 3 16 8l-4 5-4-5 4-5z\"/>\n                            <path d=\"M12 13v8\"/>\n                            <path d=\"M8.5 17.5 12 21l3.5-3.5\"/>\n                        </svg>\n\n                    </div>\n\n                    <h3>\n                        Professional Growth\n                    </h3>\n\n                </div>\n\n\n                <div class=\"de-benefit-list\">\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Continued Education\n                            </h4>\n\n                            <p>\n                                Tuition support and learning stipends\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Paper Submissions\n                            </h4>\n\n                            <p>\n                                Conference support and research time\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Patent Bonus\n                            </h4>\n\n                            <p>\n                                Incentives for innovation and IP\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                </div>\n\n            </article>\n\n\n\n            \n\n            <article class=\"de-benefit-card\">\n\n                <div class=\"de-benefit-card-header\">\n\n                    <div class=\"de-benefit-icon\">\n\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n                            <path d=\"M12 2v20\"/>\n                            <path d=\"M17 6.5c-1-1-2.5-1.5-4.5-1.5-2.5 0-4 1.2-4 3 0 4 8.5 2 8.5 6 0 1.8-1.6 3-4.5 3-2.2 0-4-.7-5.2-1.8\"/>\n                        </svg>\n\n                    </div>\n\n                    <h3>\n                        Financial\n                    </h3>\n\n                </div>\n\n\n                <div class=\"de-benefit-list\">\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Competitive Pay\n                            </h4>\n\n                            <p>\n                                Top-of-market compensation\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Stock Options\n                            </h4>\n\n                            <p>\n                                Equity ownership for every employee\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                401(k) Match\n                            </h4>\n\n                            <p>\n                                We match your retirement savings\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                </div>\n\n            </article>\n\n\n\n            \n\n            <article class=\"de-benefit-card\">\n\n                <div class=\"de-benefit-card-header\">\n\n                    <div class=\"de-benefit-icon\">\n\n                        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n                            <path d=\"M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6z\"/>\n                        </svg>\n\n                    </div>\n\n                    <h3>\n                        Health & Lifestyle\n                    </h3>\n\n                </div>\n\n\n                <div class=\"de-benefit-list\">\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Health Insurance\n                            </h4>\n\n                            <p>\n                                Comprehensive medical, dental, vision\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Free Food & Snacks\n                            </h4>\n\n                            <p>\n                                Fully stocked kitchen, always\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                    <div class=\"de-benefit-item\">\n\n                        <div class=\"de-benefit-check\">\n                            ✓\n                        </div>\n\n                        <div class=\"de-benefit-copy\">\n\n                            <h4>\n                                Generous Vacation\n                            </h4>\n\n                            <p>\n                                Recharge and take time off\n                            </p>\n\n                        </div>\n\n                    </div>\n\n\n                </div>\n\n            </article>\n\n\n        </div>\n\n    </div>\n\n</section>", "<section class=\"de-career-openings\" id=\"open-positions\">\n    <div class=\"de-career-openings-inner\">\n        <div class=\"de-career-openings-heading\">\n            <h2>LIFE AT DEEPEDGE</h2>\n            <p>We believe exceptional products come from small teams of curious people who care deeply about solving difficult problems well.</p>\n            <h2>Current Openings</h2>\n            <p>Find your place on our team. We're looking for passionate individuals to help us build the future of AI.</p>\n        </div>\n        <div class=\"de-career-jobs\">\n            <article class=\"de-career-job\">\n                <h3>Lead Frontend Engineer</h3>\n                <p>Engineering · Pleasanton, CA</p>\n                <a href=\"/application-form/\" class=\"de-cta-button\">Apply Now</a>\n            </article>\n            <article class=\"de-career-job\">\n                <h3>Software Engineer</h3>\n                <p>Engineering · Pleasanton, CA</p>\n                <a href=\"/application-form/\" class=\"de-cta-button\">Apply Now</a>\n            </article>\n        </div>\n    </div>\n</section>"], "scripts": [], "supplement": ""};
+export const data: MigratedPageData = {
+  widgets: [
+    `<section class="de-career-hero">
+    <div class="de-career-hero-inner">
+        <div class="de-career-hero-grid">
+            <div class="de-career-hero-copy">
+                <h2>Shape the Future of Intelligence</h2>
+                <p>Join a passionate team of engineers and researchers who are pushing the boundaries of technology. We're looking for talented, motivated individuals to help us make our vision a reality.</p>
+                <a href="#open-positions" class="de-hero-cta">See Open Roles</a>
+            </div>
+            <div class="de-career-hero-media">
+                <img src="/images/unsplash/photo-1522071820081-009f0129c71c.jpg" alt="" width="720" height="540" fetchpriority="high" />
+            </div>
+        </div>
+    </div>
+</section>`,
+    `<section class="de-career-why">
+    <div class="de-career-why-inner">
+        <div class="de-career-why-heading">
+            <h2>
+                Why Join DeepEdge AI?
+            </h2>
+            <p>
+                We're building the platform that powers the world's most advanced AI.
+                Here's what makes working here different.
+            </p>
+        </div>
+        <div class="de-career-why-photo">
+            <img src="/images/unsplash/photo-1461749280684-dccba630e2f6.jpg" alt="" width="1140" height="280" loading="lazy" />
+        </div>
+        <div class="de-career-why-grid">
+            <article class="de-career-why-item">
+                <div class="de-career-why-icon">
+                    <i class="fas fa-rocket" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Work on Frontier AI
+                </h3>
+                <p>
+                    Tackle meaningful problems with real-world impact at massive scale.
+                </p>
+            </article>
+            <article class="de-career-why-item">
+                <div class="de-career-why-icon">
+                    <i class="fas fa-user" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Ownership & Impact
+                </h3>
+                <p>
+                    Every voice matters. Take ownership, move fast, and see your work ship.
+                </p>
+            </article>
+            <article class="de-career-why-item">
+                <div class="de-career-why-icon">
+                    <i class="fas fa-arrow-up-right" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Research to Production
+                </h3>
+                <p>
+                    Operate at the intersection of cutting-edge research and production systems.
+                </p>
+            </article>
+            <article class="de-career-why-item">
+                <div class="de-career-why-icon">
+                    <i class="fas fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Small, High-Agency Team
+                </h3>
+                <p>
+                    Collaborate with exceptional people in a culture of trust and transparency.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>`,
+    `<section class="de-benefits">
+    <div class="de-benefits-inner">
+        <div class="de-benefits-heading">
+            <h2>
+                Why You'll Love Working Here
+            </h2>
+            <p>
+                We invest in our team’s well-being and professional growth with a comprehensive benefits package designed to support a healthy and rewarding life.
+            </p>
+        </div>
+        <div class="de-benefits-grid">
+            <article class="de-benefit-card">
+                <div class="de-benefit-photo">
+                    <img src="/images/unsplash/photo-1516321318423-f06f85e504b3.jpg" alt="" width="400" height="160" loading="lazy" />
+                </div>
+                <div class="de-benefit-card-header">
+                    <div class="de-benefit-icon">
+                        <i class="fas fa-chart-line" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Professional Growth
+                    </h3>
+                </div>
+                <div class="de-benefit-list">
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Continued Education
+                            </h4>
+                            <p>
+                                Tuition support and learning stipends
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Paper Submissions
+                            </h4>
+                            <p>
+                                Conference support and research time
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Patent Bonus
+                            </h4>
+                            <p>
+                                Incentives for innovation and IP
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="de-benefit-card">
+                <div class="de-benefit-photo">
+                    <img src="/images/unsplash/photo-1486406146926-c627a92ad1ab.jpg" alt="" width="400" height="160" loading="lazy" />
+                </div>
+                <div class="de-benefit-card-header">
+                    <div class="de-benefit-icon">
+                        <i class="fas fa-dollar-sign" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Financial
+                    </h3>
+                </div>
+                <div class="de-benefit-list">
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Competitive Pay
+                            </h4>
+                            <p>
+                                Top-of-market compensation
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Stock Options
+                            </h4>
+                            <p>
+                                Equity ownership for every employee
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                401(k) Match
+                            </h4>
+                            <p>
+                                We match your retirement savings
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="de-benefit-card">
+                <div class="de-benefit-photo">
+                    <img src="/images/unsplash/photo-1558494949-ef010cbdcc31.jpg" alt="" width="400" height="160" loading="lazy" />
+                </div>
+                <div class="de-benefit-card-header">
+                    <div class="de-benefit-icon">
+                        <i class="fas fa-heart" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Health & Lifestyle
+                    </h3>
+                </div>
+                <div class="de-benefit-list">
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Health Insurance
+                            </h4>
+                            <p>
+                                Comprehensive medical, dental, vision
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Free Food & Snacks
+                            </h4>
+                            <p>
+                                Fully stocked kitchen, always
+                            </p>
+                        </div>
+                    </div>
+                    <div class="de-benefit-item">
+                        <div class="de-benefit-check">
+                            ✓
+                        </div>
+                        <div class="de-benefit-copy">
+                            <h4>
+                                Generous Vacation
+                            </h4>
+                            <p>
+                                Recharge and take time off
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>`,
+    `<section class="de-career-openings" id="open-positions">
+    <div class="de-career-openings-inner">
+        <div class="de-career-openings-heading">
+            <h2>LIFE AT DEEPEDGE</h2>
+            <p>We believe exceptional products come from small teams of curious people who care deeply about solving difficult problems well.</p>
+            <h2>Current Openings</h2>
+            <p>Find your place on our team. We're looking for passionate individuals to help us build the future of AI.</p>
+        </div>
+        <div class="de-career-openings-layout">
+            <div class="de-career-mosaic" aria-hidden="true">
+                <img src="/images/unsplash/photo-1520919971261-fe0be1461d0b.jpg" alt="" width="560" height="360" loading="lazy" />
+                <img src="/images/unsplash/photo-1496181133206-80ce9b88a853.jpg" alt="" width="270" height="170" loading="lazy" />
+                <img src="/images/unsplash/photo-1477959858617-67f85cf4f1df.jpg" alt="" width="270" height="170" loading="lazy" />
+            </div>
+            <div class="de-career-jobs">
+                <article class="de-career-job">
+                    <div class="de-career-job-meta">
+                        <h3>Lead Frontend Engineer</h3>
+                        <p>Engineering · Pleasanton, CA</p>
+                    </div>
+                    <a href="/application-form/" class="de-cta-button">Apply Now</a>
+                </article>
+                <article class="de-career-job">
+                    <div class="de-career-job-meta">
+                        <h3>Software Engineer</h3>
+                        <p>Engineering · Pleasanton, CA</p>
+                    </div>
+                    <a href="/application-form/" class="de-cta-button">Apply Now</a>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>`,
+  ],
+  scripts: [],
+  supplement: "",
+};

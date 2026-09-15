@@ -17,12 +17,9 @@
     --dark:#111827;
     --body:#475569;
 
-    /* BLUE USED ONLY FOR ICONS */
-    --icon-color:#111827;
-
-    /* NEUTRAL ICON BACKGROUND */
-    --icon-bg:#F1F3F7;
-    --icon-bg-hover:#E9EDF3;
+    --icon-color:var(--de-icon-well-color, #316FF7);
+    --icon-bg:var(--de-icon-well-bg, #eef4ff);
+    --icon-bg-hover:var(--de-icon-well-bg, #eef4ff);
 
     width:100vw;
     max-width:100vw;
@@ -64,9 +61,23 @@
 
     max-width:760px;
 
-    margin:0 auto 52px;
+    margin:0 auto 32px;
 
     text-align:center;
+}
+
+.de-career-why-photo{
+    margin:0 0 40px;
+    overflow:hidden;
+    border-radius:14px;
+    background:#E8EEF4;
+}
+
+.de-career-why-photo img{
+    display:block;
+    width:100%;
+    height:220px;
+    object-fit:cover;
 }
 
 
@@ -149,8 +160,8 @@
 
 .de-career-why-icon{
 
-    width:48px;
-    height:48px;
+    width:var(--de-icon-well, 40px);
+    height:var(--de-icon-well, 40px);
 
     margin-bottom:20px;
 
@@ -159,13 +170,13 @@
     align-items:center;
     justify-content:center;
 
-    border-radius:12px;
+    border:1px solid var(--de-icon-well-border, #d8e5ff);
+    border-radius:var(--de-icon-well-radius, 9px);
 
-    /* NEUTRAL BACKGROUND */
     background:var(--icon-bg);
 
-    /* BLUE APPLIES ONLY TO ICON */
     color:var(--icon-color);
+    font-size:var(--de-icon-well-fa, 16px);
 
     transition:
         transform .25s ease,
@@ -173,26 +184,10 @@
         box-shadow .25s ease;
 }
 
-
-/* =========================================================
-   SVG ICONS
-========================================================= */
-
-.de-career-why-icon svg{
-
-    display:block;
-
-    width:20px;
-    height:20px;
-
-    fill:none;
-
-    stroke:currentColor;
-
-    stroke-width:1.7;
-
-    stroke-linecap:round;
-    stroke-linejoin:round;
+.de-career-why-icon i{
+    font-size:var(--de-icon-well-fa, 16px);
+    line-height:1;
+    color:inherit;
 }
 
 
@@ -337,7 +332,7 @@
         display:grid;
 
         grid-template-columns:
-            48px
+            40px
             minmax(0,1fr);
 
         column-gap:16px;
@@ -423,7 +418,7 @@
     --card:#FFFFFF;
     --border:#D9E0E8;
 
-    --icon-bg:#F3F4F8;
+    --icon-bg:var(--de-icon-well-bg, #eef4ff);
 
     width:100vw;
     max-width:100vw;
@@ -433,7 +428,7 @@
 
     padding:30px 0 76px;
 
-    background:var(--background);
+    background:#FFFFFF;
 
     font-family:"Montserrat",sans-serif;
 
@@ -540,7 +535,9 @@
 
     min-height:300px;
 
-    padding:26px 26px 28px;
+    padding:0 0 28px;
+
+    overflow:hidden;
 
     border:1px solid var(--border);
 
@@ -550,6 +547,25 @@
 
     box-shadow:
         0 7px 20px rgba(15,23,42,.04);
+}
+
+.de-benefit-photo{
+    height:148px;
+    margin:0 0 22px;
+    background:#E8EEF4;
+}
+
+.de-benefit-photo img{
+    display:block;
+    width:100%;
+    height:148px;
+    object-fit:cover;
+}
+
+.de-benefit-card-header,
+.de-benefit-list{
+    padding-left:26px;
+    padding-right:26px;
 }
 
 
@@ -575,44 +591,29 @@
 
 .de-benefit-icon{
 
-    width:44px;
-    height:44px;
+    width:var(--de-icon-well, 40px);
+    height:var(--de-icon-well, 40px);
 
-    flex:0 0 44px;
+    flex:0 0 var(--de-icon-well, 40px);
 
     display:flex;
 
     align-items:center;
     justify-content:center;
 
-    border-radius:11px;
+    border:1px solid var(--de-icon-well-border, #d8e5ff);
+    border-radius:var(--de-icon-well-radius, 9px);
 
     background:var(--icon-bg);
 
-    /* ONE COLOR ONLY */
-    color:var(--blue);
+    color:var(--de-icon-well-color, var(--blue));
+    font-size:var(--de-icon-well-fa, 16px);
 }
 
-
-/* =========================================================
-   ICON SVG
-========================================================= */
-
-.de-benefit-icon svg{
-
-    display:block;
-
-    width:20px;
-    height:20px;
-
-    fill:none;
-
-    stroke:currentColor;
-
-    stroke-width:1.8;
-
-    stroke-linecap:round;
-    stroke-linejoin:round;
+.de-benefit-icon i{
+    font-size:var(--de-icon-well-fa, 16px);
+    line-height:1;
+    color:inherit;
 }
 
 
@@ -754,7 +755,7 @@
 
     .de-benefits{
 
-        padding:52x 0 64px;
+        padding:52px 0 64px;
     }
 
 
@@ -818,7 +819,7 @@
 
     .de-benefit-card{
 
-        padding:24px 20px;
+        padding:0 0 24px;
 
         border-radius:12px;
     }
@@ -876,7 +877,8 @@
     max-width:100vw;
     margin-left:calc(50% - 50vw);
     margin-right:calc(50% - 50vw);
-    padding:88px 0 40px;
+    padding:88px 0 48px;
+    background:#FFFFFF;
     font-family:"Montserrat",sans-serif;
     color:var(--dark);
 }
@@ -888,7 +890,14 @@
     margin:0 auto;
 }
 
-.de-career-hero-inner h2{
+.de-career-hero-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,0.92fr);
+    gap:48px;
+    align-items:center;
+}
+
+.de-career-hero-copy h2{
     margin:0 0 16px;
     max-width:18ch;
     font-size:42px;
@@ -897,7 +906,7 @@
     letter-spacing:-1.1px;
 }
 
-.de-career-hero-inner p{
+.de-career-hero-copy p{
     max-width:640px;
     margin:0 0 28px;
     font-size:16px;
@@ -906,8 +915,24 @@
     color:var(--body);
 }
 
-.de-career-hero-inner .de-hero-cta{
+.de-career-hero-copy .de-hero-cta{
     white-space:nowrap;
+}
+
+.de-career-hero-media{
+    overflow:hidden;
+    border-radius:16px;
+    background:#E8EEF4;
+    min-height:280px;
+}
+
+.de-career-hero-media img{
+    display:block;
+    width:100%;
+    height:100%;
+    min-height:280px;
+    max-height:420px;
+    object-fit:cover;
 }
 
 
@@ -931,7 +956,8 @@
     max-width:100vw;
     margin-left:calc(50% - 50vw);
     margin-right:calc(50% - 50vw);
-    padding:24px 0 76px;
+    padding:56px 0 76px;
+    background:#F7F9FB;
     font-family:"Montserrat",sans-serif;
     color:var(--dark);
 }
@@ -940,6 +966,34 @@
     max-width:760px;
     margin:0 auto 42px;
     text-align:center;
+}
+
+.de-career-openings-layout{
+    display:grid;
+    grid-template-columns:minmax(0,0.92fr) minmax(0,1.08fr);
+    gap:36px;
+    align-items:stretch;
+}
+
+.de-career-mosaic{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:220px 128px;
+    gap:12px;
+    align-self:start;
+}
+
+.de-career-mosaic img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:14px;
+    background:#E8EEF4;
+}
+
+.de-career-mosaic img:first-child{
+    grid-column:1 / -1;
 }
 
 .de-career-openings-heading h2{
@@ -974,6 +1028,11 @@
     border-radius:16px;
 }
 
+.de-career-job-meta{
+    min-width:0;
+    flex:1 1 220px;
+}
+
 .de-career-job h3{
     margin:0;
     font-size:18px;
@@ -982,15 +1041,56 @@
 
 .de-career-job p{
     margin:4px 0 0;
-    width:100%;
     font-size:13px;
     font-weight:500;
     color:var(--body);
 }
 
+@media(max-width:900px){
+    .de-career-hero-grid,
+    .de-career-openings-layout{
+        grid-template-columns:1fr;
+        gap:28px;
+    }
+
+    .de-career-hero-copy{
+        display:contents;
+    }
+
+    .de-career-hero-copy h2{
+        order:1;
+    }
+
+    .de-career-hero-copy p{
+        order:2;
+    }
+
+    .de-career-hero-media{
+        order:3;
+    }
+
+    .de-career-hero-copy .de-hero-cta{
+        order:4;
+        justify-self:start;
+    }
+
+    .de-career-hero-media img{
+        max-height:280px;
+        min-height:220px;
+    }
+
+    .de-career-why-photo img{
+        height:180px;
+    }
+
+    .de-career-mosaic{
+        grid-template-rows:200px 120px;
+    }
+}
+
 @media(max-width:768px){
     .de-career-hero{
-        padding:72px 0 28px;
+        padding:72px 0 32px;
     }
 
     .de-career-hero-inner,
@@ -998,7 +1098,7 @@
         width:calc(100% - 32px);
     }
 
-    .de-career-hero-inner h2{
+    .de-career-hero-copy h2{
         font-size:32px;
         line-height:1.2;
     }
@@ -1006,11 +1106,21 @@
     .de-career-job{
         padding:20px;
     }
+
+    .de-benefit-card-header,
+    .de-benefit-list{
+        padding-left:20px;
+        padding-right:20px;
+    }
 }
 
 @media(max-width:480px){
     .de-career-hero-inner,
     .de-career-openings-inner{
         width:calc(100% - 28px);
+    }
+
+    .de-career-why-photo img{
+        height:140px;
     }
 }

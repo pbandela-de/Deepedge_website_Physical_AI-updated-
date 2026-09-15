@@ -1138,15 +1138,17 @@
 
 .de-about-photo-body i{
   display:inline-flex;
-  width:48px;
-  height:48px;
+  width:var(--de-icon-well, 40px);
+  height:var(--de-icon-well, 40px);
   margin-bottom:12px;
   align-items:center;
   justify-content:center;
-  border-radius:12px;
-  background:var(--blue);
-  font-size:24px;
-  color:#fff;
+  border:1px solid var(--de-icon-well-border, #d8e5ff);
+  border-radius:var(--de-icon-well-radius, 9px);
+  background:var(--de-icon-well-bg, #eef4ff);
+  font-size:var(--de-icon-well-fa, 16px);
+  line-height:1;
+  color:var(--de-icon-well-color, #316FF7);
 }
 
 .de-about-photo-body h3{
@@ -1193,15 +1195,17 @@
 
 .de-about-value i{
   display:inline-flex;
-  width:44px;
-  height:44px;
+  width:var(--de-icon-well, 40px);
+  height:var(--de-icon-well, 40px);
   margin-bottom:12px;
   align-items:center;
   justify-content:center;
-  border-radius:10px;
-  background:var(--blue);
-  font-size:20px;
-  color:#fff;
+  border:1px solid var(--de-icon-well-border, #d8e5ff);
+  border-radius:var(--de-icon-well-radius, 9px);
+  background:var(--de-icon-well-bg, #eef4ff);
+  font-size:var(--de-icon-well-fa, 16px);
+  line-height:1;
+  color:var(--de-icon-well-color, #316FF7);
 }
 
 .de-about-value h3{
@@ -1344,8 +1348,17 @@
 }
 
 .de-about-perks i{
-  font-size:20px;
-  color:rgba(0,0,0,.6);
+  display:inline-flex;
+  width:var(--de-icon-well, 40px);
+  height:var(--de-icon-well, 40px);
+  align-items:center;
+  justify-content:center;
+  border:1px solid var(--de-icon-well-border, #d8e5ff);
+  border-radius:var(--de-icon-well-radius, 9px);
+  background:var(--de-icon-well-bg, #eef4ff);
+  font-size:var(--de-icon-well-fa, 16px);
+  line-height:1;
+  color:var(--de-icon-well-color, #316FF7);
 }
 
 @media(max-width:1000px){

@@ -15,7 +15,7 @@ export const data: MigratedPageData = {
       <article class="de-about-photo-card de-about-photo-mission">
         <div class="de-about-photo-overlay"></div>
         <div class="de-about-photo-body">
-          <i class="far fa-dot-circle" aria-hidden="true"></i>
+          <i class="fas fa-dot-circle" aria-hidden="true"></i>
           <h3>Our Mission</h3>
           <p>To democratize high-performance AI by providing an integrated platform that simplifies the entire MLOps lifecycle—making deep learning accessible on any hardware, anywhere.</p>
         </div>
@@ -23,7 +23,7 @@ export const data: MigratedPageData = {
       <article class="de-about-photo-card de-about-photo-vision">
         <div class="de-about-photo-overlay"></div>
         <div class="de-about-photo-body">
-          <i class="far fa-eye" aria-hidden="true"></i>
+          <i class="fas fa-eye" aria-hidden="true"></i>
           <h3>Our Vision</h3>
           <p>To create a world where intelligence is ubiquitous and seamless, embedded into the fabric of our daily lives to enhance safety, efficiency, and human potential.</p>
         </div>
@@ -135,7 +135,7 @@ export const data: MigratedPageData = {
         <p>We don't just follow trends; we define them. Our research team explores the boundaries of neural architecture to find the impossible.</p>
       </article>
       <article class="de-about-value">
-        <i class="far fa-handshake" aria-hidden="true"></i>
+        <i class="fas fa-handshake" aria-hidden="true"></i>
         <h3>Unified Collaboration</h3>
         <p>The best ideas are forged through open dialogue. We treat our clients as partners, building shared success through technical transparency.</p>
       </article>
@@ -203,7 +203,7 @@ export const data: MigratedPageData = {
     </p>
     <div class="de-about-cta-row">
       <a class="de-button-primary" href="/careers/">Explore Opportunities <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      <a class="de-about-cta-ghost" href="/#contact-form">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
+      <a class="de-about-cta-ghost" href="/application-form/">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
     </div>
     <ul class="de-about-perks">
       <li><i class="fas fa-globe" aria-hidden="true"></i> Global Remote</li>
