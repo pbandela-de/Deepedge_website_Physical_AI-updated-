@@ -80,7 +80,7 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
               : ""
           }${page.pill}</span>
           <h1>${page.titleHtml}</h1>
-          <a href="/#contact-form" class="de-btn de-btn-primary">Request Technical Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="#contact-form" class="de-btn de-btn-primary">Request Technical Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>

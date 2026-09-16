@@ -65,7 +65,7 @@ export default function Footer() {
               <Link href="/about-us/">About Us</Link>
               <Link href="/blog/">Blog</Link>
               <Link href="/careers/">Careers</Link>
-              <Link href="/#contact-form" onClick={scrollToContact}>Contact Us</Link>
+              <Link href="#contact-form" onClick={scrollToContact}>Contact Us</Link>
             </nav>
           </div>
 

@@ -281,6 +281,38 @@
   background-color: revert;
 }
 
+.de-platform-page .de-life {
+  min-width: 0;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px 8px;
+}
+
+.de-platform-page .de-life-item {
+  min-width: 0;
+}
+
+.de-platform-page .de-life-card {
+  width: 100%;
+  max-width: 148px;
+  box-sizing: border-box;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.de-platform-page .de-life-card strong {
+  display: block;
+  white-space: normal;
+  overflow-wrap: break-word;
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+}
+
+@media (max-width: 1000px) {
+  .de-platform-page .de-life:before {
+    display: none;
+  }
+}
+
 @media (max-width: 767px) {
   .de-platform-page .de-subtitle,
   .de-platform-page .mp-subtitle,

@@ -250,7 +250,7 @@
 
 @media (max-width: 900px) {
   .de-header-nav,
-  .de-header-connect {
+  .de-header-inner > .de-header-connect {
     display: none;
   }
 
@@ -270,7 +270,8 @@
     padding: 12px 16px 24px;
   }
 
-  .de-mobile-menu > a {
+  .de-mobile-menu > a,
+  .de-mobile-accordion {
     font-size: 16px;
     font-weight: 700;
     color: #111827;
@@ -282,7 +283,38 @@
     border-bottom: 1px solid #f1f5f9;
   }
 
+  .de-mobile-accordion {
+    width: 100%;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    justify-content: space-between;
+  }
+
+  .de-mobile-menu > a.de-header-connect {
+    display: inline-flex;
+    align-self: flex-start;
+    margin: 12px 8px 0;
+    min-height: 42px;
+    padding: 12px 30px;
+    border-bottom: none;
+    color: var(--de-surface-card);
+    background: var(--de-blue);
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+  }
+
+  .de-mobile-menu > a.de-header-connect:hover {
+    background: #2459d6;
+  }
+
   .de-mobile-mega {
-    padding-top: 12px;
+    padding: 8px 0 12px;
+    min-width: 0;
+    overflow-x: hidden;
   }
 }

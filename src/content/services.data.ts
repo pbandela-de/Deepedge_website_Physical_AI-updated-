@@ -13,8 +13,8 @@ export const servicesEngineering: MigratedPageData = {
                 <p class="de-hero-copy">DeepEdge provides end-to-end AI development and engineering services for teams that need more than an off-the-shelf model. We design, develop, train, optimize and deploy AI systems across data, computer vision, edge hardware and production environments.</p>
                 <p class="de-hero-copy">From proof of concept to production deployment, our engineers work with your team to build AI systems around your data, performance requirements and operational constraints.</p>
                 <div class="de-hero-buttons">
-                    <a href="/#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
-                    <a href="/#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
+                    <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
+                    <a href="#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
                 </div>
             </div>
             <div class="de-window-wrap">
@@ -357,7 +357,7 @@ export const servicesEngineering: MigratedPageData = {
             <h2>Start With the Hardest Constraint</h2>
             <p>Have a difficult AI problem? Whether the constraint is data, accuracy, hardware, latency, model performance or deployment, tell us what is blocking production. We'll assess the problem and determine whether custom AI engineering is the right approach.</p>
             <div class="de-final-buttons">
-                <a href="/#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
+                <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
             </div>
         </div>
     </div>
@@ -380,8 +380,8 @@ export const servicesAnnotation: MigratedPageData = {
                 <p class="de-hero-kicker">Managed human-in-the-loop annotation services for high-quality AI training data</p>
                 <p class="de-hero-copy">DeepEdge helps AI teams turn raw image, video, audio, LiDAR and multimodal data into reliable, training-ready datasets. Our managed data annotation services follow your taxonomy, guidelines and quality requirements, with human review and measurable quality controls built into the delivery process.</p>
                 <div class="de-hero-buttons">
-                    <a href="/#contact-form" class="de-btn de-btn-primary">Discuss Your Dataset</a>
-                    <a href="/#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
+                    <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your Dataset</a>
+                    <a href="#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
                 </div>
             </div>
             <div class="de-window-wrap">
@@ -412,7 +412,7 @@ export const servicesAnnotation: MigratedPageData = {
                 <div class="de-fail-icon" aria-hidden="true"><i class="fas fa-user-check"></i></div>
                 <h3>Managed Data Annotation Services</h3>
                 <p>We annotate your data according to your taxonomy, guidelines and quality requirements, with human-in-the-loop review and quality controls throughout the workflow.</p>
-                <a href="/#contact-form" class="de-btn de-btn-primary">Discuss a Dataset</a>
+                <a href="#contact-form" class="de-btn de-btn-primary">Discuss a Dataset</a>
             </article>
         </div>
     </div>
@@ -618,7 +618,7 @@ export const servicesAnnotation: MigratedPageData = {
             <h2>Start With Your Dataset</h2>
             <p>Have a dataset that needs annotation? Send us your taxonomy and a sample batch. We'll review the requirements, understand the annotation complexity and help determine the right workflow for your project.</p>
             <div class="de-final-buttons">
-                <a href="/#contact-form" class="de-btn de-btn-primary">Discuss Your Dataset</a>
+                <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your Dataset</a>
             </div>
         </div>
     </div>

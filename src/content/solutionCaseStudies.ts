@@ -14,7 +14,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Precision Weed Detection in Agriculture</h3>
             <p>Our advanced computer vision system accurately identifies weeds in crop fields, enabling targeted herbicide application. This precision approach reduces chemical usage by 90% while maintaining crop health, resulting in significant cost savings and environmental benefits for large-scale farming operations.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-2" role="tabpanel" aria-labelledby="cs-tab-2" hidden>
@@ -22,7 +22,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Smart Age Detection for Retail Analytics</h3>
             <p>Our AI-powered age detection system helps retail stores analyze customer demographics in real-time. By distinguishing between different age groups, businesses can optimize product placement, improve customer service, and enhance marketing strategies based on actual foot traffic patterns.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-3" role="tabpanel" aria-labelledby="cs-tab-3" hidden>
@@ -30,7 +30,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Voice-Activated Smart Home Control</h3>
             <p>Our audio AI system enables seamless voice control for smart home devices. With 99.5% accuracy in wake word detection, users can control lighting, temperature, and security systems through natural speech, creating a truly hands-free smart home experience.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-4" role="tabpanel" aria-labelledby="cs-tab-4" hidden>
@@ -38,7 +38,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Autonomous Drone Surveillance System</h3>
             <p>Our advanced drone-based detection system provides real-time surveillance and threat assessment for defense applications. The AI-powered system can identify potential threats, track movements, and provide instant alerts to security personnel, enhancing perimeter protection and situational awareness.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-5" role="tabpanel" aria-labelledby="cs-tab-5" hidden>
@@ -46,7 +46,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Automated Runway Monitoring for Aviation</h3>
             <p>Our computer vision system monitors airport runways in real-time, detecting foreign objects, wildlife, and potential hazards. This automated monitoring system enhances flight safety by providing instant alerts to air traffic control, reducing the risk of runway incidents and improving overall airport operations.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-6" role="tabpanel" aria-labelledby="cs-tab-6" hidden>
@@ -54,7 +54,7 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
           <div class="cs-panel-copy">
             <h3>Intelligent Quality Control in Manufacturing</h3>
             <p>Our AI-powered quality control system automatically detects defects, inconsistencies, and quality issues in manufacturing processes. With 99.8% accuracy, the system reduces manual inspection time by 75% while improving product quality and reducing waste across production lines.</p>
-            <a href="/#contact-form" class="de-btn de-btn-primary">Read More</a>
+            <a href="#contact-form" class="de-btn de-btn-primary">Read More</a>
           </div>
         </div>
       </div>

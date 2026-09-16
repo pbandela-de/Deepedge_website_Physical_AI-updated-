@@ -78,7 +78,7 @@ const SLIDES: HeroSlide[] = [
     description:
       "Every AI journey is unique. Our engineering experts work alongside your team to design, develop, optimize, and deploy custom physical AI infrastructure that aligns with your exact technical requirements and long-term growth.",
     buttonText: "Talk to Our Experts",
-    buttonHref: "/#contact-form",
+    buttonHref: "#contact-form",
     video: "/hero/stage-tailored.mp4",
   },
 ];

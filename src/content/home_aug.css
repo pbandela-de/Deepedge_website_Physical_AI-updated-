@@ -1059,7 +1059,7 @@ html, body{
 
 /* Platform slider only — don't touch video hero height */
 #deHeroSlider{
-    flex:1 1 auto;
+    flex:0 1 auto;
     display:flex;
     flex-direction:column;
     min-height:0;
@@ -1089,7 +1089,7 @@ html, body{
 
     flex-direction:column;
 
-    flex:1 1 auto;
+    flex:0 1 auto;
     min-height:0;
 }
 
@@ -1113,9 +1113,9 @@ html, body{
 
     gap:48px;
 
-    align-items:start;
+    align-items:stretch;
 
-    flex:1 1 auto;
+    flex:0 1 auto;
     min-height:0;
 }
 
@@ -1348,8 +1348,8 @@ html, body{
     position:relative;
 
     width:100%;
-    height:100%;
-    min-height:420px;
+    height:auto;
+    min-height:240px;
 
     margin:0;
     padding:0;
@@ -1366,6 +1366,9 @@ html, body{
 .de-slide-image-wrap img{
 
     display:block;
+
+    position:absolute;
+    inset:0;
 
     width:100%;
     height:100% !important;
@@ -1690,8 +1693,8 @@ html, body{
 
 
     .de-slide-image-wrap{
-        height:100%;
-        min-height:360px;
+        height:auto;
+        min-height:240px;
     }
 
 
@@ -1743,14 +1746,12 @@ html, body{
 
         display:grid;
 
-        grid-template-columns:
-            minmax(0,1fr)
-            minmax(0,1fr);
+        grid-template-columns:1fr;
 
-        gap:16px;
+        gap:20px;
 
         min-height:0;
-        align-items:stretch;
+        align-items:start;
     }
 
 
@@ -1809,7 +1810,7 @@ html, body{
 
         line-height:24px !important;
 
-        min-height:calc(24px * 4);
+        min-height:0;
 
         letter-spacing:0 !important;
 
@@ -1847,8 +1848,10 @@ html, body{
 
         width:100%;
 
-        height:100%;
-        min-height:200px;
+        height:auto;
+        min-height:0;
+        aspect-ratio:16 / 10;
+        max-height:min(38vh, 320px);
     }
 
 
@@ -1862,6 +1865,20 @@ html, body{
 
 @media(max-width:900px){
 
+    #deHeroSlider .de-main-slide{
+        grid-template-columns:1fr;
+        gap:20px;
+        align-items:start;
+    }
+
+    #deHeroSlider .de-slide-image-wrap{
+        height:auto;
+        min-height:0;
+        aspect-ratio:16 / 10;
+        max-height:min(38vh, 340px);
+        align-self:stretch;
+    }
+
     #platform #deHeroSlider .de-slider-nav,
     #deHeroSlider .de-slider-nav{
 
@@ -1871,7 +1888,7 @@ html, body{
 
         align-items:center;
 
-        gap:8px;
+        gap: clamp(6px, 1.6vw, 12px);
 
         width:100%;
         max-width:100%;
@@ -1895,7 +1912,7 @@ html, body{
 
         flex-direction:column;
 
-        align-items:center;
+        align-items:stretch;
         justify-content:center;
 
         gap:0;
@@ -1904,7 +1921,7 @@ html, body{
         min-height:28px !important;
         min-width:0 !important;
 
-        padding:8px 0 !important;
+        padding:10px 0 !important;
     }
 
 
@@ -1925,7 +1942,7 @@ html, body{
         flex:0 0 auto;
 
         width:100%;
-        max-width:28px;
+        max-width:none;
 
         height:3px;
 
@@ -1986,6 +2003,12 @@ html, body{
 @media(max-width:560px){
     .de-main-slide{
         grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    #deHeroSlider .de-slide-image-wrap{
+        aspect-ratio:16 / 10;
+        max-height:min(34vh, 280px);
     }
 }
 
@@ -1996,8 +2019,9 @@ html, body{
     }
 
 
-    .de-slide-image-wrap{
-        min-height:150px;
+    #deHeroSlider .de-slide-image-wrap{
+        min-height:0;
+        max-height:min(30vh, 220px);
     }
 
 }

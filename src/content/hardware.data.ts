@@ -14,7 +14,7 @@ export const hardwarePage: MigratedPageData = {
                 <p class="de-hero-copy">We support hardware-aware workflows across NVIDIA Jetson, Ambarella CVflow, Qualcomm, ARM, Intel, AMD, Edge TPU and cloud GPUs, allowing teams to evaluate performance under real deployment constraints.</p>
                 <div class="de-hero-buttons">
                     <a href="#platforms" class="de-btn de-btn-primary">See Supported Hardware</a>
-                    <a href="/#contact-form" class="de-btn de-btn-white">Request a Benchmark</a>
+                    <a href="#contact-form" class="de-btn de-btn-white">Request a Benchmark</a>
                 </div>
             </div>
             <div class="de-window-wrap">
@@ -70,7 +70,7 @@ export const hardwarePage: MigratedPageData = {
                 <p class="de-garbage-copy">Choosing the right hardware isn't just about peak TOPS. Different platforms behave differently depending on model, input pipeline, workload, power budget and deployment environment. DeepEdge enables real-device benchmarking so teams can compare candidate hardware using consistent evaluation methods.</p>
                 <p class="de-garbage-copy">We don't sell silicon. We evaluate it.</p>
                 <div class="de-hero-buttons de-svc-cta-row de-hw-cta-left">
-                    <a href="/#contact-form" class="de-btn de-btn-primary">Request a Hardware Benchmark</a>
+                    <a href="#contact-form" class="de-btn de-btn-primary">Request a Hardware Benchmark</a>
                 </div>
             </div>
             <div class="de-flow-card">
@@ -246,8 +246,8 @@ export const hardwarePage: MigratedPageData = {
             <h2>Compare Hardware Before You Commit</h2>
             <p>Tell us the model, constraints and candidate platforms. We will help you evaluate on real hardware before you lock the bill of materials.</p>
             <div class="de-final-buttons">
-                <a href="/#contact-form" class="de-btn de-btn-primary">Request a Benchmark</a>
-                <a href="/#contact-form" class="de-btn de-btn-white">Talk to a Hardware Engineer</a>
+                <a href="#contact-form" class="de-btn de-btn-primary">Request a Benchmark</a>
+                <a href="#contact-form" class="de-btn de-btn-white">Talk to a Hardware Engineer</a>
             </div>
         </div>
     </div>

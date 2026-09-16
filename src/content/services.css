@@ -53,12 +53,21 @@
 .de-svc-choice-grid .de-fail-card .de-btn,
 .de-cap-grid .de-cap-card .de-btn {
   margin-top: 20px;
-  align-self: flex-start;
+  align-self: stretch;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  white-space: normal;
+  height: auto !important;
+  line-height: 1.25 !important;
+  padding: 12px 16px !important;
+  text-align: center;
 }
 
 .de-cap-grid .de-cap-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .de-cap-icon.de-svc-num {
@@ -155,20 +164,6 @@
   line-height: 1;
 }
 
-.de-platform-page .de-life-section-system .de-life {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-}
-
-@media (max-width: 1000px) {
-  .de-platform-page .de-life-section-system .de-life {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .de-platform-page .de-life-section-system .de-life:before {
-    display: none;
-  }
-}
-
 .de-hw-runtime-title {
   margin-top: 48px;
 }
@@ -189,9 +184,5 @@
   .de-svc-choice-grid,
   .de-need-list {
     grid-template-columns: 1fr;
-  }
-
-  .de-platform-page .de-life-section-system .de-life {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

@@ -33,6 +33,7 @@ export default function Header() {
   const [resourceOpen, setResourceOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSolutionsOpen, setMobileSolutionsOpen] = useState(false);
   const closeTimer = useRef<number | null>(null);
 
   // Accordion + tab state. Delegate from the header so listeners survive
@@ -124,6 +125,7 @@ export default function Header() {
     setResourceOpen(false);
     setAboutOpen(false);
     setMobileOpen(false);
+    setMobileSolutionsOpen(false);
   };
 
   const scrollToPlatform = (e: React.MouseEvent) => {
@@ -262,7 +264,7 @@ export default function Header() {
           </div>
         </nav>
 
-        <Link href="/#contact-form" className="de-header-connect" onClick={scrollToContact}>
+        <Link href="#contact-form" className="de-header-connect" onClick={scrollToContact}>
           CONNECT
         </Link>
 
@@ -298,6 +300,27 @@ export default function Header() {
 
       {mobileOpen && (
         <div className="de-mobile-menu">
+          <button
+            type="button"
+            className="de-mobile-accordion"
+            aria-expanded={mobileSolutionsOpen}
+            onClick={() => setMobileSolutionsOpen((v) => !v)}
+          >
+            Solutions
+            <span className="de-caret" aria-hidden="true">
+              <i className={`fa-solid fa-chevron-${mobileSolutionsOpen ? "up" : "down"}`} />
+            </span>
+          </button>
+          {mobileSolutionsOpen ? (
+            <div
+              className="de-mobile-mega"
+              onClick={(e) => {
+                const a = (e.target as HTMLElement).closest("a");
+                if (a) closeAll();
+              }}
+              dangerouslySetInnerHTML={{ __html: megaPanelMobileHtml }}
+            />
+          ) : null}
           <Link href="/#platform" onClick={(e) => { scrollToPlatform(e); }}>
             Platform
           </Link>
@@ -313,17 +336,13 @@ export default function Header() {
           <Link href="/careers/" onClick={closeAll}>
             Careers
           </Link>
-          <Link href="/#contact-form" onClick={scrollToContact}>
+          <Link
+            href="#contact-form"
+            className="de-header-connect"
+            onClick={scrollToContact}
+          >
             CONNECT
           </Link>
-          <div
-            className="de-mobile-mega"
-            onClick={(e) => {
-              const a = (e.target as HTMLElement).closest("a");
-              if (a) closeAll();
-            }}
-            dangerouslySetInnerHTML={{ __html: megaPanelMobileHtml }}
-          />
         </div>
       )}
     </header>

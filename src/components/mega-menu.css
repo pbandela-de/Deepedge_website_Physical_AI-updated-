@@ -710,3 +710,57 @@ a.deepedge-mm-main-tab:visited {
     text-decoration: none !important;
 }
 
+/* Hamburger: stack pane + tabs so 900px tablet columns never clip. */
+.de-mobile-mega .deepedge-mm-mega {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+    box-shadow: none;
+}
+
+.de-mobile-mega .deepedge-mm-mega-left {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    overflow: visible;
+    padding: 12px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.de-mobile-mega .deepedge-mm-main-tab {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 10px 8px;
+    white-space: normal;
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: left;
+}
+
+.de-mobile-mega .deepedge-mm-main-tab.deepedge-mm-is-active::before {
+    display: none;
+}
+
+.de-mobile-mega .deepedge-mm-mega-content {
+    padding: 8px 10px 12px;
+}
+
+.de-mobile-mega .deepedge-mm-industry-grid,
+.de-mobile-mega .deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+    padding-left: 8px;
+    padding-right: 4px;
+}
+
+.de-mobile-mega .deepedge-mm-category.deepedge-mm-is-open .deepedge-mm-industry-grid {
+    padding-bottom: 12px;
+}
+
+.de-mobile-mega .deepedge-mm-industry-grid.deepedge-mm-industry-grid--pane {
+    padding: 8px 4px 4px;
+}
+
