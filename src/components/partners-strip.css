@@ -18,12 +18,14 @@
   text-align: left;
 }
 
-.de-partners-eyebrow {
+/* Match .de-platform-eyebrow (12px uppercase label, not the platform H2). */
+#trusted-partners-heading.de-partners-title {
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
   margin: 0 0 20px;
   padding: 0;
-  color: #316ff7;
+  color: #316FF7;
   font-family: "Montserrat", sans-serif;
   font-size: 12px;
   line-height: 1;
@@ -31,8 +33,25 @@
   letter-spacing: 2.5px;
   text-transform: uppercase;
   text-align: left;
-  white-space: nowrap;
-  transform: none;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.de-partners-dek {
+  margin: 0 0 20px;
+  padding: 0;
+  color: #5d6677;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.de-partners-dek strong {
+  font-weight: 700;
+  color: inherit;
 }
 
 .de-partner-slide {
@@ -40,12 +59,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 80px;
+  height: 112px;
 }
 
 .de-partner-slide img {
-  max-height: 72px;
-  max-width: 200px;
+  max-height: 100px;
+  max-width: 100%;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -58,14 +77,6 @@
     max-width: 1188px;
     padding: 36px 24px 48px;
   }
-
-  .de-partners-eyebrow {
-    display: block;
-    width: 100%;
-    letter-spacing: 2.5px;
-    text-align: left;
-    transform: none;
-  }
 }
 
 @media (max-width: 767px) {
@@ -73,12 +84,22 @@
     padding: 24px 20px 30px;
   }
 
+  #trusted-partners-heading.de-partners-title {
+    margin-bottom: 16px;
+  }
+
+  .de-partners-dek {
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
   .de-partner-slide {
-    height: 64px;
+    height: 84px;
   }
 
   .de-partner-slide img {
-    max-height: 56px;
-    max-width: 160px;
+    max-height: 76px;
+    max-width: 100%;
   }
 }

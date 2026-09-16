@@ -25,10 +25,18 @@ export default function PartnersStrip() {
     <section
       className="de-partners"
       id="trusted-partners-carousel"
-      aria-label="Partners"
+      aria-labelledby="trusted-partners-heading"
     >
       <div className="de-partners-inner">
-        <span className="de-partners-eyebrow">Trusted partners</span>
+        <h2 id="trusted-partners-heading" className="de-partners-title">
+          Powering Physical AI with Leading AI Silicon Technology
+        </h2>
+        <p className="de-partners-dek">
+          We partner with leading{" "}
+          <strong>AI silicon and Physical AI technology providers</strong> to
+          enable high-performance intelligence for robotics, autonomous machines,
+          edge AI, and connected devices.
+        </p>
         <Swiper
           modules={[Autoplay]}
           slidesPerView={5}
