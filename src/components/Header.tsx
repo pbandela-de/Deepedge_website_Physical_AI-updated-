@@ -56,25 +56,34 @@ export default function Header() {
         return;
       }
 
+      const processLink = target.closest("a[href*='pmProcess']");
+      if (processLink && root.contains(processLink)) {
+        const onHome =
+          window.location.pathname === "/" || window.location.pathname === "";
+        rememberHash("pmProcess");
+        if (onHome) {
+          event.preventDefault();
+          setSolutionsOpen(false);
+          setMobileOpen(false);
+          scrollToIdWhenReady("pmProcess");
+        }
+        return;
+      }
+
       const tab = target.closest(".deepedge-mm-main-tab");
       if (!tab || !root.contains(tab)) return;
+      event.preventDefault();
       const menuRoot = tab.closest(".deepedge-mm-mega");
       menuRoot
         ?.querySelectorAll(".deepedge-mm-main-tab")
         .forEach((t) => t.classList.remove("deepedge-mm-is-active"));
       tab.classList.add("deepedge-mm-is-active");
-      const href =
-        tab instanceof HTMLAnchorElement ? tab.getAttribute("href") : null;
-      if (href?.includes("pmProcess")) {
-        const onHome =
-          window.location.pathname === "/" || window.location.pathname === "";
-        setSolutionsOpen(false);
-        setMobileOpen(false);
-        rememberHash("pmProcess");
-        if (onHome) {
-          event.preventDefault();
-          scrollToIdWhenReady("pmProcess");
-        }
+      const pane = tab.getAttribute("data-mm-pane");
+      if (pane && menuRoot) {
+        menuRoot.querySelectorAll("[data-mm-content]").forEach((el) => {
+          (el as HTMLElement).hidden =
+            el.getAttribute("data-mm-content") !== pane;
+        });
       }
     };
 
@@ -142,9 +151,19 @@ export default function Header() {
         <Link
           href="/"
           className="de-header-logo"
-          onClick={() => {
+          onClick={(e) => {
             clearPendingHash();
             closeAll();
+            const onHome =
+              pathname === "/" || pathname === "";
+            if (!onHome) return;
+            e.preventDefault();
+            if (window.location.hash) {
+              window.location.replace("/");
+              return;
+            }
+            window.scrollTo(0, 0);
+            window.location.reload();
           }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -181,7 +200,9 @@ export default function Header() {
           </div>
           <div
             className="de-nav-item"
-            onMouseEnter={() => setResourceOpen(true)}
+            onMouseEnter={() => {
+              setResourceOpen(true);
+            }}
             onMouseLeave={() => setResourceOpen(false)}
           >
             <button
@@ -210,7 +231,9 @@ export default function Header() {
           </div>
           <div
             className="de-nav-item"
-            onMouseEnter={() => setAboutOpen(true)}
+            onMouseEnter={() => {
+              setAboutOpen(true);
+            }}
             onMouseLeave={() => setAboutOpen(false)}
           >
             <button

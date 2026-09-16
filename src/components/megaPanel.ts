@@ -6,7 +6,7 @@ function industryCard(opts: {
 }) {
   return (
     `<a href="${opts.href}" class="deepedge-mm-industry-card" >` +
-    `<span class="deepedge-mm-industry-icon"><i class="${opts.icon}"></i></span>` +
+    `<span class="deepedge-mm-industry-icon"><i class="${opts.icon}" aria-hidden="true"></i></span>` +
     `<span class="deepedge-mm-industry-content">` +
     `<strong class="deepedge-mm-industry-title"> ${opts.title} </strong>` +
     `<small class="deepedge-mm-industry-description"> ${opts.description} </small>` +
@@ -34,17 +34,46 @@ function category(opts: {
   );
 }
 
+function customDevCards() {
+  return (
+    `<div class="deepedge-mm-industry-grid deepedge-mm-industry-grid--pane">` +
+    industryCard({
+      href: "/services/",
+      icon: "fa-solid fa-user-gear",
+      title: "Custom AI Engineering",
+      description:
+        "Build and deploy AI solutions tailored to your data, models, workflows and edge hardware.",
+    }) +
+    industryCard({
+      href: "/services/data-annotation/",
+      icon: "fa-solid fa-tags",
+      title: "Data Annotation &amp; Labeling",
+      description:
+        "Human-in-the-loop data annotation services for high-quality AI training datasets.",
+    }) +
+    industryCard({
+      href: "/hardware/",
+      icon: "fa-solid fa-microchip",
+      title: "Hardware",
+      description: "Edge AI hardware evaluation and benchmarking.",
+    }) +
+    `</div>` +
+    `<a href="/#pmProcess" class="deepedge-mm-process-link">See the engineering process</a>`
+  );
+}
+
 /** Matches homepage Industry Showcase (`deepedgeData` in home_aug.data.ts). */
 export const megaPanelHtml =
   `<div id="deepedge-solutions-megamenu-v1" class="deepedge-mm-mega">` +
   `<div class="deepedge-mm-mega-left">` +
-  `<div class="deepedge-mm-main-tab deepedge-mm-is-active">` +
+  `<button type="button" class="deepedge-mm-main-tab deepedge-mm-is-active" data-mm-pane="prebuilt">` +
   `<span class="deepedge-mm-main-tab-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>` +
-  `<span> Tailored Pre-built Engineering </span></div>` +
-  `<a href="/#pmProcess" class="deepedge-mm-main-tab">` +
+  `<span> Pre-built solutions </span></button>` +
+  `<button type="button" class="deepedge-mm-main-tab" data-mm-pane="custom">` +
   `<span class="deepedge-mm-main-tab-icon"><i class="fa-solid fa-wrench"></i></span>` +
-  `<span> Tailored Engineering </span></a></div>` +
-  `<div class="deepedge-mm-mega-content">` +
+  `<span> Custom AI Development </span></button></div>` +
+  `<div class="deepedge-mm-mega-right">` +
+  `<div class="deepedge-mm-mega-content" data-mm-content="prebuilt">` +
   category({
     open: true,
     icon: "fa-regular fa-eye",
@@ -132,4 +161,7 @@ export const megaPanelHtml =
       }),
     ],
   }) +
-  `</div></div>`;
+  `</div>` +
+  `<div class="deepedge-mm-mega-content" data-mm-content="custom" hidden>` +
+  customDevCards() +
+  `</div></div></div>`;

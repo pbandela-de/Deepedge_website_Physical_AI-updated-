@@ -11,6 +11,7 @@ const PAGE_SLUGS = [
   "enterprise-ai-agents", "train", "terms-conditions", "deploy", "label",
   "evaluate", "data", "cookie-policy",
   "device-farm", "market", "case-study-2", "case-study-3",
+  "services", "services/data-annotation", "hardware",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

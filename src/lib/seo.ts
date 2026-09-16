@@ -131,6 +131,24 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description: "Accelerate AI development with scalable model training pipelines, experiment tracking, distributed computing, hyperparameter optimization, and automated",
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
+  'hardware': {
+    title: "Edge AI Hardware & Hardware Benchmarking",
+    description:
+      "Evaluate and Deploy AI Across Real-World Edge Hardware",
+    ogImage: "/images/unsplash/photo-1518770660439-4636190af475.jpg",
+  },
+  'services': {
+    title: "Custom AI Development & Engineering Services",
+    description:
+      "Build, Optimize and Deploy AI Systems for the Real World",
+    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+  },
+  'services/data-annotation': {
+    title: "Data Annotation & Labeling Services for AI",
+    description:
+      "Managed human-in-the-loop annotation services for high-quality AI training data",
+    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+  },
   'voice-intelligence': {
     title: "Voice Intelligence",
     description: "STEP 01 01 Process Identification Identify objectives, scope, key players and important work areas before initiating the",
