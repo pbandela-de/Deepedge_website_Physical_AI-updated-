@@ -1,105 +1,96 @@
-/* Partners logo strip — white band matching the live Elementor section. */
-
 .de-partners {
-  background: var(--de-surface-card);
+  background: #f7f9fb;
+  border-block: 1px solid #e4e7ec;
   font-family: "Montserrat", sans-serif;
-  margin-top: 0;
 }
 
 .de-partners-inner {
-  display: block;
   width: 100%;
-  /* Match .de-header-inner: 1140px content + 24px gutters = 1188px */
   max-width: 1188px;
   margin: 0 auto;
-  padding: 36px 24px 48px;
-  overflow: hidden;
+  padding: 48px 24px 56px;
   box-sizing: border-box;
   text-align: left;
 }
 
-/* Match .de-platform-eyebrow (12px uppercase label, not the platform H2). */
-#trusted-partners-heading.de-partners-title {
+.de-partners-copy {
+  width: 100%;
+  margin: 0 0 28px;
+  text-align: left;
+}
+
+.de-partners-eyebrow {
   display: block;
-  width: fit-content;
-  max-width: 100%;
   margin: 0 0 20px;
   padding: 0;
-  color: #316FF7;
-  font-family: "Montserrat", sans-serif;
+  color: #316ff7;
   font-size: 12px;
   line-height: 1;
   font-weight: 700;
   letter-spacing: 2.5px;
   text-transform: uppercase;
   text-align: left;
-  white-space: normal;
-  overflow-wrap: break-word;
 }
 
-.de-partners-dek {
+.de-partners-title {
   margin: 0 0 20px;
   padding: 0;
-  color: #5d6677;
-  font-family: "Montserrat", sans-serif;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 400;
-  letter-spacing: 0;
+  color: #111827;
+  font-size: clamp(26px, 4.4vw, 42px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
   text-align: left;
 }
 
-.de-partners-dek strong {
-  font-weight: 700;
-  color: inherit;
+.de-partners-dek {
+  margin: 0;
+  color: #5d6677;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.de-partners-rail {
+  overflow: hidden;
+  width: 100%;
+}
+
+.de-partners-rail .swiper-wrapper {
+  transition-timing-function: linear;
 }
 
 .de-partner-slide {
-  margin: 0;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 112px;
+  width: 90px;
+  min-height: 90px;
+  padding: 0;
 }
 
 .de-partner-slide img {
-  max-height: 100px;
-  max-width: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
   display: block;
-}
-
-@media (min-width: 1024px) {
-  .de-partners-inner {
-    width: 100%;
-    max-width: 1188px;
-    padding: 36px 24px 48px;
-  }
+  width: 90px;
+  height: 90px;
+  max-width: 90px;
+  max-height: 90px;
+  object-fit: contain;
 }
 
 @media (max-width: 767px) {
   .de-partners-inner {
-    padding: 24px 20px 30px;
+    padding: 36px 20px 40px;
   }
 
-  #trusted-partners-heading.de-partners-title {
-    margin-bottom: 16px;
+  .de-partners-copy {
+    margin-bottom: 22px;
   }
 
   .de-partners-dek {
-    margin-bottom: 16px;
-    font-size: 14px;
-    line-height: 22px;
-  }
-
-  .de-partner-slide {
-    height: 84px;
-  }
-
-  .de-partner-slide img {
-    max-height: 76px;
-    max-width: 100%;
+    font-size: 15px;
+    line-height: 1.65;
   }
 }
