@@ -25,6 +25,48 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description: "We're building the platform that powers the world's most advanced AI. Here's what makes working here",
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
+  'case-studies/precision-weed-detection-agriculture': {
+    title: "AI Weed Detection for Precision Agriculture | DeepEdge",
+    description:
+      "Explore DeepEdge's AI weed detection solution using computer vision, custom CNN models and edge AI for precision agriculture.",
+    ogImage: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
+  },
+  'case-studies/drone-red-rice-detection': {
+    title: "AI Red Rice Detection Using Multispectral Imaging | DeepEdge",
+    description:
+      "Explore DeepEdge's AI-powered red rice detection solution using drone imagery, multispectral imaging and multimodal computer vision.",
+    ogImage: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg",
+  },
+  'case-studies/corn-plant-counting-yield-forecasting': {
+    title: "AI Plant Counting & Yield Forecasting | DeepEdge",
+    description:
+      "Explore DeepEdge's AI plant counting solution for corn using computer vision, dataset development and edge-cloud AI for yield forecasting.",
+    ogImage: "/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp",
+  },
+  'case-studies/citrus-disease-detection': {
+    title: "AI Citrus Disease Detection | Computer Vision for Agriculture | DeepEdge",
+    description:
+      "Explore DeepEdge's AI-powered citrus disease detection solution using computer vision, multi-source imagery and edge AI for agricultural monitoring.",
+    ogImage: "/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif",
+  },
+  'case-studies/eyelash-extension-robotics': {
+    title: "Computer Vision for Eyelash Extension Robotics | DeepEdge",
+    description:
+      "Explore DeepEdge's computer vision and reinforcement learning solution for automated eyelash extension robotics.",
+    ogImage: "/wp-content/uploads/2026/07/16964.jpg",
+  },
+  'case-studies/smart-baby-monitoring': {
+    title: "AI Baby Monitoring with Computer Vision & Audio AI | DeepEdge",
+    description:
+      "Explore DeepEdge's AI-powered smart baby monitoring solution combining computer vision, audio AI and edge deployment on embedded hardware.",
+    ogImage: "/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif",
+  },
+  'case-studies/uav-perception-ai': {
+    title: "AI Perception for Autonomous Aviation | Computer Vision | DeepEdge",
+    description:
+      "Explore DeepEdge's AI perception solution for autonomous aviation, combining computer vision, runway localization, object detection, tracking and re-identification.",
+    ogImage: "/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif",
+  },
   'case-study-2': {
     title: "Case Study-2",
     description: "Discover how engineering teams use DeepEdge to solve real-world AI challenges, validate models against operational constraints, and deploy",

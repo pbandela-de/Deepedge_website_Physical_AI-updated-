@@ -69,7 +69,10 @@ export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
 
   const attempt = () => {
     if (finished) return;
-    const el = document.getElementById(id);
+    const el =
+      (id.startsWith("cs-tab-")
+        ? (document.querySelector(".c2-cases-section") as HTMLElement | null)
+        : null) || document.getElementById(id);
     if (el) {
       if (!foundAt) foundAt = performance.now();
       snapTo(el);
@@ -111,13 +114,20 @@ export function scrollToLocationHash() {
   const fromUrl = hashId();
   const id = fromUrl || pendingHash();
   if (!id) return;
-  const path = window.location.pathname;
-  const onHome = path === "/" || path === "";
-  if (!fromUrl && !onHome) return;
   scrollToIdWhenReady(id);
 }
 
 export function isPlatformHref(href: string | null) {
   if (!href) return false;
   return /#platform\/?$/.test(href) || href.endsWith("#platform");
+}
+
+export function isCaseStudiesHashHref(href: string | null) {
+  if (!href) return false;
+  return /#cs-tab-\d+/.test(href) || /#[\w-]+-case-studies/.test(href);
+}
+
+export function hashFromHref(href: string) {
+  const match = href.match(/#([^#]+)$/);
+  return match?.[1]?.replace(/\/$/, "") || "";
 }

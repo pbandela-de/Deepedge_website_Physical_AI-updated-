@@ -108,8 +108,8 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
   <div class="de-inner">
     <div class="c2-section-head">
       <p class="c2-label">CASE STUDY</p>
-      <h2 class="de-title">Learn how we have provided assistance to clients across industries.</h2>
-      <p class="cs-intro">${page.capabilitiesSubtitle}</p>
+      <h2 class="de-title">AI solutions built to solve real-world challenges.</h2>
+      <p class="cs-intro">Explore how DeepEdge develops and deploys AI solutions across agriculture, robotics, smart devices, and autonomous systems.</p>
     </div>
     ${SOLUTION_CASE_STUDIES_HTML}
   </div>

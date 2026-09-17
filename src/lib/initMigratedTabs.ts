@@ -1,3 +1,6 @@
+import { pendingHash } from "@/lib/scrollToHash";
+import { rememberCaseStudyOrigin } from "@/lib/caseStudyOrigin";
+
 const MARKET_HEADS: Array<{ title: string; count: string }> = [
   { title: "Featured Models", count: "24,860 assets available" },
   { title: "Featured Datasets", count: "18,420 assets available" },
@@ -121,11 +124,26 @@ export function initMigratedTabs(root: HTMLElement): () => void {
       on(tab, "click", () => select(index), cleanups);
     });
 
+    const rememberOrigin: EventListener = (event) => {
+      const t = event.target;
+      if (!(t instanceof Element)) return;
+      const a = t.closest("a");
+      if (!(a instanceof HTMLAnchorElement)) return;
+      if (!a.pathname.includes("/case-studies/")) return;
+      rememberCaseStudyOrigin(window.location.pathname, a.pathname);
+    };
+    layout.addEventListener("click", rememberOrigin, true);
+    cleanups.push(() =>
+      layout.removeEventListener("click", rememberOrigin, true)
+    );
+
+    const hash = window.location.hash.replace(/^#/, "") || pendingHash();
+    const fromHash = tabs.findIndex((t) => t.id === hash);
     const current = Math.max(
       0,
       tabs.findIndex((t) => t.classList.contains("active"))
     );
-    select(current);
+    select(fromHash >= 0 ? fromHash : current);
   });
 
   root.querySelectorAll(".vf-platform-grid").forEach((layout) => {

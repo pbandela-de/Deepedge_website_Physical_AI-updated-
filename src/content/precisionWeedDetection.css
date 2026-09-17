@@ -1,0 +1,294 @@
+.de-weed-study {
+  font-family: "Montserrat", sans-serif;
+  color: #0d1630;
+}
+
+.de-weed-center {
+  text-align: center;
+}
+
+.de-weed-intro {
+  padding: 48px 24px 64px;
+  background: #f7f9fb;
+}
+
+.de-weed-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.95fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.de-weed-intro-copy .de-back {
+  margin-bottom: 28px;
+}
+
+.de-weed-kicker {
+  margin: 0 0 16px;
+  color: #316ff7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.de-weed-intro-copy h1 {
+  margin: 0 0 20px;
+  color: #0d1630;
+  font-size: clamp(36px, 4.6vw, 56px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.de-weed-lede {
+  margin: 0;
+  max-width: 520px;
+  color: #5d6677;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.de-weed-media {
+  overflow: hidden;
+  min-height: 320px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #eef4ff 0%, #f7f9fb 100%);
+  border: 1px solid #e4e7ec;
+  box-shadow: 0 16px 40px rgba(13, 22, 48, 0.06);
+}
+
+.de-weed-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.de-weed-challenge {
+  padding: 64px 24px 72px;
+  background: #f1f5f9;
+}
+
+.de-weed-challenge .de-title {
+  margin-bottom: 36px;
+}
+
+.de-weed-challenge-lead {
+  max-width: 720px;
+  margin: -16px auto 28px;
+  text-align: center;
+  color: #5d6677;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.de-weed-challenge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.de-weed-challenge-card {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 22px 24px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e4e7ec;
+  box-shadow: 0 2px 8px rgba(13, 22, 48, 0.04);
+}
+
+.de-weed-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #eef4ff;
+  color: #316ff7;
+  font-size: 13px;
+}
+
+.de-weed-challenge-card p {
+  margin: 0;
+  color: #344054;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.de-weed-solution {
+  padding: 64px 24px 80px;
+  background: #ffffff;
+}
+
+.de-weed-solution .de-title {
+  margin-bottom: 36px;
+}
+
+.de-weed-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.de-weed-step {
+  min-height: 280px;
+  padding: 24px 20px 28px;
+  border-radius: 16px;
+  background: #f7f9fb;
+  border: 1px solid #e4e7ec;
+}
+
+.de-weed-step-num {
+  display: block;
+  margin-bottom: 16px;
+  color: #316ff7;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.de-weed-step h3 {
+  margin: 0 0 12px;
+  color: #0d1630;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.de-weed-step p {
+  margin: 0;
+  color: #5d6677;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.de-weed-pipeline .de-architecture-box {
+  max-width: 1140px;
+  flex-wrap: wrap;
+  gap: 12px 0;
+}
+
+.de-weed-pipeline .de-architecture-node {
+  min-width: 120px;
+}
+
+.de-weed-pipeline .de-architecture-arrow {
+  width: 28px;
+  margin: 0 6px;
+}
+
+.de-weed-pipeline .de-approach-title {
+  text-align: center;
+  margin: 0 0 38px;
+}
+
+.de-weed-split {
+  padding: 64px 24px 72px;
+  background: #f7f9fb;
+}
+
+.de-weed-split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.de-weed-caps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 40px;
+  margin-top: 28px;
+}
+
+.de-weed-caps article {
+  padding-left: 16px;
+  border-left: 3px solid #316ff7;
+}
+
+.de-weed-caps h3 {
+  margin: 0 0 8px;
+  color: #0d1630;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.de-weed-caps p {
+  margin: 0;
+  color: #5d6677;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.de-weed-stack {
+  padding: 28px 24px;
+  border-radius: 16px;
+  background: #eef2f7;
+  border: 1px solid #e4e7ec;
+}
+
+.de-weed-stack h2 {
+  margin: 0 0 18px;
+  color: #0d1630;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.de-weed-study .de-final-cta .de-approach-label {
+  margin-bottom: 16px;
+}
+
+.de-weed-life-wide .de-life {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+  .de-weed-life-wide .de-life {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .de-weed-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .de-weed-intro-grid,
+  .de-weed-split-grid,
+  .de-weed-challenge-grid,
+  .de-weed-caps {
+    grid-template-columns: 1fr;
+  }
+
+  .de-weed-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .de-weed-pipeline .de-architecture-arrow {
+    display: none;
+  }
+
+  .de-weed-pipeline .de-architecture-box {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .de-weed-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .de-weed-step {
+    min-height: 0;
+  }
+}

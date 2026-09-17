@@ -4,6 +4,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { unwrapMigratedHtml } from "@/lib/unwrapHtml";
 import { initMigratedFaqs } from "@/lib/initMigratedFaqs";
 import { initMigratedTabs } from "@/lib/initMigratedTabs";
+import { applyCaseStudyBackHref } from "@/lib/caseStudyOrigin";
 
 export interface MigratedPageData {
   widgets: string[];
@@ -47,6 +48,7 @@ export default function WidgetPage({
     }
     const stopTabs = initMigratedTabs(root);
     const stopFaqs = initMigratedFaqs(root);
+    applyCaseStudyBackHref();
     return () => {
       stopFaqs();
       stopTabs();

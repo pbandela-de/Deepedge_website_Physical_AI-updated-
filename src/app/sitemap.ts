@@ -11,6 +11,13 @@ const PAGE_SLUGS = [
   "enterprise-ai-agents", "train", "terms-conditions", "deploy", "label",
   "evaluate", "data", "cookie-policy",
   "device-farm", "market", "case-study-2", "case-study-3",
+  "case-studies/precision-weed-detection-agriculture",
+  "case-studies/drone-red-rice-detection",
+  "case-studies/corn-plant-counting-yield-forecasting",
+  "case-studies/citrus-disease-detection",
+  "case-studies/eyelash-extension-robotics",
+  "case-studies/smart-baby-monitoring",
+  "case-studies/uav-perception-ai",
   "services", "services/data-annotation", "hardware",
 ];
 
