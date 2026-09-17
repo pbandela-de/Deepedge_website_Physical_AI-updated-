@@ -50,17 +50,27 @@
   align-self: stretch;
 }
 
+.vf-platform-grid {
+  min-width: 0;
+}
+
+.vf-platform-grid > * {
+  min-width: 0;
+}
+
 .vf-platform-visual {
   position: relative;
   min-height: 240px !important;
+  min-width: 0;
+  overflow: hidden;
   align-self: stretch;
 }
 
 .vf-platform-visual img {
   position: absolute;
   inset: 12px;
-  width: auto !important;
-  height: auto !important;
+  width: calc(100% - 24px) !important;
+  height: calc(100% - 24px) !important;
   max-width: none;
   object-fit: cover;
 }
