@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type MouseEvent } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper";
 import type { Swiper as SwiperType } from "swiper";
@@ -13,6 +13,7 @@ interface HeroSlide {
   description: string;
   buttonText?: string;
   buttonHref?: string;
+  industryTarget?: "vision" | "audio" | "time" | "agentic";
   video: string;
   poster?: string;
 }
@@ -33,7 +34,8 @@ const SLIDES: HeroSlide[] = [
     description:
       "Transform images and video into actionable intelligence with an end-to-end computer vision platform. From data preparation to edge ML pipeline architecture, DeepEdge AI helps you deliver production-ready solutions faster.",
     buttonText: "Explore Vision",
-    buttonHref: "/#industry-showcase",
+    buttonHref: "#industry-showcase",
+    industryTarget: "vision",
     video: "/hero/stage-vision.mp4",
   },
   {
@@ -42,7 +44,8 @@ const SLIDES: HeroSlide[] = [
     description:
       "Build next-generation speech and audio AI with scalable data pipelines, intelligent annotation, and edge-optimized model training. Create reliable audio solutions built to withstand noisy, real-world environments.",
     buttonText: "Explore Audio",
-    buttonHref: "/#industry-showcase",
+    buttonHref: "#industry-showcase",
+    industryTarget: "audio",
     video: "/hero/stage-audio.mp4",
   },
   {
@@ -51,7 +54,8 @@ const SLIDES: HeroSlide[] = [
     description:
       "Harness the power of time-series AI to analyze sensor, industrial, and IoT data with precision. Detect anomalies, forecast trends, and generate actionable insights that drive smarter, faster business decisions.",
     buttonText: "Explore Time Series",
-    buttonHref: "/#industry-showcase",
+    buttonHref: "#industry-showcase",
+    industryTarget: "time",
     video: "/hero/stage-timeseries.mp4",
   },
   {
@@ -60,7 +64,8 @@ const SLIDES: HeroSlide[] = [
     description:
       "Develop intelligent AI agents and embodied AI software capable of reasoning, planning, and executing complex workflows in the physical world. Combine advanced Vision-Language-Action (VLA) models, automation, and deterministic control to accelerate industrial innovation.",
     buttonText: "Explore Agentic",
-    buttonHref: "/#industry-showcase",
+    buttonHref: "#industry-showcase",
+    industryTarget: "agentic",
     video: "/hero/stage-agentic.mp4",
   },
   {
@@ -69,7 +74,7 @@ const SLIDES: HeroSlide[] = [
     description:
       "Reduce development time with production-ready AI models, industry-specific workflows, and pre-built solution templates. Launch faster, scale efficiently, and focus on delivering business value instead of rebuilding from scratch.",
     buttonText: "View Solutions",
-    buttonHref: "/#industry-showcase",
+    buttonHref: "#industry-showcase",
     video: "/hero/stage-prebuilt.mp4",
   },
   {
@@ -85,7 +90,7 @@ const SLIDES: HeroSlide[] = [
 
 /**
  * 7-slide horizontal hero: intro + 6 stages. No arrows; navigation is a
- * 1px vertical tab rail on the right with 8s progress. Client-only render
+ * 1px vertical tab rail on the right with 11s progress. Client-only render
  * (Swiper loop DOM mutations would mismatch SSR HTML).
  */
 export default function HeroSlider() {
@@ -102,6 +107,28 @@ export default function HeroSlider() {
     swiperRef.current?.autoplay.start();
   };
 
+  const openIndustryShowcase = (
+    event: MouseEvent<HTMLAnchorElement>,
+    category?: HeroSlide["industryTarget"]
+  ) => {
+    if (!category) return;
+
+    const targetTab = document.querySelector<HTMLButtonElement>(
+      `.deepedge-tab[data-category="${category}"]`
+    );
+    if (!targetTab) return;
+
+    event.preventDefault();
+    targetTab.click();
+
+    const showcase = document.getElementById("industry-showcase");
+    if (!showcase) return;
+
+    window.setTimeout(() => {
+      showcase.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 80);
+  };
+
   return (
     <section className="de-hero-slider" aria-label="DeepEdge AI journey">
       <Swiper
@@ -112,7 +139,7 @@ export default function HeroSlider() {
         speed={700}
         loop
         allowTouchMove
-        autoplay={{ delay: 8000, disableOnInteraction: false }}
+        autoplay={{ delay: 11000, disableOnInteraction: false }}
         onSwiper={(s: SwiperType) => {
           swiperRef.current = s;
         }}
@@ -168,7 +195,13 @@ export default function HeroSlider() {
                   </button>
                 ) : (
                   slide.buttonText && (
-                    <a className="de-hero-cta" href={slide.buttonHref}>
+                    <a
+                      className="de-hero-cta"
+                      href={slide.buttonHref}
+                      onClick={(event) =>
+                        openIndustryShowcase(event, slide.industryTarget)
+                      }
+                    >
                       {slide.buttonText}
                       <span className="de-hero-cta-arrow" aria-hidden="true">
                         <i className="fas fa-arrow-right" />
