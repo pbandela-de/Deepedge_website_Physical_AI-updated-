@@ -23,7 +23,7 @@ export const data: MigratedPageData = {
       </div>
     </aside>
     <div class="cshub-list" role="list">
-      <article class="cshub-row cshub-row-lead" id="cs-tab-1" data-cshub-domain="agriculture" role="listitem">
+      <article class="cshub-row" id="cs-tab-1" data-cshub-domain="agriculture" role="listitem">
         <a class="cshub-media" href="/case-studies/precision-weed-detection-agriculture/">
           <img src="/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif" alt="Precision weed detection in agriculture">
         </a>
@@ -31,7 +31,7 @@ export const data: MigratedPageData = {
           <p class="cshub-domain">Agriculture</p>
           <h2><a href="/case-studies/precision-weed-detection-agriculture/">Precision Weed Detection in Agriculture</a></h2>
           <p>DeepEdge developed a computer vision solution that identifies crops and weeds from agricultural field imagery, enabling AI-powered precision weeding and integration with autonomous farming equipment.</p>
-          <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read more</a>
+          <a href="/case-studies/precision-weed-detection-agriculture/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-2" data-cshub-domain="agriculture" role="listitem">
