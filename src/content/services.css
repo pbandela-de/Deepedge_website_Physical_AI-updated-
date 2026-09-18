@@ -180,6 +180,39 @@
   margin-right: auto;
 }
 
+.de-hw-flow {
+  justify-content: center;
+  margin: 20px 0 4px;
+}
+
+.de-hw-table-wrap {
+  overflow-x: auto;
+  margin: 32px auto 0;
+  max-width: 760px;
+}
+
+.de-hw-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.de-hw-table th,
+.de-hw-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  color: #344054;
+}
+
+.de-hw-table th {
+  font-weight: 700;
+  color: #101828;
+  background: #f7f9fb;
+}
+
 @media (max-width: 800px) {
   .de-svc-choice-grid,
   .de-need-list {

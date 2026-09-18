@@ -175,9 +175,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'hardware': {
-    title: "Edge AI Hardware & Hardware Benchmarking",
+    title: "Edge AI Hardware Evaluation & Benchmarking",
     description:
-      "Evaluate and Deploy AI Across Real-World Edge Hardware",
+      "Evaluate, benchmark and optimize AI models across NVIDIA Jetson, Ambarella CVflow, Qualcomm, Intel, ARM and other edge hardware for real-world AI deployment.",
     ogImage: "/images/unsplash/photo-1518770660439-4636190af475.jpg",
   },
   'services': {
