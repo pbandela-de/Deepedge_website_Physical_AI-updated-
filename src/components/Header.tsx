@@ -221,13 +221,22 @@ export default function Header() {
             {resourceOpen && (
               <div className="de-dropdown">
                 <Link href="/blog/" onClick={closeAll}>
-                  <strong>Blog</strong>
+                  <strong>Blogs</strong>
                   <small>AI insights, trends and expert articles.</small>
                 </Link>
-                <Link href="/blog/" onClick={closeAll}>
-                  <strong>News</strong>
-                  <small>Announcements, events and press.</small>
+                <Link href="/case-study-2/" onClick={closeAll}>
+                  <strong>Case Studies</strong>
+                  <small>Customer stories from pre-built solutions.</small>
                 </Link>
+                <a
+                  href="https://docs.deepedge.ai/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={closeAll}
+                >
+                  <strong>Documentation</strong>
+                  <small>Platform guides and developer docs.</small>
+                </a>
               </div>
             )}
           </div>
@@ -328,8 +337,19 @@ export default function Header() {
             Pricing
           </Link>
           <Link href="/blog/" onClick={closeAll}>
-            Blog
+            Blogs
           </Link>
+          <Link href="/case-study-2/" onClick={closeAll}>
+            Case Studies
+          </Link>
+          <a
+            href="https://docs.deepedge.ai/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={closeAll}
+          >
+            Documentation
+          </a>
           <Link href="/about-us/" onClick={closeAll}>
             About Us
           </Link>

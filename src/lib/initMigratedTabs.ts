@@ -146,6 +146,55 @@ export function initMigratedTabs(root: HTMLElement): () => void {
     select(fromHash >= 0 ? fromHash : current);
   });
 
+  root.querySelectorAll(".cshub-index").forEach((layout) => {
+    const filters = Array.from(
+      layout.querySelectorAll<HTMLButtonElement>("[data-cshub-filter]")
+    );
+    const rows = Array.from(
+      layout.querySelectorAll<HTMLElement>(".cshub-row[data-cshub-domain]")
+    );
+
+    const applyFilter = (value: string) => {
+      filters.forEach((btn) => {
+        const on = btn.getAttribute("data-cshub-filter") === value;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      rows.forEach((row) => {
+        const domain = row.getAttribute("data-cshub-domain") || "";
+        const show = value === "all" || domain === value;
+        row.classList.toggle("is-hidden", !show);
+      });
+    };
+
+    filters.forEach((btn) => {
+      on(btn, "click", () => {
+        applyFilter(btn.getAttribute("data-cshub-filter") || "all");
+      }, cleanups);
+    });
+
+    const rememberOrigin: EventListener = (event) => {
+      const t = event.target;
+      if (!(t instanceof Element)) return;
+      const a = t.closest("a");
+      if (!(a instanceof HTMLAnchorElement)) return;
+      if (!a.pathname.includes("/case-studies/")) return;
+      rememberCaseStudyOrigin(window.location.pathname, a.pathname);
+    };
+    layout.addEventListener("click", rememberOrigin, true);
+    cleanups.push(() =>
+      layout.removeEventListener("click", rememberOrigin, true)
+    );
+
+    const hash = window.location.hash.replace(/^#/, "") || pendingHash();
+    const hashedRow = rows.find((row) => row.id === hash);
+    if (hashedRow) {
+      applyFilter(hashedRow.getAttribute("data-cshub-domain") || "all");
+    } else {
+      applyFilter("all");
+    }
+  });
+
   root.querySelectorAll(".vf-platform-grid").forEach((layout) => {
     const tabs = Array.from(layout.querySelectorAll(".vf-tab"));
     const visual = layout.querySelector<HTMLElement>(".vf-platform-visual");

@@ -14,7 +14,6 @@ export const servicesEngineering: MigratedPageData = {
                 <p class="de-hero-copy">From proof of concept to production deployment, our engineers work with your team to build AI systems around your data, performance requirements and operational constraints.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
-                    <a href="#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
                 </div>
             </div>
             <div class="de-window-wrap">
@@ -381,7 +380,6 @@ export const servicesAnnotation: MigratedPageData = {
                 <p class="de-hero-copy">DeepEdge helps AI teams turn raw image, video, audio, LiDAR and multimodal data into reliable, training-ready datasets. Our managed data annotation services follow your taxonomy, guidelines and quality requirements, with human review and measurable quality controls built into the delivery process.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your Dataset</a>
-                    <a href="#contact-form" class="de-btn de-btn-white">Talk to Our AI Engineers</a>
                 </div>
             </div>
             <div class="de-window-wrap">

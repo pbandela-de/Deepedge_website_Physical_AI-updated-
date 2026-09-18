@@ -68,9 +68,10 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif",
   },
   'case-study-2': {
-    title: "Case Study-2",
-    description: "Discover how engineering teams use DeepEdge to solve real-world AI challenges, validate models against operational constraints, and deploy",
-    ogImage: "/images/unsplash/photo-1748347084012-075796185d56.jpg",
+    title: "Computer Vision Case Studies | Edge AI",
+    description:
+      "Read DeepEdge computer vision case studies: AI weed detection, red rice detection, plant counting, citrus disease detection, robotics, baby monitoring, and UAV perception.",
+    ogImage: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
   },
   'case-study-3': {
     title: "Case Study",
@@ -100,7 +101,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   'device-farm': {
     title: "Device Farm",
-    description: "Collect, organize, annotate, validate, and version visual datasets from one unified",
+    description: "Test, benchmark, and optimize AI models on real edge devices. Remotely access physical hardware, compare chipsets, and validate production readiness.",
     ogImage: "/images/unsplash/photo-1520919971261-fe0be1461d0b.jpg",
   },
   'enterprise-ai-agents': {

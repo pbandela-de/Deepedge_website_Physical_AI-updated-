@@ -11,6 +11,7 @@ import HashNav from "@/components/HashNav";
 import RouteFade from "@/components/RouteFade";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import BackToTop from "@/components/BackToTop";
 
 const montserrat = localFont({
   variable: "--font-montserrat",
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </div>
         <ContactSection />
         <Footer />
+        <BackToTop />
       </body>
     </html>
   );
