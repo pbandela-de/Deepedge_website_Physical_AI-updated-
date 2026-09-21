@@ -879,7 +879,7 @@ html, body{
 .de-platform-intro{
     width:100%;
     margin:0;
-    padding:42px 0 12px;
+    padding:28px 0 8px;
     flex-shrink:0;
     overflow:visible;
 
@@ -1416,7 +1416,7 @@ html, body{
     gap:18px;
 
     margin:
-        22px
+        10px
         0
         0;
 
@@ -2024,6 +2024,45 @@ html, body{
         max-height:min(30vh, 220px);
     }
 
+}
+
+/* Pack copy; floor the two-column row only so the tab row stays in view. */
+@media (min-width: 768px) {
+    #deHeroSlider .de-hero-inner {
+        width: 100%;
+        max-width: 1140px;
+        padding-bottom: 8px;
+    }
+
+    #deHeroSlider .de-slide-title,
+    #deHeroSlider .de-slide-description {
+        min-height: 0;
+    }
+
+    #deHeroSlider .de-slide-content {
+        align-self: stretch;
+        justify-content: flex-start;
+        width: 100%;
+        max-width: none;
+        min-height: 0;
+    }
+
+    #deHeroSlider .de-slide-image-wrap {
+        align-self: stretch;
+        height: 100%;
+        min-height: 0;
+    }
+
+    #deHeroSlider .de-slider-nav {
+        margin-top: 10px;
+    }
+}
+
+@media (min-width: 901px) {
+    #deHeroSlider .de-main-slide {
+        min-height: 397px;
+        align-items: stretch;
+    }
 }
 
 /* =====================================================
