@@ -174,7 +174,8 @@
     .de-eval-meta-section,
     .de-security-section,
     .de-scale-metrics-section,
-    .de-deploy-cta
+    .de-deploy-cta,
+    .de-final-section
   ),
 .de-platform-page > div:nth-child(3n + 1) :is(
     .de-fail-outer,
@@ -196,7 +197,8 @@
     .de-eval-meta-section,
     .de-security-section,
     .de-scale-metrics-section,
-    .de-deploy-cta
+    .de-deploy-cta,
+    .de-final-section
   ),
 .de-platform-page > div:nth-child(3n + 2) :is(
     .de-fail-outer,
@@ -218,7 +220,8 @@
     .de-eval-meta-section,
     .de-security-section,
     .de-scale-metrics-section,
-    .de-deploy-cta
+    .de-deploy-cta,
+    .de-final-section
   ),
 .de-platform-page > div:nth-child(3n + 3) :is(
     .de-fail-outer,
@@ -252,7 +255,8 @@
     .de-eval-meta-section,
     .de-security-section,
     .de-scale-metrics-section,
-    .de-deploy-cta
+    .de-deploy-cta,
+    .de-final-section
   ) {
   border-top: 1px solid var(--de-band-hairline, #e2e8f0);
 }
@@ -324,5 +328,105 @@
   .de-platform-page .vf-cap p {
     font-size: 14px !important;
     line-height: 1.65 !important;
+  }
+}
+
+/* Final CTA card — same Data module treatment on every platform page. */
+.de-platform-page .de-final-section {
+  background: var(--de-band-mist, #f7f9fb) !important;
+}
+
+.de-platform-page .de-final-wrap {
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+.de-platform-page .de-final-cta {
+  position: relative;
+  max-width: 865px;
+  margin: 0 auto;
+  padding: 68px 55px;
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid #b7cfff;
+  border-radius: 20px;
+  background: linear-gradient(115deg, #e7f0ff 0%, #d4e4ff 48%, #bfd5ff 100%);
+  box-shadow: 0 22px 48px rgba(49, 111, 247, 0.13);
+}
+
+.de-platform-page .de-final-cta::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  top: -190px;
+  right: -100px;
+  border-radius: 50%;
+  background: rgba(49, 111, 247, 0.11);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+.de-platform-page .de-final-cta h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #101828 !important;
+  font-size: clamp(30px, 2.7vw, 38px) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.de-platform-page .de-final-cta p {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: 20px auto 0;
+  color: #52637a !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+.de-platform-page .de-final-buttons {
+  position: relative;
+  z-index: 1;
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.de-platform-page .de-final-section .de-final-outline {
+  min-height: 48px;
+  padding: 0 24px;
+  background: rgba(255, 255, 255, 0.62) !important;
+  border: 1px solid #9fbcf5 !important;
+  color: #316ff7 !important;
+  border-radius: 999px;
+}
+
+.de-platform-page .de-final-section .de-final-outline:hover {
+  background: #fff !important;
+  border-color: #7fa7f4 !important;
+  color: #316ff7 !important;
+}
+
+@media (max-width: 600px) {
+  .de-platform-page .de-final-cta {
+    padding: 48px 22px;
+    border-radius: 16px;
+  }
+
+  .de-platform-page .de-final-buttons {
+    flex-direction: column;
+  }
+
+  .de-platform-page .de-final-section .de-button-white,
+  .de-platform-page .de-final-section .de-final-outline {
+    width: 100%;
   }
 }
