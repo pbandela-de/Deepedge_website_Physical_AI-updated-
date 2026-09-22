@@ -5,10 +5,8 @@ const MARKET_HEADS: Array<{ title: string; count: string }> = [
   { title: "Featured Models", count: "24,860 assets available" },
   { title: "Featured Datasets", count: "18,420 assets available" },
   { title: "Featured Solutions", count: "3,140 assets available" },
-  { title: "Featured Workflows", count: "2,860 assets available" },
-  { title: "Featured Templates", count: "4,210 assets available" },
-  { title: "Featured Collections", count: "1,640 assets available" },
-  { title: "Featured Publishers", count: "920 organizations" },
+  { title: "Featured Workflows", count: "7,070 assets available" },
+  { title: "Featured Collections", count: "2,560 assets available" },
 ];
 
 function on(
