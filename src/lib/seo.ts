@@ -120,8 +120,8 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'label': {
-    title: "Label",
-    description: "High-quality annotations are the foundation of successful AI models. DeepEdge AI combines intelligent automation, collaborative workflows, and",
+    title: "AI-Powered Annotation | DeepEdge Label",
+    description: "High-quality annotations are the foundation of successful AI models. DeepEdge AI combines intelligent automation, collaborative workflows, and enterprise-quality controls across Computer Vision, Audio, LiDAR, Video, and Multimodal datasets.",
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'manufacturing': {
@@ -171,7 +171,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   'train': {
     title: "Train",
-    description: "Accelerate AI development with scalable model training pipelines, experiment tracking, distributed computing, hyperparameter optimization, and automated",
+    description: "Train smarter and build production-ready AI models with scalable training workflows, experiment tracking, hyperparameter optimization, and hardware-aware development for the edge.",
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'hardware': {
