@@ -71,6 +71,139 @@ export default function Header() {
         return;
       }
 
+      const modalityBtn = target.closest(
+        "button[data-mm-modality]"
+      ) as HTMLElement | null;
+      if (modalityBtn && root.contains(modalityBtn)) {
+        event.preventDefault();
+        const modality = modalityBtn.getAttribute("data-mm-modality");
+        const menuRoot = modalityBtn.closest(".deepedge-mm-mega");
+        if (!modality || !menuRoot) return;
+
+        menuRoot
+          .querySelectorAll("button[data-mm-modality]")
+          .forEach((el) => {
+            const active =
+              el.getAttribute("data-mm-modality") === modality;
+            el.classList.toggle("deepedge-mm-is-active", active);
+            el.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+
+        menuRoot
+          .querySelectorAll("[data-mm-modality-industries]")
+          .forEach((el) => {
+            (el as HTMLElement).hidden =
+              el.getAttribute("data-mm-modality-industries") !== modality;
+          });
+        menuRoot
+          .querySelectorAll("[data-mm-modality-usecases]")
+          .forEach((el) => {
+            (el as HTMLElement).hidden =
+              el.getAttribute("data-mm-modality-usecases") !== modality;
+          });
+
+        const industryGroup = menuRoot.querySelector(
+          `[data-mm-modality-industries="${modality}"]`
+        );
+        const useCaseGroup = menuRoot.querySelector(
+          `[data-mm-modality-usecases="${modality}"]`
+        );
+        const firstIndustry =
+          industryGroup
+            ?.querySelector("button[data-mm-industry]")
+            ?.getAttribute("data-mm-industry") || "";
+        industryGroup
+          ?.querySelectorAll("button[data-mm-industry]")
+          .forEach((el) => {
+            const active =
+              el.getAttribute("data-mm-industry") === firstIndustry;
+            el.classList.toggle("deepedge-mm-is-active", active);
+            el.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+        useCaseGroup
+          ?.querySelectorAll("[data-mm-industry-pane]")
+          .forEach((el) => {
+            (el as HTMLElement).hidden =
+              el.getAttribute("data-mm-industry-pane") !== firstIndustry;
+          });
+
+        menuRoot
+          .querySelectorAll("a[data-mm-showcase]")
+          .forEach((el) => {
+            el.setAttribute("data-de-target", modality);
+          });
+        return;
+      }
+
+      const showcaseLink = target.closest(
+        "a[data-mm-showcase]"
+      ) as HTMLAnchorElement | null;
+      if (showcaseLink && root.contains(showcaseLink)) {
+        const category = showcaseLink.getAttribute("data-de-target");
+        const onHome =
+          window.location.pathname === "/" || window.location.pathname === "";
+        rememberHash("industry-showcase");
+        if (category) {
+          try {
+            sessionStorage.setItem("de-modality-target", category);
+          } catch {
+            /* private mode */
+          }
+        }
+        if (onHome) {
+          event.preventDefault();
+          setSolutionsOpen(false);
+          setMobileOpen(false);
+          if (category) {
+            document
+              .querySelector(
+                `.deepedge-tab[data-category="${category}"]`
+              )
+              ?.dispatchEvent(
+                new MouseEvent("click", { bubbles: true, cancelable: true })
+              );
+          }
+          scrollToIdWhenReady("industry-showcase");
+        }
+        return;
+      }
+
+      const industryBtn = target.closest(
+        "button[data-mm-industry]"
+      ) as HTMLElement | null;
+      if (industryBtn && root.contains(industryBtn)) {
+        event.preventDefault();
+        const industry = industryBtn.getAttribute("data-mm-industry");
+        const industryGroup = industryBtn.closest(
+          "[data-mm-modality-industries]"
+        );
+        const menuRoot = industryBtn.closest(".deepedge-mm-mega");
+        if (!industry || !industryGroup || !menuRoot) return;
+        const modality = industryGroup.getAttribute(
+          "data-mm-modality-industries"
+        );
+        industryGroup
+          .querySelectorAll("button[data-mm-industry]")
+          .forEach((el) => {
+            const active =
+              el.getAttribute("data-mm-industry") === industry;
+            el.classList.toggle("deepedge-mm-is-active", active);
+            el.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+        const useCaseGroup = modality
+          ? menuRoot.querySelector(
+              `[data-mm-modality-usecases="${modality}"]`
+            )
+          : null;
+        useCaseGroup
+          ?.querySelectorAll("[data-mm-industry-pane]")
+          .forEach((el) => {
+            (el as HTMLElement).hidden =
+              el.getAttribute("data-mm-industry-pane") !== industry;
+          });
+        return;
+      }
+
       const tab = target.closest(".deepedge-mm-main-tab");
       if (!tab || !root.contains(tab)) return;
       event.preventDefault();
@@ -109,6 +242,34 @@ export default function Header() {
     scrollToLocationHash();
     window.addEventListener("hashchange", scrollToLocationHash);
     return () => window.removeEventListener("hashchange", scrollToLocationHash);
+  }, [pathname]);
+
+  // Apply pending Industry Showcase modality after home widgets mount.
+  useEffect(() => {
+    const onHome = pathname === "/" || pathname === "";
+    if (!onHome) return;
+    let category = "";
+    try {
+      category = sessionStorage.getItem("de-modality-target") || "";
+      if (category) sessionStorage.removeItem("de-modality-target");
+    } catch {
+      return;
+    }
+    if (!category) return;
+    const started = performance.now();
+    const tryClick = () => {
+      const tab = document.querySelector(
+        `.deepedge-tab[data-category="${category}"]`
+      ) as HTMLElement | null;
+      if (tab) {
+        tab.click();
+        return;
+      }
+      if (performance.now() - started < 4000) {
+        requestAnimationFrame(tryClick);
+      }
+    };
+    tryClick();
   }, [pathname]);
 
   const openSolutions = () => {

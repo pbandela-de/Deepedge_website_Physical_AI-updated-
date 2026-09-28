@@ -1,0 +1,171 @@
+/* Platform slider: product shot in Safari, nested in a laptop frame */
+
+#deHeroSlider .de-slide-image-wrap.de-laptop {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+#deHeroSlider .de-laptop-lid {
+  width: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+#deHeroSlider .de-laptop-bezel {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  padding: 10px 10px 12px;
+  border-radius: 14px 14px 0 0;
+  background: linear-gradient(180deg, #f5f5f7 0%, #e4e4e8 100%);
+  border: 1px solid #c8c8ce;
+  border-bottom: 0;
+  box-shadow:
+    0 18px 40px rgba(16, 24, 40, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+#deHeroSlider .de-safari-window {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: #f2f2f7;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+#deHeroSlider .de-safari-toolbar {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0 12px 0 14px;
+  background: linear-gradient(#f7f7f8, #ececee);
+  border-bottom: 1px solid #d8d8dc;
+  position: relative;
+  z-index: 2;
+}
+
+#deHeroSlider .de-safari-dots {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+#deHeroSlider .de-safari-dots span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff5f57;
+}
+
+#deHeroSlider .de-safari-dots span:nth-child(2) {
+  background: #febc2e;
+}
+
+#deHeroSlider .de-safari-dots span:nth-child(3) {
+  background: #28c840;
+}
+
+#deHeroSlider .de-safari-url {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  height: 24px;
+  padding: 0 10px;
+  border: 1px solid #e1e1e6;
+  border-radius: 8px;
+  background: #fff;
+  color: #3c3c43;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+#deHeroSlider .de-safari-url .fa-lock,
+#deHeroSlider .de-safari-url .fa-rotate-right {
+  flex: 0 0 auto;
+  font-size: 9px;
+  color: #8e8e93;
+}
+
+#deHeroSlider .de-safari-url span {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+}
+
+#deHeroSlider .de-safari-pane {
+  position: relative;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: #f4f6fa;
+  /* Match normalized platfrom-section PNGs (1250×848 = 625×424 ×2) */
+  aspect-ratio: 625 / 424;
+}
+
+#deHeroSlider .de-safari-window img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+#deHeroSlider .de-safari-window img.de-changing {
+  opacity: 0 !important;
+  transform: none !important;
+}
+
+#deHeroSlider .de-laptop-base {
+  position: relative;
+  width: 104%;
+  height: 12px;
+  margin-top: -1px;
+  border-radius: 0 0 10px 10px;
+  background: linear-gradient(180deg, #d8d8de 0%, #bdbdc4 55%, #a8a8b0 100%);
+  border: 1px solid #b0b0b8;
+  border-top-color: #cfcfd5;
+  box-shadow: 0 10px 18px rgba(16, 24, 40, 0.1);
+}
+
+#deHeroSlider .de-laptop-notch {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 16%;
+  max-width: 92px;
+  height: 5px;
+  transform: translateX(-50%);
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(180deg, #9a9aa2, #85858e);
+}

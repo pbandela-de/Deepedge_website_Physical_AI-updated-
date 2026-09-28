@@ -6,6 +6,7 @@ import PostCarousel from "@/components/PostCarousel";
 import { data } from "@/content/home_aug.data";
 import { listIndexPosts } from "@/lib/blog";
 import "@/content/home_aug.css";
+import "@/content/platform-safari.css";
 
 export const metadata: Metadata = {
   title: "DeepEdge.ai — Edge AI Platform",
