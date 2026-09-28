@@ -9,6 +9,7 @@ import "./site-chrome.css";
 import Header from "@/components/Header";
 import HashNav from "@/components/HashNav";
 import RouteFade from "@/components/RouteFade";
+import ScrollReveal from "@/components/ScrollReveal";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ContactSection />
         <Footer />
         <BackToTop />
+        <ScrollReveal />
       </body>
     </html>
   );

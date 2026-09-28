@@ -43,6 +43,20 @@ html.de-hash-pending .de-site-body {
   }
 }
 
+/* Scroll-in: section bands fade + rise once (see ScrollReveal.tsx). */
+.de-scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.de-scroll-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .de-route-fade.is-in {
     animation: none;
@@ -50,6 +64,12 @@ html.de-hash-pending .de-site-body {
 
   html.de-hash-pending .de-site-body {
     opacity: 1;
+  }
+
+  .de-scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }
 
