@@ -2945,7 +2945,7 @@
     display:grid;
 
     grid-template-columns:
-        repeat(5,1fr);
+        repeat(6, minmax(0, 1fr));
 
     align-items:center;
 
@@ -3123,6 +3123,11 @@
    LIFECYCLE LABEL
 ========================================================= */
 
+.de-life-icon i{
+    font-size:18px;
+    line-height:1;
+}
+
 .de-life-card strong{
     display:block;
 
@@ -3130,13 +3135,13 @@
 
     font-family:"Montserrat", sans-serif;
 
-    font-size:14px;
+    font-size:13px;
 
     font-weight:600;
 
-    line-height:1.4;
+    line-height:1.25;
 
-    white-space:nowrap;
+    white-space:normal;
 }
 
 
