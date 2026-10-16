@@ -58,29 +58,34 @@ export const hardwarePage: MigratedPageData = {
     </ul>
 </div>
 </section>`,
-    `<section class="de-section de-light de-cap-section">
+    `<section class="de-section de-light de-cap-section de-hwa">
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Hardware-Aware AI Development</h2>
         <p class="de-subtitle">Build Models for the Hardware They Will Run On</p>
     </div>
-    <p class="de-subtitle de-svc-intro">Hardware should not be treated as a final-stage deployment decision.</p>
-    <p class="de-subtitle de-svc-intro">DeepEdge's AI development workflow connects:</p>
-    <p class="de-svc-stage-links de-hw-flow">
-        <a href="/data/">Data</a>
-        <span aria-hidden="true">→</span>
-        <span>Model Development</span>
-        <span aria-hidden="true">→</span>
-        <a href="/evaluate/">Evaluation</a>
-        <span aria-hidden="true">→</span>
-        <span>Hardware</span>
-        <span aria-hidden="true">→</span>
-        <span>Optimization</span>
-        <span aria-hidden="true">→</span>
-        <a href="/deploy/">Deployment</a>
-    </p>
-    <p class="de-subtitle de-svc-intro">This enables teams to identify hardware constraints earlier and adapt AI models and inference pipelines to the target deployment environment.</p>
-    <p class="de-subtitle de-svc-intro">Our platform supports hardware-aware model evaluation and optimization, including model compression, quantization and hardware-specific inference workflows.</p>
+    <div class="de-hwa-lead">
+        <p>Hardware should not be treated as a final-stage deployment decision.</p>
+        <p>DeepEdge's AI development workflow connects:</p>
+    </div>
+    <ol class="de-hwa-flow">
+        <li><a href="/data/"><span>01</span>Data</a></li>
+        <li><span class="de-hwa-step"><span>02</span>Model Development</span></li>
+        <li><a href="/evaluate/"><span>03</span>Evaluation</a></li>
+        <li><span class="de-hwa-step"><span>04</span>Hardware</span></li>
+        <li><span class="de-hwa-step"><span>05</span>Optimization</span></li>
+        <li><a href="/deploy/"><span>06</span>Deployment</a></li>
+    </ol>
+    <div class="de-hwa-cols">
+        <article class="de-hwa-card">
+            <i class="fas fa-microchip" aria-hidden="true"></i>
+            <p>This enables teams to identify hardware constraints earlier and adapt AI models and inference pipelines to the target deployment environment.</p>
+        </article>
+        <article class="de-hwa-card">
+            <i class="fas fa-gauge-high" aria-hidden="true"></i>
+            <p>Our platform supports hardware-aware model evaluation and optimization, including model compression, quantization and hardware-specific inference workflows.</p>
+        </article>
+    </div>
 </div>
 </section>`,
     `<section class="de-section de-alt de-cap-section">

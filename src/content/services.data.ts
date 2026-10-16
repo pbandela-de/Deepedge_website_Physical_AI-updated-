@@ -8,10 +8,9 @@ export const servicesEngineering: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="de-svc-hero-copy">
                 <span class="de-module">SERVICES</span>
-                <h1>Custom AI Development &amp; Engineering Services</h1>
-                <p class="de-hero-kicker">Build, Optimize and Deploy AI Systems for the Real World</p>
-                <p class="de-hero-copy">DeepEdge provides end-to-end AI development and engineering services for teams that need more than an off-the-shelf model. We design, develop, train, optimize and deploy AI systems across data, computer vision, edge hardware and production environments.</p>
-                <p class="de-hero-copy">From proof of concept to production deployment, our engineers work with your team to build AI systems around your data, performance requirements and operational constraints.</p>
+                <h1>Custom AI Development Services</h1>
+                <p class="de-hero-copy de-svc-lead">DeepEdge’s custom AI development services give you a dedicated edge AI team without the cost and delay of hiring one. Through our POD development model, a team of ML engineers, data annotators and embedded engineers works on the DeepEdge platform with a single technical point of contact.</p>
+                <p class="de-hero-copy">The team handles custom dataset creation, precise data annotation, tailored model development, edge AI optimization and hardware integration.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Discuss Your AI Project</a>
                 </div>
@@ -21,6 +20,28 @@ export const servicesEngineering: MigratedPageData = {
                     <img class="de-hero-image" src="/images/unsplash/photo-1581091226033-d5c48150dbaa.jpg" alt="Engineers working with hardware and AI systems in a lab" width="720" height="540" fetchpriority="high" />
                 </div>
             </div>
+        </div>
+        <div class="de-cap-grid de-svc-facts">
+            <article class="de-cap-card">
+                <div class="de-cap-icon"><i class="fas fa-seedling" aria-hidden="true"></i></div>
+                <h3>Seed &amp; Start POD</h3>
+                <p>Builds one AI model at a time on standard evaluation hardware.</p>
+            </article>
+            <article class="de-cap-card">
+                <div class="de-cap-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                <h3>Scale-Up POD</h3>
+                <p>Develops several models in parallel and deploys them on your custom target hardware.</p>
+            </article>
+            <article class="de-cap-card">
+                <div class="de-cap-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+                <h3>Two to Three Months</h3>
+                <p>New AI models can be developed in as little as two to three months.</p>
+            </article>
+            <article class="de-cap-card">
+                <div class="de-cap-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+                <h3>Full Ownership</h3>
+                <p>You retain full ownership of the AI solution, training data and models.</p>
+            </article>
         </div>
     </div>
 </div>

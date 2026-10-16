@@ -53,5 +53,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <WidgetPage data={hardwarePage} className="de-platform-page" />;
+  return <WidgetPage data={hardwarePage} className="de-platform-page de-svc-left de-svc-align" />;
 }

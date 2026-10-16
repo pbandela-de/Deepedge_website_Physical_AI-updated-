@@ -22,5 +22,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <WidgetPage data={servicesEngineering} className="de-platform-page" />;
+  return <WidgetPage data={servicesEngineering} className="de-platform-page de-svc-left de-svc-align" />;
 }
