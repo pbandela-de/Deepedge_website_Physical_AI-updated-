@@ -2,6 +2,31 @@ import type { MigratedPageData } from "@/components/WidgetPage";
 
 export const data: MigratedPageData = {
   widgets: [
+    `<section class="de-about de-about-intro" aria-labelledby="de-about-intro-title">
+  <div class="de-about-inner">
+    <div class="de-about-intro-head">
+      <p class="de-about-eyebrow">About DeepEdge</p>
+      <h1 id="de-about-intro-title" class="de-about-title de-about-title-lg">
+        Pioneering <span>Intelligence</span> at the Edge
+      </h1>
+      <p class="de-about-kicker">We put AI where the action happens.</p>
+    </div>
+    <div class="de-about-editorial">
+      <p>
+        DeepEdge is an AI platform and services company focused on edge AI, with applications across computer vision, audio, and time-series machine learning. We help enterprises and product companies build AI solutions for connected devices, bringing intelligence closer to where data is created.
+      </p>
+      <p>
+        Headquartered in Pleasanton, California, DeepEdge enables AI applications across cameras, drones, robots, sensors, and embedded systems. Our integrated AI development platform brings together AI-assisted data annotation, model training, MLOps, and hardware-specific optimization, backed by dedicated engineering teams that help customers move from an initial idea to production deployment.
+      </p>
+      <p>
+        With ecosystem partnerships across NVIDIA, Intel, Qualcomm, and Ambarella, we help customers build real-time, low-latency AI solutions for the hardware their products use.
+      </p>
+      <p class="de-about-principle">
+        Our principle is simple: your innovation should remain yours. Customers retain 100% ownership of their datasets and models.
+      </p>
+    </div>
+  </div>
+</section>`,
     `<section class="de-about de-about-dna" aria-labelledby="de-about-dna-title">
   <div class="de-about-inner">
     <p class="de-about-eyebrow">Our DNA &amp; Mission</p>
@@ -159,36 +184,20 @@ export const data: MigratedPageData = {
       Meet the <span>Pioneers</span>
     </h2>
     <p class="de-about-lead">
-      A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.
+      Researchers, systems architects, and industry practitioners working as one team to push intelligence closer to where data is created.
     </p>
-    <div class="de-about-team-grid">
-      <article class="de-about-person">
-        <h3>Marcus Holloway</h3>
-        <p class="de-about-role">Chief Technology Officer</p>
-        <hr />
-        <p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p>
-      </article>
-      <article class="de-about-person">
-        <h3>Marcus Holloway</h3>
-        <p class="de-about-role">Chief Technology Officer</p>
-        <hr />
-        <p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p>
-      </article>
-      <article class="de-about-person">
-        <h3>Marcus Holloway</h3>
-        <p class="de-about-role">Chief Technology Officer</p>
-        <hr />
-        <p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p>
-      </article>
-      <article class="de-about-person">
-        <h3>Marcus Holloway</h3>
-        <p class="de-about-role">Chief Technology Officer</p>
-        <hr />
-        <p>A diverse collective of PhD researchers, systems architects, and industrial experts dedicated to solving the world's most complex edge challenges.</p>
-      </article>
-    </div>
+    <figure class="de-about-team-photo">
+      <img
+        src="/images/unsplash/photo-1522071820081-009f0129c71c.jpg"
+        alt="DeepEdge team collaborating around a shared workspace"
+        width="1600"
+        height="1067"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
     <p class="de-about-hiring">
-      Looking for more than a job? <span>We are always hiring extraordinary talent.</span>
+      Looking for more than a job? <a href="/careers/">We are always hiring extraordinary talent.</a>
     </p>
   </div>
 </section>`,

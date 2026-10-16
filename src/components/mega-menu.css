@@ -404,20 +404,6 @@ button.deepedge-mm-industry-btn {
     line-height: 1.3;
 }
 
-.deepedge-mm-usecase-pane-view {
-    flex: 0 0 auto;
-    color: var(--blue);
-    font-size: 11.5px;
-    font-weight: 600;
-    line-height: 1.3;
-    text-decoration: none !important;
-}
-
-.deepedge-mm-usecase-pane-view:hover,
-.deepedge-mm-usecase-pane-view:focus-visible {
-    text-decoration: underline !important;
-}
-
 .deepedge-mm-usecase-list {
     display: flex;
     flex-direction: column;

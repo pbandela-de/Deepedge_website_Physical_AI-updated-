@@ -264,7 +264,6 @@ function useCasePane(opts: IndustryDef & { active?: boolean }) {
     `<div class="deepedge-mm-usecase-pane"${hidden} data-mm-industry-pane="${opts.id}">` +
     `<div class="deepedge-mm-usecase-pane-head">` +
     `<span class="deepedge-mm-usecase-pane-label">${opts.title}</span>` +
-    `<a href="${opts.href}" class="deepedge-mm-usecase-pane-view">View page</a>` +
     `</div>` +
     `<div class="deepedge-mm-usecase-list">${cases}</div>` +
     `</div>`
