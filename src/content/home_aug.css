@@ -7799,3 +7799,5 @@ html, body{
   }
 
 }
+.deepedge-case-quote.is-long{ font-size:17px; line-height:1.5; font-weight:600; max-width:none; }
+@media (max-width:640px){ .deepedge-case-quote.is-long{ font-size:14px; } }
