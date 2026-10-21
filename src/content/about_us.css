@@ -43,9 +43,11 @@
 
 #deHorizontalHistory .de-history-container{
 
-  width:calc(100% - 48px);
+  width:100%;
 
-  max-width:1140px;
+  max-width:1188px;
+
+  padding:0 24px;
 
   margin:0 auto;
 
@@ -298,7 +300,7 @@
 
   width:100%;
 
-  height:245px;
+  min-height:245px;
 
   overflow:hidden;
 
@@ -859,7 +861,7 @@
 
   #deHorizontalHistory .de-history-container{
 
-    width:calc(100% - 32px);
+    padding:0 16px;
 
   }
 
@@ -997,7 +999,7 @@
 
   #deHorizontalHistory .de-history-container{
 
-    width:calc(100% - 28px);
+    padding:0 14px;
 
   }
 
@@ -1047,8 +1049,9 @@
 }
 
 .de-about-inner{
-  width:calc(100% - 48px);
-  max-width:1140px;
+  width:100%;
+  max-width:1188px;
+  padding:0 24px;
   margin:0 auto;
 }
 
@@ -1408,7 +1411,7 @@
 
 @media(max-width:767px){
   .de-about-inner{
-    width:calc(100% - 32px);
+    padding:0 16px;
   }
 
   .de-about-intro{
@@ -1463,7 +1466,207 @@
 }
 
 @media(prefers-reduced-motion:reduce){
-  .de-about-value{
+  .de-about-value,
+  .de-about-photo-card{
     transition:none;
   }
+}
+
+/* =========================================================
+   ABOUT PAGE REDESIGN POLISH
+========================================================= */
+
+.de-about-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.de-about-eyebrow::before{
+  content:"";
+  width:24px;
+  height:2px;
+  border-radius:2px;
+  background:var(--blue);
+}
+
+/* Intro: heading left, editorial copy right */
+.de-about-intro{
+  padding:104px 0 88px;
+  background:
+    radial-gradient(60% 80% at 100% 0%,rgba(49,111,247,.10),transparent 60%),
+    linear-gradient(180deg,#FFFFFF 0%,#F4F8FF 100%);
+}
+@media(min-width:1024px){
+  .de-about-intro .de-about-inner{
+    display:grid;
+    grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+    gap:64px;
+    align-items:start;
+  }
+  .de-about-intro-head{
+    position:sticky;
+    top:120px;
+  }
+}
+.de-about-intro-head .de-about-title-lg{
+  font-size:48px;
+  line-height:1.12;
+}
+.de-about-kicker{
+  padding-left:16px;
+  border-left:3px solid var(--blue);
+}
+.de-about-editorial p:first-child{
+  font-size:20px;
+  line-height:1.65;
+}
+.de-about-editorial .de-about-principle{
+  position:relative;
+  box-shadow:0 10px 28px rgba(49,111,247,.10);
+}
+
+/* DNA */
+.de-about-dna{
+  padding:88px 0 0;
+  background:#fff;
+}
+.de-about-dna .de-about-lead{
+  max-width:760px;
+}
+.de-about-split{
+  gap:24px;
+  padding:16px 0 88px;
+}
+.de-about-photo-card{
+  min-height:340px;
+  align-items:flex-end;
+  box-shadow:0 18px 40px rgba(15,23,42,.14);
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.de-about-photo-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 24px 48px rgba(49,111,247,.20);
+}
+.de-about-photo-overlay{
+  background:linear-gradient(180deg,rgba(3,7,18,.55) 0%,rgba(3,7,18,.92) 100%);
+}
+.de-about-photo-body{
+  padding:36px;
+}
+.de-about-photo-body p{
+  max-width:46ch;
+  font-weight:500;
+  line-height:1.6;
+}
+
+/* Values */
+.de-about-values{
+  padding:88px 0;
+}
+.de-about-values-grid{
+  margin-top:8px;
+}
+.de-about-value{
+  position:relative;
+  padding:28px 24px;
+  border-radius:18px;
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.de-about-value::after{
+  content:"";
+  position:absolute;
+  left:24px;
+  right:24px;
+  top:0;
+  height:3px;
+  border-radius:0 0 3px 3px;
+  background:var(--blue);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .3s ease;
+}
+.de-about-value:hover{
+  border-color:#BFD2FB;
+  box-shadow:0 16px 32px rgba(49,111,247,.12);
+}
+.de-about-value:hover::after{
+  transform:scaleX(1);
+}
+.de-about-value h3{
+  font-size:19px;
+  line-height:1.3;
+}
+.de-about-value p{
+  line-height:1.65;
+}
+
+/* Team */
+.de-about-team{
+  padding:88px 0;
+  background:#fff;
+}
+.de-about-team-photo{
+  margin-top:8px;
+  box-shadow:0 18px 44px rgba(16,24,40,.12);
+}
+.de-about-hiring{
+  display:inline-block;
+  margin-top:32px;
+  font-size:17px;
+}
+.de-about-hiring a{
+  font-weight:700;
+  border-bottom:2px solid rgba(49,111,247,.3);
+}
+.de-about-hiring a:hover{
+  text-decoration:none;
+  border-bottom-color:var(--blue);
+}
+
+/* Careers */
+.de-about-careers{
+  padding:88px 0 104px;
+}
+.de-about-careers .de-about-inner > *{
+  position:relative;
+}
+.de-about-careers .de-about-lead{
+  max-width:720px;
+}
+.de-about-cta-row{
+  margin-top:32px;
+}
+.de-about-perks{
+  width:100%;
+  margin-top:56px;
+  padding:32px 24px;
+  background:#fff;
+  border:1px solid #D9E2EC;
+  border-radius:18px;
+  box-shadow:0 10px 28px rgba(15,23,42,.06);
+}
+
+@media(max-width:1000px){
+  .de-about-intro{padding:80px 0 64px}
+  .de-about-intro-head .de-about-title-lg{font-size:38px}
+  .de-about-intro-head{margin-bottom:8px}
+  .de-about-intro-head .de-about-kicker{margin-bottom:24px}
+  .de-about-dna,.de-about-values,.de-about-team{padding-top:72px}
+  .de-about-split{padding-bottom:72px}
+  .de-about-values,.de-about-team{padding-bottom:72px}
+}
+@media(max-width:767px){
+  .de-about-intro{padding:56px 0 48px}
+  .de-about-intro-head .de-about-title-lg{font-size:30px}
+  .de-about-editorial p:first-child{font-size:17px}
+  .de-about-dna,.de-about-values,.de-about-team{padding-top:56px}
+  .de-about-split,.de-about-values,.de-about-team{padding-bottom:56px}
+  .de-about-careers{padding:56px 0 72px}
+  .de-about-photo-card{min-height:300px}
+  .de-about-photo-body{padding:26px 22px}
+  .de-about-value h3{font-size:20px}
+  .de-about-cta-row{flex-direction:column;align-items:stretch}
+  .de-about-cta-row a{width:100%;justify-content:center}
+  .de-about-perks{grid-template-columns:repeat(2,minmax(0,1fr));padding:24px 16px}
 }
