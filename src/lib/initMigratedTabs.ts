@@ -113,7 +113,7 @@ export function initMigratedTabs(root: HTMLElement): () => void {
       panels.forEach((panel, i) => {
         const on = i === index;
         panel.classList.toggle("active", on);
-        panel.hidden = !on;
+        (panel as HTMLElement).hidden = !on;
         panel.setAttribute("aria-hidden", on ? "false" : "true");
       });
     };
