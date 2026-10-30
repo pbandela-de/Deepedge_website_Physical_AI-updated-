@@ -74,11 +74,11 @@ const HEADING_ICONS: Record<string, string> = {
   "communication and collaboration": "fa-comments",
 };
 
-export function headingIcon(text: string): string | null {
+function headingIcon(text: string): string | null {
   return HEADING_ICONS[text.trim().toLowerCase()] ?? null;
 }
 
-export function slugifyHeading(text: string): string {
+function slugifyHeading(text: string): string {
   return text
     .toLowerCase()
     .replace(/&/g, "and")

@@ -291,12 +291,13 @@ export default function Header() {
 
   const scrollToPlatform = (e: React.MouseEvent) => {
     closeAll();
-    rememberHash("platform");
-    const el = document.getElementById("platform");
-    if (el) {
-      e.preventDefault();
-      scrollToIdWhenReady("platform");
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
     }
+    e.preventDefault();
+    const onHome = pathname === "/" || pathname === "";
+    if (!onHome) rememberHash("platform");
+    scrollToIdWhenReady("platform");
   };
 
   const scrollToContact = (e: React.MouseEvent) => {

@@ -197,6 +197,86 @@
   color: inherit;
 }
 
+/* Services/hardware lifecycle: one left-to-right row on desktop.
+   These pages import data.css, which has no .de-life layout, so
+   grid-template-columns alone left a ~148px vertical stack. */
+.de-platform-page .de-life {
+  display: grid;
+  position: relative;
+  width: 100%;
+  margin-top: 28px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px 8px;
+}
+
+.de-platform-page .de-life::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 42px;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  background: #dde6ef;
+}
+
+.de-platform-page .de-life-item {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.de-platform-page .de-life-card {
+  width: 100%;
+  max-width: 148px;
+  margin: 0 auto;
+  padding: 8px 6px 12px;
+  background: #f7f9fb;
+}
+
+.de-platform-page .de-life-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #eef4ff;
+  color: #2563eb;
+  box-shadow: 0 6px 12px rgba(15, 23, 42, 0.12);
+}
+
+.de-platform-page .de-life-icon i {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.de-life-item.de-life-link:hover .de-life-icon {
+  border-color: #2563eb;
+}
+
+@media (max-width: 1099px) {
+  .de-platform-page .de-life {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .de-platform-page .de-life::before {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .de-platform-page .de-life {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .de-need-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

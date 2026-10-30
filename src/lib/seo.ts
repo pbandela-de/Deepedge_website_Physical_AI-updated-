@@ -90,9 +90,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
   },
   'data': {
-    title: "Data",
-    description: "DeepEdge AI centralizes enterprise AI datasets, metadata, versioning, and governance into a single platform built for production-scale",
-    ogImage: "/images/unsplash/photo-1496181133206-80ce9b88a853.jpg",
+    title: "AI Data Management Platform for Computer Vision | DeepEdge AI",
+    description: "Manage AI datasets with DeepEdge. Import images and videos, organize dataset versions, import annotations, review dataset analytics, and prepare data for model training and evaluation.",
+    ogImage: "/images/platfrom-section/Detailed pages of platform/data-herosection.png",
   },
   'deploy': {
     title: "Deploy",

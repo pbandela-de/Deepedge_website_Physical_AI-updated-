@@ -1,8 +1,12 @@
 const PENDING_KEY = "de-scroll-hash";
 const MAX_WAIT_MS = 8000;
 const HEADER_OFFSET = 80;
+const MISALIGN_PX = 40;
 
 let stopWatch: (() => void) | null = null;
+let watchGen = 0;
+let inflightId: string | null = null;
+let inflightTimer = 0;
 
 export function rememberHash(id: string) {
   try {
@@ -10,6 +14,10 @@ export function rememberHash(id: string) {
   } catch {
     /* private mode */
   }
+  // Same-page: hiding .de-site-body flashes the hero. Only hide while the
+  // target is not yet in a ready layout (cross-route).
+  const el = findEl(id);
+  if (el && layoutReady(el)) return;
   document.documentElement.classList.add("de-hash-pending");
 }
 
@@ -34,6 +42,13 @@ function hashId(): string {
   return window.location.hash.replace(/^#/, "");
 }
 
+function findEl(id: string): HTMLElement | null {
+  if (id.startsWith("cs-tab-")) {
+    return document.querySelector(".c2-cases-section");
+  }
+  return document.getElementById(id);
+}
+
 function targetY(el: HTMLElement) {
   return Math.max(
     0,
@@ -41,63 +56,144 @@ function targetY(el: HTMLElement) {
   );
 }
 
-function snapTo(el: HTMLElement) {
-  window.scrollTo({ top: targetY(el), behavior: "auto" });
+function misaligned(el: HTMLElement) {
+  return Math.abs(el.getBoundingClientRect().top - HEADER_OFFSET) > MISALIGN_PX;
 }
 
-/** Instant-snap to id until layout is stable (fights App Router scroll-to-top). */
+/** Hero + partners are `dynamic(..., { ssr: false })`; sections below sit at y=0 until they mount. */
+function needsHomeChrome(el: HTMLElement) {
+  const path = window.location.pathname;
+  if (path !== "/" && path !== "") return false;
+  return Boolean(el.closest(".de-site-body"));
+}
+
+function homeChromeReady() {
+  const hero = document.querySelector(".de-hero-slider");
+  const partners = document.querySelector(".de-partners");
+  if (!(hero instanceof HTMLElement) || !(partners instanceof HTMLElement)) {
+    return false;
+  }
+  return hero.offsetHeight > 80 && partners.offsetHeight > 24;
+}
+
+function layoutReady(el: HTMLElement) {
+  return !needsHomeChrome(el) || homeChromeReady();
+}
+
+function reduceMotion() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function markUrl(id: string) {
+  if (pendingHash() === id) {
+    try {
+      sessionStorage.removeItem(PENDING_KEY);
+    } catch {
+      /* ignore */
+    }
+  }
+  if (window.location.hash !== `#${id}`) {
+    history.replaceState(null, "", `#${id}`);
+  }
+}
+
+function beginInflight(id: string, ms: number) {
+  inflightId = id;
+  window.clearTimeout(inflightTimer);
+  inflightTimer = window.setTimeout(() => {
+    if (inflightId === id) inflightId = null;
+  }, ms);
+}
+
+/** One scroll. Disable CSS `scroll-behavior: smooth` so JS behavior is not doubled. */
+function scrollOnce(el: HTMLElement, behavior: ScrollBehavior) {
+  const html = document.documentElement;
+  const prev = html.style.scrollBehavior;
+  html.style.scrollBehavior = "auto";
+  window.scrollTo({ top: targetY(el), behavior });
+  if (behavior === "smooth") {
+    window.setTimeout(() => {
+      html.style.scrollBehavior = prev;
+    }, 700);
+  } else {
+    html.style.scrollBehavior = prev;
+  }
+}
+
+function reveal() {
+  document.documentElement.classList.remove("de-hash-pending");
+}
+
+/** Scroll to id. Same-page: one smooth scroll. Cross-route: wait, then one instant settle. */
 export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
+  const elNow = findEl(id);
+  if (elNow && layoutReady(elNow)) {
+    stopWatch?.();
+    reveal();
+    if (!misaligned(elNow)) {
+      markUrl(id);
+      inflightId = null;
+      onSettled?.();
+      return;
+    }
+    if (inflightId === id) return;
+
+    const crossRoute =
+      document.documentElement.classList.contains("de-hash-pending") ||
+      Boolean(pendingHash());
+    const smooth = !reduceMotion() && !crossRoute;
+    beginInflight(id, smooth ? 700 : 300);
+    scrollOnce(elNow, smooth ? "smooth" : "auto");
+    markUrl(id);
+    onSettled?.();
+    return;
+  }
+
+  if (inflightId === id) return;
+
   stopWatch?.();
+  const gen = ++watchGen;
+  inflightId = id;
   const started = performance.now();
   let raf = 0;
   let observer: MutationObserver | null = null;
   let finished = false;
-  let lastY = -1;
-  let stable = 0;
-  let foundAt = 0;
 
   const finish = () => {
     if (finished) return;
     finished = true;
     cancelAnimationFrame(raf);
     observer?.disconnect();
-    stopWatch = null;
-    document.documentElement.classList.remove("de-hash-pending");
+    if (stopWatch === finish) stopWatch = null;
+    reveal();
     onSettled?.();
+    beginInflight(id, 300);
   };
   stopWatch = finish;
 
+  const settle = (el: HTMLElement) => {
+    scrollOnce(el, "auto");
+    markUrl(id);
+    reveal();
+    // One correction only if layout still drifted after the wait.
+    window.setTimeout(() => {
+      if (gen !== watchGen) return;
+      const node = findEl(id);
+      if (node && misaligned(node)) scrollOnce(node, "auto");
+    }, 160);
+    finish();
+  };
+
   const attempt = () => {
-    if (finished) return;
-    const el =
-      (id.startsWith("cs-tab-")
-        ? (document.querySelector(".c2-cases-section") as HTMLElement | null)
-        : null) || document.getElementById(id);
-    if (el) {
-      if (!foundAt) foundAt = performance.now();
-      snapTo(el);
-      const y = targetY(el);
-      if (Math.abs(y - lastY) < 3) stable += 1;
-      else stable = 0;
-      lastY = y;
-      const held = performance.now() - foundAt;
-      if (stable >= 10 && held > 80) {
-        if (pendingHash() === id) {
-          try {
-            sessionStorage.removeItem(PENDING_KEY);
-          } catch {
-            /* ignore */
-          }
-        }
-        if (window.location.hash !== `#${id}`) {
-          history.replaceState(null, "", `#${id}`);
-        }
-        finish();
-        return;
-      }
+    if (finished || gen !== watchGen) return;
+    const el = findEl(id);
+    if (el && layoutReady(el)) {
+      settle(el);
+      return;
     }
     if (performance.now() - started > MAX_WAIT_MS) {
-      finish();
+      if (el) settle(el);
+      else finish();
       return;
     }
     raf = requestAnimationFrame(attempt);

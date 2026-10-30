@@ -9,8 +9,17 @@ import "@/content/platform-pages.css";
 const SEO = PAGE_SEO["data"];
 
 export const metadata: Metadata = {
-  title: SEO.title,
+  title: { absolute: SEO.title },
   description: SEO.description,
+  keywords: [
+    "AI data management platform",
+    "Computer vision dataset management",
+    "AI dataset versioning",
+    "image dataset management",
+    "video data processing",
+    "annotated dataset import",
+    "machine learning data management",
+  ],
   alternates: { canonical: `${siteUrl()}/data/` },
   openGraph: {
     title: SEO.title,
@@ -21,5 +30,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <WidgetPage data={data} className="de-platform-page" />;
+  return <WidgetPage data={data} className="de-platform-page de-data-page" />;
 }

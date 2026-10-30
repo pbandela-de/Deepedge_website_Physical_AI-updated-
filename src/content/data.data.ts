@@ -1,3 +1,520 @@
 import type { MigratedPageData } from "@/components/WidgetPage";
 
-export const data: MigratedPageData = {"widgets": ["<section class=\"de-section de-light\">\n\n\n\n\n<div class=\"de-data-hero\">\n\n    <div class=\"de-inner\">\n\n\n        \n\n        <a\n            href=\"/#platform\"\n            class=\"de-back\"\n        >\n\n            <span aria-hidden=\"true\">←</span>\n\n            <span>\n                Back to Platform\n            </span>\n\n        </a>\n\n\n        \n\n        <div class=\"de-data-hero-grid\">\n\n\n            \n\n            <div class=\"de-hero-content\">\n\n\n                <span class=\"de-module\">\n                    DATA\n                </span>\n\n\n                <h1>\n                    Advanced<br>\n                    Dataset\n\n                    <span class=\"de-accent\">\n                        Management\n                    </span>\n                </h1>\n\n\n                <p class=\"de-hero-kicker\">\n                    Build Better AI with Data You Can Trust\n                </p>\n\n\n                <p class=\"de-hero-copy\">\n                    DeepEdge AI centralizes enterprise AI datasets,\n                    metadata, versioning, and governance into a\n                    single platform built for production-scale ML.\n                </p>\n\n\n                <div class=\"de-hero-buttons\">\n\n\n                    <a\n                        href=\"#contact-form\"\n                        class=\"de-button de-button-primary\"\n                    >\n                        Request Technical Demo\n                    </a>\n\n\n                </div>\n\n            </div>\n\n\n            \n\n            <div class=\"de-window-wrap\">\n\n\n                <div class=\"de-window\">\n\n\n                    <div class=\"de-window-top\">\n\n\n                        <div\n                            class=\"de-window-dots\"\n                            aria-hidden=\"true\"\n                        >\n\n                            <span></span>\n                            <span></span>\n                            <span></span>\n\n                        </div>\n\n\n                        <span class=\"de-window-name\">\n                            dataset-alpha-v4\n                        </span>\n\n\n                        <span\n                            class=\"de-window-control\"\n                            aria-hidden=\"true\"\n                        ></span>\n\n\n                    </div>\n\n\n                    <div class=\"de-window-body\">\n\n\n                        <div\n                            class=\"de-window-side\"\n                            aria-hidden=\"true\"\n                        >\n\n                            <span></span>\n                            <span></span>\n                            <span></span>\n                            <span></span>\n\n                        </div>\n\n\n                        <div class=\"de-window-main\">\n\n\n                            <div\n                                class=\"de-window-thumbs\"\n                                aria-hidden=\"true\"\n                            >\n\n                                <div></div>\n                                <div></div>\n                                <div></div>\n\n                            </div>\n\n\n                            <div\n                                class=\"de-window-chart\"\n                                aria-hidden=\"true\"\n                            >\n\n                                <span style=\"height:28%\"></span>\n                                <span style=\"height:52%\"></span>\n                                <span style=\"height:38%\"></span>\n                                <span style=\"height:61%\"></span>\n                                <span style=\"height:49%\"></span>\n                                <span style=\"height:78%\"></span>\n                                <span style=\"height:56%\"></span>\n\n                            </div>\n\n\n                            <div class=\"de-validation\">\n\n\n                                <span\n                                    class=\"de-validation-icon\"\n                                    aria-hidden=\"true\"\n                                >\n                                    ✓\n                                </span>\n\n\n                                <span>\n\n                                    <strong>\n                                        Validation Passed\n                                    </strong>\n\n                                    <small>\n                                        142k items processed\n                                    </small>\n\n                                </span>\n\n\n                            </div>\n\n\n                        </div>\n\n\n                    </div>\n\n\n                </div>\n\n\n            </div>\n\n\n        </div>\n\n\n    </div>\n\n</div>\n\n</section>", "<section class=\"de-section de-platform-section\">\n\n\n\n\n\n<div class=\"de-platform-wrap\">\n\n    <div class=\"de-inner\">\n\n\n        \n\n        <div class=\"de-center\">\n\n            <h2 class=\"de-title\">\n                One Platform for Every Dataset\n            </h2>\n\n            <p class=\"de-subtitle\">\n                Create and manage datasets directly within your DeepEdge project.\n                Keep your data organized and accessible throughout the AI lifecycle.\n            </p>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-platform-layout\">\n\n\n            \n\n            <div\n                class=\"de-platform-tabs\"\n                role=\"tablist\"\n                aria-label=\"Dataset platform features\"\n            >\n\n\n                \n\n                <button\n                    class=\"de-platform-tab\"\n                    type=\"button\"\n                    role=\"tab\"\n                    aria-selected=\"false\"\n                    data-bg=\"/images/unsplash/photo-1551288049-bebda4e38f71.jpg\"\n                >\n\n                    <strong>\n                        Dashboard\n                    </strong>\n\n                    <span>\n                        Centralized overview of all data assets,\n                        metrics, and health.\n                    </span>\n\n                </button>\n\n\n\n                \n\n                <button\n                    class=\"de-platform-tab\"\n                    type=\"button\"\n                    role=\"tab\"\n                    aria-selected=\"false\"\n                    data-bg=\"/images/unsplash/photo-1516321318423-f06f85e504b3.jpg\"\n                >\n\n                    <strong>\n                        Dataset Explorer\n                    </strong>\n\n                    <span>\n                        Search and filter millions of items\n                        with blazing speed.\n                    </span>\n\n                </button>\n\n\n\n                \n\n                <button\n                    class=\"de-platform-tab active\"\n                    type=\"button\"\n                    role=\"tab\"\n                    aria-selected=\"true\"\n                    data-bg=\"/images/unsplash/photo-1477959858617-67f85cf4f1df.jpg\"\n                >\n\n                    <strong>\n                        Metadata\n                    </strong>\n\n                    <span>\n                        Manage schemas and custom attributes\n                        at scale.\n                    </span>\n\n                </button>\n\n\n\n                \n\n                <button\n                    class=\"de-platform-tab\"\n                    type=\"button\"\n                    role=\"tab\"\n                    aria-selected=\"false\"\n                    data-bg=\"/images/unsplash/photo-1551288049-bebda4e38f71.jpg\"\n                >\n\n                    <strong>\n                        Version History\n                    </strong>\n\n                    <span>\n                        Time-travel through dataset commits\n                        and branches.\n                    </span>\n\n                </button>\n\n\n            </div>\n\n\n\n            \n\n            <div\n                class=\"de-platform-image\"\n                id=\"dePlatformImage\"\n                role=\"img\"\n                aria-label=\"DeepEdge AI dataset platform preview\"\n            ></div>\n\n\n        </div>\n\n\n    </div>\n\n</div>\n\n\n\n\n\n\n</section>", "<section class=\"de-section de-light de-padding\">\n\n\n\n\n<div class=\"de-inner de-life-section-system\">\n\n\n    \n\n    <div class=\"de-center\">\n\n        <h2 class=\"de-title\">\n            The Complete Dataset Lifecycle\n        </h2>\n\n        <p class=\"de-subtitle\">\n            From raw cloud buckets to deployed models,\n            we manage every step.\n        </p>\n\n    </div>\n\n\n\n    \n\n    <div class=\"de-life\">\n\n\n        \n\n        <div class=\"de-life-item\">\n\n            <div class=\"de-life-card\">\n\n                <div class=\"de-life-icon\">\n                    ⬆\n                </div>\n\n                <strong>\n                    Import\n                </strong>\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-life-item\">\n\n            <div class=\"de-life-card\">\n\n                <div class=\"de-life-icon\">\n                    ▦\n                </div>\n\n                <strong>\n                    Organize\n                </strong>\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-life-item\">\n\n            <div class=\"de-life-card\">\n\n                <div class=\"de-life-icon\">\n                    ✓\n                </div>\n\n                <strong>\n                    Validate\n                </strong>\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-life-item\">\n\n            <div class=\"de-life-card\">\n\n                <div class=\"de-life-icon\">\n                    ⌘\n                </div>\n\n                <strong>\n                    Version\n                </strong>\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-life-item\">\n\n            <div class=\"de-life-card\">\n\n                <div class=\"de-life-icon\">\n                    ➤\n                </div>\n\n                <strong>\n                    Train\n                </strong>\n\n            </div>\n\n        </div>\n\n\n    </div>\n\n\n</div>\n\n</section>", "<section class=\"de-section de-alt de-cap-section\">\n\n\n\n\n<div class=\"de-inner\">\n\n\n    \n\n    <h2 class=\"de-title\">\n        Core Capabilities\n    </h2>\n\n\n    <p class=\"de-subtitle\">\n        Enterprise-grade tools built to handle massive scale,\n        complex metadata, and rigorous quality standards.\n    </p>\n\n\n\n    \n\n    <div class=\"de-cap-grid\">\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-folder-plus\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Dataset Creation\n            </h3>\n\n            <p>\n                Create datasets directly inside your project and define\n                the information needed to organize your data.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-cloud-arrow-up\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Flexible Data Import\n            </h3>\n\n            <p>\n                Bring data into DeepEdge from multiple sources: Local\n                computer, Amazon S3, and existing dataset versions from\n                another DeepEdge project.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-code-branch\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Dataset Version Management\n            </h3>\n\n            <p>\n                Maintain different states of your dataset as data changes.\n                Each dataset version represents a snapshot of the dataset\n                at a specific point in time.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-magnifying-glass\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Data Review\n            </h3>\n\n            <p>\n                Review your data before sending it into downstream AI\n                workflows. Understand what is contained in each dataset\n                version before using it for annotation, training, or evaluation.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-chart-column\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Dataset Analytics\n            </h3>\n\n            <p>\n                Inspect dataset information, health, class distributions,\n                and other available analytics to better understand the\n                data behind your models.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-tags\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Dataset Metadata\n            </h3>\n\n            <p>\n                Keep important dataset information and processing\n                configuration associated with your datasets and\n                dataset versions.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-arrows-rotate\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Reusable Data\n            </h3>\n\n            <p>\n                Reuse existing dataset versions across DeepEdge projects\n                instead of rebuilding the same dataset workflow from\n                scratch.\n            </p>\n\n        </article>\n\n\n\n        \n\n        <article class=\"de-cap-card\">\n\n            <div class=\"de-cap-icon\">\n                <i class=\"fas fa-vector-square\" aria-hidden=\"true\"></i>\n            </div>\n\n            <h3>\n                Annotation-Ready Data\n            </h3>\n\n            <p>\n                Prepare datasets for annotation and connect your raw data\n                directly to the labeling workflow.\n            </p>\n\n        </article>\n\n\n    </div>\n\n</div>\n\n</section>", "<section class=\"de-workflow-section de-workflow-analytics\">\n\n    <div class=\"de-workflow-inner\">\n\n\n        \n\n        <div class=\"de-workflow-heading\">\n\n            <h2>\n                Built for Enterprise Workflows\n            </h2>\n\n        </div>\n\n\n        \n\n        <div class=\"de-workflow-row\">\n\n\n            \n\n            <div class=\"de-workflow-image\">\n\n                <img\n                    src=\"/images/unsplash/photo-1496181133206-80ce9b88a853.jpg\"\n                    alt=\"Intelligent Dataset Analytics\"\n                >\n\n            </div>\n\n\n            \n\n            <div class=\"de-workflow-copy\">\n\n                <h3>\n                    Intelligent Dataset Analytics\n                </h3>\n\n                <p>\n                    Stop guessing what's inside your data lake. DeepEdge provides\n                    interactive dashboards to visualize class distributions,\n                    identify severe imbalances, and monitor overall dataset\n                    health in real-time.\n                </p>\n\n\n                \n\n                <div class=\"de-business-impact\">\n\n                    <strong>\n                        Business Impact\n                    </strong>\n\n                    <span>\n                        Reduce model bias by identifying underrepresented classes\n                        before training begins, saving expensive GPU compute time\n                        on doomed experiments.\n                    </span>\n\n                </div>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>", "<section class=\"de-version-section\">\n\n    <div class=\"de-version-inner\">\n\n        <div class=\"de-version-row\">\n\n\n            \n\n            <div class=\"de-version-copy\">\n\n                <h3>\n                    Immutable Dataset Versioning\n                </h3>\n\n                <p>\n                    Treat your data like code. DeepEdge introduces Git-like\n                    semantics for massive datasets. Branch, commit, merge,\n                    and rollback changes instantly without duplicating\n                    petabytes of files.\n                </p>\n\n\n                <div class=\"de-version-checks\">\n\n                    <div>\n                        <span>✓</span>\n                        Zero-copy branching architecture\n                    </div>\n\n                    <div>\n                        <span>✓</span>\n                        Reproducible model training\n                    </div>\n\n                    <div>\n                        <span>✓</span>\n                        Instant rollback for bad imports\n                    </div>\n\n                </div>\n\n            </div>\n\n\n            \n\n            <div class=\"de-version-image\">\n\n                <img\n                    src=\"/images/unsplash/photo-1496181133206-80ce9b88a853.jpg\"\n                    alt=\"Immutable Dataset Versioning\"\n                >\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>", "<section class=\"de-semantic-section\">\n\n    <div class=\"de-semantic-inner\">\n\n        <div class=\"de-semantic-row\">\n\n\n            \n\n            <div class=\"de-semantic-image\">\n\n                <img\n                    src=\"/images/unsplash/photo-1496181133206-80ce9b88a853.jpg\"\n                    alt=\"Semantic Duplicate Detection\"\n                >\n\n            </div>\n\n\n            \n\n            <div class=\"de-semantic-copy\">\n\n                <h3>\n                    Semantic Duplicate Detection\n                </h3>\n\n                <p>\n                    Save on storage and labeling costs. Our deep semantic\n                    engines instantly scan your entire library to find and\n                    flag visually similar or identical assets hiding in\n                    massive ingestion buckets.\n                </p>\n\n\n                \n\n                <div class=\"de-semantic-impact\">\n\n                    <strong>\n                        Business Impact\n                    </strong>\n\n                    <span>\n                        Cut annotation budgets by up to 30% by ensuring you\n                        never pay a human to label the same, or highly similar,\n                        image twice.\n                    </span>\n\n                </div>\n\n            </div>\n\n\n        </div>\n\n    </div>\n\n</section>", "<section class=\"de-section de-alt de-enterprise-section\">\n\n\n\n\n<div class=\"de-inner\">\n\n\n    \n\n    <div class=\"de-center\">\n\n        <h2 class=\"de-title\">\n            Built for the Enterprise\n        </h2>\n\n        <p class=\"de-subtitle\">\n            Security, compliance, and governance out of the box.\n        </p>\n\n    </div>\n\n\n\n    \n\n    <div class=\"de-enterprise-grid\">\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ♟\n            </span>\n\n            <strong>\n                Role Management\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ↶\n            </span>\n\n            <strong>\n                Audit Trails\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ☷\n            </span>\n\n            <strong>\n                Approval Workflows\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ▰\n            </span>\n\n            <strong>\n                Storage Policies\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ◆\n            </span>\n\n            <strong>\n                SSO Integration\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ⌘\n            </span>\n\n            <strong>\n                Data Lineage\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ✓\n            </span>\n\n            <strong>\n                Compliance\n            </strong>\n\n        </div>\n\n\n        \n\n        <div class=\"de-enterprise-card\">\n\n            <span class=\"de-enterprise-icon\">\n                ↶\n            </span>\n\n            <strong>\n                Version Rollback\n            </strong>\n\n        </div>\n\n\n    </div>\n\n</div>\n\n</section>", "<section class=\"de-scale-section\">\n\n    <div class=\"de-scale-inner\">\n        <div class=\"de-support-grid\">\n\n\n            \n\n            <div class=\"de-support-column\">\n\n                <h3>\n                    Supported Formats\n                </h3>\n\n\n                <div class=\"de-tags\">\n\n                    <span class=\"de-tag\">COCO</span>\n                    <span class=\"de-tag\">YOLO</span>\n                    <span class=\"de-tag\">Pascal VOC</span>\n                    <span class=\"de-tag\">KITTI</span>\n                    <span class=\"de-tag\">Open Images</span>\n                    <span class=\"de-tag\">CSV</span>\n\n                    <span class=\"de-tag\">JSON</span>\n                    <span class=\"de-tag\">XML</span>\n                    <span class=\"de-tag\">Audio</span>\n                    <span class=\"de-tag\">Video</span>\n\n                    <span class=\"de-tag\">LiDAR</span>\n\n                </div>\n\n            </div>\n\n\n\n            \n\n            <div class=\"de-support-column\">\n\n                <h3>\n                    Works with Your Ecosystem\n                </h3>\n\n\n                <div class=\"de-tags\">\n                    <span class=\"de-tag\">CVAT</span>\n                    <span class=\"de-tag\">Label Studio</span>\n\n                    <span class=\"de-tag\">AWS</span>\n                    <span class=\"de-tag\">Azure</span>\n                    <span class=\"de-tag\">Google Cloud</span>\n                    <span class=\"de-tag\">Roboflow</span>\n\n                </div>\n\n            </div>\n\n\n        </div>\n\n\n    </div>\n\n</section>", "<section class=\"de-section de-alt de-faq-section\">\n\n\n\n\n<div class=\"de-inner\">\n\n\n    \n\n    <div class=\"de-center\">\n\n        <h2 class=\"de-title\">\n            Enterprise FAQ\n        </h2>\n\n    </div>\n\n\n\n    \n\n    <div class=\"de-faq-list\">\n\n\n        \n\n        <div class=\"de-faq\">\n\n            <button\n                class=\"de-faq-button\"\n                type=\"button\"\n                aria-expanded=\"false\"\n            >\n\n                <span>\n                    Can I manage multiple dataset versions without duplicating files?\n                </span>\n\n                <span\n                    class=\"de-faq-arrow\"\n                    aria-hidden=\"true\"\n                >\n                    ⌄\n                </span>\n\n            </button>\n\n\n            <div class=\"de-faq-answer\">\n\n                Yes. DeepEdge uses zero-copy versioning and Git-like\n                dataset semantics so teams can branch, commit, merge,\n                compare, and rollback without full physical copies.\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-faq\">\n\n            <button\n                class=\"de-faq-button\"\n                type=\"button\"\n                aria-expanded=\"false\"\n            >\n\n                <span>\n                    Do you support on-premise deployments?\n                </span>\n\n                <span\n                    class=\"de-faq-arrow\"\n                    aria-hidden=\"true\"\n                >\n                    ⌄\n                </span>\n\n            </button>\n\n\n            <div class=\"de-faq-answer\">\n\n                Yes. DeepEdge can support cloud, private cloud,\n                hybrid, and enterprise on-premise environments.\n\n            </div>\n\n        </div>\n\n\n\n        \n\n        <div class=\"de-faq\">\n\n            <button\n                class=\"de-faq-button\"\n                type=\"button\"\n                aria-expanded=\"false\"\n            >\n\n                <span>\n                    How do you handle extremely large video files?\n                </span>\n\n                <span\n                    class=\"de-faq-arrow\"\n                    aria-hidden=\"true\"\n                >\n                    ⌄\n                </span>\n\n            </button>\n\n\n            <div class=\"de-faq-answer\">\n\n                Large video assets can remain in existing storage\n                while DeepEdge indexes metadata and references them\n                without unnecessary duplication.\n\n            </div>\n\n        </div>\n\n\n    </div>\n\n</div>\n\n\n\n\n</section>", "<section class=\"de-section de-light de-final-section\">\n\n\n\n\n<div class=\"de-final-wrap\">\n\n    <div class=\"de-inner\">\n\n        <div class=\"de-final-cta\">\n\n\n            \n\n            <h2>\n                Ready to Build Better AI with Better Data?\n            </h2>\n\n\n            \n\n            <p>\n                Transform how your enterprise manages ML data.\n                Book a tailored technical demonstration with\n                our engineering team today.\n            </p>\n\n\n            \n\n            <div class=\"de-final-buttons\">\n\n\n                \n\n                <a\n                    href=\"#contact-form\"\n                    class=\"de-button de-button-white\"\n                >\n                    Request Technical Demo\n                </a>\n\n\n            </div>\n\n        </div>\n\n    </div>\n\n</div>\n\n</section>"], "scripts": ["(function(){\n\n    const section =\n        document.currentScript.closest(\n            \".de-platform-section\"\n        );\n\n    if(!section){\n        return;\n    }\n\n\n    const tabs =\n        section.querySelectorAll(\n            \".de-platform-tab\"\n        );\n\n\n    const image =\n        section.querySelector(\n            \"#dePlatformImage\"\n        );\n\n\n    if(!image){\n        return;\n    }\n\n\n    tabs.forEach(function(tab){\n\n        tab.addEventListener(\n            \"click\",\n            function(){\n\n                /* REMOVE ACTIVE STATE */\n\n                tabs.forEach(function(item){\n\n                    item.classList.remove(\n                        \"active\"\n                    );\n\n                    item.setAttribute(\n                        \"aria-selected\",\n                        \"false\"\n                    );\n\n                });\n\n\n                /* ACTIVATE CLICKED TAB */\n\n                tab.classList.add(\n                    \"active\"\n                );\n\n\n                tab.setAttribute(\n                    \"aria-selected\",\n                    \"true\"\n                );\n\n\n                /* GET PREVIEW IMAGE */\n\n                const background =\n                    tab.getAttribute(\n                        \"data-bg\"\n                    );\n\n\n                /* CHANGE IMAGE */\n\n                if(background){\n\n                    image.style.opacity=\".78\";\n\n\n                    window.setTimeout(\n                        function(){\n\n                            image.style.backgroundImage =\n                                'url(\"' +\n                                background +\n                                '\")';\n\n                            image.style.opacity=\"1\";\n\n                        },\n                        120\n                    );\n\n                }\n\n            }\n        );\n\n    });\n\n})();", "(function(){\n\n    const section =\n        document.currentScript.closest(\n            \".de-faq-section\"\n        );\n\n\n    if(!section){\n        return;\n    }\n\n\n    const items =\n        section.querySelectorAll(\n            \".de-faq\"\n        );\n\n\n    items.forEach(function(item){\n\n        const button =\n            item.querySelector(\n                \".de-faq-button\"\n            );\n\n\n        button.addEventListener(\n            \"click\",\n            function(){\n\n                const open =\n                    item.classList.contains(\n                        \"open\"\n                    );\n\n\n                items.forEach(function(other){\n\n                    other.classList.remove(\n                        \"open\"\n                    );\n\n\n                    const otherButton =\n                        other.querySelector(\n                            \".de-faq-button\"\n                        );\n\n\n                    otherButton.setAttribute(\n                        \"aria-expanded\",\n                        \"false\"\n                    );\n\n                });\n\n\n                if(!open){\n\n                    item.classList.add(\n                        \"open\"\n                    );\n\n\n                    button.setAttribute(\n                        \"aria-expanded\",\n                        \"true\"\n                    );\n\n                }\n\n            }\n        );\n\n    });\n\n})();"], "supplement": ""};
+export const data: MigratedPageData = {
+  widgets: [
+    `<section class="de-section de-light">
+<div class="de-data-hero">
+    <div class="de-inner">
+        <a href="/#platform" class="de-back">
+            <span aria-hidden="true">←</span>
+            <span>Back to Platform</span>
+        </a>
+        <div class="de-data-hero-grid">
+            <div class="de-hero-content">
+                <span class="de-module">DATA MANAGEMENT</span>
+                <h1>Build Better AI with <span class="de-accent de-accent-inline">Data You Can Trust</span></h1>
+                <p class="de-hero-copy">Bring images and video into one workspace. Create datasets, manage versions, review what you have, and send data into labeling, training, and evaluation.</p>
+                <div class="de-hero-buttons">
+                    <a href="#contact-form" class="de-button de-button-primary">Request a Technical Demo</a>
+                </div>
+            </div>
+            <div class="de-window-wrap">
+                <div class="de-window">
+                    <div class="de-window-top">
+                        <div class="de-window-dots" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="de-window-name">DeepEdge</span>
+                        <span class="de-window-control" aria-hidden="true"></span>
+                    </div>
+                    <img class="de-hero-image" src="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png" alt="DeepEdge dataset workspace with project navigation, sample images, and dataset version information" width="1250" height="848" fetchpriority="high" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>`,
+    `<section class="de-section de-platform-section">
+<div class="de-platform-wrap">
+    <div class="de-inner">
+        <div class="de-center">
+            <h2 class="de-title">One Platform for Every Dataset</h2>
+        <p class="de-subtitle">Create datasets in your projects. Inspect contents, track versions, and prepare data for labeling, training, and evaluation.</p>
+    </div>
+        <div class="de-platform-layout">
+            <div class="de-platform-tabs de-platform-tabs-compact" role="tablist" aria-label="Dataset platform features">
+                <button class="de-platform-tab active" type="button" role="tab" aria-selected="true" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png">
+                    <strong>Dataset Workspace</strong>
+                    <span>Keep project datasets in one place.</span>
+                </button>
+                <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png">
+                    <strong>Dataset Explorer</strong>
+                    <span>Preview samples in any dataset version.</span>
+                </button>
+                <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-dashboard.png">
+                    <strong>Dataset Information</strong>
+                    <span>See details, annotations, processing info, and analytics.</span>
+                </button>
+                <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-version%20history.png">
+                    <strong>Dataset Version History</strong>
+                    <span>Keep identifiable snapshots as the data changes.</span>
+                </button>
+            </div>
+            <div class="de-platform-image" id="dePlatformImage" role="img" aria-label="DeepEdge dataset workspace preview"></div>
+        </div>
+    </div>
+</div>
+</section>`,
+    `<section class="de-section de-alt de-cap-section" id="core-capabilities">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">Core Data Management Capabilities</h2>
+        <p class="de-subtitle">One workspace for creating, importing, reviewing, and versioning the data your models train on.</p>
+    </div>
+    <div class="de-cap-grid">
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-folder-plus" aria-hidden="true"></i></div>
+            <h3>Dataset Creation</h3>
+            <p>Create a named dataset in a DeepEdge project and add data now or later.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></div>
+            <h3>Flexible Data Import</h3>
+            <p>Bring data from your computer, Amazon S3, or another DeepEdge project.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
+            <h3>Dataset Version Management</h3>
+            <p>Keep snapshots as the dataset changes, then use a version in labeling, training, or evaluation.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></div>
+            <h3>Data Review</h3>
+            <p>Preview samples and inspect dataset, version, annotation, and processing information.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-chart-column" aria-hidden="true"></i></div>
+            <h3>Dataset Analytics</h3>
+            <p>Class distributions and dataset health help you see what to investigate. They do not guarantee model performance or remove bias.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-tags" aria-hidden="true"></i></div>
+            <h3>Metadata Alongside Samples</h3>
+            <p>View metadata and processing information next to samples and annotations.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-arrows-rotate" aria-hidden="true"></i></div>
+            <h3>Reusable Across Projects</h3>
+            <p>Reuse a dataset version from another project without starting over.</p>
+        </article>
+        <article class="de-cap-card">
+            <div class="de-cap-icon"><i class="fas fa-draw-polygon" aria-hidden="true"></i></div>
+            <h3>Annotation-Ready</h3>
+            <p>Send a dataset version into the DeepEdge labeling workflow.</p>
+        </article>
+    </div>
+</div>
+</section>`,
+    `<section class="de-section de-light de-cap-section" id="data-import">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">Bring Data In From Where It Already Lives</h2>
+        <p class="de-subtitle">Upload from your computer, pull from Amazon S3, or reuse a dataset already in DeepEdge.</p>
+    </div>
+    <div class="de-import-paths">
+        <article class="de-cap-card de-import-path">
+            <div class="de-cap-icon"><i class="fas fa-computer" aria-hidden="true"></i></div>
+            <h3>Your computer</h3>
+            <p>Upload images, video, or a ZIP from the machine in front of you.</p>
+        </article>
+        <article class="de-cap-card de-import-path">
+            <div class="de-cap-icon"><i class="fas fa-cloud" aria-hidden="true"></i></div>
+            <h3>Amazon S3</h3>
+            <p>Import with a public bucket URL and ZIP name, or a presigned URL.</p>
+        </article>
+        <article class="de-cap-card de-import-path">
+            <div class="de-cap-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+            <h3>Another project</h3>
+            <p>Reuse a dataset version by choosing the source project, dataset, and version.</p>
+        </article>
+    </div>
+    <p class="de-data-note de-import-review">Review source, samples, and processing options before you submit. Progress shows as the import runs.</p>
+</div>
+</section>`,
+    `<section class="de-section de-alt de-cap-section" id="file-types">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">Images, Archives, and Video</h2>
+        <p class="de-subtitle">Import the file types your computer-vision workflows already use.</p>
+    </div>
+    <div class="de-file-kinds">
+        <article class="de-cap-card de-file-kind">
+            <div class="de-cap-icon"><i class="fas fa-images" aria-hidden="true"></i></div>
+            <h3>Images and archives</h3>
+            <p>ZIP archives upload with your images.</p>
+            <ul class="de-fmt-chips">
+                <li>.jpg</li>
+                <li>.jpeg</li>
+                <li>.png</li>
+                <li>.webp</li>
+                <li>.tif</li>
+                <li>.tiff</li>
+                <li>.bmp</li>
+                <li>.zip</li>
+            </ul>
+        </article>
+        <article class="de-cap-card de-file-kind">
+            <div class="de-cap-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
+            <h3>Video</h3>
+            <p>Videos can be split into frames.</p>
+            <ul class="de-fmt-chips">
+                <li>.mp4</li>
+                <li>.avi</li>
+            </ul>
+        </article>
+    </div>
+    <p class="de-data-note de-file-types-note">File extensions and annotation formats are separate: an accepted image or video does not mean every label format is available.</p>
+</div>
+</section>`,
+    `<section class="de-section de-light de-cap-section" id="annotated-import">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">Bring Existing Labels In</h2>
+        <p class="de-subtitle">Already annotated? Turn on <strong>Import/Load Labels</strong> and choose the format for your task instead of labeling from scratch. Formats that allow it can use Train, Test, and Val folders.</p>
+    </div>
+    <ul class="de-task-grid">
+        <li class="de-task-item">
+            <h4>Object Detection</h4>
+            <ul class="de-fmt-chips">
+                <li>VOC</li>
+                <li>COCO</li>
+                <li>YOLO</li>
+                <li>CNTK</li>
+            </ul>
+        </li>
+        <li class="de-task-item">
+            <h4>Segmentation / Instance Segmentation</h4>
+            <ul class="de-fmt-chips">
+                <li>COCO</li>
+                <li>YOLO</li>
+            </ul>
+        </li>
+        <li class="de-task-item">
+            <h4>Semantic Segmentation</h4>
+            <ul class="de-fmt-chips">
+                <li>MASK</li>
+            </ul>
+        </li>
+        <li class="de-task-item">
+            <h4>Classification</h4>
+            <ul class="de-fmt-chips">
+                <li>FolderOnly</li>
+            </ul>
+        </li>
+        <li class="de-task-item">
+            <h4>Object Tracking</h4>
+            <ul class="de-fmt-chips">
+                <li>COCO</li>
+            </ul>
+        </li>
+        <li class="de-task-item">
+            <h4>Keypoint Detection</h4>
+            <ul class="de-fmt-chips">
+                <li>COCO</li>
+                <li>YOLO</li>
+            </ul>
+        </li>
+    </ul>
+    <p class="de-map-lead">Different names in the file? <strong>Map to New Labels</strong> aligns them on import.</p>
+    <ul class="de-data-map">
+        <li><code>car</code> <span aria-hidden="true">→</span> <code>vehicle</code></li>
+        <li><code>person</code> <span aria-hidden="true">→</span> <code>human</code></li>
+    </ul>
+</div>
+</section>`,
+    `<section class="de-section de-alt de-cap-section" id="video-processing">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">Turn Video into Training Frames</h2>
+        <p class="de-subtitle">Upload MP4 or AVI and extract frames for labeling, training, and evaluation. Keep the original clip when you need it for inference.</p>
+    </div>
+    <ul class="de-video-facts">
+        <li><strong>0.1–30 FPS</strong> Frame extraction. Default 1 FPS.</li>
+        <li><strong>Clean frames</strong> Solid-color frames are discarded.</li>
+        <li><strong>Similar images</strong> Optional near-duplicate filtering with Similarity Cap.</li>
+        <li><strong>Keep the video</strong> Video for Inference retains the original file.</li>
+    </ul>
+</div>
+</section>`,
+    `<section class="de-section de-light de-faq-section">
+<div class="de-inner">
+    <div class="de-center">
+        <h2 class="de-title">DeepEdge Data Management FAQs</h2>
+    </div>
+    <div class="de-faq-list">
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>What is an AI data management platform?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                An AI data management platform helps teams organize, inspect, and prepare datasets for machine learning. DeepEdge lets you create datasets, import data, manage versions, review analytics, and connect datasets to labeling, training, and evaluation.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>Which data sources and file formats does DeepEdge support?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                Local computer uploads, Amazon S3, and reuse of a dataset version from another DeepEdge project. Image and archive extensions: <code>.zip</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>, <code>.tif</code>, <code>.tiff</code>, and <code>.bmp</code>. Video: <code>.mp4</code> and <code>.avi</code>. Annotation formats depend on the task.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>How do I upload from my computer or Amazon S3?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                From your computer, drag and drop files, browse to select them, or upload a folder. You can review the selection and start over before you submit. From Amazon S3, use a public bucket URL plus ZIP file name, or a presigned URL. After you submit, DeepEdge shows upload and processing progress—time depends on how much data you send.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>Can I import video data for computer vision model training?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                Yes. MP4 and AVI files extract at 0.1 to 30 frames per second (default 1 FPS). A higher rate produces more frames and can increase dataset size and processing time. Frames are saved using the video name and frame number. Solid-color frames are discarded. Avoid Similar Images and Similarity Cap filter near-duplicates. Video for Inference keeps the original file; extracted frames can be labeled in the Label workspace, or you can import annotations if they already exist.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>What is dataset versioning, and why is it important for machine learning?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                Dataset versioning keeps identifiable snapshots as contents change. Teams can inspect each state and know which version went into labeling, training, or evaluation.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>Can I reuse datasets across projects in DeepEdge?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                Yes. Import an existing dataset version from another project by selecting the source project, dataset, and version.
+            </div>
+        </div>
+        <div class="de-faq">
+            <button class="de-faq-button" type="button" aria-expanded="false">
+                <span>Can I import existing annotated datasets into DeepEdge?</span>
+                <span class="de-faq-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="de-faq-answer">
+                Yes. Turn on Import/Load Labels and choose the format for the task: VOC, COCO, YOLO, and CNTK for object detection; COCO and YOLO for segmentation and instance segmentation; MASK for semantic segmentation; FolderOnly for classification; COCO for object tracking; COCO and YOLO for keypoint detection. COCO uses <code>annotations.json</code> (categories, images, annotations) with images in the image directory, or a <code>data</code> folder for classification. Pascal VOC uses one XML file per image, with object names and bounding boxes. YOLO uses <code>data.yaml</code> or <code>data.yml</code> for class names, with separate <code>images</code> and <code>labels</code> folders. MASK uses mask images and <code>class2idx.json</code>. FolderOnly uses one folder per class. Formats that allow it can include Train, Test, and Val folders. Map to New Labels if imported names differ—for example <code>car</code> to <code>vehicle</code>, <code>person</code> to <code>human</code>.
+            </div>
+        </div>
+    </div>
+</div>
+</section>`,
+    `<section class="de-section de-light de-final-section">
+<div class="de-final-wrap">
+    <div class="de-inner">
+        <div class="de-final-cta">
+            <h2>Ready to Build Better AI with Better Data?</h2>
+            <p>Import data, inspect what you have, manage versions, and prepare datasets for model development—in one DeepEdge workspace.</p>
+            <div class="de-final-buttons">
+                <a href="#contact-form" class="de-button de-button-white">Request a Technical Demo</a>
+                <a href="/#platform" class="de-button de-final-outline">Explore the DeepEdge Platform</a>
+            </div>
+        </div>
+    </div>
+</div>
+</section>`
+  ],
+  scripts: [
+    `(function(){
+
+    const section =
+        document.currentScript.closest(
+            ".de-platform-section"
+        );
+
+    if(!section){
+        return;
+    }
+
+
+    const tabs =
+        section.querySelectorAll(
+            ".de-platform-tab"
+        );
+
+
+    const image =
+        section.querySelector(
+            "#dePlatformImage"
+        );
+
+
+    if(!image){
+        return;
+    }
+
+
+    tabs.forEach(function(tab){
+
+        tab.addEventListener(
+            "click",
+            function(){
+
+                /* REMOVE ACTIVE STATE */
+
+                tabs.forEach(function(item){
+
+                    item.classList.remove(
+                        "active"
+                    );
+
+                    item.setAttribute(
+                        "aria-selected",
+                        "false"
+                    );
+
+                });
+
+
+                /* ACTIVATE CLICKED TAB */
+
+                tab.classList.add(
+                    "active"
+                );
+
+
+                tab.setAttribute(
+                    "aria-selected",
+                    "true"
+                );
+
+
+                /* GET PREVIEW IMAGE */
+
+                const background =
+                    tab.getAttribute(
+                        "data-bg"
+                    );
+
+
+                /* CHANGE IMAGE */
+
+                if(background){
+
+                    image.style.opacity=".78";
+
+
+                    window.setTimeout(
+                        function(){
+
+                            image.style.backgroundImage =
+                                'url("' +
+                                background +
+                                '")';
+
+                            image.style.opacity="1";
+
+                        },
+                        120
+                    );
+
+                }
+
+            }
+        );
+
+    });
+
+})();`,
+    `(function(){
+
+    const section =
+        document.currentScript.closest(
+            ".de-faq-section"
+        );
+
+
+    if(!section){
+        return;
+    }
+
+
+    const items =
+        section.querySelectorAll(
+            ".de-faq"
+        );
+
+
+    items.forEach(function(item){
+
+        const button =
+            item.querySelector(
+                ".de-faq-button"
+            );
+
+
+        button.addEventListener(
+            "click",
+            function(){
+
+                const open =
+                    item.classList.contains(
+                        "open"
+                    );
+
+
+                items.forEach(function(other){
+
+                    other.classList.remove(
+                        "open"
+                    );
+
+
+                    const otherButton =
+                        other.querySelector(
+                            ".de-faq-button"
+                        );
+
+
+                    otherButton.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                });
+
+
+                if(!open){
+
+                    item.classList.add(
+                        "open"
+                    );
+
+
+                    button.setAttribute(
+                        "aria-expanded",
+                        "true"
+                    );
+
+                }
+
+            }
+        );
+
+    });
+
+})();`
+  ],
+  supplement: "",
+};

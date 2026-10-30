@@ -66,11 +66,16 @@ export function initMigratedTabs(root: HTMLElement): () => void {
     const tabsEl = layout.querySelector<HTMLElement>(".de-platform-tabs");
     if (!tabs.length || !image) return;
 
+    const compact = Boolean(
+      tabsEl?.classList.contains("de-platform-tabs-compact")
+    );
+
     const fallbacks = tabs
       .map((t) => t.getAttribute("data-bg") || t.getAttribute("data-image") || "")
       .filter(Boolean);
 
     const sync = () => {
+      if (compact) return;
       if (tabsEl) matchPanelHeight(tabsEl, image);
     };
 

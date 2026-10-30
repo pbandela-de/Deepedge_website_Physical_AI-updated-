@@ -37,6 +37,3 @@ export const RESUME_MIME = new Set([
   "application/msword",
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 ]);
-
-export type ContactInput = z.infer<typeof contactSchema>;
-export type ApplicationInput = z.infer<typeof applicationSchema>;

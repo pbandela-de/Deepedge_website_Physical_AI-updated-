@@ -22,6 +22,10 @@
   }
 }
 
+html.de-hash-pending {
+  scroll-behavior: auto;
+}
+
 html.de-hash-pending .de-site-body {
   opacity: 0;
 }
