@@ -306,15 +306,6 @@
   line-height: 1;
 }
 
-.de-hw-runtime-title {
-  margin-top: 48px;
-}
-
-.de-hw-cta-left {
-  justify-content: flex-start;
-  margin-top: 24px;
-}
-
 .de-hw-farm-card {
   grid-template-columns: 1fr;
   max-width: 520px;

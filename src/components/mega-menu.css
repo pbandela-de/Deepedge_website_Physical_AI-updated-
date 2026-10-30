@@ -324,10 +324,6 @@ button.deepedge-mm-modality-btn {
     font-size: 14px;
 }
 
-.deepedge-mm-list-icon--empty {
-    visibility: hidden;
-}
-
 .deepedge-mm-list-label {
     min-width: 0;
 }
