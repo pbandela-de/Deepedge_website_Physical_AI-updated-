@@ -5,6 +5,40 @@ import { unwrapMigratedHtml } from "@/lib/unwrapHtml";
 import { initMigratedFaqs } from "@/lib/initMigratedFaqs";
 import { initMigratedTabs } from "@/lib/initMigratedTabs";
 import { applyCaseStudyBackHref } from "@/lib/caseStudyOrigin";
+import { bindScrollReveal } from "@/components/ScrollReveal";
+
+function skipRevealWidget(html: string): boolean {
+  const head = html.slice(0, 400);
+  return (
+    /\beminds-hero-slider\b/.test(head) ||
+    /\bde-hero-slider\b/.test(head) ||
+    /data-scroll-reveal=["']off["']/.test(head)
+  );
+}
+
+function WidgetBand({
+  html,
+  insert,
+}: {
+  html: string;
+  insert: ReactNode;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const skip = skipRevealWidget(html);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || skip) return;
+    return bindScrollReveal(el);
+  }, [skip]);
+
+  return (
+    <div ref={ref} data-de-reveal-root={skip ? "off" : ""}>
+      <div dangerouslySetInnerHTML={{ __html: unwrapMigratedHtml(html) }} />
+      {insert}
+    </div>
+  );
+}
 
 export interface MigratedPageData {
   widgets: string[];
@@ -59,12 +93,11 @@ export default function WidgetPage({
   return (
     <div ref={rootRef} className={className}>
       {data.widgets.map((html, i) => (
-        <div key={i}>
-          <div
-            dangerouslySetInnerHTML={{ __html: unwrapMigratedHtml(html) }}
-          />
-          {insert !== undefined && insertAfter === i ? insert : null}
-        </div>
+        <WidgetBand
+          key={i}
+          html={html}
+          insert={insert !== undefined && insertAfter === i ? insert : null}
+        />
       ))}
       {data.supplement.trim() !== "" && (
         <div

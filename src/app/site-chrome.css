@@ -6,18 +6,21 @@
 }
 
 /* Contact is global (layout). Collapse stacked pad after the last page band. */
-.de-site-body + .de-contact {
+.de-site-body + .de-contact,
+.de-site-body + [data-de-reveal-root] > .de-contact {
   padding-top: var(--de-section-gap, 48px);
 }
 
 @media (max-width: 1024px) {
-  .de-site-body + .de-contact {
+  .de-site-body + .de-contact,
+  .de-site-body + [data-de-reveal-root] > .de-contact {
     padding-top: 40px;
   }
 }
 
 @media (max-width: 768px) {
-  .de-site-body + .de-contact {
+  .de-site-body + .de-contact,
+  .de-site-body + [data-de-reveal-root] > .de-contact {
     padding-top: 32px;
   }
 }

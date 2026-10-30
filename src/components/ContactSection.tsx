@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { bindScrollReveal } from "@/components/ScrollReveal";
 import "./contact-section.css";
 
 type Status =
@@ -12,9 +13,16 @@ type Status =
 export default function ContactSection() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const abortRef = useRef<AbortController | null>(null);
+  const revealRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     return () => abortRef.current?.abort();
+  }, []);
+
+  useEffect(() => {
+    const el = revealRef.current;
+    if (!el) return;
+    return bindScrollReveal(el);
   }, []);
 
   const fieldError = (name: string) =>
@@ -58,6 +66,7 @@ export default function ContactSection() {
   };
 
   return (
+    <div ref={revealRef} data-de-reveal-root="">
     <section className="de-contact" id="contact-form">
       <div className="de-contact-inner">
         <div className="de-contact-left">
@@ -207,5 +216,6 @@ export default function ContactSection() {
         </div>
       </div>
     </section>
+    </div>
   );
 }

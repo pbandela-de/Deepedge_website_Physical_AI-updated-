@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { bindScrollReveal } from "@/components/ScrollReveal";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper";
 import "swiper/css";
@@ -35,6 +36,7 @@ const LOOP_LOGOS = [...LOGOS, ...LOGOS, ...LOGOS];
 
 export default function PartnersStrip() {
   const [reduceMotion, setReduceMotion] = useState(false);
+  const revealRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -44,7 +46,14 @@ export default function PartnersStrip() {
     return () => media.removeEventListener("change", sync);
   }, []);
 
+  useEffect(() => {
+    const el = revealRef.current;
+    if (!el) return;
+    return bindScrollReveal(el);
+  }, []);
+
   return (
+    <div ref={revealRef} data-de-reveal-root="">
     <section
       className="de-partners"
       id="trusted-partners-carousel"
@@ -98,5 +107,6 @@ export default function PartnersStrip() {
         </div>
       </div>
     </section>
+    </div>
   );
 }

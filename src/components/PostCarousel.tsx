@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { bindScrollReveal } from "@/components/ScrollReveal";
 
 type PostCarouselCard = {
   slug: string;
@@ -25,8 +26,16 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
   const pageCount = pages.length;
   const [page, setPage] = useState(0);
   const pageWidth = 100 / pageCount;
+  const revealRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = revealRef.current;
+    if (!el) return;
+    return bindScrollReveal(el);
+  }, []);
 
   return (
+    <div ref={revealRef} data-de-reveal-root="">
     <section className="de-post-carousel">
       <div className="de-post-carousel-container">
         <div className="de-post-carousel-header">
@@ -123,5 +132,6 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
         </div>
       </div>
     </section>
+    </div>
   );
 }

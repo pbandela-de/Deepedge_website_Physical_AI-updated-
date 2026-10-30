@@ -8,24 +8,22 @@ const SKIP =
   ".de-hero-slider, .eminds-hero-slider, [data-scroll-reveal='off']";
 
 /**
- * Major page bands: top-level sections inside site body, the home platform
- * block (div, not section), and the global contact strip.
+ * Bands that bind their own reveal after they hydrate. Layout must not
+ * stamp classes onto these (or their inner HTML) before that happens.
+ */
+const SELF = "[data-de-reveal-root]";
+
+/**
+ * Leftover page bands (blog article sections, etc.) that are not wrapped
+ * in a self-binding root.
  */
 const SELECTOR =
   ".de-site-body section, .de-site-body .de-platform-block, .de-contact";
 
-function collectTargets(): HTMLElement[] {
-  const nodes = [...document.querySelectorAll(SELECTOR)].filter(
-    (el): el is HTMLElement =>
-      el instanceof HTMLElement &&
-      !el.matches(SKIP) &&
-      !el.closest(SKIP)
-  );
-  // Prefer outermost bands only (avoid nested section noise).
-  return nodes.filter(
-    (el) => !nodes.some((other) => other !== el && other.contains(el))
-  );
-}
+const IO_OPTS: IntersectionObserverInit = {
+  threshold: 0.14,
+  rootMargin: "0px 0px -8% 0px",
+};
 
 function alreadyInView(el: HTMLElement): boolean {
   const rect = el.getBoundingClientRect();
@@ -34,8 +32,57 @@ function alreadyInView(el: HTMLElement): boolean {
 }
 
 /**
- * One IntersectionObserver: sections fade/slide up once as they enter view.
- * Classes are added only in JS so content stays visible without script.
+ * Add fade-up classes on this element after it has hydrated.
+ * Do not call from layout against unhydrated page HTML.
+ */
+export function bindScrollReveal(el: HTMLElement): () => void {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || el.classList.contains("is-in")) return () => {};
+
+  el.classList.add("de-scroll-reveal");
+
+  if (alreadyInView(el)) {
+    el.classList.add("is-in");
+    return () => {
+      if (!el.classList.contains("is-in")) {
+        el.classList.remove("de-scroll-reveal");
+      }
+    };
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      (entry.target as HTMLElement).classList.add("is-in");
+      observer.unobserve(entry.target);
+    }
+  }, IO_OPTS);
+
+  observer.observe(el);
+  return () => {
+    observer.disconnect();
+    if (!el.classList.contains("is-in")) {
+      el.classList.remove("de-scroll-reveal");
+    }
+  };
+}
+
+function collectLeftovers(): HTMLElement[] {
+  const nodes = [...document.querySelectorAll(SELECTOR)].filter(
+    (el): el is HTMLElement =>
+      el instanceof HTMLElement &&
+      !el.matches(SKIP) &&
+      !el.closest(SKIP) &&
+      !el.closest(SELF)
+  );
+  return nodes.filter(
+    (el) => !nodes.some((other) => other !== el && other.contains(el))
+  );
+}
+
+/**
+ * Leftover bands only. Widget HTML and React sections that hydrate later
+ * bind themselves so layout cannot change their markup before hydrate.
  */
 export default function ScrollReveal() {
   const pathname = usePathname();
@@ -44,46 +91,16 @@ export default function ScrollReveal() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;
 
-    let observer: IntersectionObserver | null = null;
-    let cancelled = false;
-
-    const setup = () => {
-      if (cancelled) return;
-
-      observer = new IntersectionObserver(
-        (entries) => {
-          for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            const el = entry.target as HTMLElement;
-            el.classList.add("is-in");
-            observer?.unobserve(el);
-          }
-        },
-        { threshold: 0.14, rootMargin: "0px 0px -8% 0px" }
-      );
-
-      for (const el of collectTargets()) {
-        if (el.classList.contains("is-in")) continue;
-        el.classList.add("de-scroll-reveal");
-        if (alreadyInView(el)) {
-          el.classList.add("is-in");
-        } else {
-          observer.observe(el);
-        }
+    const stops: Array<() => void> = [];
+    const timer = window.setTimeout(() => {
+      for (const el of collectLeftovers()) {
+        stops.push(bindScrollReveal(el));
       }
-    };
-
-    // Defer past paint so WidgetPage HTML is present; setTimeout survives Strict Mode remounts better than nested rAF.
-    const timer = window.setTimeout(setup, 0);
+    }, 0);
 
     return () => {
-      cancelled = true;
       window.clearTimeout(timer);
-      observer?.disconnect();
-      // Avoid blank sections if SPA nav unmounts before reveal completes.
-      document
-        .querySelectorAll(".de-scroll-reveal:not(.is-in)")
-        .forEach((el) => el.classList.remove("de-scroll-reveal"));
+      stops.forEach((stop) => stop());
     };
   }, [pathname]);
 
