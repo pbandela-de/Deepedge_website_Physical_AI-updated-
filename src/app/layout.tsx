@@ -13,6 +13,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
+import { allowIndexing } from "@/lib/seo";
 
 const montserrat = localFont({
   variable: "--font-montserrat",
@@ -46,6 +47,10 @@ export const metadata: Metadata = {
     template: "%s | DeepEdge.ai",
   },
   description: "DeepEdge.ai — Edge AI platform: train, deploy, evaluate and scale AI.",
+  icons: { icon: "/favicon.ico" },
+  robots: allowIndexing()
+    ? { index: true, follow: true }
+    : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

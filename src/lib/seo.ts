@@ -202,3 +202,8 @@ export const PAGE_SEO: Record<string, PageSeo> = {
 export function siteUrl(): string {
   return (process.env.NEXT_PUBLIC_SITE_URL || 'https://deepedge.ai').replace(/\/$/, '');
 }
+
+/** Office-internal first deploy stays out of search indexes until ALLOW_INDEXING=true. */
+export function allowIndexing(): boolean {
+  return process.env.ALLOW_INDEXING === "true";
+}

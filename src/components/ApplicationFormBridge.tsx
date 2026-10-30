@@ -25,6 +25,7 @@ export default function ApplicationFormBridge() {
       message.textContent = text;
     };
 
+    let controller: AbortController | null = null;
     const onSubmit = async (event: Event) => {
       event.preventDefault();
       event.stopImmediatePropagation();
@@ -35,11 +36,15 @@ export default function ApplicationFormBridge() {
       }
       setMessage("", "Submitting your application…");
       if (submitBtn) submitBtn.disabled = true;
+      controller?.abort();
+      const request = new AbortController();
+      controller = request;
 
       try {
         const res = await fetch("/api/application/", {
           method: "POST",
           body: new FormData(form),
+          signal: request.signal,
         });
         const data: {
           ok: boolean;
@@ -58,18 +63,22 @@ export default function ApplicationFormBridge() {
             : "";
           setMessage("error", (data.error || "Submission failed.") + detail);
         }
-      } catch {
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
         setMessage(
           "error",
           "Network error — please check your connection and try again."
         );
       } finally {
-        if (submitBtn) submitBtn.disabled = false;
+        if (submitBtn && !request.signal.aborted) submitBtn.disabled = false;
       }
     };
 
     form.addEventListener("submit", onSubmit, true);
-    return () => form.removeEventListener("submit", onSubmit, true);
+    return () => {
+      controller?.abort();
+      form.removeEventListener("submit", onSubmit, true);
+    };
   }, []);
 
   return null;

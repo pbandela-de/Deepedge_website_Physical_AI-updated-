@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-export type PostCarouselCard = {
+type PostCarouselCard = {
   slug: string;
   title: string;
   description: string;

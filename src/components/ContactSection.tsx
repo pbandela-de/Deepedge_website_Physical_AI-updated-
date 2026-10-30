@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "./contact-section.css";
 
 type Status =
@@ -11,6 +11,11 @@ type Status =
 
 export default function ContactSection() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const abortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    return () => abortRef.current?.abort();
+  }, []);
 
   const fieldError = (name: string) =>
     status.kind === "error" ? status.issues?.[name] : undefined;
@@ -18,6 +23,9 @@ export default function ContactSection() {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
+    abortRef.current?.abort();
+    const controller = new AbortController();
+    abortRef.current = controller;
     setStatus({ kind: "sending" });
     try {
       const payload = Object.fromEntries(new FormData(form).entries());
@@ -25,6 +33,7 @@ export default function ContactSection() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
+        signal: controller.signal,
       });
       const data = await res.json();
       if (data.ok) {
@@ -39,7 +48,8 @@ export default function ContactSection() {
           issues,
         });
       }
-    } catch {
+    } catch (err) {
+      if (err instanceof DOMException && err.name === "AbortError") return;
       setStatus({
         kind: "error",
         message: "Network error — please check your connection and try again.",

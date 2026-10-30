@@ -1,9 +1,9 @@
 "use client";
 
-import { useRef, useState, type MouseEvent } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper";
-import type { Swiper as SwiperType } from "swiper";
+import type { Swiper as SwiperType } from "swiper/types";
 import "swiper/css";
 import "./hero-slider.css";
 
@@ -88,6 +88,69 @@ const SLIDES: HeroSlide[] = [
   },
 ];
 
+const HERO_NARROW_QUERY = "(max-width: 800px)";
+const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
+
+type NavigatorWithConnection = Navigator & {
+  connection?: {
+    saveData?: boolean;
+    addEventListener?: (type: string, listener: () => void) => void;
+    removeEventListener?: (type: string, listener: () => void) => void;
+  };
+};
+
+function prefersPosterHero(): boolean {
+  if (typeof window === "undefined") return true;
+  if (window.matchMedia(HERO_NARROW_QUERY).matches) return true;
+  if (window.matchMedia(REDUCED_MOTION_QUERY).matches) return true;
+  return Boolean((navigator as NavigatorWithConnection).connection?.saveData);
+}
+
+function isHeroSlideActive(slideEl: Element | null): boolean {
+  return !!slideEl?.classList.contains("swiper-slide-active");
+}
+
+function unloadHeroVideo(video: HTMLVideoElement) {
+  video.pause();
+  if (!video.getAttribute("src")) return;
+  video.removeAttribute("src");
+  video.preload = "none";
+  video.load();
+}
+
+function syncHeroVideos(
+  root: HTMLElement | null,
+  options: { allowAutoplay: boolean; inView: boolean }
+) {
+  if (!root) return;
+
+  const videos = root.querySelectorAll<HTMLVideoElement>("video.de-hero-video");
+  videos.forEach((video) => {
+    const isActive = isHeroSlideActive(video.closest(".swiper-slide"));
+    const src = video.getAttribute("data-src");
+
+    if (!isActive || !options.allowAutoplay || !src) {
+      unloadHeroVideo(video);
+      return;
+    }
+
+    video.muted = true;
+    video.playsInline = true;
+
+    if (!options.inView || document.visibilityState === "hidden") {
+      video.pause();
+      return;
+    }
+
+    if (video.getAttribute("src") !== src) {
+      video.src = src;
+      video.preload = "metadata";
+    }
+
+    void video.play().catch(() => {});
+  });
+}
+
 /**
  * 7-slide horizontal hero: intro + 6 stages. No arrows; navigation is a
  * 1px vertical tab rail on the right with 11s progress. Client-only render
@@ -95,8 +158,75 @@ const SLIDES: HeroSlide[] = [
  */
 export default function HeroSlider() {
   const swiperRef = useRef<SwiperType | null>(null);
+  const sectionRef = useRef<HTMLElement | null>(null);
   const [active, setActive] = useState(0);
-  const videoRefs = useRef<Array<HTMLVideoElement | null>>([]);
+  const [inView, setInView] = useState(true);
+  const [allowAutoplay, setAllowAutoplay] = useState(() => !prefersPosterHero());
+  const allowAutoplayRef = useRef(allowAutoplay);
+  const inViewRef = useRef(inView);
+
+  allowAutoplayRef.current = allowAutoplay;
+  inViewRef.current = inView;
+
+  const syncFromSwiper = () => {
+    syncHeroVideos(sectionRef.current, {
+      allowAutoplay: allowAutoplayRef.current,
+      inView: inViewRef.current,
+    });
+  };
+
+  useEffect(() => {
+    const narrow = window.matchMedia(HERO_NARROW_QUERY);
+    const reduced = window.matchMedia(REDUCED_MOTION_QUERY);
+    const connection = (navigator as NavigatorWithConnection).connection;
+
+    const syncPreference = () => {
+      setAllowAutoplay(!prefersPosterHero());
+    };
+
+    syncPreference();
+    narrow.addEventListener("change", syncPreference);
+    reduced.addEventListener("change", syncPreference);
+    connection?.addEventListener?.("change", syncPreference);
+
+    return () => {
+      narrow.removeEventListener("change", syncPreference);
+      reduced.removeEventListener("change", syncPreference);
+      connection?.removeEventListener?.("change", syncPreference);
+    };
+  }, []);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setInView(entry.isIntersecting);
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const onVisibility = () => {
+      syncFromSwiper();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, []);
+
+  useEffect(() => {
+    const autoplay = swiperRef.current?.autoplay;
+    if (inView) {
+      autoplay?.start();
+    } else {
+      autoplay?.stop();
+    }
+    syncFromSwiper();
+  }, [active, allowAutoplay, inView]);
 
   const goTo = (index: number) => {
     swiperRef.current?.slideToLoop(index, 700);
@@ -130,7 +260,11 @@ export default function HeroSlider() {
   };
 
   return (
-    <section className="de-hero-slider" aria-label="DeepEdge AI journey">
+    <section
+      ref={sectionRef}
+      className="de-hero-slider"
+      aria-label="DeepEdge AI journey"
+    >
       <Swiper
         modules={[Autoplay]}
         direction="horizontal"
@@ -142,17 +276,16 @@ export default function HeroSlider() {
         autoplay={{ delay: 11000, disableOnInteraction: false }}
         onSwiper={(s: SwiperType) => {
           swiperRef.current = s;
+          syncHeroVideos(sectionRef.current, {
+            allowAutoplay: allowAutoplayRef.current,
+            inView: inViewRef.current,
+          });
         }}
         onSlideChange={(s: SwiperType) => {
-          const idx = s.realIndex;
-          setActive(idx);
-          videoRefs.current.forEach((v, i) => {
-            if (!v) return;
-            if (i === idx) {
-              v.play().catch(() => {});
-            } else {
-              v.pause();
-            }
+          setActive(s.realIndex);
+          syncHeroVideos(sectionRef.current, {
+            allowAutoplay: allowAutoplayRef.current,
+            inView: inViewRef.current,
           });
         }}
       >
@@ -161,19 +294,13 @@ export default function HeroSlider() {
             <div className="de-hero-slide">
               {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
               <video
-                ref={(el) => {
-                  videoRefs.current[i] = el;
-                }}
                 className="de-hero-video"
                 muted
                 loop
                 playsInline
-                autoPlay={i === 0}
-                preload={i === 0 ? "auto" : "none"}
-                {...(i === 0
-                  ? { fetchPriority: "high" as const, poster: slide.poster }
-                  : {})}
-                src={slide.video}
+                preload="none"
+                poster={slide.poster}
+                data-src={slide.video}
               />
               <div className="de-hero-overlay" />
               <div className="de-hero-content">

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 
 export default function BlogNewsletter() {
   const [email, setEmail] = useState("");
@@ -8,9 +8,17 @@ export default function BlogNewsletter() {
     "idle"
   );
   const [error, setError] = useState("");
+  const abortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    return () => abortRef.current?.abort();
+  }, []);
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    abortRef.current?.abort();
+    const controller = new AbortController();
+    abortRef.current = controller;
     setStatus("sending");
     setError("");
     try {
@@ -22,6 +30,7 @@ export default function BlogNewsletter() {
           email,
           message: "Please send blog insights updates to this email.",
         }),
+        signal: controller.signal,
       });
       const json = (await res.json()) as { ok?: boolean; error?: string };
       if (!res.ok || !json.ok) {
@@ -31,7 +40,8 @@ export default function BlogNewsletter() {
       }
       setStatus("ok");
       setEmail("");
-    } catch {
+    } catch (err) {
+      if (err instanceof DOMException && err.name === "AbortError") return;
       setStatus("err");
       setError("Could not subscribe.");
     }

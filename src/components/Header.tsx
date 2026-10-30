@@ -257,7 +257,10 @@ export default function Header() {
     }
     if (!category) return;
     const started = performance.now();
+    let raf = 0;
+    let cancelled = false;
     const tryClick = () => {
+      if (cancelled) return;
       const tab = document.querySelector(
         `.deepedge-tab[data-category="${category}"]`
       ) as HTMLElement | null;
@@ -266,10 +269,14 @@ export default function Header() {
         return;
       }
       if (performance.now() - started < 4000) {
-        requestAnimationFrame(tryClick);
+        raf = requestAnimationFrame(tryClick);
       }
     };
     tryClick();
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(raf);
+    };
   }, [pathname]);
 
   const openSolutions = () => {
