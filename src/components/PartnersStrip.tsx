@@ -63,12 +63,12 @@ export default function PartnersStrip() {
         <div className="de-partners-copy">
           <p className="de-partners-eyebrow">AI Silicon &amp; Hardware</p>
           <h2 id="trusted-partners-heading" className="de-partners-title">
-            Powering Physical AI with leading AI silicon
+            Optimized for production AI silicon
           </h2>
           <p className="de-partners-dek">
-            We partner with leading AI silicon and Physical AI technology
-            providers to enable high-performance intelligence for robotics,
-            autonomous machines, edge AI, and connected devices.
+            Evaluate and deploy models against NVIDIA, Intel, Ambarella,
+            Qualcomm, and SiMa.ai class targets used in robotics, industrial,
+            and edge systems.
           </p>
         </div>
         <div className="de-partners-rail">

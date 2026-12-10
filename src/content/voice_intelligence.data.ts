@@ -2,13 +2,13 @@ import { solutionPageData } from "./solutionShowcase";
 
 export const data = solutionPageData({
   slug: "voice-intelligence",
-  pill: "AI FOR AUDIO",
-  titleHtml: "Voice Intelligence",
-  introTitle: "Understand conversations, intent, and voice at the edge",
+  pill: "VOICE &amp; AUDIO",
+  titleHtml: "Audio AI for<br>voice at the edge",
+  introTitle: "Speech, intent, and on-device voice where latency matters",
   introCopy:
-    "Understand conversations, intent and voice interactions with DeepEdge Audio AI.",
+    "Voice products often need inference next to the microphone—not a round trip to the cloud. DeepEdge supports Physical AI audio paths for conversation understanding, intent recognition, and edge voice processing through Label, Train, Evaluate, and Deploy on embedded targets.",
   capabilitiesSubtitle:
-    "Understand conversations, intent, and voice at the edge.",
+    "Voice workloads designed for low-latency and privacy-sensitive Deploy.",
   hero: {
     kind: "image",
     src: "/wp-content/uploads/2026/07/316.jpg",
@@ -16,20 +16,20 @@ export const data = solutionPageData({
   },
   capabilities: [
     {
-      title: "Conversation Understanding",
-      copy: "Understand conversations at the edge with DeepEdge voice intelligence.",
+      title: "Conversation understanding",
+      copy: "Label speech datasets for dialogue context, Train models that keep local response latency in check, and Evaluate on noisy capture conditions before Deploy to assistants or devices.",
       image: "/wp-content/uploads/2026/07/316.jpg",
       alt: "Conversation understanding",
     },
     {
-      title: "Intent Recognition",
-      copy: "Capture intent from voice interactions for faster, more accurate responses.",
+      title: "Intent recognition",
+      copy: "Map voice interactions to intent classes for command and workflow systems. Version Label schemas as commands change, Train classifiers on those versions, and Evaluate confusion across accents and noise profiles.",
       image: "/wp-content/uploads/2026/07/47045.jpg",
       alt: "Intent recognition",
     },
     {
-      title: "Edge Voice Processing",
-      copy: "Run voice intelligence on-device so conversations stay fast and local.",
+      title: "Edge voice processing",
+      copy: "Package Evaluate-approved voice models for on-device Deploy when cloud round-trips break latency or privacy requirements. Use hardware-aware Evaluate so memory and FPS fit the target silicon.",
       image: "/wp-content/uploads/2026/07/2148233751.jpg",
       alt: "Edge voice processing",
     },

@@ -2,11 +2,11 @@ import { pendingHash } from "@/lib/scrollToHash";
 import { rememberCaseStudyOrigin } from "@/lib/caseStudyOrigin";
 
 const MARKET_HEADS: Array<{ title: string; count: string }> = [
-  { title: "Featured Models", count: "24,860 assets available" },
-  { title: "Featured Datasets", count: "18,420 assets available" },
-  { title: "Featured Solutions", count: "3,140 assets available" },
-  { title: "Featured Workflows", count: "7,070 assets available" },
-  { title: "Featured Collections", count: "2,560 assets available" },
+  { title: "Featured Models", count: "Published models" },
+  { title: "Featured Datasets", count: "Published datasets" },
+  { title: "Featured Solutions", count: "Published solutions" },
+  { title: "Featured Workflows", count: "Published workflows" },
+  { title: "Featured Collections", count: "Published collections" },
 ];
 
 function on(

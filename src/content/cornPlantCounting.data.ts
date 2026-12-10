@@ -1,39 +1,39 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-3",
-  kicker: "Agtech · Plant Density Estimation · Edge + Cloud AI",
-  title: "AI Plant Counting for Yield Forecasting",
+  backHref: "/case-studies/#cs-tab-3",
+  kicker: "Agriculture · Plant density · Edge + cloud Deploy",
+  title: "Corn plant counting for yield forecasting",
   intro:
-    "DeepEdge developed a computer vision workflow to automate corn plant counting and support yield forecasting across different agricultural environments, growth stages and field conditions.",
+    "A computer vision workflow to automate corn plant counting and support yield forecasting across geographies, growth stages, and field conditions—with hybrid edge and cloud Deploy.",
   image: "/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp",
-  imageAlt: "AI plant counting for yield forecasting",
+  imageAlt: "Corn plant counting for yield forecasting",
   challenges: [
-    "Manual plant counting was slow, subjective and expensive at scale.",
-    "Plant counting was difficult to standardize across different geographies and growth stages.",
+    "Manual plant counting was slow and hard to standardize at scale.",
+    "Counting needed consistency across geographies and growth stages.",
     "High intra-field variation challenged model generalization.",
-    "There were no tools for regional yield variability forecasting.",
+    "Regional yield variability lacked a repeatable measurement path.",
   ],
   solutions: [
     {
-      title: "Data Pipeline",
-      copy: "Data was imported from cloud storage, processed, curated and labelled using the DeepEdge platform.",
+      title: "Data pipeline",
+      copy: "Data was imported from cloud storage, processed, curated, and labeled on the DeepEdge platform.",
     },
     {
-      title: "AI Model Training",
-      copy: "Adaptive image resolutions and preprocessing filters were used to prepare agricultural imagery for model development.",
+      title: "Train preparation",
+      copy: "Adaptive image resolutions and preprocessing filters prepared agricultural imagery for model development.",
     },
     {
-      title: "Validation &amp; QA",
-      copy: "The labeling strategy was iteratively refined using the DeepEdge analytics dashboard.",
+      title: "Validation and QA",
+      copy: "Labeling strategy was refined iteratively using platform analytics before promoting dataset versions.",
     },
     {
-      title: "Edge + Cloud Deployment",
-      copy: "Models were deployed using cloud-native and TensorRT pipelines.",
+      title: "Edge + cloud Deploy",
+      copy: "Models were deployed using cloud-native and TensorRT pipelines depending on the runtime target.",
     },
     {
-      title: "Lifecycle Management",
-      copy: "The solution incorporated AI lifecycle management with performance benchmarking and hybrid deployment.",
+      title: "Lifecycle operations",
+      copy: "Performance benchmarking and hybrid Deploy kept the path operable after the first release.",
     },
   ],
   pipeline: [
@@ -52,43 +52,43 @@ export const data = buildCaseStudyDetail({
     "TensorRT",
     "Cloud-Native Deployment",
     "Edge + Cloud Hybrid Deployment",
-    "DeepEdge AI Platform",
-    "DeepEdge Analytics Dashboard",
+    "DeepEdge Platform",
+    "Analytics Dashboard",
     "Adaptive Image Resolution",
     "Iterative Dataset QA",
   ],
   capabilities: [
     {
-      title: "Computer Vision",
+      title: "Computer vision",
       copy: "Automated corn plant counting from agricultural imagery.",
     },
     {
-      title: "AI Data Pipeline",
-      copy: "Data ingestion, processing, curation and annotation for agricultural AI.",
+      title: "Data pipeline",
+      copy: "Ingestion, processing, curation, and annotation for agricultural Train.",
     },
     {
-      title: "Model Development",
-      copy: "Custom computer vision model development for plant density estimation.",
+      title: "Model development",
+      copy: "Custom CV development for plant density estimation.",
     },
     {
       title: "Dataset QA",
       copy: "Iterative labeling and dataset quality improvement using analytics.",
     },
     {
-      title: "Edge + Cloud AI",
-      copy: "Hybrid deployment using cloud-native and edge AI pipelines.",
+      title: "Edge + cloud Deploy",
+      copy: "Hybrid Deploy using cloud-native and edge inference pipelines.",
     },
     {
-      title: "AI Lifecycle Management",
-      copy: "Performance benchmarking and management across the AI development lifecycle.",
+      title: "Lifecycle management",
+      copy: "Benchmarking and operations across Data through Deploy.",
     },
   ],
-  lifecycleTitle: "From Agricultural Data to Yield Intelligence",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Data", "Curate", "Label", "Train", "Validate", "Deploy"],
   lifecycleCopy:
-    "DeepEdge brings agricultural data preparation, annotation, model development, validation and hybrid deployment together to build AI solutions for plant density estimation and yield forecasting.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Precision Agriculture",
+    "Agricultural data preparation, Label, Train, validation, and hybrid edge/cloud Deploy for plant density and yield support.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar counting and forecast path?",
   ctaCopy:
-    "DeepEdge develops computer vision and edge AI solutions for real-world agricultural applications.",
+    "Discuss dataset QA, Train configs, and hybrid Deploy for agricultural density estimation.",
 });

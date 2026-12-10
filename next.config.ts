@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // Docker/self-host uses standalone; Vercel sets VERCEL=1 and uses its own output.
+  ...(process.env.VERCEL ? {} : { output: "standalone" as const }),
   trailingSlash: true,
   agentRules: false,
   async redirects() {
@@ -20,7 +21,19 @@ const nextConfig: NextConfig = {
     ];
     return [
       { source: "/home-aug", destination: "/", permanent: false },
-      ...moved("/construction", "/construction-2/"),
+      { source: "/home-aug/", destination: "/", permanent: false },
+      // Canonical clean URLs (legacy dump paths redirect here)
+      ...moved("/construction-2", "/construction/"),
+      ...moved("/about-us", "/about/"),
+      ...moved("/terms-conditions", "/terms/"),
+      ...moved("/application-form", "/careers/apply/"),
+      ...moved("/case-study-new-design", "/case-studies/"),
+      ...moved("/case-study-2", "/case-studies/"),
+      ...moved(
+        "/case-study-3",
+        "/case-studies/precision-weed-detection-agriculture/"
+      ),
+      // Site chrome / WP leftovers
       ...moved("/contact", "/#contact-form", false),
       ...moved("/solutions", "/#industry-showcase", false),
       ...moved("/2356-2", "/"),
@@ -36,7 +49,6 @@ const nextConfig: NextConfig = {
         "/blog-page-pramod",
         "/blog/object-tracking-and-re-identification-in-the-wild/"
       ),
-      ...moved("/case-study-new-design", "/case-study-2/"),
       ...posts.flatMap((s) => moved(`/${s}`, `/blog/${s}/`)),
     ];
   },

@@ -3,14 +3,14 @@ import { siteUrl } from "@/lib/seo";
 import { listPostSlugs } from "@/lib/blog";
 
 const PAGE_SLUGS = [
-  "privacy-policy", "blog", "about-us", "careers",
-  "pricing", "construction-2", "application-form",
+  "privacy-policy", "blog", "about", "careers", "careers/apply",
+  "pricing", "construction",
   "manufacturing", "smart-cities", "security-surveillance",
   "media-entertainment", "voice-intelligence",
   "industrial-acoustic-monitoring", "predictive-analytics",
-  "enterprise-ai-agents", "train", "terms-conditions", "deploy", "label",
+  "enterprise-ai-agents", "train", "terms", "deploy", "label",
   "evaluate", "data", "cookie-policy",
-  "device-farm", "market", "case-study-2", "case-study-3",
+  "device-farm", "market", "case-studies",
   "case-studies/precision-weed-detection-agriculture",
   "case-studies/drone-red-rice-detection",
   "case-studies/corn-plant-counting-yield-forecasting",

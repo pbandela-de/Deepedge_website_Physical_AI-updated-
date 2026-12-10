@@ -62,7 +62,7 @@ export default function Footer() {
           <div className="de-footer-col">
             <h4>Company</h4>
             <nav>
-              <Link href="/about-us/">About Us</Link>
+              <Link href="/about/">About Us</Link>
               <Link href="/blog/">Blog</Link>
               <Link href="/careers/">Careers</Link>
               <Link href="#contact-form" onClick={scrollToContact}>Contact Us</Link>
@@ -73,7 +73,7 @@ export default function Footer() {
             <h4>Legal</h4>
             <nav>
               <Link href="/privacy-policy/">Privacy Policy</Link>
-              <Link href="/terms-conditions/">Terms &amp; Conditions</Link>
+              <Link href="/terms/">Terms &amp; Conditions</Link>
               <Link href="/cookie-policy/">Cookie Policy</Link>
             </nav>
           </div>

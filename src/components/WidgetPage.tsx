@@ -67,28 +67,55 @@ export default function WidgetPage({
   className?: string;
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
-  const scriptsRef = useRef<string[]>(data.scripts);
 
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return;
-    const injected: HTMLScriptElement[] = [];
-    for (const code of scriptsRef.current) {
-      if (!code || !code.trim()) continue;
-      const s = document.createElement("script");
-      s.textContent = code;
-      root.appendChild(s);
-      injected.push(s);
-    }
-    const stopTabs = initMigratedTabs(root);
+
+    // Bind FAQs first so a later script/tab error cannot leave accordions dead.
     const stopFaqs = initMigratedFaqs(root);
-    applyCaseStudyBackHref();
+    let stopTabs: (() => void) | undefined;
+    try {
+      stopTabs = initMigratedTabs(root);
+    } catch {
+      // Tab widgets are optional; FAQ binding must still work.
+    }
+
+    const injected: HTMLScriptElement[] = [];
+    for (const code of data.scripts) {
+      if (!code || !code.trim()) continue;
+      // Skip migrated FAQ IIFEs — they rely on document.currentScript.closest
+      // which fails when scripts are appended to the page root. initMigratedFaqs
+      // handles .de-faq accordions via delegated clicks instead.
+      if (
+        code.includes(".de-faq-button") ||
+        code.includes('.de-faq-section"') ||
+        code.includes(".de-faq-section'")
+      ) {
+        continue;
+      }
+      try {
+        const s = document.createElement("script");
+        s.textContent = code;
+        root.appendChild(s);
+        injected.push(s);
+      } catch {
+        // Migrated page scripts can throw; ignore so the page stays interactive.
+      }
+    }
+
+    try {
+      applyCaseStudyBackHref();
+    } catch {
+      // non-fatal
+    }
+
     return () => {
       stopFaqs();
-      stopTabs();
+      stopTabs?.();
       injected.forEach((s) => s.remove());
     };
-  }, []);
+  }, [data]);
 
   return (
     <div ref={rootRef} className={className}>

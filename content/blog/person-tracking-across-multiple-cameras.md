@@ -1,6 +1,6 @@
 ---
-title: "Person Tracking Across Multiple Cameras"
-description: "A person appears as Track 343 in one camera, Track 9 in another, and Track 959 in a third — yet they are the same individual. How we link observations across non-overlapping camera views into one Global ID, one movement path, and one searchable record."
+title: "Person tracking across multiple cameras"
+description: "Linking the same person across non-overlapping cameras into one Global ID via appearance similarity."
 category: "Computer Vision"
 author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/07/316.jpg"

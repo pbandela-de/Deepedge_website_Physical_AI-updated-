@@ -5505,12 +5505,14 @@
 .de-faq.open{
 
     border-color:#C9DAFF;
+
+    overflow:visible;
 }
 
 
 .de-faq.open .de-faq-answer{
 
-    display:block;
+    display:block !important;
 }
 
 

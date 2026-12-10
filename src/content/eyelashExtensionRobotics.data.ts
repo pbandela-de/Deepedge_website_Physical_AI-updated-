@@ -1,39 +1,39 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-5",
-  kicker: "Robotics · Computer Vision · Reinforcement Learning",
-  title: "Computer Vision for Eyelash Extension Robotics",
+  backHref: "/case-studies/#cs-tab-5",
+  kicker: "Robotics · Multi-model CV · Reinforcement learning",
+  title: "Computer vision for eyelash extension robotics",
   intro:
-    "DeepEdge developed a multi-model computer vision and reinforcement learning system for an automated eyelash extension robot, combining visual perception, stereo vision and robotic control.",
+    "A multi-model computer vision and reinforcement learning system for an automated eyelash extension robot: stereo perception, chained vision predictions, and Actor-Critic control for prong positioning.",
   image: "/wp-content/uploads/2026/07/16964.jpg",
   imageAlt: "Computer vision for eyelash extension robotics",
   challenges: [
-    "The system required multiple supervised learning models.",
-    "The application required precise real-time visual perception.",
-    "The solution involved a complex multi-step computer vision pipeline.",
-    "Robotic positioning required reinforcement-learning-based control.",
+    "The application required multiple supervised vision models working together.",
+    "Real-time visual perception had to meet precision requirements for robotic contact.",
+    "The vision pipeline was multi-step and chained across detection tasks.",
+    "Robotic positioning needed reinforcement-learning-based control, not open-loop motion alone.",
   ],
   solutions: [
     {
-      title: "Multiple Computer Vision Models",
-      copy: "Developed supervised models for eyelid detection, IsoTarget, IsoLash, stereo matching, tip detection, glue detection and other vision tasks.",
+      title: "Supervised vision models",
+      copy: "Models covered eyelid detection, IsoTarget, IsoLash, stereo matching, tip detection, glue detection, and related vision tasks.",
     },
     {
-      title: "End-to-End Vision Pipeline",
-      copy: "Built a pipeline that processes raw images through a sequence of chained model predictions.",
+      title: "Chained vision pipeline",
+      copy: "Raw images flowed through a sequence of model predictions into control inputs.",
     },
     {
-      title: "Stereo Vision",
-      copy: "Used a dual-camera setup combining camera A and camera B predictions for stereo matching and IsoLash processing.",
+      title: "Stereo vision",
+      copy: "A dual-camera setup combined camera A and camera B predictions for stereo matching and IsoLash processing.",
     },
     {
-      title: "Reinforcement Learning Control",
-      copy: "Implemented an Actor-Critic policy-gradient approach for robotic prong positioning.",
+      title: "Reinforcement learning control",
+      copy: "An Actor-Critic policy-gradient approach controlled robotic prong positioning.",
     },
     {
-      title: "Reward System",
-      copy: "Developed a reward system based on isolation value thresholds and collision avoidance.",
+      title: "Reward design",
+      copy: "Rewards used isolation value thresholds and collision avoidance criteria.",
     },
   ],
   pipeline: [
@@ -54,40 +54,40 @@ export const data = buildCaseStudyDetail({
     "Stereo Dual-Camera Vision",
     "Actor-Critic Reinforcement Learning",
     "Policy-Gradient RL",
-    "DeepEdge Annotation &amp; Training Platform",
+    "DeepEdge Label &amp; Train",
   ],
   capabilities: [
     {
-      title: "Computer Vision",
-      copy: "Visual perception for eyelid, eyelash, tip and glue detection.",
+      title: "Computer vision",
+      copy: "Perception for eyelid, eyelash, tip, and glue detection.",
     },
     {
-      title: "Multi-Model AI",
-      copy: "Multiple supervised models working together across the robotic vision pipeline.",
+      title: "Multi-model pipeline",
+      copy: "Multiple supervised models coordinated across the robotic vision path.",
     },
     {
-      title: "Stereo Vision",
-      copy: "Dual-camera image processing and prediction fusion.",
+      title: "Stereo vision",
+      copy: "Dual-camera processing and prediction fusion.",
     },
     {
-      title: "Keypoint Detection",
-      copy: "Precise visual feature detection for robotic operations.",
+      title: "Keypoint detection",
+      copy: "Feature detection for precise robotic operations.",
     },
     {
-      title: "Reinforcement Learning",
-      copy: "Actor-Critic policy-gradient control for robotic positioning.",
+      title: "Reinforcement learning",
+      copy: "Actor-Critic policy-gradient control for positioning.",
     },
     {
-      title: "Robotic Vision",
-      copy: "Integration of perception and control for automated robotic operations.",
+      title: "Perception-to-control",
+      copy: "Integration of vision outputs with robotic control.",
     },
   ],
-  lifecycleTitle: "From Vision to Robotic Control",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Data", "Annotate", "Train", "Perceive", "Control", "Deploy"],
   lifecycleCopy:
-    "DeepEdge combines computer vision, stereo perception and reinforcement learning to develop AI systems for complex robotic applications.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Robotics",
+    "Annotation and Train for multi-model vision, then perception and RL control into Deploy on the robot.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar robotics perception path?",
   ctaCopy:
-    "DeepEdge develops computer vision, edge AI and intelligent automation solutions for real-world robotic applications.",
+    "Discuss multi-model CV, stereo pipelines, and control integration for robotic applications.",
 });

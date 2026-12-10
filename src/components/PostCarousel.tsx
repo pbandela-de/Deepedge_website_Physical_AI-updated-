@@ -41,10 +41,10 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
         <div className="de-post-carousel-header">
           <div className="de-post-carousel-heading">
             <div className="de-post-carousel-eyebrow">Stay Updated</div>
-            <h2 className="de-post-carousel-title">Latest News & Updates</h2>
+            <h2 className="de-post-carousel-title">Engineering notes from the edge</h2>
             <p className="de-post-carousel-description">
-              Follow our journey as we forge new partnerships, launch product
-              updates, and collaborate on groundbreaking research.
+              Technical writing on edge inference, data quality, computer
+              vision, and applied ML systems.
             </p>
           </div>
           <div className="de-carousel-arrows">

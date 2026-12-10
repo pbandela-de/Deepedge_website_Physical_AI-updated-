@@ -55,7 +55,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
 </section>`,
       `<section class="de-section de-weed-challenge">
     <div class="de-inner">
-        <h2 class="de-title de-weed-center">The Challenge</h2>
+        <h2 class="de-title de-weed-center">Problem constraints</h2>
         ${c.challengeLead ? `<p class="de-weed-challenge-lead">${c.challengeLead}</p>` : ""}
         <div class="de-weed-challenge-grid">
             ${c.challenges
@@ -71,7 +71,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
 </section>`,
       `<section class="de-section de-white de-weed-solution">
     <div class="de-inner">
-        <h2 class="de-title de-weed-center">Solution Developed</h2>
+        <h2 class="de-title de-weed-center">What was built</h2>
         <div class="de-weed-steps">
             ${c.solutions
               .map(
@@ -87,7 +87,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
 </section>`,
       `<section class="de-deployment-section de-weed-pipeline">
     <div class="de-deployment-inner">
-        <h2 class="de-approach-title">AI Solution Pipeline</h2>
+        <h2 class="de-approach-title">Solution pipeline</h2>
         <div class="de-architecture-box">
             ${pipelineHtml(c.pipeline)}
         </div>
@@ -96,7 +96,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
       `<section class="de-section de-light de-weed-split">
     <div class="de-inner de-weed-split-grid">
         <div>
-            <h2 class="de-title">AI Capabilities</h2>
+            <h2 class="de-title">Capabilities</h2>
             <div class="de-weed-caps">
                 ${c.capabilities
                   .map(
@@ -140,7 +140,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
                 <h2>${c.ctaTitle}</h2>
                 <p>${c.ctaCopy}</p>
                 <div class="de-final-buttons">
-                    <a href="#contact-form" class="de-button de-button-white">Talk to Our AI Engineering Team</a>
+                    <a href="#contact-form" class="de-button de-button-white">Discuss Engineering Scope</a>
                 </div>
             </div>
         </div>

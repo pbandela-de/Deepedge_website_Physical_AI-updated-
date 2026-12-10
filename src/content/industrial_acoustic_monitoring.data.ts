@@ -2,14 +2,13 @@ import { solutionPageData } from "./solutionShowcase";
 
 export const data = solutionPageData({
   slug: "industrial-acoustic-monitoring",
-  pill: "AI FOR AUDIO",
-  titleHtml: "Smart Industrial Acoustics",
-  introTitle:
-    "Enable Predictive Maintenance and Industrial Automation with Audio Intelligence",
+  pill: "INDUSTRIAL AUDIO",
+  titleHtml: "Acoustic monitoring<br>for industrial equipment",
+  introTitle: "Hear fault cues in machinery before visual failure",
   introCopy:
-    "Transform industrial operations with intelligent audio analysis for predictive maintenance, equipment monitoring, and process optimization. Analyze machinery sounds, detect anomalies, and prevent failures with advanced Audio AI technology.",
+    "Industrial audio catches bearing wear, irregular impacts, and other anomalies that cameras miss. DeepEdge supports Physical AI paths from acoustic Data and Label through Train, Evaluate, and Deploy on edge nodes near the machine—alongside visual inspection when both modalities matter.",
   capabilitiesSubtitle:
-    "Revolutionize industrial operations with intelligent audio-based predictive maintenance.",
+    "Audio paths that complement vision on the factory floor.",
   hero: {
     kind: "image",
     src: "/wp-content/uploads/2026/07/316.jpg",
@@ -17,20 +16,20 @@ export const data = solutionPageData({
   },
   capabilities: [
     {
-      title: "Predictive Maintenance",
-      copy: "Analyze machinery sounds to predict equipment failures and schedule maintenance proactively.",
+      title: "Predictive maintenance audio",
+      copy: "Label acoustic deviations that precede equipment failure, Train anomaly or classification models on those clips, and Evaluate against known failure modes before Deploy into maintenance planning.",
       image: "/wp-content/uploads/2026/07/316.jpg",
       alt: "Audio-based predictive maintenance",
     },
     {
-      title: "Equipment Monitoring",
-      copy: "Monitor industrial equipment health through continuous audio analysis and vibration detection.",
+      title: "Equipment health monitoring",
+      copy: "Continuously analyze machinery sound against a normal operating baseline. Version baselines per asset class, Train models that flag drift, and Deploy listening nodes with Evaluate coverage for plant noise floors.",
       image: "/wp-content/uploads/2026/07/47045.jpg",
       alt: "Industrial equipment monitoring",
     },
     {
-      title: "Process Optimization",
-      copy: "Optimize manufacturing processes by analyzing audio patterns and identifying inefficiencies.",
+      title: "Process audio cues",
+      copy: "Use audio patterns as additional signals for process quality and line health. Combine with visual Data when needed, then Train and Evaluate multimodal or audio-only paths before Deploy.",
       image: "/wp-content/uploads/2026/07/2148233751.jpg",
       alt: "Process optimization with audio AI",
     },

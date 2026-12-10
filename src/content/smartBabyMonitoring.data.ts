@@ -1,43 +1,43 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-6",
-  kicker: "Smart Camera · Consumer AI · Vision + Audio · Edge AI",
-  title: "AI-Powered Smart Baby Monitoring",
+  backHref: "/case-studies/#cs-tab-6",
+  kicker: "Smart camera · Vision + audio · Ambarella CV28",
+  title: "Smart baby monitoring on embedded hardware",
   intro:
-    "DeepEdge developed an embedded AI solution combining computer vision and audio intelligence for smart baby monitoring on low-power edge hardware.",
+    "An embedded multimodal AI path combining computer vision and audio on Ambarella CV28: baby detection, sound classification, and wake-word detection with quantization and sparsification for real-time inference.",
   image: "/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif",
-  imageAlt: "AI-powered smart baby monitoring",
+  imageAlt: "Smart baby monitoring on embedded hardware",
   challenges: [
-    "The system required high-performance baby detection and sound classification models.",
-    "The AI models needed to operate in real time on embedded hardware.",
-    "The target platform was the resource-constrained Ambarella CV28 processor.",
-    "The solution required a flexible, device-agnostic deployment architecture.",
+    "Baby detection and sound classification had to meet product performance targets.",
+    "Inference needed to run in real time on embedded hardware.",
+    "The target silicon was the resource-constrained Ambarella CV28.",
+    "The Deploy architecture needed to stay portable across related device variants.",
   ],
   solutions: [
     {
-      title: "Data Preparation",
-      copy: "Video and audio datasets were prepared for baby detection, sound classification and wake-word detection.",
+      title: "Dataset preparation",
+      copy: "Video and audio datasets were prepared for baby detection, sound classification, and wake-word detection.",
     },
     {
-      title: "Baby Detection",
-      copy: "A YOLOv5s-based computer vision model was developed for baby detection.",
+      title: "Baby detection",
+      copy: "A YOLOv5s-based vision model handled baby detection.",
     },
     {
-      title: "Sound Classification",
-      copy: "A MobileNetV3-based audio classification model was developed for sound classes including cry, laugh, cough, talking, babbling and silence.",
+      title: "Sound classification",
+      copy: "A MobileNetV3-based audio model covered cry, laugh, cough, talking, babbling, and silence.",
     },
     {
-      title: "Wake Word Detection",
-      copy: "A MobileNetV3-based model was developed for wake-word detection.",
+      title: "Wake-word detection",
+      copy: "A MobileNetV3-based model handled wake-word detection.",
     },
     {
-      title: "Edge AI Optimization",
-      copy: "The models were optimized using quantization and sparsification for deployment on the target embedded hardware.",
+      title: "Edge optimization",
+      copy: "Quantization and sparsification prepared models for CV28 budgets.",
     },
     {
-      title: "Production Pipeline",
-      copy: "A complete C/C++ production pipeline was developed for the embedded AI system.",
+      title: "Production pipeline",
+      copy: "A C/C++ production pipeline ran the embedded inference path.",
     },
   ],
   pipeline: [
@@ -65,36 +65,36 @@ export const data = buildCaseStudyDetail({
   ],
   capabilities: [
     {
-      title: "Computer Vision",
-      copy: "Baby detection using an object detection model.",
+      title: "Computer vision",
+      copy: "Baby detection with an object detection model.",
     },
     {
       title: "Audio AI",
-      copy: "Classification of baby-related sounds across multiple sound classes.",
+      copy: "Classification of baby-related sound classes.",
     },
     {
-      title: "Wake Word Detection",
-      copy: "AI-based wake-word detection for smart monitoring applications.",
+      title: "Wake-word detection",
+      copy: "Wake-word detection for the monitoring product path.",
     },
     {
       title: "Multimodal AI",
-      copy: "Combining vision and audio intelligence in a single embedded AI application.",
+      copy: "Vision and audio models in one embedded application.",
     },
     {
-      title: "Edge AI",
-      copy: "Running AI models on low-power embedded hardware.",
+      title: "Edge Deploy",
+      copy: "Inference on low-power embedded hardware.",
     },
     {
-      title: "Model Optimization",
-      copy: "Quantization and sparsification for resource-constrained deployment.",
+      title: "Model optimization",
+      copy: "Quantization and sparsification for constrained Deploy.",
     },
   ],
-  lifecycleTitle: "From Data to Embedded AI",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Data", "Label", "Train", "Optimize", "Deploy"],
   lifecycleCopy:
-    "DeepEdge combines video and audio data preparation, AI model development, optimization and embedded deployment to build multimodal AI solutions for smart devices.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Smart Devices",
+    "Video/audio dataset work through Train, then quantization/sparsification and Deploy on Ambarella CV28.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar embedded multimodal path?",
   ctaCopy:
-    "DeepEdge develops computer vision, audio AI and edge AI solutions for real-world smart devices and embedded applications.",
+    "Discuss vision + audio Train, CV28 optimization, and C/C++ Deploy for smart-camera products.",
 });

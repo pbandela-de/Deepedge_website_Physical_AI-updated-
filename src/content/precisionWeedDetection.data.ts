@@ -1,39 +1,39 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-1",
-  kicker: "Agtech · Precision Farming · Edge AI",
-  title: "Precision Weed Detection in Agriculture",
+  backHref: "/case-studies/#cs-tab-1",
+  kicker: "Agriculture · Computer vision · Edge Deploy",
+  title: "Precision weed detection in agriculture",
   intro:
-    "DeepEdge developed a computer vision solution for autonomous farming applications, enabling agricultural equipment to identify crops and multiple weed species from field imagery.",
+    "A computer vision path for autonomous farming: distinguish carrot crops from multiple weed species in field imagery, then Deploy on NVIDIA Jetson for robotic sprayer and weeder integration.",
   image: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
   imageAlt: "Precision weed detection in agriculture",
   challenges: [
-    "Non-selective pesticide spraying was expensive and environmentally harmful.",
-    "Excessive herbicide usage increased operational costs.",
-    "Weed competition reduced crop yields.",
-    "Manual weed identification required significant labor.",
+    "Non-selective pesticide spraying raised cost and environmental impact.",
+    "Herbicide overuse increased operating cost without targeting weeds precisely.",
+    "Weed competition reduced usable crop yield.",
+    "Manual weed identification did not scale with field labor constraints.",
   ],
   solutions: [
     {
-      title: "Smart Data Acquisition",
-      copy: "Tractor-mounted cameras captured high-resolution RGB images across varied agricultural field conditions.",
+      title: "Field data acquisition",
+      copy: "Tractor-mounted cameras captured high-resolution RGB images across varied field conditions.",
     },
     {
-      title: "Efficient Data Annotation",
-      copy: "The captured field imagery was prepared and annotated using the DeepEdge platform to create training data for the computer vision models.",
+      title: "Annotation on DeepEdge Label",
+      copy: "Field imagery was prepared and annotated on the DeepEdge platform to produce training-ready dataset versions.",
     },
     {
-      title: "Custom Computer Vision Model",
-      copy: "Custom CNN models were developed to distinguish carrot crops from multiple weed species.",
+      title: "Custom CNN development",
+      copy: "Custom CNNs were trained to distinguish carrot crops from multiple weed species under field variation.",
     },
     {
-      title: "Edge AI Optimization",
-      copy: "The models were quantized and optimized for deployment on NVIDIA Jetson hardware.",
+      title: "Edge optimization",
+      copy: "Models were quantized and optimized for NVIDIA Jetson inference budgets.",
     },
     {
-      title: "Deployment &amp; Integration",
-      copy: "The solution was deployed using the DeepEdge runtime and integrated with robotic sprayer and weeder systems.",
+      title: "Deploy and integration",
+      copy: "The runtime path was deployed and integrated with robotic sprayer and weeder systems.",
     },
   ],
   pipeline: [
@@ -53,28 +53,28 @@ export const data = buildCaseStudyDetail({
     "NVIDIA Jetson",
     "TensorRT",
     "Custom CNN",
-    "DeepEdge AI Platform",
+    "DeepEdge Platform",
     "RGB Tractor-Mounted Camera Pipeline",
   ],
   capabilities: [
-    { title: "Computer Vision", copy: "Crop and weed identification from agricultural imagery." },
-    { title: "AI Data Annotation", copy: "Agricultural image annotation and dataset preparation." },
+    { title: "Computer vision", copy: "Crop and weed identification from agricultural imagery." },
+    { title: "Data annotation", copy: "Agricultural image annotation and dataset preparation for Train." },
     {
-      title: "Custom AI Model Development",
+      title: "Custom model development",
       copy: "Custom CNN development for crop and weed identification.",
     },
-    { title: "Edge AI", copy: "Model optimization and deployment on NVIDIA Jetson." },
+    { title: "Edge Deploy", copy: "Model optimization and Deploy on NVIDIA Jetson." },
     {
-      title: "Autonomous Agriculture",
-      copy: "Integration of AI-based weed detection with robotic farming equipment.",
+      title: "Equipment integration",
+      copy: "Weed detection outputs integrated with robotic farming equipment.",
     },
   ],
-  lifecycleTitle: "From Data to Deployment",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Data", "Label", "Train", "Optimize", "Deploy"],
   lifecycleCopy:
-    "DeepEdge brings data preparation, annotation, custom model development, optimization and deployment together to build AI solutions for real-world agricultural applications.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Precision Agriculture",
+    "Data acquisition, Label, Train, hardware-aware optimization, and Deploy on Jetson for the sprayer/weeder path.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar agriculture CV path?",
   ctaCopy:
-    "DeepEdge develops computer vision and edge AI solutions for real-world agricultural applications.",
+    "Discuss dataset work, model development, Jetson optimization, and Deploy integration for precision agriculture.",
 });

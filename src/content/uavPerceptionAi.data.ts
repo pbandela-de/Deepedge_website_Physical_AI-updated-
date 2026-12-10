@@ -1,40 +1,40 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-7",
-  kicker: "UAV / Aviation · Computer Vision · Tracking &amp; Re-Identification",
-  title: "AI Perception for Autonomous Aviation",
+  backHref: "/case-studies/#cs-tab-7",
+  kicker: "Aviation · Perception · Tracking &amp; re-identification",
+  title: "UAV perception for autonomous aviation",
   intro:
-    "DeepEdge developed a computer vision perception stack for autonomous aviation, combining runway localization, airborne object detection, mapping, tracking and re-identification for GPS-denied environments.",
+    "A computer vision perception stack for autonomous aviation: runway localization, airborne object detection, visual mapping, tracking, and re-identification for GPS-denied operating conditions.",
   image: "/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif",
-  imageAlt: "AI perception for autonomous aviation",
+  imageAlt: "UAV perception for autonomous aviation",
   challengeLead:
-    "The autonomous aviation system required AI perception capabilities for operating in challenging environments.",
+    "The aviation system needed onboard perception that could support alignment, hazard awareness, and navigation when GPS was unreliable.",
   challenges: [
-    "Runway detection and localization for autonomous alignment and landing across diverse terrain.",
+    "Runway detection and localization for autonomous alignment and landing across varied terrain.",
     "Real-time detection and classification of airborne threats and ground hazards for obstacle avoidance.",
-    "Autonomous navigation using camera imagery and onboard maps for geo-location in GPS-denied environments.",
+    "Camera-and-map geo-location for navigation in GPS-denied environments.",
   ],
   solutions: [
     {
-      title: "Runway Localization",
-      copy: "Developed a computer vision model for runway localization to support autonomous runway positioning and landing.",
+      title: "Runway localization",
+      copy: "A computer vision model localized runways to support autonomous positioning and landing alignment.",
     },
     {
-      title: "Airborne Object Detection",
-      copy: "Developed an object detection model for identifying airborne objects and supporting autonomous perception.",
+      title: "Airborne object detection",
+      copy: "An object detection model identified airborne objects for perception and avoidance workflows.",
     },
     {
-      title: "Satellite-to-Real-World Mapping",
-      copy: "Developed a visual mapping approach to match real-world camera imagery with satellite-based information.",
+      title: "Satellite-to-scene mapping",
+      copy: "Visual mapping matched camera imagery with satellite-based reference information.",
     },
     {
-      title: "Tracking &amp; Re-Identification",
-      copy: "Implemented tracking to follow detected objects and re-identification to recognize objects when they reappear.",
+      title: "Tracking and re-identification",
+      copy: "Tracking followed detections over time; re-identification recovered objects after temporary loss.",
     },
     {
-      title: "Aviation Path Visualization",
-      copy: "Developed a web application for visualizing aviation paths and location information.",
+      title: "Path visualization",
+      copy: "A web application visualized aviation paths and location information for review.",
     },
   ],
   pipeline: [
@@ -56,45 +56,45 @@ export const data = buildCaseStudyDetail({
     "Custom Computer Vision Models",
     "Object Tracking",
     "Re-Identification",
-    "DeepEdge Annotation &amp; Training Platform",
+    "DeepEdge Label &amp; Train",
     "Aviation Path Visualization Web Application",
   ],
   capabilities: [
     {
-      title: "Computer Vision",
-      copy: "Visual perception for runway and airborne-object detection.",
+      title: "Computer vision",
+      copy: "Perception for runway and airborne-object detection.",
     },
     {
-      title: "Runway Localization",
-      copy: "AI-based runway detection and positioning.",
+      title: "Runway localization",
+      copy: "Runway detection and positioning from camera imagery.",
     },
     {
-      title: "Object Detection",
-      copy: "Detection of airborne objects and relevant visual targets.",
+      title: "Object detection",
+      copy: "Detection of airborne objects and related visual targets.",
     },
     {
-      title: "Visual Mapping",
-      copy: "Matching camera imagery with satellite-based information.",
+      title: "Visual mapping",
+      copy: "Matching camera imagery with satellite-based references.",
     },
     {
-      title: "Object Tracking",
-      copy: "Tracking detected objects through the visual scene.",
+      title: "Object tracking",
+      copy: "Tracking detections through the visual scene.",
     },
     {
-      title: "Re-Identification",
-      copy: "Recognizing objects when they reappear within the monitored environment.",
+      title: "Re-identification",
+      copy: "Recognizing objects when they reappear after temporary loss.",
     },
     {
-      title: "Autonomous Navigation",
-      copy: "Computer vision capabilities supporting navigation in GPS-denied environments.",
+      title: "GPS-denied support",
+      copy: "Vision capabilities that support navigation when GPS is unavailable.",
     },
   ],
-  lifecycleTitle: "From Perception to Autonomous Navigation",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Data", "Annotate", "Train", "Evaluate", "Track", "Deploy"],
   lifecycleCopy:
-    "DeepEdge combines computer vision models, tracking and re-identification to develop perception systems for autonomous aviation applications.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Autonomous Systems",
+    "Annotation and Train for perception models, Evaluate for operating conditions, then tracking and Deploy for the aviation stack.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar autonomous perception path?",
   ctaCopy:
-    "DeepEdge develops computer vision and edge AI solutions for autonomous machines, aviation and other real-world applications.",
+    "Discuss runway/object models, tracking, and Deploy constraints for autonomous aviation and UAV perception.",
 });

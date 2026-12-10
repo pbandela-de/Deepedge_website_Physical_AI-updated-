@@ -1,6 +1,6 @@
 ---
-title: "Object Tracking & Re-Identification, in the wild"
-description: "From high-speed hit detection in a gaming arena to 3-pixel drones in wartime infrared feeds — how we engineer tracking systems that hold their identity when the real world tries to break them."
+title: "Object tracking and re-identification in the field"
+description: "Holding identity across occlusion, speed, and difficult imaging—from arena hit detection to IR drone feeds."
 category: "Computer Vision"
 author: "DeepEdge AI"
 cover: "/wp-content/uploads/2026/08/Gaming-arena.jpg"

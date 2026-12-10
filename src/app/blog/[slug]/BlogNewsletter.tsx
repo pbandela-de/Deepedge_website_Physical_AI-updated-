@@ -52,9 +52,9 @@ export default function BlogNewsletter() {
       <div className="de-article-news-icon" aria-hidden="true">
         <i className="fas fa-envelope-open-text" />
       </div>
-      <h2>Stay ahead with edge insights</h2>
+      <h2>Physical AI articles</h2>
       <p>
-        Get the latest articles, product updates and AI engineering resources.
+        Get notes on edge Deploy, computer vision, labeling, and related engineering topics.
       </p>
       {status === "ok" ? (
         <p className="de-article-news-ok">You are on the list.</p>

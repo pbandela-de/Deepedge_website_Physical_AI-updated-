@@ -29,20 +29,20 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
   vision: [
     {
       id: "construction",
-      href: "/construction-2/",
+      href: "/construction/",
       icon: "fa-solid fa-helmet-safety",
       title: "Construction",
       useCases: [
         {
-          href: "/construction-2/#construction-capabilities",
+          href: "/construction/#construction-capabilities",
           title: "Safety Monitoring",
         },
         {
-          href: "/construction-2/#construction-capabilities",
+          href: "/construction/#construction-capabilities",
           title: "Progress Tracking",
         },
         {
-          href: "/construction-2/#construction-capabilities",
+          href: "/construction/#construction-capabilities",
           title: "Quality Control",
         },
       ],
@@ -278,20 +278,21 @@ function customDevCards() {
       icon: "fa-solid fa-user-gear",
       title: "Custom AI Engineering",
       description:
-        "Build and deploy AI solutions tailored to your data, models, workflows and edge hardware.",
+        "POD delivery across Data, Label, Train, Evaluate, Deploy, and Device Farm for your Physical AI path.",
     }) +
     industryCard({
       href: "/services/data-annotation/",
       icon: "fa-solid fa-tags",
       title: "Data Annotation &amp; Labeling",
       description:
-        "Human-in-the-loop data annotation services for high-quality AI training datasets.",
+        "Managed human-in-the-loop labeling delivered as training-ready dataset versions.",
     }) +
     industryCard({
       href: "/hardware/",
       icon: "fa-solid fa-microchip",
       title: "Hardware",
-      description: "Edge AI hardware evaluation and benchmarking.",
+      description:
+        "Hardware-aware evaluation and benchmarking before you lock Deploy silicon.",
     }) +
     `</div>` +
     `<a href="/#pmProcess" class="deepedge-mm-process-link">See the engineering process</a>`

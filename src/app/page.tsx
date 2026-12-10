@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import WidgetPage from "@/components/WidgetPage";
+import DeepEdgeAgentHero from "@/components/DeepEdgeAgentHero";
 import HeroSlider from "@/components/HeroSliderClient";
 import PartnersStrip from "@/components/PartnersStripClient";
 import PostCarousel from "@/components/PostCarousel";
@@ -9,22 +10,22 @@ import "@/content/home_aug.css";
 import "@/content/platform-safari.css";
 
 export const metadata: Metadata = {
-  title: "DeepEdge.ai — Edge AI Platform",
+  title: "DeepEdge.ai — Physical AI Platform",
   description:
-    "DeepEdge.ai — train, deploy, evaluate and scale vision and audio AI on any hardware.",
+    "Physical AI platform for dataset management, annotation, model training, evaluation, and cloud-to-edge deployment for vision, audio, and time-series systems.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "DeepEdge.ai — Edge AI Platform",
+    title: "DeepEdge.ai — Physical AI Platform",
     description:
-      "DeepEdge.ai — train, deploy, evaluate and scale vision and audio AI on any hardware.",
+      "Physical AI platform for dataset management, annotation, model training, evaluation, and cloud-to-edge deployment for vision, audio, and time-series systems.",
     url: "/",
     images: [{ url: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png" }],
   },
 };
 
 export default function Home() {
-  // Arthur hero widget + slider script replaced by the 7-slide HeroSlider;
-  // platform section stays first below it, then the partners strip.
+  // First viewport: experimental DeepEdge Agent prompt hero.
+  // Second band: video HeroSlider (migrated Arthur hero still sliced out).
   const rest = {
     ...data,
     widgets: data.widgets.slice(1).filter((html) => !html.includes("de-post-carousel")),
@@ -41,6 +42,7 @@ export default function Home() {
   }));
   return (
     <>
+      <DeepEdgeAgentHero />
       <HeroSlider />
       <PartnersStrip />
       <WidgetPage data={rest} />

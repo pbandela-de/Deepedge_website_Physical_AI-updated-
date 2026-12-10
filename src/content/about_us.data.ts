@@ -7,34 +7,34 @@ export const data: MigratedPageData = {
     <div class="de-about-intro-head">
       <p class="de-about-eyebrow">About DeepEdge</p>
       <h1 id="de-about-intro-title" class="de-about-title de-about-title-lg">
-        Pioneering <span>Intelligence</span> at the Edge
+        Physical AI from data to <span>Deploy</span>
       </h1>
-      <p class="de-about-kicker">We put AI where the action happens.</p>
+      <p class="de-about-kicker">Platform and engineering for models that run next to cameras, sensors, and devices.</p>
     </div>
     <div class="de-about-editorial">
       <p>
-        DeepEdge is an AI platform and services company focused on edge AI, with applications across computer vision, audio, and time-series machine learning. We help enterprises and product companies build AI solutions for connected devices, bringing intelligence closer to where data is created.
+        DeepEdge is a Physical AI platform and engineering company. We help product and enterprise teams build, evaluate, and deploy models for computer vision, audio, and time-series workloads on connected and embedded systems.
       </p>
       <p>
-        Headquartered in Pleasanton, California, DeepEdge enables AI applications across cameras, drones, robots, sensors, and embedded systems. Our integrated AI development platform brings together AI-assisted data annotation, model training, MLOps, and hardware-specific optimization, backed by dedicated engineering teams that help customers move from an initial idea to production deployment.
+        Headquartered in Pleasanton, California, DeepEdge supports AI on cameras, drones, robots, sensors, and edge devices. The platform covers Data, Label, Train, Evaluate, Deploy, Device Farm, and Market—with Custom AI Engineering PODs available when teams need delivery capacity alongside the tools.
       </p>
       <p>
-        With ecosystem partnerships across NVIDIA, Intel, Qualcomm, and Ambarella, we help customers build real-time, low-latency AI solutions for the hardware their products use.
+        Ecosystem work spans NVIDIA, Intel, Qualcomm, and Ambarella so models can be developed and optimized for the hardware classes products actually ship.
       </p>
       <p class="de-about-principle">
-        Our principle is simple: your innovation should remain yours. Customers retain 100% ownership of their datasets and models.
+        Customers retain ownership of datasets, models, and custom code built for their engagements.
       </p>
     </div>
   </div>
 </section>`,
     `<section class="de-about de-about-dna" aria-labelledby="de-about-dna-title">
   <div class="de-about-inner">
-    <p class="de-about-eyebrow">Our DNA &amp; Mission</p>
+    <p class="de-about-eyebrow">Mission &amp; focus</p>
     <h2 id="de-about-dna-title" class="de-about-title de-about-title-lg">
-      Pioneering <span>Intelligence</span> at the Edge
+      Intelligence where <span>data is created</span>
     </h2>
     <p class="de-about-lead">
-      At DeepEdge, we are driven by a single conviction: intelligence belongs where the action happens. We build the infrastructure that empowers machines to see, hear, and think locally.
+      Physical AI systems need more than a cloud training notebook. DeepEdge connects dataset work, labeling, training, evaluation, and hardware-aware Deploy so teams can move from media to running inference under real device constraints.
     </p>
     <div class="de-about-split">
       <article class="de-about-photo-card de-about-photo-mission">
@@ -42,15 +42,15 @@ export const data: MigratedPageData = {
         <div class="de-about-photo-body">
           <i class="fas fa-dot-circle" aria-hidden="true"></i>
           <h3>Our Mission</h3>
-          <p>To democratize high-performance AI by providing an integrated platform that simplifies the entire MLOps lifecycle—making deep learning accessible on any hardware, anywhere.</p>
+          <p>Make the Physical AI lifecycle operable end to end—Data through Deploy and Device Farm—so teams can build and ship models for the hardware their products use.</p>
         </div>
       </article>
       <article class="de-about-photo-card de-about-photo-vision">
         <div class="de-about-photo-overlay"></div>
         <div class="de-about-photo-body">
           <i class="fas fa-eye" aria-hidden="true"></i>
-          <h3>Our Vision</h3>
-          <p>To create a world where intelligence is ubiquitous and seamless, embedded into the fabric of our daily lives to enhance safety, efficiency, and human potential.</p>
+          <h3>Our Focus</h3>
+          <p>Keep model development tied to field data, validation metrics, and edge constraints—so Deploy decisions rest on measured results, not lab accuracy alone.</p>
         </div>
       </article>
     </div>
@@ -59,15 +59,13 @@ export const data: MigratedPageData = {
     `<section id="deHorizontalHistory">
   <div class="de-history-container">
     <div class="de-history-heading">
-      <div class="de-history-eyebrow">Our Story</div>
+      <div class="de-history-eyebrow">Company path</div>
       <h2 class="de-history-title">
-        The Evolution of
-        <span>Edge Intelligence</span>
+        Building toward
+        <span>Physical AI delivery</span>
       </h2>
       <p class="de-history-description">
-        From a conceptual whitepaper to a global infrastructure, our journey has
-        been defined by a relentless focus on solving the hardest problems at
-        the edge.
+        From early edge AI work to a platform and engineering practice covering the full development lifecycle.
       </p>
     </div>
     <div class="de-history-timeline">
@@ -77,11 +75,9 @@ export const data: MigratedPageData = {
           <div class="de-card-overlay"></div>
           <div class="de-card-inner">
             <div class="de-card-year">2019</div>
-            <h3>Founding Pulse</h3>
+            <h3>Company founded</h3>
             <p>
-              DeepEdge launched in a garage with a radical idea: that AI
-              computation must shift from centralized clouds to the autonomous
-              edge.
+              DeepEdge started with a focus on AI that runs close to where data is generated—cameras, sensors, and embedded systems—rather than cloud-only inference.
             </p>
           </div>
         </div>
@@ -99,10 +95,9 @@ export const data: MigratedPageData = {
           <div class="de-card-overlay"></div>
           <div class="de-card-inner">
             <div class="de-card-year">2021</div>
-            <h3>Platform V1 Launch</h3>
+            <h3>Platform foundations</h3>
             <p>
-              Released our core engine, allowing developers to deploy computer
-              vision models to ARM devices in minutes, not weeks.
+              Early platform work centered on computer vision model paths and deployment onto constrained edge devices used in real products.
             </p>
           </div>
         </div>
@@ -112,10 +107,9 @@ export const data: MigratedPageData = {
           <div class="de-card-overlay"></div>
           <div class="de-card-inner">
             <div class="de-card-year">2023</div>
-            <h3>10k Edge Milestone</h3>
+            <h3>Lifecycle expansion</h3>
             <p>
-              Achieved a global footprint of 10,000+ active edge nodes across
-              manufacturing, retail, and security sectors.
+              Platform scope expanded across data, annotation, training, evaluation, and hardware-aware deployment for Physical AI workloads.
             </p>
           </div>
         </div>
@@ -133,10 +127,9 @@ export const data: MigratedPageData = {
           <div class="de-card-overlay"></div>
           <div class="de-card-inner">
             <div class="de-card-year">Present</div>
-            <h3>Agentic Evolution</h3>
+            <h3>Platform + engineering</h3>
             <p>
-              Expanding into Agentic AI, building autonomous systems that don't
-              just predict, but act with reason and intent.
+              Teams can run Data → Label → Train → Evaluate → Deploy themselves, use Device Farm and Market, or engage Custom AI Engineering PODs for delivery.
             </p>
           </div>
         </div>
@@ -146,79 +139,81 @@ export const data: MigratedPageData = {
 </section>`,
     `<section class="de-about de-about-values" aria-labelledby="de-about-values-title">
   <div class="de-about-inner">
-    <p class="de-about-eyebrow">Core Principles</p>
+    <p class="de-about-eyebrow">Working principles</p>
     <h2 id="de-about-values-title" class="de-about-title">
-      Values that Drive <span>Impact</span>
+      How we <span>work</span>
     </h2>
     <p class="de-about-lead">
-      Our culture is built on a foundation of technical excellence and human integrity. We believe in building technology that empowers rather than replaces.
+      Technical clarity over slogans. Shared ownership of outcomes with customers. No black-box substitution for your IP.
     </p>
     <div class="de-about-values-grid">
       <article class="de-about-value">
         <i class="fas fa-lightbulb" aria-hidden="true"></i>
-        <h3>Radical Innovation</h3>
-        <p>We don't just follow trends; we define them. Our research team explores the boundaries of neural architecture to find the impossible.</p>
+        <h3>Technical rigor</h3>
+        <p>Prefer measured Evaluate and Device Farm results over narrative claims. Constraints—data, latency, memory, power—shape the model path early.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-handshake" aria-hidden="true"></i>
-        <h3>Unified Collaboration</h3>
-        <p>The best ideas are forged through open dialogue. We treat our clients as partners, building shared success through technical transparency.</p>
+        <h3>Partnered delivery</h3>
+        <p>Whether on the platform or with a POD, work stays transparent: dataset versions, configs, metrics, and Deploy targets are shared artifacts.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-key" aria-hidden="true"></i>
-        <h3>Extreme Ownership</h3>
-        <p>We take full responsibility for our code and our impact. Our "Client Owns IP" policy ensures your innovations remain yours forever.</p>
+        <h3>Customer IP ownership</h3>
+        <p>Datasets, models, and custom code built for an engagement remain with the customer. Engineering delivers owned assets, not a locked substitute.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-shield-alt" aria-hidden="true"></i>
-        <h3>Ethical Integrity</h3>
-        <p>As AI grows in power, our responsibility grows with it. We build with a focus on privacy, safety, and human-centric design.</p>
+        <h3>Responsible deployment</h3>
+        <p>Privacy, safety, and operational fit matter in Physical AI. Design and Deploy choices should respect where models run and what they observe.</p>
       </article>
     </div>
   </div>
 </section>`,
     `<section class="de-about de-about-team" aria-labelledby="de-about-team-title">
   <div class="de-about-inner">
-    <p class="de-about-eyebrow">Expertise</p>
+    <p class="de-about-eyebrow">Team</p>
     <h2 id="de-about-team-title" class="de-about-title">
-      Meet the <span>Pioneers</span>
+      The people behind <span>DeepEdge</span>
     </h2>
     <p class="de-about-lead">
-      Researchers, systems architects, and industry practitioners working as one team to push intelligence closer to where data is created.
+      Researchers, systems architects, ML engineers, and practitioners building the platform and shipping Physical AI with customers.
     </p>
-    <figure class="de-about-team-photo">
-      <img
-        src="/images/unsplash/photo-1522071820081-009f0129c71c.jpg"
-        alt="DeepEdge team collaborating around a shared workspace"
-        width="1600"
-        height="1067"
-        loading="lazy"
-        decoding="async"
-      />
-    </figure>
+    <div class="de-about-team-gallery" role="list">
+      <figure class="de-about-team-shot de-about-team-shot--wide" role="listitem">
+        <img
+          src="/images/about/team/team-wide.jpg"
+          alt="DeepEdge team panoramic group photo"
+          width="2400"
+          height="1127"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
+    </div>
     <p class="de-about-hiring">
-      Looking for more than a job? <a href="/careers/">We are always hiring extraordinary talent.</a>
+      Building Physical AI? <a href="/careers/">See open roles on Careers.</a>
     </p>
   </div>
 </section>`,
     `<section class="de-about de-about-careers" aria-labelledby="de-about-careers-title">
   <div class="de-about-inner">
-    <p class="de-about-eyebrow">Future Vision</p>
+    <p class="de-about-eyebrow">Careers</p>
     <h2 id="de-about-careers-title" class="de-about-title">
-      Help Us Shape the <span>Next Decade</span> of AI
+      Work on the <span>Physical AI</span> lifecycle
     </h2>
     <p class="de-about-lead">
-      We're looking for extraordinary problem-solvers to join our mission. If you're excited by the challenge of building the first global operating system for the edge, let's talk.
+      We hire people who want to ship data, models, and Deploy paths for real devices—not slideware. If that is your work, look at open roles.
     </p>
     <div class="de-about-cta-row">
       <a class="de-button-primary" href="/careers/">Explore Opportunities <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      <a class="de-about-cta-ghost" href="/application-form/">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
+      <a class="de-about-cta-ghost" href="/careers/apply/">Contact Talent Team <i class="fas fa-user-friends" aria-hidden="true"></i></a>
     </div>
     <ul class="de-about-perks">
-      <li><i class="fas fa-globe" aria-hidden="true"></i> Global Remote</li>
-      <li><i class="fas fa-user-cog" aria-hidden="true"></i> High Autonomy</li>
-      <li><i class="fas fa-flask" aria-hidden="true"></i> Research Focus</li>
-      <li><i class="fas fa-chart-pie" aria-hidden="true"></i> Stock Options</li>
+      <li><i class="fas fa-globe" aria-hidden="true"></i> Distributed team</li>
+      <li><i class="fas fa-user-cog" aria-hidden="true"></i> High ownership</li>
+      <li><i class="fas fa-flask" aria-hidden="true"></i> Applied research</li>
+      <li><i class="fas fa-microchip" aria-hidden="true"></i> Edge + cloud</li>
     </ul>
   </div>
 </section>`,

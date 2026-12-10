@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { bindScrollReveal } from "@/components/ScrollReveal";
+import { AGENT_PROMPT_KEY } from "@/lib/agentPrompt";
 import "./contact-section.css";
 
 type Status =
@@ -10,10 +11,27 @@ type Status =
   | { kind: "success" }
   | { kind: "error"; message: string; issues?: Record<string, string> };
 
+function readAgentPrompt(): string {
+  try {
+    return sessionStorage.getItem(AGENT_PROMPT_KEY) || "";
+  } catch {
+    return "";
+  }
+}
+
+function clearAgentPrompt() {
+  try {
+    sessionStorage.removeItem(AGENT_PROMPT_KEY);
+  } catch {
+    /* private mode */
+  }
+}
+
 export default function ContactSection() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const abortRef = useRef<AbortController | null>(null);
   const revealRef = useRef<HTMLDivElement>(null);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     return () => abortRef.current?.abort();
@@ -23,6 +41,36 @@ export default function ContactSection() {
     const el = revealRef.current;
     if (!el) return;
     return bindScrollReveal(el);
+  }, []);
+
+  useEffect(() => {
+    const writePrompt = (message: string) => {
+      const field = messageRef.current;
+      if (!field) return false;
+      field.value = message;
+      field.focus({ preventScroll: true });
+      return true;
+    };
+
+    const applyPrompt = (message: string) => {
+      if (!message.trim()) return;
+      setStatus({ kind: "idle" });
+      if (writePrompt(message)) return;
+      window.requestAnimationFrame(() => {
+        if (writePrompt(message)) return;
+        window.setTimeout(() => writePrompt(message), 50);
+      });
+    };
+
+    applyPrompt(readAgentPrompt());
+
+    const onAgentPrompt = (event: Event) => {
+      const detail = (event as CustomEvent<{ message?: string }>).detail;
+      applyPrompt(detail?.message || readAgentPrompt());
+    };
+
+    window.addEventListener("de-agent-prompt", onAgentPrompt);
+    return () => window.removeEventListener("de-agent-prompt", onAgentPrompt);
   }, []);
 
   const fieldError = (name: string) =>
@@ -47,6 +95,7 @@ export default function ContactSection() {
       if (data.ok) {
         setStatus({ kind: "success" });
         form.reset();
+        clearAgentPrompt();
       } else {
         const issues: Record<string, string> = {};
         for (const i of data.issues ?? []) issues[i.field] = i.message;
@@ -185,6 +234,7 @@ export default function ContactSection() {
                 <label>
                   PROJECT REQUIREMENTS
                   <textarea
+                    ref={messageRef}
                     name="message"
                     rows={4}
                     placeholder="Tell us briefly about your use case and technical constraints..."

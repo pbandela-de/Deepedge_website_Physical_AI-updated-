@@ -1,16 +1,16 @@
 ---
-title: "The Challenge of Time: Tackling Common Pitfalls in Time-Series Forecasting"
-description: "How to understand temporal patterns, avoid leakage, handle non-stationarity, and choose the right forecasting model."
-category: "Data Science"
+title: "Common pitfalls in time-series forecasting"
+description: "Stationarity, validation leakage, exogenous variables, and model selection for temporal Train and Evaluate paths."
+category: "Time Series"
 author: "DeepEdge AI"
 date: "July 20, 2024"
 readTime: "10 min read"
 cover: "/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp"
 ---
 
-Predicting the future is a fundamental human desire, and in the world of business, it's a critical capability. From forecasting sales to predicting energy demand, time-series analysis is one of the most impactful applications of machine learning.
+Time-series forecasting shows up in demand, energy, maintenance, and sensor workloads. Temporal dependence means order matters: naive train/test splits and leakage break Evaluate long before Deploy.
 
-Unlike other types of data, however, time-series data has a unique characteristic: temporal dependence. The order of observations matters, and this introduces a unique set of challenges and pitfalls.
+This note covers common failure modes—stationarity, validation leakage, exogenous variables, and model choice—when building temporal paths.
 
 ## Understanding the Components of Time-Series Data
 

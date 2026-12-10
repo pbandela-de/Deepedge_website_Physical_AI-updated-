@@ -4,9 +4,9 @@ export const data: MigratedPageData = {
   widgets: [
     `<section class="de-section de-light cshub-hero">
   <div class="de-inner">
-    <h1>Computer vision case studies</h1>
-    <p class="cshub-lede">AI solutions built to solve real-world challenges: precision agriculture, robotic perception, embedded monitoring, and autonomous aviation. Each study covers the computer vision and edge AI work DeepEdge delivered, from imagery and models through deployment constraints.</p>
-    <p class="cshub-related">Related pages: <a href="/construction-2/">Construction computer vision</a>, <a href="/manufacturing/">Manufacturing</a>, <a href="/blog/">Insights from the edge</a></p>
+    <h1>Physical AI case studies</h1>
+    <p class="cshub-lede">Selected engagements across agriculture, robotics, embedded devices, and aviation. Each study summarizes problem constraints, what was built, the pipeline, stack, and lifecycle stages from Data through Deploy.</p>
+    <p class="cshub-related">Related: <a href="/#platform">Platform</a>, <a href="/services/">Custom AI Engineering</a>, <a href="/hardware/">Hardware</a>, <a href="/blog/">Insights</a></p>
     <a href="#case-studies-index" class="de-btn de-btn-primary">Browse studies</a>
   </div>
 </section>`,
@@ -29,41 +29,41 @@ export const data: MigratedPageData = {
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Agriculture</p>
-          <h2><a href="/case-studies/precision-weed-detection-agriculture/">Precision Weed Detection in Agriculture</a></h2>
-          <p>DeepEdge developed a computer vision solution that identifies crops and weeds from agricultural field imagery, enabling AI-powered precision weeding and integration with autonomous farming equipment.</p>
+          <h2><a href="/case-studies/precision-weed-detection-agriculture/">Precision weed detection in agriculture</a></h2>
+          <p>Custom CNNs for crop vs weed identification from tractor RGB imagery, optimized and Deployed on NVIDIA Jetson for robotic sprayer and weeder integration.</p>
           <a href="/case-studies/precision-weed-detection-agriculture/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-2" data-cshub-domain="agriculture" role="listitem">
         <a class="cshub-media" href="/case-studies/drone-red-rice-detection/">
-          <img src="/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg" alt="AI-powered red rice detection">
+          <img src="/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg" alt="Red rice detection from drone imagery">
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Agriculture</p>
-          <h2><a href="/case-studies/drone-red-rice-detection/">AI-Powered Red Rice Detection</a></h2>
-          <p>DeepEdge developed a drone-based computer vision solution using RGB and multispectral imagery to identify red rice across agricultural fields and provide geospatial intelligence for field-level intervention.</p>
+          <h2><a href="/case-studies/drone-red-rice-detection/">Red rice detection from drone imagery</a></h2>
+          <p>RGB and multispectral drone capture into a multimodal CNN, with geotagged heatmaps and field workflow integration.</p>
           <a href="/case-studies/drone-red-rice-detection/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-3" data-cshub-domain="agriculture" role="listitem">
         <a class="cshub-media" href="/case-studies/corn-plant-counting-yield-forecasting/">
-          <img src="/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp" alt="AI plant counting for yield forecasting">
+          <img src="/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp" alt="Corn plant counting for yield forecasting">
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Agriculture</p>
-          <h2><a href="/case-studies/corn-plant-counting-yield-forecasting/">AI Plant Counting for Yield Forecasting</a></h2>
-          <p>DeepEdge developed a computer vision workflow to automate corn plant counting and support yield forecasting across different agricultural environments, growth stages and field conditions.</p>
+          <h2><a href="/case-studies/corn-plant-counting-yield-forecasting/">Corn plant counting for yield forecasting</a></h2>
+          <p>Automated corn plant counting with dataset QA, Train, and hybrid edge/cloud Deploy to support yield forecasting.</p>
           <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-4" data-cshub-domain="agriculture" role="listitem">
         <a class="cshub-media" href="/case-studies/citrus-disease-detection/">
-          <img src="/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif" alt="AI-powered citrus disease detection">
+          <img src="/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif" alt="Citrus disease detection from multi-source imagery">
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Agriculture</p>
-          <h2><a href="/case-studies/citrus-disease-detection/">AI-Powered Citrus Disease Detection</a></h2>
-          <p>DeepEdge developed an AI-powered visual inspection solution for detecting citrus diseases and monitoring plant health using imagery collected from multiple agricultural sources.</p>
+          <h2><a href="/case-studies/citrus-disease-detection/">Citrus disease detection from multi-source imagery</a></h2>
+          <p>Multi-source visual inspection for citrus disease and pest symptoms, with edge Deploy and offline-oriented sync for remote farms.</p>
           <a href="/case-studies/citrus-disease-detection/" class="cshub-more">Read more</a>
         </div>
       </article>
@@ -73,30 +73,30 @@ export const data: MigratedPageData = {
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Robotics</p>
-          <h2><a href="/case-studies/eyelash-extension-robotics/">Computer Vision for Eyelash Extension Robotics</a></h2>
-          <p>DeepEdge developed a multi-model computer vision and reinforcement learning system to enable precise perception and robotic control for an automated eyelash extension system.</p>
+          <h2><a href="/case-studies/eyelash-extension-robotics/">Computer vision for eyelash extension robotics</a></h2>
+          <p>Multi-model stereo vision and Actor-Critic reinforcement learning for perception and robotic prong positioning.</p>
           <a href="/case-studies/eyelash-extension-robotics/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-6" data-cshub-domain="embedded" role="listitem">
         <a class="cshub-media" href="/case-studies/smart-baby-monitoring/">
-          <img src="/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif" alt="AI-powered smart baby monitoring">
+          <img src="/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif" alt="Smart baby monitoring on embedded hardware">
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Embedded AI</p>
-          <h2><a href="/case-studies/smart-baby-monitoring/">AI-Powered Smart Baby Monitoring</a></h2>
-          <p>DeepEdge developed an embedded AI solution combining computer vision and audio intelligence for real-time baby detection, sound classification and wake-word detection on low-power edge hardware.</p>
+          <h2><a href="/case-studies/smart-baby-monitoring/">Smart baby monitoring on embedded hardware</a></h2>
+          <p>Vision + audio models (YOLOv5s, MobileNetV3) optimized with quantization and sparsification for Ambarella CV28 Deploy.</p>
           <a href="/case-studies/smart-baby-monitoring/" class="cshub-more">Read more</a>
         </div>
       </article>
       <article class="cshub-row" id="cs-tab-7" data-cshub-domain="aviation" role="listitem">
         <a class="cshub-media" href="/case-studies/uav-perception-ai/">
-          <img src="/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif" alt="AI perception for autonomous aviation">
+          <img src="/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif" alt="UAV perception for autonomous aviation">
         </a>
         <div class="cshub-copy">
           <p class="cshub-domain">Aviation</p>
-          <h2><a href="/case-studies/uav-perception-ai/">AI Perception for Autonomous Aviation</a></h2>
-          <p>DeepEdge developed a computer vision perception stack for autonomous aviation, combining runway localization, airborne object detection, navigation and object tracking for GPS-denied environments.</p>
+          <h2><a href="/case-studies/uav-perception-ai/">UAV perception for autonomous aviation</a></h2>
+          <p>Runway localization, airborne object detection, visual mapping, tracking, and re-identification for GPS-denied conditions.</p>
           <a href="/case-studies/uav-perception-ai/" class="cshub-more">Read more</a>
         </div>
       </article>
@@ -105,10 +105,10 @@ export const data: MigratedPageData = {
 </section>`,
     `<section class="de-section de-light de-pad cshub-cta">
   <div class="de-inner cshub-cta-inner">
-    <h2>Build the next computer vision system with DeepEdge</h2>
-    <p>Talk with the team about dataset work, model development, edge deployment, or a production perception stack for your environment.</p>
+    <h2>Need a similar Physical AI path?</h2>
+    <p>Discuss dataset work, Label, Train, Evaluate, hardware-aware optimization, and Deploy for your environment—or engage a Custom AI Engineering POD.</p>
     <div class="cshub-cta-actions">
-      <a href="#contact-form" class="de-btn de-btn-primary">Discuss a project</a>
+      <a href="#contact-form" class="de-btn de-btn-primary">Discuss Engineering Scope</a>
       <a href="/#platform" class="de-btn de-btn-white">Explore the platform</a>
     </div>
   </div>

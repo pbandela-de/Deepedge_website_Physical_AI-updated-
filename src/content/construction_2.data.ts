@@ -2,13 +2,13 @@ import { solutionPageData } from "./solutionShowcase";
 
 export const data = solutionPageData({
   slug: "construction",
-  pill: "AI FOR CONSTRUCTION",
-  titleHtml: "Smart Construction,<br>Powered by Vision AI",
-  introTitle: "Enhance Safety and Efficiency with Intelligent Construction Monitoring",
+  pill: "CONSTRUCTION",
+  titleHtml: "Computer vision for<br>construction sites",
+  introTitle: "Turn site cameras into safety, progress, and quality signals",
   introCopy:
-    "Transform construction operations with advanced computer vision solutions. Detect hazards, protect workers, and reduce costs with automated safety monitoring, progress tracking, and quality control.",
+    "Construction sites generate continuous video from fixed cameras, mobile devices, and drones. DeepEdge maps that imagery through Data, Label, Train, Evaluate, and Deploy so teams can detect PPE gaps and hazards, compare visual progress to milestones, and flag specification issues before handoff—on edge or cloud targets that fit site connectivity.",
   capabilitiesSubtitle:
-    "Revolutionize construction with intelligent safety monitoring and progress tracking.",
+    "Vision workloads built as lifecycle paths from site capture to Deploy.",
   hero: {
     kind: "video",
     src: "/videos/construction-hero.mp4",
@@ -16,20 +16,20 @@ export const data = solutionPageData({
   },
   capabilities: [
     {
-      title: "Safety Monitoring",
-      copy: "Monitor construction sites for safety compliance, detect hazards, and ensure worker protection with real-time AI analysis.",
+      title: "Safety monitoring",
+      copy: "Train detectors for PPE, exclusion zones, and hazard cues on labeled site video. Evaluate on real lighting and weather conditions, then Deploy where cameras already run so supervisors get reviewable alerts instead of raw footage dumps.",
       image: "/wp-content/uploads/2026/07/47045.jpg",
       alt: "Safety monitoring on a construction site",
     },
     {
-      title: "Progress Tracking",
-      copy: "Track construction progress, monitor milestones, and identify delays with automated visual analysis and reporting.",
+      title: "Progress tracking",
+      copy: "Version imagery over time and train models that compare visual state against planned milestones. Useful for drone and fixed-camera programs that need structured progress signals, not one-off photo reviews.",
       image: "/wp-content/uploads/2026/07/2148233751.jpg",
       alt: "Construction progress tracking",
     },
     {
-      title: "Quality Control",
-      copy: "Ensure construction quality by detecting defects, verifying specifications, and maintaining standards throughout the project.",
+      title: "Quality control",
+      copy: "Label specification defects and incomplete work from site imagery, Train models that flag those patterns, and Evaluate against hold-out zones before Deploy into QA or punch-list workflows.",
       image: "/wp-content/uploads/2026/07/316.jpg",
       alt: "Construction quality control",
     },

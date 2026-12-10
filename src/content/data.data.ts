@@ -11,9 +11,9 @@ export const data: MigratedPageData = {
         </a>
         <div class="de-data-hero-grid">
             <div class="de-hero-content">
-                <span class="de-module">DATA MANAGEMENT</span>
-                <h1>Build Better AI with <span class="de-accent de-accent-inline">Data You Can Trust</span></h1>
-                <p class="de-hero-copy">Bring images and video into one workspace. Create datasets, manage versions, review what you have, and send data into labeling, training, and evaluation.</p>
+                <span class="de-module">DATA</span>
+                <h1>Versioned datasets for <span class="de-accent de-accent-inline">computer vision pipelines</span></h1>
+                <p class="de-hero-copy">Create and import image and video datasets, snapshot versions as contents change, inspect samples and class distributions, then send a pinned version into Label, Train, or Evaluate.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-button de-button-primary">Request a Technical Demo</a>
                 </div>
@@ -29,7 +29,7 @@ export const data: MigratedPageData = {
                         <span class="de-window-name">DeepEdge</span>
                         <span class="de-window-control" aria-hidden="true"></span>
                     </div>
-                    <img class="de-hero-image" src="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png" alt="DeepEdge dataset workspace with project navigation, sample images, and dataset version information" width="1250" height="848" fetchpriority="high" />
+                    <img class="de-hero-image" src="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png" alt="DeepEdge Data workspace showing project datasets, sample grid, and version metadata" width="1250" height="848" fetchpriority="high" />
                 </div>
             </div>
         </div>
@@ -40,26 +40,26 @@ export const data: MigratedPageData = {
 <div class="de-platform-wrap">
     <div class="de-inner">
         <div class="de-center">
-            <h2 class="de-title">One Platform for Every Dataset</h2>
-        <p class="de-subtitle">Create datasets in your projects. Inspect contents, track versions, and prepare data for labeling, training, and evaluation.</p>
+            <h2 class="de-title">Dataset workspace inside each project</h2>
+        <p class="de-subtitle">Create datasets under a project, browse samples by version, inspect metadata and annotations, and pin the snapshot you send into labeling or training.</p>
     </div>
         <div class="de-platform-layout">
             <div class="de-platform-tabs de-platform-tabs-compact" role="tablist" aria-label="Dataset platform features">
                 <button class="de-platform-tab active" type="button" role="tab" aria-selected="true" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png">
                     <strong>Dataset Workspace</strong>
-                    <span>Keep project datasets in one place.</span>
+                    <span>Project-scoped datasets in one place.</span>
                 </button>
                 <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png">
                     <strong>Dataset Explorer</strong>
-                    <span>Preview samples in any dataset version.</span>
+                    <span>Preview samples for any dataset version.</span>
                 </button>
                 <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-dashboard.png">
                     <strong>Dataset Information</strong>
-                    <span>See details, annotations, processing info, and analytics.</span>
+                    <span>Details, annotations, processing, and analytics.</span>
                 </button>
                 <button class="de-platform-tab" type="button" role="tab" aria-selected="false" data-bg="/images/platfrom-section/Detailed%20pages%20of%20platform/data-version%20history.png">
                     <strong>Dataset Version History</strong>
-                    <span>Keep identifiable snapshots as the data changes.</span>
+                    <span>Identifiable snapshots as contents change.</span>
                 </button>
             </div>
             <div class="de-platform-image" id="dePlatformImage" role="img" aria-label="DeepEdge dataset workspace preview"></div>
@@ -70,49 +70,49 @@ export const data: MigratedPageData = {
     `<section class="de-section de-alt de-cap-section" id="core-capabilities">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Core Data Management Capabilities</h2>
-        <p class="de-subtitle">One workspace for creating, importing, reviewing, and versioning the data your models train on.</p>
+        <h2 class="de-title">What Data handles in the lifecycle</h2>
+        <p class="de-subtitle">Create, import, version, and review the datasets that feed Label, Train, and Evaluate—without inventing a separate data silo.</p>
     </div>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-folder-plus" aria-hidden="true"></i></div>
-            <h3>Dataset Creation</h3>
-            <p>Create a named dataset in a DeepEdge project and add data now or later.</p>
+            <h3>Dataset creation</h3>
+            <p>Create a named dataset inside a DeepEdge project, then add samples immediately or after the shell exists.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></div>
-            <h3>Flexible Data Import</h3>
-            <p>Bring data from your computer, Amazon S3, or another DeepEdge project.</p>
+            <h3>Multi-source import</h3>
+            <p>Ingest from local disk, Amazon S3 (bucket URL + ZIP or presigned URL), or an existing dataset version in another project.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
-            <h3>Dataset Version Management</h3>
-            <p>Keep snapshots as the dataset changes, then use a version in labeling, training, or evaluation.</p>
+            <h3>Dataset versioning</h3>
+            <p>Snapshot identifiable versions as contents change, then bind Label, Train, or Evaluate jobs to a specific version.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></div>
-            <h3>Data Review</h3>
-            <p>Preview samples and inspect dataset, version, annotation, and processing information.</p>
+            <h3>Sample review</h3>
+            <p>Preview media and inspect dataset, version, annotation, and processing fields before you commit a pipeline stage.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-chart-column" aria-hidden="true"></i></div>
-            <h3>Dataset Analytics</h3>
-            <p>Class distributions and dataset health help you see what to investigate. They do not guarantee model performance or remove bias.</p>
+            <h3>Dataset analytics</h3>
+            <p>Class distributions and health signals surface imbalance and gaps to investigate—they are diagnostics, not model-performance guarantees.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-tags" aria-hidden="true"></i></div>
-            <h3>Metadata Alongside Samples</h3>
-            <p>View metadata and processing information next to samples and annotations.</p>
+            <h3>Metadata with samples</h3>
+            <p>Keep processing and sample metadata visible alongside media and annotations during review.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-arrows-rotate" aria-hidden="true"></i></div>
-            <h3>Reusable Across Projects</h3>
-            <p>Reuse a dataset version from another project without starting over.</p>
+            <h3>Cross-project reuse</h3>
+            <p>Import a dataset version from another project by selecting source project, dataset, and version—no re-upload required.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-draw-polygon" aria-hidden="true"></i></div>
-            <h3>Annotation-Ready</h3>
-            <p>Send a dataset version into the DeepEdge labeling workflow.</p>
+            <h3>Label handoff</h3>
+            <p>Send a dataset version into the DeepEdge Label workspace when you are ready to annotate or continue labeling.</p>
         </article>
     </div>
 </div>
@@ -120,40 +120,40 @@ export const data: MigratedPageData = {
     `<section class="de-section de-light de-cap-section" id="data-import">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Bring Data In From Where It Already Lives</h2>
-        <p class="de-subtitle">Upload from your computer, pull from Amazon S3, or reuse a dataset already in DeepEdge.</p>
+        <h2 class="de-title">Import paths</h2>
+        <p class="de-subtitle">Ingest from local disk, Amazon S3, or an existing DeepEdge dataset version.</p>
     </div>
     <div class="de-import-paths">
         <article class="de-cap-card de-import-path">
             <div class="de-cap-icon"><i class="fas fa-computer" aria-hidden="true"></i></div>
-            <h3>Your computer</h3>
-            <p>Upload images, video, or a ZIP from the machine in front of you.</p>
+            <h3>Local upload</h3>
+            <p>Drag-and-drop or browse images, video, folders, or ZIP archives from your machine.</p>
         </article>
         <article class="de-cap-card de-import-path">
             <div class="de-cap-icon"><i class="fas fa-cloud" aria-hidden="true"></i></div>
             <h3>Amazon S3</h3>
-            <p>Import with a public bucket URL and ZIP name, or a presigned URL.</p>
+            <p>Import via public bucket URL + ZIP object name, or a presigned URL.</p>
         </article>
         <article class="de-cap-card de-import-path">
             <div class="de-cap-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
-            <h3>Another project</h3>
-            <p>Reuse a dataset version by choosing the source project, dataset, and version.</p>
+            <h3>Project-to-project</h3>
+            <p>Select source project, dataset, and version to reuse data already in DeepEdge.</p>
         </article>
     </div>
-    <p class="de-data-note de-import-review">Review source, samples, and processing options before you submit. Progress shows as the import runs.</p>
+    <p class="de-data-note de-import-review">Review source, sample count, and processing options before submit. Upload and processing progress is shown while the import runs.</p>
 </div>
 </section>`,
     `<section class="de-section de-alt de-cap-section" id="file-types">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Images, Archives, and Video</h2>
-        <p class="de-subtitle">Import the file types your computer-vision workflows already use.</p>
+        <h2 class="de-title">Supported media types</h2>
+        <p class="de-subtitle">Image, archive, and video inputs used by typical computer-vision training pipelines.</p>
     </div>
     <div class="de-file-kinds">
         <article class="de-cap-card de-file-kind">
             <div class="de-cap-icon"><i class="fas fa-images" aria-hidden="true"></i></div>
-            <h3>Images and archives</h3>
-            <p>ZIP archives upload with your images.</p>
+            <h3>Images and ZIP archives</h3>
+            <p>Upload image files directly or package them in a ZIP for bulk ingest.</p>
             <ul class="de-fmt-chips">
                 <li>.jpg</li>
                 <li>.jpeg</li>
@@ -168,21 +168,21 @@ export const data: MigratedPageData = {
         <article class="de-cap-card de-file-kind">
             <div class="de-cap-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
             <h3>Video</h3>
-            <p>Videos can be split into frames.</p>
+            <p>MP4 and AVI can be frame-extracted for labeling and training.</p>
             <ul class="de-fmt-chips">
                 <li>.mp4</li>
                 <li>.avi</li>
             </ul>
         </article>
     </div>
-    <p class="de-data-note de-file-types-note">File extensions and annotation formats are separate: an accepted image or video does not mean every label format is available.</p>
+    <p class="de-data-note de-file-types-note">Accepted media extensions are independent of annotation formats: supporting an image or video type does not imply every label schema is available for that task.</p>
 </div>
 </section>`,
     `<section class="de-section de-light de-cap-section" id="annotated-import">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Bring Existing Labels In</h2>
-        <p class="de-subtitle">Already annotated? Turn on <strong>Import/Load Labels</strong> and choose the format for your task instead of labeling from scratch. Formats that allow it can use Train, Test, and Val folders.</p>
+        <h2 class="de-title">Import existing annotations</h2>
+        <p class="de-subtitle">Enable <strong>Import/Load Labels</strong> and select the schema for your task instead of relabeling from scratch. Where supported, include Train, Test, and Val folder splits.</p>
     </div>
     <ul class="de-task-grid">
         <li class="de-task-item">
@@ -227,7 +227,7 @@ export const data: MigratedPageData = {
             </ul>
         </li>
     </ul>
-    <p class="de-map-lead">Different names in the file? <strong>Map to New Labels</strong> aligns them on import.</p>
+    <p class="de-map-lead">Class names differ from your taxonomy? Use <strong>Map to New Labels</strong> to remap them on import.</p>
     <ul class="de-data-map">
         <li><code>car</code> <span aria-hidden="true">→</span> <code>vehicle</code></li>
         <li><code>person</code> <span aria-hidden="true">→</span> <code>human</code></li>
@@ -237,71 +237,71 @@ export const data: MigratedPageData = {
     `<section class="de-section de-alt de-cap-section" id="video-processing">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Turn Video into Training Frames</h2>
-        <p class="de-subtitle">Upload MP4 or AVI and extract frames for labeling, training, and evaluation. Keep the original clip when you need it for inference.</p>
+        <h2 class="de-title">Video → frame datasets</h2>
+        <p class="de-subtitle">Extract frames from MP4 or AVI for Label, Train, and Evaluate. Optionally retain the source clip for inference workflows.</p>
     </div>
     <ul class="de-video-facts">
-        <li><strong>0.1–30 FPS</strong> Frame extraction. Default 1 FPS.</li>
-        <li><strong>Clean frames</strong> Solid-color frames are discarded.</li>
-        <li><strong>Similar images</strong> Optional near-duplicate filtering with Similarity Cap.</li>
-        <li><strong>Keep the video</strong> Video for Inference retains the original file.</li>
+        <li><strong>0.1–30 FPS</strong> Extraction rate; default 1 FPS. Higher rates increase frame count and processing time.</li>
+        <li><strong>Clean frames</strong> Solid-color frames are discarded during extraction.</li>
+        <li><strong>Near-duplicates</strong> Optional Avoid Similar Images / Similarity Cap filtering.</li>
+        <li><strong>Source retention</strong> Video for Inference keeps the original file alongside extracted frames.</li>
     </ul>
 </div>
 </section>`,
     `<section class="de-section de-light de-faq-section">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">DeepEdge Data Management FAQs</h2>
+        <h2 class="de-title">Data FAQs</h2>
     </div>
     <div class="de-faq-list">
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>What is an AI data management platform?</span>
+                <span>What does the Data area do in DeepEdge?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                An AI data management platform helps teams organize, inspect, and prepare datasets for machine learning. DeepEdge lets you create datasets, import data, manage versions, review analytics, and connect datasets to labeling, training, and evaluation.
+                Data is where you create datasets, import media, manage versions, review samples and analytics, and hand pinned versions to Label, Train, and Evaluate in the Physical AI lifecycle.
             </div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>Which data sources and file formats does DeepEdge support?</span>
+                <span>Which sources and file types are supported?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                Local computer uploads, Amazon S3, and reuse of a dataset version from another DeepEdge project. Image and archive extensions: <code>.zip</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>, <code>.tif</code>, <code>.tiff</code>, and <code>.bmp</code>. Video: <code>.mp4</code> and <code>.avi</code>. Annotation formats depend on the task.
+                Local uploads, Amazon S3, and reuse of a dataset version from another DeepEdge project. Image and archive extensions: <code>.zip</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>, <code>.tif</code>, <code>.tiff</code>, and <code>.bmp</code>. Video: <code>.mp4</code> and <code>.avi</code>. Annotation schemas depend on the CV task.
             </div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>How do I upload from my computer or Amazon S3?</span>
+                <span>How do local and S3 imports work?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                From your computer, drag and drop files, browse to select them, or upload a folder. You can review the selection and start over before you submit. From Amazon S3, use a public bucket URL plus ZIP file name, or a presigned URL. After you submit, DeepEdge shows upload and processing progress—time depends on how much data you send.
+                Locally, drag and drop files, browse to select them, or upload a folder; you can review the selection and reset before submit. For Amazon S3, use a public bucket URL plus ZIP object name, or a presigned URL. After submit, DeepEdge shows upload and processing progress—duration scales with payload size.
             </div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>Can I import video data for computer vision model training?</span>
+                <span>Can I build training sets from video?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                Yes. MP4 and AVI files extract at 0.1 to 30 frames per second (default 1 FPS). A higher rate produces more frames and can increase dataset size and processing time. Frames are saved using the video name and frame number. Solid-color frames are discarded. Avoid Similar Images and Similarity Cap filter near-duplicates. Video for Inference keeps the original file; extracted frames can be labeled in the Label workspace, or you can import annotations if they already exist.
+                Yes. MP4 and AVI extract at 0.1–30 FPS (default 1 FPS). Higher rates yield more frames and longer processing. Frames are named from the video and frame index. Solid-color frames are discarded. Optional Avoid Similar Images / Similarity Cap filters near-duplicates. Video for Inference retains the source file; extracted frames can be labeled in Label, or you can import annotations if they already exist.
             </div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>What is dataset versioning, and why is it important for machine learning?</span>
+                <span>Why version datasets?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                Dataset versioning keeps identifiable snapshots as contents change. Teams can inspect each state and know which version went into labeling, training, or evaluation.
+                Versioning keeps identifiable snapshots as contents change so teams can audit which exact dataset state fed a labeling job, training run, or evaluation.
             </div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>Can I reuse datasets across projects in DeepEdge?</span>
+                <span>Can I reuse datasets across projects?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
@@ -310,11 +310,11 @@ export const data: MigratedPageData = {
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
-                <span>Can I import existing annotated datasets into DeepEdge?</span>
+                <span>Which annotation formats can I import?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="de-faq-answer">
-                Yes. Turn on Import/Load Labels and choose the format for the task: VOC, COCO, YOLO, and CNTK for object detection; COCO and YOLO for segmentation and instance segmentation; MASK for semantic segmentation; FolderOnly for classification; COCO for object tracking; COCO and YOLO for keypoint detection. COCO uses <code>annotations.json</code> (categories, images, annotations) with images in the image directory, or a <code>data</code> folder for classification. Pascal VOC uses one XML file per image, with object names and bounding boxes. YOLO uses <code>data.yaml</code> or <code>data.yml</code> for class names, with separate <code>images</code> and <code>labels</code> folders. MASK uses mask images and <code>class2idx.json</code>. FolderOnly uses one folder per class. Formats that allow it can include Train, Test, and Val folders. Map to New Labels if imported names differ—for example <code>car</code> to <code>vehicle</code>, <code>person</code> to <code>human</code>.
+                Enable Import/Load Labels and choose the format for the task: VOC, COCO, YOLO, and CNTK for object detection; COCO and YOLO for segmentation and instance segmentation; MASK for semantic segmentation; FolderOnly for classification; COCO for object tracking; COCO and YOLO for keypoint detection. COCO uses <code>annotations.json</code> (categories, images, annotations) with images in the image directory, or a <code>data</code> folder for classification. Pascal VOC uses one XML file per image, with object names and bounding boxes. YOLO uses <code>data.yaml</code> or <code>data.yml</code> for class names, with separate <code>images</code> and <code>labels</code> folders. MASK uses mask images and <code>class2idx.json</code>. FolderOnly uses one folder per class. Formats that allow it can include Train, Test, and Val folders. Map to New Labels if imported names differ—for example <code>car</code> to <code>vehicle</code>, <code>person</code> to <code>human</code>.
             </div>
         </div>
     </div>
@@ -324,8 +324,8 @@ export const data: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Ready to Build Better AI with Better Data?</h2>
-            <p>Import data, inspect what you have, manage versions, and prepare datasets for model development—in one DeepEdge workspace.</p>
+            <h2>Need a walkthrough of dataset import and versioning?</h2>
+            <p>Talk through your media types, annotation schemas, and how Data should hand off into Label and Train for your pipeline.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-button de-button-white">Request a Technical Demo</a>
                 <a href="/#platform" class="de-button de-final-outline">Explore the DeepEdge Platform</a>

@@ -21,18 +21,19 @@ interface HeroSlide {
 const SLIDES: HeroSlide[] = [
   {
     tab: "Intro",
-    heading: "Build Physical AI That Performs in the Real World",
+    heading: "Physical AI from Dataset to Edge Deployment",
     description:
-      "DeepEdge AI brings every stage of the AI lifecycle into the industry's leading physical AI platform—from edge AI dataset management and intelligent annotation to custom model development, evaluation, hardware-agnostic deployment, and continuous optimization. Whether you're building computer vision, audio, time-series, or embodied AI solutions, DeepEdge helps you move from concept to production faster and with absolute confidence.",
-    buttonText: "Explore Physical AI Journey",
+      "DeepEdge is a Physical AI platform for the full model lifecycle—dataset management, annotation, training, evaluation, and deployment across cloud and edge environments. Build computer vision, audio, time-series, and agentic systems on one connected stack.",
+    buttonText: "Explore the platform",
+    buttonHref: "#platform",
     video: "/hero/hero-intro.mp4",
     poster: "/hero/hero-intro-poster.jpg",
   },
   {
     tab: "Vision",
-    heading: "Build the Future with Intelligent Computer Vision",
+    heading: "Computer Vision Pipelines for Production Environments",
     description:
-      "Transform images and video into actionable intelligence with an end-to-end computer vision platform. From data preparation to edge ML pipeline architecture, DeepEdge AI helps you deliver production-ready solutions faster.",
+      "Manage image and video datasets, annotate at scale, train models, and validate performance for construction, manufacturing, smart cities, security, and media workloads.",
     buttonText: "Explore Vision",
     buttonHref: "#industry-showcase",
     industryTarget: "vision",
@@ -40,9 +41,9 @@ const SLIDES: HeroSlide[] = [
   },
   {
     tab: "Audio",
-    heading: "Unlock the Power of Intelligent Audio",
+    heading: "Speech and Acoustic Models for Noisy Environments",
     description:
-      "Build next-generation speech and audio AI with scalable data pipelines, intelligent annotation, and edge-optimized model training. Create reliable audio solutions built to withstand noisy, real-world environments.",
+      "Prepare audio datasets, run annotation workflows, and train models for speech and industrial acoustic monitoring where SNR, overlap, and device constraints matter.",
     buttonText: "Explore Audio",
     buttonHref: "#industry-showcase",
     industryTarget: "audio",
@@ -50,9 +51,9 @@ const SLIDES: HeroSlide[] = [
   },
   {
     tab: "Time Series",
-    heading: "Turn Data Streams into Predictive Intelligence",
+    heading: "Time-Series Models for Sensors and Industrial Telemetry",
     description:
-      "Harness the power of time-series AI to analyze sensor, industrial, and IoT data with precision. Detect anomalies, forecast trends, and generate actionable insights that drive smarter, faster business decisions.",
+      "Train and evaluate forecasting and anomaly-detection models on sensor, industrial, and IoT streams—with validation that respects temporal leakage and non-stationarity.",
     buttonText: "Explore Time Series",
     buttonHref: "#industry-showcase",
     industryTarget: "time",
@@ -60,28 +61,19 @@ const SLIDES: HeroSlide[] = [
   },
   {
     tab: "Agentic",
-    heading: "Build Autonomous AI That Takes Action",
+    heading: "Agentic and Embodied AI for Physical Operations",
     description:
-      "Develop intelligent AI agents and embodied AI software capable of reasoning, planning, and executing complex workflows in the physical world. Combine advanced Vision-Language-Action (VLA) models, automation, and deterministic control to accelerate industrial innovation.",
+      "Design agentic workflows that combine perception, planning, and action in physical settings—including Vision-Language-Action (VLA) approaches for industrial and robotics contexts.",
     buttonText: "Explore Agentic",
     buttonHref: "#industry-showcase",
     industryTarget: "agentic",
     video: "/hero/stage-agentic.mp4",
   },
   {
-    tab: "Pre-Built",
-    heading: "Accelerate AI with Ready-to-Deploy Solutions",
-    description:
-      "Reduce development time with production-ready AI models, industry-specific workflows, and pre-built solution templates. Launch faster, scale efficiently, and focus on delivering business value instead of rebuilding from scratch.",
-    buttonText: "View Solutions",
-    buttonHref: "#industry-showcase",
-    video: "/hero/stage-prebuilt.mp4",
-  },
-  {
     tab: "Tailored Engineering",
-    heading: "Custom AI Solutions. Engineered Around Your Business.",
+    heading: "Custom Model and Systems Engineering",
     description:
-      "Every AI journey is unique. Our engineering experts work alongside your team to design, develop, optimize, and deploy custom physical AI infrastructure that aligns with your exact technical requirements and long-term growth.",
+      "Partner with DeepEdge engineers to design, train, optimize, and deploy Physical AI systems against your data, hardware constraints, and integration requirements.",
     buttonText: "Talk to Our Experts",
     buttonHref: "#contact-form",
     video: "/hero/stage-tailored.mp4",
@@ -152,9 +144,9 @@ function syncHeroVideos(
 }
 
 /**
- * 7-slide horizontal hero: intro + 6 stages. No arrows; navigation is a
- * 1px vertical tab rail on the right with 11s progress. Client-only render
- * (Swiper loop DOM mutations would mismatch SSR HTML).
+ * 6-slide horizontal hero: intro + Vision/Audio/Time/Agentic/Tailored.
+ * No arrows; navigation is a 1px vertical tab rail on the right with 11s
+ * progress. Client-only render (Swiper loop DOM mutations would mismatch SSR).
  */
 export default function HeroSlider() {
   const swiperRef = useRef<SwiperType | null>(null);
@@ -232,11 +224,6 @@ export default function HeroSlider() {
     swiperRef.current?.slideToLoop(index, 700);
   };
 
-  const beginJourney = () => {
-    goTo(1);
-    swiperRef.current?.autoplay.start();
-  };
-
   const openIndustryShowcase = (
     event: MouseEvent<HTMLAnchorElement>,
     category?: HeroSlide["industryTarget"]
@@ -263,7 +250,7 @@ export default function HeroSlider() {
     <section
       ref={sectionRef}
       className="de-hero-slider"
-      aria-label="DeepEdge AI journey"
+      aria-label="DeepEdge Physical AI"
     >
       <Swiper
         modules={[Autoplay]}
@@ -305,36 +292,23 @@ export default function HeroSlider() {
               <div className="de-hero-overlay" />
               <div className="de-hero-content">
                 <p className="de-hero-eyebrow">
-                  {i === 0 ? "DeepEdge AI" : slide.tab}
+                  {i === 0 ? "DeepEdge" : slide.tab}
                 </p>
                 <h2>{slide.heading}</h2>
                 <p>{slide.description}</p>
-                {i === 0 ? (
-                  <button
-                    type="button"
+                {slide.buttonText && (
+                  <a
                     className="de-hero-cta"
-                    onClick={beginJourney}
+                    href={slide.buttonHref}
+                    onClick={(event) =>
+                      openIndustryShowcase(event, slide.industryTarget)
+                    }
                   >
-                    Explore Physical AI Journey
+                    {slide.buttonText}
                     <span className="de-hero-cta-arrow" aria-hidden="true">
                       <i className="fas fa-arrow-right" />
                     </span>
-                  </button>
-                ) : (
-                  slide.buttonText && (
-                    <a
-                      className="de-hero-cta"
-                      href={slide.buttonHref}
-                      onClick={(event) =>
-                        openIndustryShowcase(event, slide.industryTarget)
-                      }
-                    >
-                      {slide.buttonText}
-                      <span className="de-hero-cta-arrow" aria-hidden="true">
-                        <i className="fas fa-arrow-right" />
-                      </span>
-                    </a>
-                  )
+                  </a>
                 )}
               </div>
             </div>

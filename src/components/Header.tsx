@@ -393,7 +393,7 @@ export default function Header() {
                   <strong>Blogs</strong>
                   <small>AI insights, trends and expert articles.</small>
                 </Link>
-                <Link href="/case-study-2/" onClick={closeAll}>
+                <Link href="/case-studies/" onClick={closeAll}>
                   <strong>Case Studies</strong>
                   <small>Customer stories from pre-built solutions.</small>
                 </Link>
@@ -429,7 +429,7 @@ export default function Header() {
             </button>
             {aboutOpen && (
               <div className="de-dropdown">
-                <Link href="/about-us/" onClick={closeAll}>
+                <Link href="/about/" onClick={closeAll}>
                   <strong>About Us</strong>
                   <small>Mission, expertise and team.</small>
                 </Link>
@@ -508,7 +508,7 @@ export default function Header() {
           <Link href="/blog/" onClick={closeAll}>
             Blogs
           </Link>
-          <Link href="/case-study-2/" onClick={closeAll}>
+          <Link href="/case-studies/" onClick={closeAll}>
             Case Studies
           </Link>
           <a
@@ -519,7 +519,7 @@ export default function Header() {
           >
             Documentation
           </a>
-          <Link href="/about-us/" onClick={closeAll}>
+          <Link href="/about/" onClick={closeAll}>
             About Us
           </Link>
           <Link href="/careers/" onClick={closeAll}>

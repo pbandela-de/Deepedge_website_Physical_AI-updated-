@@ -5,11 +5,11 @@ export const data: MigratedPageData = {
     `<section class="de-pricing" aria-labelledby="de-pricing-title">
   <div class="de-pricing-inner">
     <header class="de-pricing-heading">
-      <h1 id="de-pricing-title">Flexible Plans for Every Scale</h1>
+      <h1 id="de-pricing-title">Platform and engineering plans</h1>
       <p>
-        From individual developers to large-scale enterprise deployments,
-        we have a solution to power your AI initiatives. Explore our offerings
-        to find the perfect fit for your project.
+        Developer trial, enterprise platform access, and Custom AI Engineering
+        (Platform &amp; Falcon) for Physical AI paths from Data through Deploy.
+        Contact sales for current terms and compute tiers.
       </p>
     </header>
     <div class="de-pricing-grid">
@@ -17,8 +17,8 @@ export const data: MigratedPageData = {
         <div class="de-plan-header">
           <h2>Developers</h2>
           <p class="de-plan-description">
-            For developers looking to build, train, optimize and deploy deep
-            learning models and applications to a variety of edge hardware.
+            Platform access to build, train, optimize, and Deploy models across
+            Data, Label, Train, Evaluate, Device Farm, and edge targets.
           </p>
         </div>
         <ul class="de-plan-features">
@@ -48,8 +48,8 @@ export const data: MigratedPageData = {
         <div class="de-plan-header">
           <h2>Enterprise</h2>
           <p class="de-plan-description">
-            For enterprises looking to build, train, optimize and deploy deep
-            learning models and applications to a variety of edge hardware at scale.
+            Enterprise platform access for teams running Physical AI lifecycle
+            work at scale on edge and cloud Deploy targets.
           </p>
         </div>
         <ul class="de-plan-features">
@@ -83,8 +83,8 @@ export const data: MigratedPageData = {
         <div class="de-plan-header">
           <h2>Platform &amp; Falcon Services</h2>
           <p class="de-plan-description">
-            For enterprises looking to leverage DeepEdge’s Platform and Falcon
-            services for bespoke, end-to-end AI solution development.
+            Custom AI Engineering PODs for dataset work, models, optimization,
+            and Deploy—alongside platform access. Customer owns engagement IP.
           </p>
         </div>
         <ul class="de-plan-features">
@@ -116,8 +116,8 @@ export const data: MigratedPageData = {
     `<section class="de-compare" aria-labelledby="de-compare-title">
   <div class="de-pricing-inner">
     <header class="de-pricing-heading">
-      <h2 id="de-compare-title">Full Feature Comparison</h2>
-      <p>A detailed look at what each plan offers.</p>
+      <h2 id="de-compare-title">Plan comparison</h2>
+      <p>Platform stages, usage limits, support, and ownership by plan.</p>
     </header>
     <div class="de-compare-scroller">
       <table class="de-compare-table">

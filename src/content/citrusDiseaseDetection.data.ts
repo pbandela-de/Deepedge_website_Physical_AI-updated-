@@ -1,39 +1,39 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-4",
-  kicker: "Agtech · Visual Inspection · Multi-Farm Monitoring",
-  title: "AI-Powered Citrus Disease Detection",
+  backHref: "/case-studies/#cs-tab-4",
+  kicker: "Agriculture · Visual inspection · Multi-source Deploy",
+  title: "Citrus disease detection from multi-source imagery",
   intro:
-    "DeepEdge developed an AI-powered visual inspection solution for monitoring citrus plant health and detecting disease and pest symptoms across agricultural environments.",
+    "A visual inspection path for citrus plant health: detect disease and pest symptoms from ATV, handheld, drone, and CCTV imagery, with edge Deploy and offline-friendly sync for remote farms.",
   image: "/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif",
-  imageAlt: "AI-powered citrus disease detection",
+  imageAlt: "Citrus disease detection from multi-source imagery",
   challenges: [
-    "Timely identification of citrus diseases and pest infestations was difficult to perform manually.",
-    "Large-scale image data from ATV-mounted, handheld and drone cameras was difficult to manage.",
-    "There were no scalable tools for automated visual inspection of plants, fruits and diseases.",
-    "Variable connectivity across remote farms required flexible deployment options.",
+    "Manual identification of citrus disease and pest symptoms did not keep pace with field scale.",
+    "Large image volumes from ATV-mounted, handheld, and drone cameras were hard to manage.",
+    "Automated visual inspection of plants, fruit, and disease signs was missing.",
+    "Variable connectivity on remote farms required flexible Deploy options.",
   ],
   solutions: [
     {
-      title: "Multi-Source Data Ingestion",
-      copy: "Data was collected from handheld, SSD and CCTV sources with offline synchronization and metadata tagging.",
+      title: "Multi-source ingestion",
+      copy: "Data was collected from handheld, SSD, and CCTV sources with offline synchronization and metadata tagging.",
     },
     {
-      title: "Efficient Annotation",
-      copy: "A custom annotation pipeline was developed for labeling disease symptoms with agronomist input.",
+      title: "Annotation with agronomist input",
+      copy: "A custom annotation pipeline labeled disease symptoms with agronomist review in the loop.",
     },
     {
-      title: "Computer Vision Model Development",
-      copy: "Vision models were developed using data augmentation and class balancing and deployed on edge hardware.",
+      title: "Vision model development",
+      copy: "Vision models used augmentation and class balancing, then Deployed on edge hardware.",
     },
     {
-      title: "Analytics &amp; Dashboards",
-      copy: "Interactive dashboards were developed to track growth, disease onset, fruit maturity and field trends.",
+      title: "Analytics dashboards",
+      copy: "Dashboards tracked growth, disease onset, fruit maturity, and field trends.",
     },
     {
-      title: "Offline-First Deployment",
-      copy: "The solution incorporated secure synchronization for agricultural environments with limited connectivity and was designed to support additional applications such as fruit counting, pest detection and quality grading.",
+      title: "Offline-oriented Deploy",
+      copy: "Secure sync supported limited-connectivity farms; architecture left room for fruit counting, pest detection, and quality grading extensions.",
     },
   ],
   pipeline: [
@@ -59,40 +59,40 @@ export const data = buildCaseStudyDetail({
   ],
   capabilities: [
     {
-      title: "Computer Vision",
+      title: "Computer vision",
       copy: "Visual detection of citrus diseases and pest symptoms.",
     },
     {
-      title: "AI Data Pipeline",
-      copy: "Ingestion, preparation and annotation of agricultural imagery from multiple sources.",
+      title: "Data pipeline",
+      copy: "Ingestion, preparation, and annotation of multi-source agricultural imagery.",
     },
     {
-      title: "Custom AI Model Development",
-      copy: "Vision model development using augmentation and class-balancing techniques.",
+      title: "Custom model development",
+      copy: "Vision models with augmentation and class balancing for Train.",
     },
     {
-      title: "Edge AI",
-      copy: "Deployment of vision models on edge hardware.",
+      title: "Edge Deploy",
+      copy: "Deploy of vision models on edge hardware.",
     },
     {
-      title: "Multi-Source Vision",
-      copy: "Processing imagery from ATV, handheld, drone and CCTV sources.",
+      title: "Multi-source vision",
+      copy: "Processing imagery from ATV, handheld, drone, and CCTV sources.",
     },
     {
-      title: "Agricultural Analytics",
-      copy: "Visual dashboards for monitoring growth, disease onset, fruit maturity and field trends.",
+      title: "Agricultural analytics",
+      copy: "Dashboards for growth, disease onset, fruit maturity, and field trends.",
     },
     {
-      title: "Offline-First AI",
-      copy: "Data synchronization designed for agricultural environments with variable connectivity.",
+      title: "Offline-oriented sync",
+      copy: "Synchronization designed for farms with variable connectivity.",
     },
   ],
-  lifecycleTitle: "From Field Data to Crop Intelligence",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Collect", "Process", "Label", "Train", "Deploy", "Monitor"],
   lifecycleCopy:
-    "DeepEdge combines multi-source agricultural data, annotation, computer vision model development, edge deployment and analytics to support AI-powered crop health monitoring.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Precision Agriculture",
+    "Multi-source field capture into Label and Train, edge Deploy, and monitoring dashboards for crop health.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar crop health inspection path?",
   ctaCopy:
-    "DeepEdge develops computer vision and edge AI solutions for real-world agricultural applications.",
+    "Discuss multi-source datasets, Label workflows, edge Deploy, and offline-friendly operations for agriculture.",
 });

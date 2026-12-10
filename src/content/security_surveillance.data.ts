@@ -2,13 +2,13 @@ import { solutionPageData } from "./solutionShowcase";
 
 export const data = solutionPageData({
   slug: "security-surveillance",
-  pill: "AI FOR SECURITY",
-  titleHtml: "Proactive Protection",
-  introTitle: "Automate Surveillance and Threat Detection",
+  pill: "SECURITY &amp; SURVEILLANCE",
+  titleHtml: "Computer vision for<br>security operations",
+  introTitle: "Perimeter, access, and anomaly cues from surveillance video",
   introCopy:
-    "Move from reactive to proactive security with our intelligent monitoring solutions. Automatically detect threats, control access, and monitor sensitive areas 24/7 with unparalleled accuracy.",
+    "Security teams need detection paths that operators can trust across multi-camera sites. DeepEdge supports Physical AI for intrusion zones, access-oriented vision, and crowd or anomaly cues—Label and Train on facility footage, Evaluate for camera coverage gaps, and Deploy on edge devices when continuous cloud upload is not an option.",
   capabilitiesSubtitle:
-    "Enhance your security posture with AI-driven monitoring that never sleeps.",
+    "Multi-camera detection paths built for reviewable operator workflows.",
   hero: {
     kind: "image",
     src: "/wp-content/uploads/2026/07/316.jpg",
@@ -16,20 +16,20 @@ export const data = solutionPageData({
   },
   capabilities: [
     {
-      title: "Intrusion &amp; Threat Detection",
-      copy: "Set up virtual perimeters and receive instant alerts for unauthorized access to restricted zones.",
+      title: "Intrusion and zone alerts",
+      copy: "Define virtual perimeters in labeled video, Train entry detectors for those zones, and Evaluate night and weather performance before Deploy. Alerts stay tied to camera IDs and model versions for audit.",
       image: "/wp-content/uploads/2026/07/316.jpg",
       alt: "Intrusion and threat detection",
     },
     {
-      title: "Secure Access Control",
-      copy: "Implement facial recognition and license plate readers to automate and secure access to your facilities.",
+      title: "Access-oriented vision",
+      copy: "Support facility access workflows with face or plate recognition where policy allows. Keep Data versions, Label schemas, and Evaluate sets under access control so Deploy stays aligned with site rules.",
       image: "/wp-content/uploads/2026/07/47045.jpg",
       alt: "Secure access control",
     },
     {
-      title: "Crowd &amp; Anomaly Detection",
-      copy: "Monitor public spaces to analyze crowd flow, detect unusual behavior, and ensure safety during large events.",
+      title: "Crowd and anomaly cues",
+      copy: "Monitor density and unusual motion in covered venues. Train on representative crowd footage, Evaluate false positives under busy scenes, and Deploy cues that operators can confirm—not black-box alarms.",
       image: "/wp-content/uploads/elementor/thumbs/photo-1517486808906-6ca8b3f04846-rs0tea2ymgwxtczzg1su1afz6vmitpm0db31q8r3e2.avif",
       alt: "Crowd and anomaly detection",
     },

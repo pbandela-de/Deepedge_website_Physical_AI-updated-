@@ -60,7 +60,7 @@ function misaligned(el: HTMLElement) {
   return Math.abs(el.getBoundingClientRect().top - HEADER_OFFSET) > MISALIGN_PX;
 }
 
-/** Hero + partners are `dynamic(..., { ssr: false })`; sections below sit at y=0 until they mount. */
+/** Home hero + partners must lay out before hash targets below them are reliable. */
 function needsHomeChrome(el: HTMLElement) {
   const path = window.location.pathname;
   if (path !== "/" && path !== "") return false;
@@ -68,12 +68,17 @@ function needsHomeChrome(el: HTMLElement) {
 }
 
 function homeChromeReady() {
-  const hero = document.querySelector(".de-hero-slider");
+  const agent = document.querySelector(".de-agent-hero");
+  const slider = document.querySelector(".de-hero-slider");
   const partners = document.querySelector(".de-partners");
-  if (!(hero instanceof HTMLElement) || !(partners instanceof HTMLElement)) {
+  if (!(partners instanceof HTMLElement) || partners.offsetHeight <= 24) {
     return false;
   }
-  return hero.offsetHeight > 80 && partners.offsetHeight > 24;
+  // Home stacks Agent (first) + video HeroSlider (second). Wait for every
+  // chrome band that is present so #platform offsets stay correct.
+  if (agent instanceof HTMLElement && agent.offsetHeight <= 80) return false;
+  if (slider instanceof HTMLElement && slider.offsetHeight <= 80) return false;
+  return Boolean(agent || slider);
 }
 
 function layoutReady(el: HTMLElement) {

@@ -1,39 +1,39 @@
 import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
-  backHref: "/construction-2/#cs-tab-2",
-  kicker: "Agtech · Multispectral Imaging · Field-Scale AI",
-  title: "AI-Powered Red Rice Detection",
+  backHref: "/case-studies/#cs-tab-2",
+  kicker: "Agriculture · Multispectral · Field-scale CV",
+  title: "Red rice detection from drone imagery",
   intro:
-    "DeepEdge developed a drone-based AI solution using RGB and multispectral imagery to detect red rice across agricultural fields and provide field-level intelligence for agricultural operations.",
+    "A drone-based CV path using RGB and multispectral imagery to detect red rice across fields and surface geotagged field intelligence for operations.",
   image: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg",
-  imageAlt: "AI-powered red rice detection",
+  imageAlt: "Red rice detection from drone imagery",
   challenges: [
-    "Red rice was visually indistinguishable from cultivated rice during early growth stages.",
-    "Manual detection resulted in low accuracy and high labor requirements.",
-    "Red rice contamination affected seed purity and overall yield.",
-    "Scaling detection across large agricultural areas was operationally difficult.",
+    "Red rice was hard to separate from cultivated rice visually in early growth stages.",
+    "Manual detection was labor-heavy and inconsistent at field scale.",
+    "Contamination affected seed purity and yield outcomes.",
+    "Scaling inspection across large acreage exceeded manual survey capacity.",
   ],
   solutions: [
     {
-      title: "Drone Imaging",
+      title: "Drone capture",
       copy: "DJI Mavic 3M drones captured RGB and multispectral imagery across agricultural fields.",
     },
     {
-      title: "Data Processing",
-      copy: "The captured imagery was processed into orthomosaics using DJI Pilot 2 and prepared for annotation using the DeepEdge platform.",
+      title: "Processing and Label handoff",
+      copy: "Imagery was processed into orthomosaics (DJI Pilot 2) and prepared for annotation on the DeepEdge platform.",
     },
     {
-      title: "AI Model Development",
-      copy: "A CNN with multimodal fusion was developed to identify red rice using RGB and multispectral information.",
+      title: "Multimodal CNN",
+      copy: "A CNN with multimodal fusion used RGB and multispectral inputs to identify red rice.",
     },
     {
-      title: "Field Visualization",
-      copy: "The solution provided geotagged heatmaps, risk scores and intervention guidance through a web dashboard.",
+      title: "Field visualization",
+      copy: "Outputs included geotagged heatmaps, risk scores, and intervention guidance in a web dashboard.",
     },
     {
-      title: "System Integration",
-      copy: "The solution was designed to work with existing agricultural FMIS platforms and workflows.",
+      title: "Workflow integration",
+      copy: "The path was designed to fit existing agricultural FMIS platforms and field workflows.",
     },
   ],
   pipeline: [
@@ -49,7 +49,7 @@ export const data = buildCaseStudyDetail({
   stack: [
     "DJI Mavic 3M",
     "RGB + Multispectral Imaging",
-    "DeepEdge AI Platform",
+    "DeepEdge Platform",
     "CNN with Multimodal Fusion",
     "DJI Pilot 2",
     "Orthomosaic Processing",
@@ -58,36 +58,36 @@ export const data = buildCaseStudyDetail({
   ],
   capabilities: [
     {
-      title: "Multispectral Computer Vision",
+      title: "Multispectral computer vision",
       copy: "Analysis of RGB and multispectral agricultural imagery.",
     },
     {
-      title: "Multimodal AI",
-      copy: "Combining RGB and multispectral information for red rice detection.",
+      title: "Multimodal model path",
+      copy: "Combining RGB and multispectral inputs for red rice detection.",
     },
     {
-      title: "AI Data Annotation",
-      copy: "Preparation and annotation of agricultural imagery for model development.",
+      title: "Data annotation",
+      copy: "Preparation and annotation of agricultural imagery for Train.",
     },
     {
-      title: "Field-Scale AI",
-      copy: "Processing and analyzing agricultural imagery across large field areas.",
+      title: "Field-scale processing",
+      copy: "Processing agricultural imagery across large field areas.",
     },
     {
-      title: "Geospatial Visualization",
-      copy: "Geotagged heatmaps and risk information for field-level analysis.",
+      title: "Geospatial visualization",
+      copy: "Geotagged heatmaps and risk views for field-level decisions.",
     },
     {
-      title: "Agricultural Workflow Integration",
-      copy: "Integration with existing agricultural information management workflows.",
+      title: "FMIS integration",
+      copy: "Fit with existing agricultural information management workflows.",
     },
   ],
-  lifecycleTitle: "From Drone Data to Field Intelligence",
+  lifecycleTitle: "Lifecycle used on this engagement",
   lifecycle: ["Capture", "Process", "Label", "Train", "Detect", "Visualize"],
   lifecycleCopy:
-    "DeepEdge combines drone imagery, dataset development, multimodal AI and field-level visualization to transform agricultural imagery into actionable intelligence.",
-  ctaEyebrow: "Build with DeepEdge",
-  ctaTitle: "Build AI for Precision Agriculture",
+    "Drone capture and processing into Label and Train, then detection outputs into geospatial visualization for field operations.",
+  ctaEyebrow: "Physical AI engineering",
+  ctaTitle: "Building a similar multispectral CV path?",
   ctaCopy:
-    "DeepEdge develops computer vision, multimodal AI and edge-to-cloud solutions for real-world agricultural applications.",
+    "Discuss drone imagery pipelines, multimodal Train, and field visualization for agricultural detection workloads.",
 });
