@@ -113,22 +113,31 @@
   align-items: center;
   justify-content: center;
   margin-left: auto;
-  min-height: 42px;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1;
-  color: var(--de-surface-card);
+  min-height: 40px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #ffffff;
   background: var(--de-blue);
-  border: none;
-  border-radius: 999px;
-  padding: 12px 30px;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
   text-decoration: none;
   white-space: nowrap;
 }
 
-.de-header-connect:hover {
+.de-header-connect:hover,
+.de-header-connect:focus-visible {
   background: #2459d6;
+  color: #ffffff;
+}
+
+.de-header-connect:focus-visible {
+  outline: 2px solid #2459d6;
+  outline-offset: 3px;
 }
 
 .de-hamburger {
@@ -298,18 +307,23 @@
   .de-mobile-menu > a.de-header-connect {
     display: inline-flex;
     align-self: flex-start;
-    margin: 12px 8px 0;
-    min-height: 42px;
-    padding: 12px 30px;
+    margin: 16px 8px 0;
+    min-height: 40px;
+    padding: 10px 16px;
     border-bottom: none;
-    color: var(--de-surface-card);
+    color: #ffffff;
     background: var(--de-blue);
-    border-radius: 999px;
-    letter-spacing: 0.04em;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
-  .de-mobile-menu > a.de-header-connect:hover {
+  .de-mobile-menu > a.de-header-connect:hover,
+  .de-mobile-menu > a.de-header-connect:focus-visible {
     background: #2459d6;
+    color: #ffffff;
   }
 
   .de-mobile-mega {

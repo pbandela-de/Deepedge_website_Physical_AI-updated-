@@ -1,254 +1,144 @@
-.cshub-hero {
-  padding: 56px 0 40px;
-  border-bottom: 1px solid var(--de-band-hairline);
+.cshub-hero-copy {
+  position: relative;
+  width: auto;
 }
 
-.cshub-hero h1 {
-  margin: 0;
-  max-width: 18ch;
-  color: var(--de-ink-heading);
-  font-size: clamp(32px, 4.2vw, 48px);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.12;
-}
-
-.cshub-lede {
-  max-width: 62ch;
-  margin: 18px 0 0;
-  color: var(--de-ink-body);
-  font-size: 16px;
-  line-height: 1.7;
-}
-
-.cshub-related {
-  margin: 16px 0 28px;
-  color: var(--de-ink-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.cshub-related a {
-  color: var(--de-blue);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.cshub-related a:hover,
-.cshub-related a:focus-visible {
-  color: var(--de-blue-hover);
-}
-
-.cshub-index.de-pad {
-  padding: 56px 0 72px;
-}
-
-.cshub-layout {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: 48px 56px;
-  align-items: start;
-}
-
-.cshub-rail {
-  position: sticky;
-  top: 96px;
-}
-
-.cshub-rail-title {
-  margin: 0 0 14px;
-  color: var(--de-ink-heading);
-  font-size: 13px;
-  font-weight: 700;
+.de-platform-page .cshub-index.de-cap-section {
+  padding-top: 56px;
 }
 
 .cshub-filters {
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
 }
 
 .cshub-filter {
-  min-height: 40px;
-  padding: 8px 12px;
-  border: 0;
-  border-radius: var(--de-radius-sm);
-  background: transparent;
-  color: var(--de-ink-body);
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #344054;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
-  text-align: left;
   cursor: pointer;
 }
 
 .cshub-filter:hover,
 .cshub-filter:focus-visible {
-  background: var(--de-blue-soft);
-  color: var(--de-ink-heading);
-  outline: 2px solid var(--de-blue);
-  outline-offset: 1px;
+  border-color: #316ff7;
+  color: #0d1630;
+  outline: none;
 }
 
 .cshub-filter.is-active {
-  background: var(--de-ink-heading);
+  border-color: #316ff7;
+  background: #316ff7;
   color: #ffffff;
 }
 
-.cshub-list {
+.cshub-grid {
+  align-items: stretch;
+}
+
+.de-platform-page .cshub-index .cshub-row {
   display: flex;
   flex-direction: column;
-  gap: 0;
+  min-height: 0;
+  padding: 0 0 22px;
+  overflow: hidden;
 }
 
-.cshub-row {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: 28px;
-  padding: 28px 0;
-  border-top: 1px solid var(--de-surface-border);
-}
-
-.cshub-row.is-hidden {
+.de-platform-page .cshub-index .cshub-row.is-hidden {
   display: none;
 }
 
 .cshub-media {
   display: block;
   overflow: hidden;
-  border-radius: var(--de-card-radius);
-  background: var(--de-band-slate);
+  background: #eef2f6;
 }
 
 .cshub-media img {
   display: block;
   width: 100%;
-  height: 128px;
+  height: 168px;
   object-fit: cover;
 }
 
-.cshub-domain {
+.de-platform-page .de-window.de-image-window .de-hero-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.cshub-copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 22px 0;
+}
+
+.de-platform-page .cshub-index .cshub-domain {
   margin: 0 0 8px;
-  color: var(--de-blue);
+  color: #316ff7;
   font-size: 12px;
   font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
 
-.cshub-copy h2 {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.25;
+.de-platform-page .cshub-index .cshub-copy h3 {
+  margin: 0 0 8px;
 }
 
-.cshub-copy h2 a {
-  color: var(--de-ink-heading);
+.de-platform-page .cshub-index .cshub-copy h3 a {
+  color: inherit;
   text-decoration: none;
 }
 
-.cshub-copy h2 a:hover,
-.cshub-copy h2 a:focus-visible {
-  color: var(--de-blue);
-  outline: none;
+.de-platform-page .cshub-index .cshub-copy h3 a:hover,
+.de-platform-page .cshub-index .cshub-copy h3 a:focus-visible {
+  color: #316ff7;
 }
 
-.cshub-copy p:not(.cshub-domain) {
-  max-width: 62ch;
-  margin: 10px 0 16px;
-  color: var(--de-ink-body);
-  font-size: 15px;
-  line-height: 1.7;
+.de-platform-page .cshub-index .cshub-copy p:not(.cshub-domain) {
+  margin-bottom: 18px;
 }
 
-.cshub-more {
-  color: var(--de-blue);
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.cshub-more:hover,
-.cshub-more:focus-visible {
-  color: var(--de-blue-hover);
-}
-
-.cshub-cta-inner {
-  max-width: 640px;
-}
-
-.cshub-cta h2 {
-  margin: 0;
-  color: var(--de-ink-heading);
-  font-size: clamp(26px, 3vw, 34px);
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-}
-
-.cshub-cta p {
-  margin: 14px 0 24px;
-  color: var(--de-ink-body);
-  font-size: 15px;
-  line-height: 1.7;
-}
-
-.cshub-cta-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.cshub-hero ::selection,
-.cshub-index ::selection,
-.cshub-cta ::selection {
-  background: var(--de-blue-soft);
-  color: var(--de-ink-heading);
+.de-platform-page .cshub-index .cshub-copy .de-btn {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 @media (max-width: 1023px) {
-  .cshub-layout {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .cshub-rail {
-    position: static;
-  }
-
-  .cshub-filters {
-    flex-direction: row;
-    flex-wrap: wrap;
+  .cshub-media img {
+    height: 180px;
   }
 }
 
 @media (max-width: 767px) {
-  .cshub-hero {
-    padding: 36px 0 28px;
+  .de-platform-page .cshub-index.de-cap-section {
+    padding-top: 36px;
   }
 
-  .cshub-index .de-inner,
-  .cshub-cta .de-inner {
-    padding-left: 16px;
-    padding-right: 16px;
+  .cshub-filters {
+    justify-content: flex-start;
   }
 
-  .cshub-row {
-    grid-template-columns: 1fr;
-    gap: 14px;
-    padding: 22px 0;
-  }
-
-  .cshub-media img {
-    height: 180px;
-  }
-
-  .cshub-cta-actions {
-    flex-direction: column;
-  }
-
-  .cshub-cta-actions .de-btn {
-    width: 100%;
+  .de-platform-page .cshub-index .cshub-copy .de-btn {
+    align-self: stretch;
+    text-align: center;
   }
 }
+
+
+
+
+

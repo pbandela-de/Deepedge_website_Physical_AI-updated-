@@ -27,6 +27,7 @@ export default function BlogNewsletter() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           name: "Blog reader",
+          source: "newsletter",
           email,
           message: "Please send blog insights updates to this email.",
         }),
@@ -54,7 +55,7 @@ export default function BlogNewsletter() {
       </div>
       <h2>Physical AI articles</h2>
       <p>
-        Get notes on edge Deploy, computer vision, labeling, and related engineering topics.
+        Receive DeepEdge articles on edge deployment, computer vision, data labeling, and related engineering topics.
       </p>
       {status === "ok" ? (
         <p className="de-article-news-ok">You are on the list.</p>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { bindScrollReveal } from "@/components/ScrollReveal";
+import { RevealRoot } from "@/components/ScrollReveal";
 import { AGENT_PROMPT_KEY } from "@/lib/agentPrompt";
 import "./contact-section.css";
 
@@ -30,17 +30,10 @@ function clearAgentPrompt() {
 export default function ContactSection() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const abortRef = useRef<AbortController | null>(null);
-  const revealRef = useRef<HTMLDivElement>(null);
   const messageRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     return () => abortRef.current?.abort();
-  }, []);
-
-  useEffect(() => {
-    const el = revealRef.current;
-    if (!el) return;
-    return bindScrollReveal(el);
   }, []);
 
   useEffect(() => {
@@ -115,30 +108,35 @@ export default function ContactSection() {
   };
 
   return (
-    <div ref={revealRef} data-de-reveal-root="">
+    <RevealRoot>
     <section className="de-contact" id="contact-form">
       <div className="de-contact-inner">
         <div className="de-contact-left">
           <p className="de-contact-eyebrow">CONTACT US</p>
           <h2>
-            Let&apos;s build your next <span className="de-contact-accent">AI product</span> together
+            Scope your next <span className="de-contact-accent">edge AI</span> deployment with us
           </h2>
           <p className="de-contact-sub">
-            Ready to accelerate your AI journey? Get started with DeepEdge today
-            and transform your ideas into production-ready solutions.
+            Tell us about your use case, target hardware, and the issue preventing deployment to production.
           </p>
           <div className="de-contact-features">
             <div className="de-contact-feature">
               <div className="de-contact-feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93L12 22" />
-                  <path d="M8 6a4 4 0 0 1 8 0" />
-                  <circle cx="12" cy="6" r="1" />
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                  <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                  <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+                  <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+                  <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+                  <path d="M19.938 10.5a4 4 0 0 1 .585.396" />
+                  <path d="M6 18a4 4 0 0 1-1.967-.516" />
+                  <path d="M19.967 17.484A4 4 0 0 1 18 18" />
                 </svg>
               </div>
               <div className="de-contact-feature-text">
-                <h3>Specialized AI Advisory</h3>
-                <p>Get direct access to our core researchers to scope your vision.</p>
+                <h3>Scope with Physical AI engineers</h3>
+                <p>Discuss your data, model requirements, and target hardware with DeepEdge researchers and engineers.</p>
               </div>
             </div>
             <div className="de-contact-feature">
@@ -149,8 +147,8 @@ export default function ContactSection() {
                 </svg>
               </div>
               <div className="de-contact-feature-text">
-                <h3>Confidential &amp; Secure</h3>
-                <p>All initial consultations are protected by standard DeepEdge NDA protocols.</p>
+                <h3>Keep first talks confidential</h3>
+                <p>Initial consultations are protected by DeepEdge’s standard nondisclosure agreement.</p>
               </div>
             </div>
             <div className="de-contact-feature">
@@ -161,8 +159,8 @@ export default function ContactSection() {
                 </svg>
               </div>
               <div className="de-contact-feature-text">
-                <h3>Rapid Technical Scoping</h3>
-                <p>Move from inquiry to architecture validation in under 48 hours.</p>
+                <h3>Validate architecture quickly</h3>
+                <p>Architecture review in under 48 hours.</p>
               </div>
             </div>
           </div>
@@ -237,7 +235,7 @@ export default function ContactSection() {
                     ref={messageRef}
                     name="message"
                     rows={4}
-                    placeholder="Tell us briefly about your use case and technical constraints..."
+                    placeholder="Describe the use case, target hardware, and Deploy constraint..."
                     required
                     minLength={10}
                     maxLength={5000}
@@ -257,7 +255,7 @@ export default function ContactSection() {
                   </p>
                 )}
                 <button type="submit" disabled={status.kind === "sending"}>
-                  {status.kind === "sending" ? "Sending…" : "Contact Sales"}
+                  {status.kind === "sending" ? "Sending…" : "Book a technical scoping call"}
                 </button>
                 <p className="de-contact-response">RESPONSE TIME: &lt; 24 HOURS</p>
               </form>
@@ -266,6 +264,6 @@ export default function ContactSection() {
         </div>
       </div>
     </section>
-    </div>
+    </RevealRoot>
   );
 }

@@ -1,0 +1,37 @@
+.inquiries{width:min(1140px,100% - 48px);margin:0 auto;padding:120px 0 72px;color:#172033;font-family:Montserrat,sans-serif}
+.inquiries h1{font-size:36px;margin:0 0 8px}
+.inquiries p{line-height:1.6}
+.inquiries-head,.inquiry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.inquiries-head{margin-bottom:28px;flex-wrap:wrap}
+.inquiries-actions,.inquiries-filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.inquiries button,.inquiries-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #cbd5e1;background:#fff;color:#172033;border-radius:8px;padding:10px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none}
+.inquiries .inquiries-primary{background:#316FF7;border-color:#316FF7;color:#fff}
+.inquiries button:disabled{opacity:.5;cursor:default}
+.inquiries input,.inquiries select{border:1px solid #cbd5e1;border-radius:8px;padding:11px 12px;background:#fff;color:#172033;font:inherit;font-size:15px;min-width:0}
+.inquiries :focus-visible{outline:3px solid #316FF7;outline-offset:2px}
+.inquiries-filters{margin-bottom:20px}
+.inquiries-filters input{flex:1;min-width:220px}
+.inquiries-list{display:grid;gap:16px}
+.inquiry,.inquiries-login,.inquiries-empty{background:#fff;border:1px solid #dce3ea;border-radius:12px;padding:24px}
+.inquiries-login{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.inquiry h2{font-size:21px;margin:0 0 6px;overflow-wrap:anywhere}
+.inquiry-meta{margin:0;color:#64748b;font-size:13px}
+.inquiry-status{border-radius:20px;padding:5px 12px;font-size:12px;font-weight:700;background:#e8f0ff;color:#2458d6;white-space:nowrap}
+.inquiry-status.contacted{background:#e5f4ec;color:#176b45}
+.inquiry dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:22px 0}
+.inquiry dt{font-size:12px;color:#64748b;font-weight:600;margin-bottom:4px}
+.inquiry dd{margin:0;font-size:14px;overflow-wrap:anywhere}
+.inquiry a{color:#2458d6}
+.inquiry .inquiries-link{color:#fff}
+.inquiry-message{white-space:pre-wrap;overflow-wrap:anywhere;background:#f7f9fb;padding:16px;border-radius:8px;margin:0 0 18px}
+.inquiries-error{background:#fef2f2;color:#b91c1c;padding:12px 16px;border-radius:8px}
+@media(min-width:768px) and (max-width:1023px){
+ .inquiry dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:767px){
+ .inquiries{width:calc(100% - 32px);padding:100px 0 48px}
+ .inquiries h1{font-size:28px}
+ .inquiry,.inquiries-login,.inquiries-empty{padding:18px}
+ .inquiry dl{grid-template-columns:minmax(0,1fr);gap:12px}
+ .inquiries-filters input,.inquiries-filters select{width:100%;min-width:0}
+}

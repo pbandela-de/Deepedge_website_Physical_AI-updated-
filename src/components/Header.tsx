@@ -13,7 +13,7 @@ import {
   scrollToLocationHash,
 } from "@/lib/scrollToHash";
 
-const LOGO_URL = "/deepedge-logo.png";
+const LOGO_URL = "/images/shared/deepedge-logo.png";
 
 /** Mobile copy of the panel needs its own root id (no duplicate ids). */
 const megaPanelMobileHtml = megaPanelHtml.replaceAll(
@@ -21,9 +21,33 @@ const megaPanelMobileHtml = megaPanelHtml.replaceAll(
   "deepedge-solutions-megamenu-v1-mobile"
 );
 
+/** Shows only the mega-panel groups whose `attr` equals `value`. */
+function showOnly(scope: Element, attr: string, value: string) {
+  scope.querySelectorAll<HTMLElement>(`[${attr}]`).forEach((el) => {
+    el.hidden = el.getAttribute(attr) !== value;
+  });
+}
+
+function pressOnly(scope: Element, attr: string, value: string) {
+  scope.querySelectorAll(`button[${attr}]`).forEach((el) => {
+    const active = el.getAttribute(attr) === value;
+    el.classList.toggle("deepedge-mm-is-active", active);
+    el.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function selectIndustry(
+  industryGroup: Element | null,
+  useCaseGroup: Element | null,
+  industry: string
+) {
+  if (industryGroup) pressOnly(industryGroup, "data-mm-industry", industry);
+  if (useCaseGroup) showOnly(useCaseGroup, "data-mm-industry-pane", industry);
+}
+
 /**
  * Site header rebuilt from the live Elementor header (post 6245):
- * logo + Solutions mega menu + Platform + Pricing + Resource + About +
+ * logo + Platform + Pricing + Solutions mega menu + Resource + About +
  * CONNECT. 80px tall on desktop so hero `calc(100vh - 80px)` math holds.
  */
 export default function Header() {
@@ -36,8 +60,7 @@ export default function Header() {
   const [mobileSolutionsOpen, setMobileSolutionsOpen] = useState(false);
   const closeTimer = useRef<number | null>(null);
 
-  // Accordion + tab state. Delegate from the header so listeners survive
-  // {solutionsOpen && …} mounts (querySelector on [] never saw the panel).
+  // Mega-panel tab state, delegated from the header so listeners survive remounts.
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return;
@@ -45,17 +68,6 @@ export default function Header() {
     const onPanelClick = (event: Event) => {
       const target = event.target as HTMLElement | null;
       if (!target) return;
-
-      const head = target.closest(".deepedge-mm-category-head");
-      if (head && root.contains(head)) {
-        const category = head.closest(".deepedge-mm-category");
-        if (category) {
-          const nextOpen = !category.classList.contains("deepedge-mm-is-open");
-          category.classList.toggle("deepedge-mm-is-open", nextOpen);
-          head.setAttribute("aria-expanded", nextOpen ? "true" : "false");
-        }
-        return;
-      }
 
       const processLink = target.closest("a[href*='pmProcess']");
       if (processLink && root.contains(processLink)) {
@@ -73,59 +85,27 @@ export default function Header() {
 
       const modalityBtn = target.closest(
         "button[data-mm-modality]"
-      ) as HTMLElement | null;
+      );
       if (modalityBtn && root.contains(modalityBtn)) {
         event.preventDefault();
         const modality = modalityBtn.getAttribute("data-mm-modality");
         const menuRoot = modalityBtn.closest(".deepedge-mm-mega");
         if (!modality || !menuRoot) return;
 
-        menuRoot
-          .querySelectorAll("button[data-mm-modality]")
-          .forEach((el) => {
-            const active =
-              el.getAttribute("data-mm-modality") === modality;
-            el.classList.toggle("deepedge-mm-is-active", active);
-            el.setAttribute("aria-pressed", active ? "true" : "false");
-          });
-
-        menuRoot
-          .querySelectorAll("[data-mm-modality-industries]")
-          .forEach((el) => {
-            (el as HTMLElement).hidden =
-              el.getAttribute("data-mm-modality-industries") !== modality;
-          });
-        menuRoot
-          .querySelectorAll("[data-mm-modality-usecases]")
-          .forEach((el) => {
-            (el as HTMLElement).hidden =
-              el.getAttribute("data-mm-modality-usecases") !== modality;
-          });
+        pressOnly(menuRoot, "data-mm-modality", modality);
+        showOnly(menuRoot, "data-mm-modality-industries", modality);
+        showOnly(menuRoot, "data-mm-modality-usecases", modality);
 
         const industryGroup = menuRoot.querySelector(
           `[data-mm-modality-industries="${modality}"]`
         );
-        const useCaseGroup = menuRoot.querySelector(
-          `[data-mm-modality-usecases="${modality}"]`
-        );
-        const firstIndustry =
+        selectIndustry(
+          industryGroup,
+          menuRoot.querySelector(`[data-mm-modality-usecases="${modality}"]`),
           industryGroup
             ?.querySelector("button[data-mm-industry]")
-            ?.getAttribute("data-mm-industry") || "";
-        industryGroup
-          ?.querySelectorAll("button[data-mm-industry]")
-          .forEach((el) => {
-            const active =
-              el.getAttribute("data-mm-industry") === firstIndustry;
-            el.classList.toggle("deepedge-mm-is-active", active);
-            el.setAttribute("aria-pressed", active ? "true" : "false");
-          });
-        useCaseGroup
-          ?.querySelectorAll("[data-mm-industry-pane]")
-          .forEach((el) => {
-            (el as HTMLElement).hidden =
-              el.getAttribute("data-mm-industry-pane") !== firstIndustry;
-          });
+            ?.getAttribute("data-mm-industry") || ""
+        );
 
         menuRoot
           .querySelectorAll("a[data-mm-showcase]")
@@ -137,8 +117,7 @@ export default function Header() {
 
       const showcaseLink = target.closest(
         "a[data-mm-showcase]"
-      ) as HTMLAnchorElement | null;
-      if (showcaseLink && root.contains(showcaseLink)) {
+      );      if (showcaseLink && root.contains(showcaseLink)) {
         const category = showcaseLink.getAttribute("data-de-target");
         const onHome =
           window.location.pathname === "/" || window.location.pathname === "";
@@ -170,7 +149,7 @@ export default function Header() {
 
       const industryBtn = target.closest(
         "button[data-mm-industry]"
-      ) as HTMLElement | null;
+      );
       if (industryBtn && root.contains(industryBtn)) {
         event.preventDefault();
         const industry = industryBtn.getAttribute("data-mm-industry");
@@ -182,25 +161,13 @@ export default function Header() {
         const modality = industryGroup.getAttribute(
           "data-mm-modality-industries"
         );
-        industryGroup
-          .querySelectorAll("button[data-mm-industry]")
-          .forEach((el) => {
-            const active =
-              el.getAttribute("data-mm-industry") === industry;
-            el.classList.toggle("deepedge-mm-is-active", active);
-            el.setAttribute("aria-pressed", active ? "true" : "false");
-          });
-        const useCaseGroup = modality
-          ? menuRoot.querySelector(
-              `[data-mm-modality-usecases="${modality}"]`
-            )
-          : null;
-        useCaseGroup
-          ?.querySelectorAll("[data-mm-industry-pane]")
-          .forEach((el) => {
-            (el as HTMLElement).hidden =
-              el.getAttribute("data-mm-industry-pane") !== industry;
-          });
+        selectIndustry(
+          industryGroup,
+          modality
+            ? menuRoot.querySelector(`[data-mm-modality-usecases="${modality}"]`)
+            : null,
+          industry
+        );
         return;
       }
 
@@ -214,10 +181,7 @@ export default function Header() {
       tab.classList.add("deepedge-mm-is-active");
       const pane = tab.getAttribute("data-mm-pane");
       if (pane && menuRoot) {
-        menuRoot.querySelectorAll("[data-mm-content]").forEach((el) => {
-          (el as HTMLElement).hidden =
-            el.getAttribute("data-mm-content") !== pane;
-        });
+        showOnly(menuRoot, "data-mm-content", pane);
       }
     };
 
@@ -248,9 +212,9 @@ export default function Header() {
   useEffect(() => {
     const onHome = pathname === "/" || pathname === "";
     if (!onHome) return;
-    let category = "";
+    let category: string | null;
     try {
-      category = sessionStorage.getItem("de-modality-target") || "";
+      category = sessionStorage.getItem("de-modality-target");
       if (category) sessionStorage.removeItem("de-modality-target");
     } catch {
       return;
@@ -258,12 +222,10 @@ export default function Header() {
     if (!category) return;
     const started = performance.now();
     let raf = 0;
-    let cancelled = false;
     const tryClick = () => {
-      if (cancelled) return;
-      const tab = document.querySelector(
+      const tab = document.querySelector<HTMLElement>(
         `.deepedge-tab[data-category="${category}"]`
-      ) as HTMLElement | null;
+      );
       if (tab) {
         tab.click();
         return;
@@ -273,10 +235,7 @@ export default function Header() {
       }
     };
     tryClick();
-    return () => {
-      cancelled = true;
-      cancelAnimationFrame(raf);
-    };
+    return () => cancelAnimationFrame(raf);
   }, [pathname]);
 
   const openSolutions = () => {
@@ -294,6 +253,10 @@ export default function Header() {
     setAboutOpen(false);
     setMobileOpen(false);
     setMobileSolutionsOpen(false);
+  };
+
+  const closeOnLink = (e: React.MouseEvent) => {
+    if ((e.target as HTMLElement).closest("a")) closeAll();
   };
 
   const scrollToPlatform = (e: React.MouseEvent) => {
@@ -342,6 +305,16 @@ export default function Header() {
         </Link>
 
         <nav className="de-header-nav" aria-label="Primary">
+          <div className="de-nav-item">
+            <Link href="/#platform" className="de-nav-link" onClick={scrollToPlatform}>
+              Platform
+            </Link>
+          </div>
+          <div className="de-nav-item">
+            <Link href="/pricing/" className="de-nav-link">
+              Pricing
+            </Link>
+          </div>
           <div
             className="de-nav-item"
             onMouseEnter={openSolutions}
@@ -359,21 +332,9 @@ export default function Header() {
               </span>
             </button>
           </div>
-          <div className="de-nav-item">
-            <Link href="/#platform" className="de-nav-link" onClick={scrollToPlatform}>
-              Platform
-            </Link>
-          </div>
-          <div className="de-nav-item">
-            <Link href="/pricing/" className="de-nav-link">
-              Pricing
-            </Link>
-          </div>
           <div
             className="de-nav-item"
-            onMouseEnter={() => {
-              setResourceOpen(true);
-            }}
+            onMouseEnter={() => setResourceOpen(true)}
             onMouseLeave={() => setResourceOpen(false)}
           >
             <button
@@ -382,7 +343,7 @@ export default function Header() {
               aria-expanded={resourceOpen}
               onClick={() => setResourceOpen((v) => !v)}
             >
-              Resource{" "}
+              Resources{" "}
               <span className="de-caret" aria-hidden="true">
                 <i className="fa-solid fa-chevron-down" />
               </span>
@@ -391,11 +352,11 @@ export default function Header() {
               <div className="de-dropdown">
                 <Link href="/blog/" onClick={closeAll}>
                   <strong>Blogs</strong>
-                  <small>AI insights, trends and expert articles.</small>
+                  <small>Articles on edge inference, computer vision, labeling, audio, and time series.</small>
                 </Link>
                 <Link href="/case-studies/" onClick={closeAll}>
                   <strong>Case Studies</strong>
-                  <small>Customer stories from pre-built solutions.</small>
+                  <small>Customer projects from the field problem through the model pipeline and deployment.</small>
                 </Link>
                 <a
                   href="https://docs.deepedge.ai/"
@@ -411,9 +372,7 @@ export default function Header() {
           </div>
           <div
             className="de-nav-item"
-            onMouseEnter={() => {
-              setAboutOpen(true);
-            }}
+            onMouseEnter={() => setAboutOpen(true)}
             onMouseLeave={() => setAboutOpen(false)}
           >
             <button
@@ -431,11 +390,11 @@ export default function Header() {
               <div className="de-dropdown">
                 <Link href="/about/" onClick={closeAll}>
                   <strong>About Us</strong>
-                  <small>Mission, expertise and team.</small>
+                  <small>DeepEdge’s mission, platform, engineering approach, and team.</small>
                 </Link>
                 <Link href="/careers/" onClick={closeAll}>
                   <strong>Careers</strong>
-                  <small>Build innovative AI with us.</small>
+                  <small>Engineering roles working from data preparation to deployment on physical devices.</small>
                 </Link>
               </div>
             )}
@@ -467,10 +426,7 @@ export default function Header() {
         >
           <div
             className="deepedge-mm-hover-zone"
-            onClick={(e) => {
-              const a = (e.target as HTMLElement).closest("a");
-              if (a) closeAll();
-            }}
+            onClick={closeOnLink}
             dangerouslySetInnerHTML={{ __html: megaPanelHtml }}
           />
         </div>
@@ -478,6 +434,12 @@ export default function Header() {
 
       {mobileOpen && (
         <div className="de-mobile-menu">
+          <Link href="/#platform" onClick={scrollToPlatform}>
+            Platform
+          </Link>
+          <Link href="/pricing/" onClick={closeAll}>
+            Pricing
+          </Link>
           <button
             type="button"
             className="de-mobile-accordion"
@@ -492,19 +454,10 @@ export default function Header() {
           {mobileSolutionsOpen ? (
             <div
               className="de-mobile-mega"
-              onClick={(e) => {
-                const a = (e.target as HTMLElement).closest("a");
-                if (a) closeAll();
-              }}
+              onClick={closeOnLink}
               dangerouslySetInnerHTML={{ __html: megaPanelMobileHtml }}
             />
           ) : null}
-          <Link href="/#platform" onClick={(e) => { scrollToPlatform(e); }}>
-            Platform
-          </Link>
-          <Link href="/pricing/" onClick={closeAll}>
-            Pricing
-          </Link>
           <Link href="/blog/" onClick={closeAll}>
             Blogs
           </Link>

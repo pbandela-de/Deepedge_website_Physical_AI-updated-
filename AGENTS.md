@@ -67,11 +67,11 @@ design-tokens.css                   # CSS custom properties
 `home_aug.data.ts` structure:
 - `widgets[]` — HTML strings for each section
 - `scripts[]` — IIFE JavaScript strings
-- `page.tsx` does `slice(1)` on both (skips hero)
+- `page.tsx` passes `home_aug` data to `WidgetPage` unchanged
 
 **Rules:**
-- Widget N ↔ Script N must stay aligned
-- Customer success JS = `scripts[6]`, HTML = `widget[6]`
+- Scripts run in array order; the Advantage widget has no script
+- Customer success JS = `scripts[3]`, HTML = `widgets[4]`
 - NEVER put `<script>` tags in widgets array
 - Scripts must be self-executing IIFEs `(function(){...})()`
 - NOT `DOMContentLoaded` listeners (they won't fire)

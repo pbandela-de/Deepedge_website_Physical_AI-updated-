@@ -20,8 +20,7 @@ const nextConfig: NextConfig = {
       { source: `${source}/`, destination, permanent },
     ];
     return [
-      { source: "/home-aug", destination: "/", permanent: false },
-      { source: "/home-aug/", destination: "/", permanent: false },
+      ...moved("/home-aug", "/", false),
       // Canonical clean URLs (legacy dump paths redirect here)
       ...moved("/construction-2", "/construction/"),
       ...moved("/about-us", "/about/"),
@@ -33,6 +32,7 @@ const nextConfig: NextConfig = {
         "/case-study-3",
         "/case-studies/precision-weed-detection-agriculture/"
       ),
+      ...moved("/case-studies/drone-red-rice-detection", "/case-studies/"),
       // Site chrome / WP leftovers
       ...moved("/contact", "/#contact-form", false),
       ...moved("/solutions", "/#industry-showcase", false),

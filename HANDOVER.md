@@ -25,7 +25,7 @@ working, SMTP configured, production domain deployed, WP retired.
 3. **Page background:** `#F7F9FB` unless a section defines its own.
 4. **Alignment:** content left edge = logo left edge; right edge = CONNECT
    right edge (single 1140 grid; verified 150/1290px @1440w).
-5. **Logo:** `/deepedge-logo.png` (local, 36px header height). No remote logos.
+5. **Logo:** `/images/shared/deepedge-logo.png` (local, 36px header height). No remote logos.
 6. **Buttons:** CONNECT-blue `#316FF7`, white text, hover darken + lift.
 7. **Horizontal sliders** for hero/strips; vertical tab rails only as 1px indicators.
 
@@ -74,9 +74,9 @@ working, SMTP configured, production domain deployed, WP retired.
 Contact + Footer are **not** homepage-only; they come from `layout.tsx`.
 
 ### Widget-Script Alignment
-- `page.tsx` does `slice(1)` on both `widgets[]` and `scripts[]` (skips hero)
-- Widget N ↔ Script N must stay aligned
-- Customer success HTML = widget[6], JS = scripts[6]
+- `page.tsx` passes `widgets[]` and `scripts[]` to `WidgetPage` unchanged
+- Scripts run in array order; the Advantage widget has no script
+- Customer success HTML = widgets[4], JS = scripts[3]
 - NEVER put `<script>` tags in widgets array
 - Scripts must be self-executing IIFEs, NOT `DOMContentLoaded` listeners
 
@@ -112,7 +112,7 @@ deepedge-react/
   src/app/layout.tsx             # fonts, Header, HashNav, RouteFade, ContactSection, Footer
   src/app/site-chrome.css        # 1140 grid, hash-pending hide, route fade
   src/components/
-    HeroSlider.tsx (+Client) / hero-slider.css
+    HeroSlider.tsx / hero-slider.css
     Header.tsx / header.css / mega-menu.css / megaPanel.ts
     HashNav.tsx / RouteFade.tsx
     PartnersStrip(.tsx/Client) /     WidgetPage.tsx / ContactSection.tsx
@@ -125,7 +125,7 @@ deepedge-react/
     solutionShowcase.ts          # Shared Industry Showcase page layout
     solutionCaseStudies.ts       # Shared `.cs-cases` tabs
     <slug>.css + .data.ts (35)
-  src/lib/{seo,blog,validation,mailer,rate-limit,logger,unwrapHtml,scrollToHash,initMigratedTabs,initMigratedFaqs}.ts
+  src/lib/{seo,blog,validation,mailer,rate-limit,logger,scrollToHash,initMigratedTabs,initMigratedFaqs}.ts
   src/types/swiper.d.ts
   scripts/{localize.py,download_media.py,media-mapping.json}
   content/blog/*.md
@@ -207,8 +207,8 @@ deepedge-react/
 - **Data file escaping:** `home_aug.data.ts` stores widgets as single-line strings;
   actual newline bytes (0x0a) break the parser. All line breaks must be literal
   `\n` (two chars). HTML quotes must be `\"` (backslash-quote).
-- **Widget-script alignment:** page.tsx does `slice(1)` on both arrays. Widget N ↔ Script N
-  must stay aligned. Customer success JS MUST be in `scripts` array, NEVER as a widget entry.
+- **Widget-script alignment:** page.tsx passes both arrays unchanged. Scripts run in
+  array order. Customer success JS MUST be in `scripts` array, NEVER as a widget entry.
 
 ---
 
@@ -398,7 +398,7 @@ Status is from current files (not a live click-through). **Changed** means React
 
 | Page | Key sections | Status | Notes |
 |------|----------------|--------|-------|
-| Home `/` | Hero (`HeroSlider`), partners (`PartnersStrip`), platform intro `#platform`, platform 7-tab slider, industry showcase `#industry-showcase`, process `#pmProcess`, advantage, CTA, customer success, blog carousel | Changed | `page.tsx` skips Arthur hero widget; `home_aug.data.ts` + `home_aug.css` still drive widgets after partners. Contact/footer come from `layout.tsx`, not this page. |
+| Home `/` | Hero (`HeroSlider`), partners (`PartnersStrip`), platform intro `#platform`, platform 7-tab slider, industry showcase `#industry-showcase`, process `#pmProcess`, advantage, CTA, customer success, blog carousel | Changed | Old Arthur hero widget removed; `home_aug.data.ts` + `home_aug.css` still drive widgets after partners. Contact/footer come from `layout.tsx`, not this page. |
 | Platform Data `/data/` | Hero, dataset features, tabs, FAQ | Leftover dump | `data.data.ts` + `data.css`; `platform-rhythm.css` overlays 1140/72px. `←` back control kept. Tabs/FAQ inited by `WidgetPage`. |
 | Platform Label `/label/` | Hero, annotation features, tabs, FAQ | Leftover dump | Same family as Data; large `label.data.ts` (incl. base64 per remaining work). |
 | Platform Train `/train/` | Hero, training features, tabs, FAQ | Leftover dump | Same family; large `train.data.ts`. |
@@ -418,7 +418,7 @@ Status is from current files (not a live click-through). **Changed** means React
 | About `/about-us/` | DNA/mission, history `#deHorizontalHistory`, values, team, careers CTA | Changed | `about_us.data.ts` rewritten; Font Awesome on mission/vision/values/CTA. |
 | Careers `/careers/` | Hero, why-join, benefits, openings `#open-positions` | Changed | `careers.data.ts` cleaned; inline SVG icons (not emoji); Apply → `/application-form/`. Benefit checkmarks left as dump marks. |
 | Application `/application-form/` | Heading, `#deJobApplication` fields, resume | Changed + leftover dump | `application_form.data.ts` + `ApplicationFormBridge.tsx`. |
-| Pricing `/pricing/` | Heading, plan cards, comparison table | Changed | `pricing.data.ts`; cards above table per recent work; `supplement` empty. |
+| Pricing `/pricing/` | Heading, plan cards, comparison table | Changed | `PricingPage.tsx`; cards above table per recent work; `supplement` empty. |
 | Blog listing `/blog/` | Intro, featured article, post grid | Changed | `blog.data.ts` listing copy; posts also at `/blog/[slug]/` from `content/blog/*.md`. |
 | Blog post `/blog/[slug]/` | Article body, breadcrumbs | Changed | App Router markdown, not WidgetPage dump. |
 | Legal Cookie `/cookie-policy/` | Hero, numbered cookie sections | Leftover dump | `cookie_policy.data.ts`. |

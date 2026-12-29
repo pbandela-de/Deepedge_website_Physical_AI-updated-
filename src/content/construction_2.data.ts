@@ -3,35 +3,35 @@ import { solutionPageData } from "./solutionShowcase";
 export const data = solutionPageData({
   slug: "construction",
   pill: "CONSTRUCTION",
-  titleHtml: "Computer vision for<br>construction sites",
+  titleHtml: "Computer vision for<br>construction safety teams",
   introTitle: "Turn site cameras into safety, progress, and quality signals",
   introCopy:
-    "Construction sites generate continuous video from fixed cameras, mobile devices, and drones. DeepEdge maps that imagery through Data, Label, Train, Evaluate, and Deploy so teams can detect PPE gaps and hazards, compare visual progress to milestones, and flag specification issues before handoff—on edge or cloud targets that fit site connectivity.",
+    "DeepEdge helps construction teams use footage from cameras already on site to detect safety issues, follow progress, and check work quality. Supervisors receive alerts they can review instead of searching through raw video.",
   capabilitiesSubtitle:
-    "Vision workloads built as lifecycle paths from site capture to Deploy.",
+    "These workflows use labeled site video to train models for safety, progress, and quality checks, then evaluate them under site conditions before deployment.",
   hero: {
     kind: "video",
-    src: "/videos/construction-hero.mp4",
-    poster: "/wp-content/uploads/2026/08/ChatGPT-Image-Aug-5-2026-11_09_05-PM.png",
+    src: "/videos/solutions/construction-hero.mp4",
+    poster: "/images/solutions/construction/hero-poster.png",
   },
   capabilities: [
     {
       title: "Safety monitoring",
-      copy: "Train detectors for PPE, exclusion zones, and hazard cues on labeled site video. Evaluate on real lighting and weather conditions, then Deploy where cameras already run so supervisors get reviewable alerts instead of raw footage dumps.",
-      image: "/wp-content/uploads/2026/07/47045.jpg",
-      alt: "Safety monitoring on a construction site",
+      copy: "Train detection models on labeled site video to identify missing personal protective equipment, restricted-zone entry, and hazards. Evaluate them under real lighting and weather, then deploy them where the cameras already operate.",
+      image: "/images/solutions/construction/safety-monitoring.jpg",
+      alt: "Construction workers with predicted hard hat and safety vest detections and worker segmentation",
     },
     {
       title: "Progress tracking",
-      copy: "Version imagery over time and train models that compare visual state against planned milestones. Useful for drone and fixed-camera programs that need structured progress signals, not one-off photo reviews.",
-      image: "/wp-content/uploads/2026/07/2148233751.jpg",
-      alt: "Construction progress tracking",
+      copy: "Save site images over time and train models to compare visible progress with planned milestones. Drone and fixed-camera programs can use these results as structured progress updates.",
+      image: "/images/solutions/construction/progress-tracking.jpg",
+      alt: "Drone view of a building under construction with segmented structure, crane detections, and progress metrics",
     },
     {
       title: "Quality control",
-      copy: "Label specification defects and incomplete work from site imagery, Train models that flag those patterns, and Evaluate against hold-out zones before Deploy into QA or punch-list workflows.",
-      image: "/wp-content/uploads/2026/07/316.jpg",
-      alt: "Construction quality control",
+      copy: "Label defects and unfinished work in site images, train models to detect those patterns, and evaluate them on separate areas before using the results in quality checks or punch lists.",
+      image: "/images/solutions/construction/quality-control.jpg",
+      alt: "Unfinished blockwork and brickwork segmented for construction quality control, with exposed conduit detected",
     },
   ],
 });

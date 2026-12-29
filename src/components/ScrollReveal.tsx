@@ -1,11 +1,10 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 
 /** Heroes stay visible above the fold; no scroll-in. */
-const SKIP =
-  ".de-hero-slider, .eminds-hero-slider, [data-scroll-reveal='off']";
+const SKIP = ".de-hero-slider, [data-scroll-reveal='off']";
 
 /**
  * Bands that bind their own reveal after they hydrate. Layout must not
@@ -71,12 +70,28 @@ function collectLeftovers(): HTMLElement[] {
   const nodes = [...document.querySelectorAll(SELECTOR)].filter(
     (el): el is HTMLElement =>
       el instanceof HTMLElement &&
-      !el.matches(SKIP) &&
       !el.closest(SKIP) &&
       !el.closest(SELF)
   );
   return nodes.filter(
     (el) => !nodes.some((other) => other !== el && other.contains(el))
+  );
+}
+
+/** Wrapper that binds its own reveal once hydrated. */
+export function RevealRoot({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    return bindScrollReveal(el);
+  }, []);
+
+  return (
+    <div ref={ref} data-de-reveal-root="">
+      {children}
+    </div>
   );
 }
 

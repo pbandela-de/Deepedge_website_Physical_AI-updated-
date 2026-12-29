@@ -88,21 +88,11 @@
    BACKGROUNDS
 ========================================================= */
 
-.de-light{
-
-    background:#F7F9FB;
-}
-
-
-.de-alt{
-
-    background:#F1F5F9;
-}
-
-
+.de-light,
+.de-alt,
 .de-white{
 
-    background:#FFFFFF;
+    background:transparent;
 }
 
 
@@ -2514,7 +2504,7 @@
     border-radius:14px;
 
     background-image:
-        url("/images/platfrom-section/Detailed%20pages%20of%20platform/data-herosection.png");
+        url("/images/platform/data/hero.png");
 
     background-position:top center;
 

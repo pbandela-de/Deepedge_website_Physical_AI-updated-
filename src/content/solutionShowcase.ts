@@ -80,7 +80,7 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
               : ""
           }${page.pill}</span>
           <h1>${page.titleHtml}</h1>
-          <a href="#contact-form" class="de-btn de-btn-primary">Request Technical Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="#contact-form" class="de-btn de-btn-primary">Book a technical demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
@@ -96,7 +96,7 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
   <div class="de-inner">
     <div class="c2-section-head">
       <p class="c2-label">CAPABILITIES</p>
-      <h2 class="de-title">Use cases</h2>
+      <h2 class="de-title">Use cases for this solution</h2>
       <p class="de-subtitle">${page.capabilitiesSubtitle}</p>
     </div>
     <div class="vf-showcase">
@@ -108,8 +108,8 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
   <div class="de-inner">
     <div class="c2-section-head">
       <p class="c2-label">CASE STUDY</p>
-      <h2 class="de-title">Related case studies</h2>
-      <p class="cs-intro">Selected Physical AI engagements—agriculture, robotics, embedded devices, and aviation—each mapped from Data through Deploy.</p>
+      <h2 class="de-title">Related DeepEdge case studies</h2>
+      <p class="cs-intro">These DeepEdge projects cover agriculture, robotics, embedded devices, and aviation, from the field problem through model deployment.</p>
     </div>
     ${SOLUTION_CASE_STUDIES_HTML}
   </div>

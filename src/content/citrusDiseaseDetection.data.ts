@@ -2,22 +2,22 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-4",
-  kicker: "Agriculture · Visual inspection · Multi-source Deploy",
+  kicker: "Agriculture · Visual inspection · Multi-source deployment",
   title: "Citrus disease detection from multi-source imagery",
   intro:
-    "A visual inspection path for citrus plant health: detect disease and pest symptoms from ATV, handheld, drone, and CCTV imagery, with edge Deploy and offline-friendly sync for remote farms.",
-  image: "/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif",
-  imageAlt: "Citrus disease detection from multi-source imagery",
+    "DeepEdge built visual inspection models that detect citrus disease and pest symptoms in images from several sources, with edge deployment for farms that have limited connectivity.",
+  image: "/images/case-studies/case-citrus-disease.jpg",
+  imageAlt: "Citrus fruit on a tree with green healthy fruit boxes and red disease boxes",
   challenges: [
-    "Manual identification of citrus disease and pest symptoms did not keep pace with field scale.",
-    "Large image volumes from ATV-mounted, handheld, and drone cameras were hard to manage.",
+    "Manual checks could not keep up with field scale.",
+    "Image volumes from several camera sources were hard to manage.",
     "Automated visual inspection of plants, fruit, and disease signs was missing.",
-    "Variable connectivity on remote farms required flexible Deploy options.",
+    "Variable connectivity on remote farms required deployment options that could work offline.",
   ],
   solutions: [
     {
       title: "Multi-source ingestion",
-      copy: "Data was collected from handheld, SSD, and CCTV sources with offline synchronization and metadata tagging.",
+      copy: "Images were collected from handheld devices, SSD storage, and CCTV cameras, with offline synchronization and metadata tagging.",
     },
     {
       title: "Annotation with agronomist input",
@@ -25,15 +25,15 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Vision model development",
-      copy: "Vision models used augmentation and class balancing, then Deployed on edge hardware.",
+      copy: "Vision models used augmentation and class balancing, then were deployed on edge hardware.",
     },
     {
       title: "Analytics dashboards",
       copy: "Dashboards tracked growth, disease onset, fruit maturity, and field trends.",
     },
     {
-      title: "Offline-oriented Deploy",
-      copy: "Secure sync supported limited-connectivity farms; architecture left room for fruit counting, pest detection, and quality grading extensions.",
+      title: "Offline-oriented deployment",
+      copy: "Secure synchronization supported farms with limited connectivity, and the design allowed later additions such as fruit counting, pest detection, and quality grading.",
     },
   ],
   pipeline: [
@@ -68,11 +68,11 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Custom model development",
-      copy: "Vision models with augmentation and class balancing for Train.",
+      copy: "Vision models trained with augmentation and class balancing.",
     },
     {
-      title: "Edge Deploy",
-      copy: "Deploy of vision models on edge hardware.",
+      title: "Edge deployment",
+      copy: "Deployment of vision models on edge hardware.",
     },
     {
       title: "Multi-source vision",
@@ -87,12 +87,12 @@ export const data = buildCaseStudyDetail({
       copy: "Synchronization designed for farms with variable connectivity.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Collect", "Process", "Label", "Train", "Deploy", "Monitor"],
   lifecycleCopy:
-    "Multi-source field capture into Label and Train, edge Deploy, and monitoring dashboards for crop health.",
+    "The project moved from image collection and annotation through training and edge deployment to dashboards for monitoring crop health.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar crop health inspection path?",
+  ctaTitle: "Need a similar crop health inspection system?",
   ctaCopy:
-    "Discuss multi-source datasets, Label workflows, edge Deploy, and offline-friendly operations for agriculture.",
+    "Describe the crops, image sources, disease symptoms, and connectivity limits involved in your inspection project.",
 });

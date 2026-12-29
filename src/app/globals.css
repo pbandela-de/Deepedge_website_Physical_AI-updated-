@@ -8,7 +8,46 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: #f7f9fb;
+}
+
+/* White page with a soft pastel wash. The wash is taller than the
+   viewport and shifts as the document scrolls, so the color moves
+   without a hard edge between sections. */
+html {
+  background-color: #ffffff;
+  background-image: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e4ebfb 22%,
+    #ebe4f4 48%,
+    #deeee6 74%,
+    #e4e8f6 100%
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 280%;
+  background-attachment: fixed;
+  animation: de-page-wash linear both;
+  animation-timeline: scroll(root);
+}
+
+body {
+  background: transparent;
+}
+
+@keyframes de-page-wash {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    animation: none;
+    background-position: 0 18%;
+  }
 }
 
 * {

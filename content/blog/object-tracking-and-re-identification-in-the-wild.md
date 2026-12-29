@@ -1,9 +1,9 @@
 ---
-title: "Object tracking and re-identification in the field"
-description: "Holding identity across occlusion, speed, and difficult imaging—from arena hit detection to IR drone feeds."
+title: "Object tracking and re-identification"
+description: "Learn how object tracking and re-identification keep an object’s identity through occlusion, fast motion, and difficult images in sports and drone video."
 category: "Computer Vision"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/08/Gaming-arena.jpg"
+cover: "/images/blog/gaming-arena.jpg"
 readTime: "14 min read"
 ---
 
@@ -23,6 +23,10 @@ Unlike traditional image analysis, which focuses on understanding
 a single frame, tracking establishes **temporal continuity**:
 it lets systems understand how objects move, interact, and behave
 over time.
+
+![Detection boxes on individual frames compared with tracking that keeps the same identity across frames](/images/blog/object-detection-vs-tracking.png)
+
+*Detection locates objects in each frame. Tracking keeps the same identity for each object across frames.*
 
 ### Image tracking
 
@@ -485,16 +489,16 @@ allows.
 
 ### Gaming arena hit detection
 
-![Gaming arena hit detection demonstration](/wp-content/uploads/2026/08/Gaming-arena.jpg)
+![Gaming arena hit detection demonstration](/images/blog/gaming-arena.jpg)
 
 ### Drone tracking — single target
 
-![Infrared single drone detection and tracking](/wp-content/uploads/2026/08/Drone-tracking-—-single-target.jpg)
+![Infrared single drone detection and tracking](/images/blog/drone-tracking-single-target.jpg)
 
 [Watch the full single-tracking demonstration](https://drive.google.com/file/d/1kaHXsUt3rLswYc-2LV9ipAQ47nFsB-vB/view?usp=drive_link)
 
 ### Drone tracking — multi target
 
-![Dense multi-drone scene with multiple persistent tracked IDs](/wp-content/uploads/2026/08/Drone-tracking-—-multi-target.jpg)
+![Dense multi-drone scene with multiple persistent tracked IDs](/images/blog/drone-tracking-multi-target.jpg)
 
 [Watch the full multi-tracking demonstration](https://drive.google.com/file/d/1WmGygh9m1OLYrNpQotx991zlPLiTUCEz/view?usp=drive_link)

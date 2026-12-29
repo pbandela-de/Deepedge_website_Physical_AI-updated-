@@ -1,43 +1,19 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
-import { unwrapMigratedHtml } from "@/lib/unwrapHtml";
+import { useEffect, useRef } from "react";
 import { initMigratedFaqs } from "@/lib/initMigratedFaqs";
 import { initMigratedTabs } from "@/lib/initMigratedTabs";
 import { applyCaseStudyBackHref } from "@/lib/caseStudyOrigin";
-import { bindScrollReveal } from "@/components/ScrollReveal";
+import { RevealRoot } from "@/components/ScrollReveal";
 
-function skipRevealWidget(html: string): boolean {
-  const head = html.slice(0, 400);
-  return (
-    /\beminds-hero-slider\b/.test(head) ||
-    /\bde-hero-slider\b/.test(head) ||
-    /data-scroll-reveal=["']off["']/.test(head)
-  );
-}
-
-function WidgetBand({
-  html,
-  insert,
-}: {
-  html: string;
-  insert: ReactNode;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const skip = skipRevealWidget(html);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || skip) return;
-    return bindScrollReveal(el);
-  }, [skip]);
-
-  return (
-    <div ref={ref} data-de-reveal-root={skip ? "off" : ""}>
-      <div dangerouslySetInnerHTML={{ __html: unwrapMigratedHtml(html) }} />
-      {insert}
-    </div>
-  );
+/** Strip leftover WP/Elementor document shells from migrated widget HTML. */
+function unwrapMigratedHtml(html: string): string {
+  let out = html.trim();
+  out = out.replace(/^<!DOCTYPE[\s\S]*?>/i, "").trim();
+  out = out.replace(/^<html[^>]*>/i, "").replace(/<\/html>\s*$/i, "").trim();
+  out = out.replace(/<head[\s\S]*?<\/head>/i, "").trim();
+  out = out.replace(/^<body[^>]*>/i, "").replace(/<\/body>\s*$/i, "").trim();
+  return out;
 }
 
 export interface MigratedPageData {
@@ -52,18 +28,12 @@ export interface MigratedPageData {
  * - scripts: original inline <script> bodies, executed in order after mount
  * - supplement: extra Elementor content (classes were stripped in the export),
  *   rendered in a clean on-brand prose wrapper so no content is lost.
- * - insert/insertAfter: optional node rendered after widget N (e.g. the
- *   partners strip right after the hero on home).
  */
 export default function WidgetPage({
   data,
-  insert,
-  insertAfter,
   className,
 }: {
   data: MigratedPageData;
-  insert?: ReactNode;
-  insertAfter?: number;
   className?: string;
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -84,16 +54,6 @@ export default function WidgetPage({
     const injected: HTMLScriptElement[] = [];
     for (const code of data.scripts) {
       if (!code || !code.trim()) continue;
-      // Skip migrated FAQ IIFEs — they rely on document.currentScript.closest
-      // which fails when scripts are appended to the page root. initMigratedFaqs
-      // handles .de-faq accordions via delegated clicks instead.
-      if (
-        code.includes(".de-faq-button") ||
-        code.includes('.de-faq-section"') ||
-        code.includes(".de-faq-section'")
-      ) {
-        continue;
-      }
       try {
         const s = document.createElement("script");
         s.textContent = code;
@@ -120,11 +80,9 @@ export default function WidgetPage({
   return (
     <div ref={rootRef} className={className}>
       {data.widgets.map((html, i) => (
-        <WidgetBand
-          key={i}
-          html={html}
-          insert={insert !== undefined && insertAfter === i ? insert : null}
-        />
+        <RevealRoot key={i}>
+          <div dangerouslySetInnerHTML={{ __html: unwrapMigratedHtml(html) }} />
+        </RevealRoot>
       ))}
       {data.supplement.trim() !== "" && (
         <div

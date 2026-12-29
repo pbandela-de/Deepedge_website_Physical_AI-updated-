@@ -1,14 +1,13 @@
 ---
 title: "Person tracking across multiple cameras"
-description: "Linking the same person across non-overlapping cameras into one Global ID via appearance similarity."
+description: "Learn how person tracking links the same person across cameras with separate views by comparing appearance features and assigning one global identity."
 category: "Computer Vision"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/07/316.jpg"
+cover: "/images/blog/person-tracking-cover.jpg"
 readTime: "11 min read"
 ---
 
 Modern surveillance systems operate as networks of independent cameras distributed across large environments — campuses, airports, railway stations, shopping centers, corporate facilities. Each camera observes only a limited field of view, and as people move through the environment they continuously enter and exit different camera streams.
-
 The fundamental challenge is maintaining a person's identity across these **non-overlapping views**. Traditional CCTV systems treat detections in different cameras as independent events, forcing operators to manually inspect footage and reconstruct movement patterns by hand.
 
 Track 343 in CAM1, Track 9 in CAM0, and Track 959 in CAM3 can all resolve to **Global ID 1** — the same real-world individual.
@@ -18,6 +17,10 @@ This project builds a **multi-camera person re-identification and surveillance a
 The surveillance network in this study consists of four independent camera streams — **CAM0, CAM1, CAM2, and CAM3** — each processed independently. For the demonstrated target, the reconstructed movement path is:
 
 **CAM1 (origin) → CAM0 (transition 1) → CAM3 (transition 2) → CAM2 (transition 3)**
+
+![Four camera views in which different local track IDs are linked to Global ID 1, following the path from CAM1 to CAM0 to CAM3 to CAM2](/images/blog/multi-camera-person-tracking.png)
+
+*Track 343 in CAM1, Track 9 in CAM0, and Track 959 in CAM3 are linked to Global ID 1. The target is shown in red, and other detected people are shown in green.*
 
 ## When a person walks off one screen and onto another
 

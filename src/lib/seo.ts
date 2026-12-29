@@ -1,219 +1,218 @@
-/** Page SEO (Phase 4). Titles rebranded from WP staging titles;
- *  descriptions extracted from page content (WP had none); OG images are
- *  the first content image per page with logo fallback. */
+/** Page SEO. Titles are sized for the layout template " | DeepEdge.ai"
+ *  except pages that set an absolute title. Descriptions state the
+ *  outcome and a CTA. OG images stay the first content image per page. */
 
-export interface PageSeo { title: string; description: string; ogImage: string }
+import type { Metadata } from "next";
 
-export const PAGE_SEO: Record<string, PageSeo> = {
+/** absoluteTitle, when set, bypasses the layout title template. */
+export interface PageSeo { title: string; absoluteTitle?: string; description: string; ogImage: string }
+
+const PAGE_SEO: Record<string, PageSeo> = {
   'about': {
-    title: "About DeepEdge | Physical AI Platform & Engineering",
+    title: "Physical AI Platform and Engineering",
     description:
-      "DeepEdge is a Physical AI platform and engineering company—Data, Label, Train, Evaluate, Deploy, Device Farm, and Market—based in Pleasanton, California.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "DeepEdge is a Physical AI platform and engineering team in Pleasanton, building and deploying models for cameras, sensors, and edge devices. Talk to us.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'careers/apply': {
-    title: "Apply to DeepEdge | Careers",
+    title: "Apply for Physical AI Engineering Roles",
     description:
-      "Submit a role title, contact details, and resume for DeepEdge engineering openings in Physical AI platform and delivery work.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Enter the role, your contact details, and your resume to apply for a DeepEdge engineering opening in Physical AI platform development or customer delivery.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'blog': {
-    title: "Physical AI Notes | DeepEdge Blog",
+    title: "Physical AI Engineering Notes and Guides",
     description:
-      "Articles on edge inference, computer vision, labeling, audio AI, and related Physical AI engineering topics from the DeepEdge team.",
-    ogImage: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif",
+      "Read DeepEdge engineering articles on edge inference, computer vision, data labeling, audio monitoring, and time-series forecasting for Physical AI teams.",
+    ogImage: "/images/home/photo-1518432031352-d6fc5c10da5a.avif",
   },
   'careers': {
-    title: "Careers | Build the Physical AI Lifecycle | DeepEdge",
+    title: "Careers Building the Physical AI Lifecycle",
     description:
-      "Open roles for engineers working on Data, Label, Train, Evaluate, Deploy, and Physical AI customer engagements—Pleasanton, CA and distributed collaborators.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Join DeepEdge engineers working on data, labeling, training, evaluation, deployment, and device testing in Pleasanton and distributed teams. See roles.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'case-studies/precision-weed-detection-agriculture': {
-    title: "Precision Weed Detection | NVIDIA Jetson Deploy | DeepEdge",
+    title: "Precision Weed Detection on NVIDIA Jetson",
     description:
-      "Custom CNNs for crop vs weed identification from tractor RGB imagery, optimized and Deployed on NVIDIA Jetson for robotic sprayer and weeder integration.",
-    ogImage: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
-  },
-  'case-studies/drone-red-rice-detection': {
-    title: "Red Rice Detection from Drone Imagery | DeepEdge",
-    description:
-      "RGB and multispectral drone capture into a multimodal CNN, with geotagged heatmaps and agricultural workflow integration.",
-    ogImage: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg",
+      "See how DeepEdge trained models to distinguish crops from weeds in tractor images and deployed them on NVIDIA Jetson for robotic sprayers and weeders.",
+    ogImage: "/images/case-studies/og-agriculture.avif",
   },
   'case-studies/corn-plant-counting-yield-forecasting': {
-    title: "Corn Plant Counting for Yield Forecasting | DeepEdge",
+    title: "Corn Plant Counting for Yield Forecasts",
     description:
-      "Automated corn plant counting with dataset QA, Train, and hybrid edge/cloud Deploy to support yield forecasting.",
-    ogImage: "/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp",
+      "See how DeepEdge automated corn plant counting with dataset quality checks, model training, and edge and cloud deployment to support yield forecasts.",
+    ogImage: "/images/shared/photo-1551288049-bebda4e38f71.webp",
   },
   'case-studies/citrus-disease-detection': {
-    title: "Citrus Disease Detection | Multi-Source Edge CV | DeepEdge",
+    title: "Citrus Disease Detection with Edge Vision",
     description:
-      "Multi-source visual inspection for citrus disease and pest symptoms, with edge Deploy and offline-oriented sync for remote farms.",
-    ogImage: "/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif",
+      "See how DeepEdge built inspection models for citrus disease and pest symptoms using images from several sources, with edge deployment for remote farms.",
+    ogImage: "/images/shared/photo-1581091226825-a6a2a5aee158.avif",
   },
   'case-studies/eyelash-extension-robotics': {
-    title: "CV & RL for Eyelash Extension Robotics | DeepEdge",
+    title: "Vision and RL for Eyelash Extension Robotics",
     description:
-      "Multi-model stereo vision and Actor-Critic reinforcement learning for perception and robotic prong positioning.",
-    ogImage: "/wp-content/uploads/2026/07/16964.jpg",
+      "See how DeepEdge built vision models, stereo vision, and reinforcement learning to guide perception and prong positioning for an eyelash extension robot.",
+    ogImage: "/images/shared/16964.jpg",
   },
   'case-studies/smart-baby-monitoring': {
-    title: "Smart Baby Monitoring on Ambarella CV28 | DeepEdge",
+    title: "Smart Baby Monitoring on Ambarella CV28",
     description:
-      "Vision and audio models with quantization and sparsification for real-time Deploy on Ambarella CV28 embedded hardware.",
-    ogImage: "/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif",
+      "See how DeepEdge developed vision and audio models for smart baby monitoring and optimized them for real-time inference on Ambarella CV28 hardware.",
+    ogImage: "/images/case-studies/og-baby-monitoring.avif",
   },
   'case-studies/uav-perception-ai': {
-    title: "UAV Perception for Autonomous Aviation | DeepEdge",
+    title: "UAV Perception for Autonomous Aviation",
     description:
-      "Runway localization, airborne object detection, visual mapping, tracking, and re-identification for GPS-denied conditions.",
-    ogImage: "/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif",
+      "See how DeepEdge developed runway localization, detection, visual mapping, tracking, and re-identification for UAV navigation when GPS is unreliable.",
+    ogImage: "/images/case-studies/og-uav.avif",
   },
   'case-studies': {
-    title: "Physical AI Case Studies | DeepEdge",
+    title: "Physical AI Case Studies from Field to Deploy",
+    absoluteTitle: "Physical AI Case Studies from Field to Deploy | DeepEdge.ai",
     description:
-      "Case studies across agriculture, robotics, embedded devices, and aviation—problem constraints, pipelines, stacks, and lifecycle stages from Data through Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
+      "Browse DeepEdge Physical AI case studies in agriculture, robotics, embedded devices, and aviation, from the field problem to a model running in production.",
+    ogImage: "/images/case-studies/og-agriculture.avif",
   },
   'construction': {
-    title: "Computer Vision for Construction Sites | DeepEdge",
+    title: "Computer Vision for Construction Sites",
     description:
-      "PPE, hazards, visual progress, and quality checks from site cameras—Physical AI paths through Data, Label, Train, Evaluate, and Deploy.",
-    ogImage: "/wp-content/uploads/2026/07/316.jpg",
+      "Detect missing protective equipment, hazards, progress, and quality issues from construction cameras using DeepEdge computer vision. Book a technical demo.",
+    ogImage: "/images/shared/316.jpg",
   },
   'cookie-policy': {
-    title: "Cookie Policy | DeepEdge",
+    title: "Cookie Policy for the DeepEdge Website",
     description:
-      "How DeepEdge.ai, Inc. uses cookies and similar technologies on the DeepEdge platform and website.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Read how DeepEdge.ai, Inc. uses cookies and similar technologies on the DeepEdge platform and website, and how you can manage cookie preferences.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'data': {
-    title: "Dataset Management for Computer Vision | DeepEdge Data",
+    title: "Dataset Management for Computer Vision | DeepEdge.ai",
+    absoluteTitle: "Dataset Management for Computer Vision | DeepEdge.ai",
     description:
-      "Create, import, version, and review image and video datasets in DeepEdge. Pull from local disk or Amazon S3, import VOC/COCO/YOLO labels, and hand off versions to Label, Train, and Evaluate.",
-    ogImage: "/images/platfrom-section/Detailed pages of platform/data-herosection.png",
+      "Version image and video datasets in DeepEdge Data. Import from local storage or Amazon S3, load VOC, COCO, or YOLO labels, and reuse versions for training.",
+    ogImage: "/images/platform/data/hero.png",
   },
   'deploy': {
-    title: "Deploy",
+    title: "Cloud and Edge Model Deployment Platform",
     description:
-      "Package Evaluate-approved models for cloud, edge, embedded, and on-prem. Version artifacts, roll out with canary or blue/green options, monitor endpoints, and roll back when needed.",
-    ogImage: "/images/unsplash/photo-1558494949-ef010cbdcc31.jpg",
+      "Package approved models for cloud, edge, embedded, and on-premises targets with DeepEdge Deploy. Version releases, monitor services, and roll back updates.",
+    ogImage: "/images/shared/unsplash/photo-1558494949-ef010cbdcc31.jpg",
   },
   'device-farm': {
-    title: "Device Farm",
+    title: "Edge Device Farm for Model Benchmarks",
     description:
-      "Benchmark Evaluate-approved models on real edge devices. Remote access, multi-chipset comparisons, and FPS, latency, power, thermal, and memory profiles before Deploy.",
-    ogImage: "/images/unsplash/photo-1520919971261-fe0be1461d0b.jpg",
+      "Benchmark evaluated models on physical edge devices in DeepEdge Device Farm. Compare chipsets by frame rate, latency, power, temperature, and memory use.",
+    ogImage: "/images/shared/unsplash/photo-1520919971261-fe0be1461d0b.jpg",
   },
   'enterprise-ai-agents': {
-    title: "Agentic Workflows on Physical AI Paths | DeepEdge",
+    title: "Governed Agents for Physical AI Workflows",
     description:
-      "Governed agents that assist across Data through Deploy—versioning, review, and access control on lifecycle assets.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Use DeepEdge agents to assist labeling, training setup, and deployment packaging, while your team reviews proposed changes before release. Book a demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'evaluate': {
-    title: "Evaluate",
+    title: "Evaluate Models Before Cloud or Edge Deploy",
     description:
-      "Score Train checkpoints on validation sets, compare candidates, inspect errors, and measure latency, FPS, and memory on target hardware before Deploy.",
-    ogImage: "/images/unsplash/photo-1496181133206-80ce9b88a853.jpg",
+      "Score trained models, compare candidates, inspect errors, and measure latency, frames per second, and memory on target hardware with DeepEdge Evaluate.",
+    ogImage: "/images/shared/unsplash/photo-1496181133206-80ce9b88a853.jpg",
   },
   'industrial-acoustic-monitoring': {
-    title: "Industrial Acoustic Monitoring | DeepEdge",
+    title: "Industrial Acoustic Monitoring at the Edge",
     description:
-      "Machinery sound for fault cues and equipment health—audio paths through Label, Train, Evaluate, and edge Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Detect machinery fault cues from changes in equipment sound with DeepEdge audio models, and check them against plant noise before deployment. Book a demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'label': {
-    title: "Multi-Modal Annotation Workspace | DeepEdge Label",
+    title: "Multi-Modal Annotation for Physical AI",
     description:
-      "Annotate image, video, audio, LiDAR, and multimodal datasets in DeepEdge Label. Model pre-labels, human review, tracking tools, and QC before Train.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Annotate image, video, audio, LiDAR, and multimodal datasets in DeepEdge Label using model pre-labels, human review, object tracking, and quality checks.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'manufacturing': {
-    title: "Computer Vision for Manufacturing | DeepEdge",
+    title: "Computer Vision for Manufacturing Lines",
     description:
-      "Defect detection, equipment condition cues, and PPE checks from line cameras—Physical AI paths for plant Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Inspect product defects, equipment condition, and protective equipment from production line cameras with DeepEdge computer vision. Book a technical demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'market': {
-    title: "Market",
+    title: "Market for Reusable Physical AI Assets",
     description:
-      "Discover and publish models, datasets, Label templates, Train pipelines, Evaluate assets, and Deploy blueprints so teams reuse lifecycle work under versioning and access control.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Publish and reuse models, datasets, annotation templates, training pipelines, evaluation assets, and deployment blueprints in DeepEdge Market. Book a demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'media-entertainment': {
-    title: "Computer Vision for Media Workflows | DeepEdge",
+    title: "Computer Vision for Media and Entertainment",
     description:
-      "Content moderation, event analysis, and searchable video tagging—Physical AI paths from Data through Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Flag content for moderation, find key moments in event footage, and tag video libraries for search with DeepEdge computer vision. Book a technical demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'predictive-analytics': {
-    title: "Time-Series Models for Operations | DeepEdge",
+    title: "Time-Series Models for Operations Teams",
     description:
-      "Trend forecasting and anomaly detection on sensor streams—with walk-forward Evaluate before Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Forecast trends and detect anomalies in sensor, IoT, and plant data with DeepEdge time-series models validated in time order. Book a technical demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'pricing': {
-    title: "Pricing | Platform & Engineering Plans | DeepEdge",
+    title: "Physical AI Platform Pricing Plans",
     description:
-      "Developer trial, enterprise platform access, and Custom AI Engineering (Platform & Falcon) for Physical AI paths from Data through Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Compare DeepEdge Free, Starter, Pro, and Enterprise plans, including resources, platform capabilities, compute, and enterprise services for Physical AI.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'privacy-policy': {
-    title: "Privacy Policy | DeepEdge",
+    title: "Privacy Policy for DeepEdge Platform Use",
     description:
-      "How DeepEdge.ai, Inc. collects, uses, and protects personal information on the DeepEdge platform and website.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Read how DeepEdge.ai, Inc. collects, uses, and protects personal information on the DeepEdge platform and website, including contact and account data.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'security-surveillance': {
-    title: "Computer Vision for Security Operations | DeepEdge",
+    title: "Computer Vision for Security Operations",
     description:
-      "Intrusion zones, access-oriented vision, and crowd or anomaly cues—Physical AI paths for multi-camera security ops.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Detect entry into restricted zones, support facility access checks, and identify unusual crowd activity from surveillance video with DeepEdge. Book a demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'smart-cities': {
-    title: "Computer Vision for Urban Operations | DeepEdge",
+    title: "Computer Vision for Urban Camera Networks",
     description:
-      "Traffic flow, public-space incident cues, and parking occupancy from city cameras—Physical AI paths with edge Deploy options.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Turn city camera footage into traffic counts, incident alerts, and parking occupancy estimates with DeepEdge computer vision models. Book a technical demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'terms': {
-    title: "Terms & Conditions | DeepEdge",
+    title: "Terms and Conditions for DeepEdge Use",
     description:
-      "DeepEdge AI Platform Subscription Agreement and Terms of Use for platform and related services.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Read the DeepEdge AI Platform Subscription Agreement and Terms of Use covering platform access, engineering services, and related DeepEdge offerings.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'train': {
-    title: "Train",
+    title: "Train Models on Labeled Dataset Versions",
     description:
-      "Train on labeled Data versions with experiment tracking, hyperparameter search, fine-tuning, and hardware-aware options before Evaluate and Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Train vision, audio, time-series, and multimodal models on labeled datasets in DeepEdge Train, with experiment tracking and fine-tuning. Book a demo.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'hardware': {
-    title: "Evaluate Models on Target Edge Hardware | DeepEdge",
+    title: "Evaluate Models on Target Edge Hardware",
     description:
-      "Hardware-aware evaluation across NVIDIA Jetson, Ambarella CVflow, Qualcomm, Intel, ARM, and related edge classes—latency, FPS, memory, power, and thermal checks before Deploy.",
-    ogImage: "/images/unsplash/photo-1518770660439-4636190af475.jpg",
+      "Measure latency, frame rate, memory, power, and temperature on NVIDIA Jetson, Ambarella, Qualcomm, and Intel devices before deployment. Request a test.",
+    ogImage: "/images/shared/unsplash/photo-1518770660439-4636190af475.jpg",
   },
   'services': {
-    title: "Custom AI Engineering for Physical AI | DeepEdge",
+    title: "Custom AI Engineering for Physical AI",
     description:
-      "Engage a DeepEdge POD for dataset creation, annotation, model development, edge optimization, and Deploy across the Physical AI lifecycle.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Work with DeepEdge engineers on datasets, annotation, model development, optimization, and deployment. You keep ownership of the models and custom code.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'services/data-annotation': {
-    title: "Managed Data Annotation for Physical AI | DeepEdge",
+    title: "Managed Data Annotation for Physical AI",
     description:
-      "Human-in-the-loop labeling delivered as training-ready dataset versions for image, video, audio, LiDAR, and multimodal Physical AI workloads.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Get human-reviewed labels delivered as training-ready datasets for image, video, audio, LiDAR, and multimodal Physical AI data. Discuss annotation scope.",
+    ogImage: "/images/shared/og-logo.png",
   },
   'voice-intelligence': {
-    title: "Audio AI for Voice at the Edge | DeepEdge",
+    title: "Audio AI for Voice Processing at the Edge",
     description:
-      "Conversation understanding, intent recognition, and on-device voice when latency or privacy require edge Deploy.",
-    ogImage: "/wp-content/uploads/2026/08/Deepedge-Logo-1024x341.png",
+      "Build conversation understanding, intent recognition, and on-device voice models with DeepEdge when latency or privacy requires processing on the device.",
+    ogImage: "/images/shared/og-logo.png",
   },
 };
 
@@ -224,4 +223,17 @@ export function siteUrl(): string {
 /** Office-internal first deploy stays out of search indexes until ALLOW_INDEXING=true. */
 export function allowIndexing(): boolean {
   return process.env.ALLOW_INDEXING === "true";
+}
+
+/** Metadata for a PAGE_SEO entry; the key is also the route path. */
+export function pageMetadata(key: string, keywords?: string[]): Metadata {
+  const { title, absoluteTitle, description, ogImage } = PAGE_SEO[key];
+  const url = `${siteUrl()}/${key}/`;
+  return {
+    title: absoluteTitle ? { absolute: absoluteTitle } : title,
+    description,
+    ...(keywords ? { keywords } : {}),
+    alternates: { canonical: url },
+    openGraph: { title, description, url, images: [{ url: ogImage }] },
+  };
 }

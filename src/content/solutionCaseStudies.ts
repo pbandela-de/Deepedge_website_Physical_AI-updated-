@@ -2,7 +2,6 @@
 export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
       <div class="cs-tabs" role="tablist" aria-label="Case studies">
         <button type="button" class="cs-tab active" role="tab" id="cs-tab-1" aria-selected="true" aria-controls="cs-panel-1">Weed Detection</button>
-        <button type="button" class="cs-tab" role="tab" id="cs-tab-2" aria-selected="false" aria-controls="cs-panel-2">Red Rice Detection</button>
         <button type="button" class="cs-tab" role="tab" id="cs-tab-3" aria-selected="false" aria-controls="cs-panel-3">Corn Plant Counting</button>
         <button type="button" class="cs-tab" role="tab" id="cs-tab-4" aria-selected="false" aria-controls="cs-panel-4">Citrus Disease Detection</button>
         <button type="button" class="cs-tab" role="tab" id="cs-tab-5" aria-selected="false" aria-controls="cs-panel-5">Eyelash Extension Robot</button>
@@ -11,59 +10,51 @@ export const SOLUTION_CASE_STUDIES_HTML = `<div class="cs-cases">
       </div>
       <div class="cs-panels">
         <div class="cs-panel active" id="cs-panel-1" role="tabpanel" aria-labelledby="cs-tab-1">
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif" alt="Precision weed detection in agriculture"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-weed-detection.jpg" alt="Crop rows in a field with green crop detections and magenta weed detections"></div>
           <div class="cs-panel-copy">
             <h3>Precision weed detection in agriculture</h3>
-            <p>Custom CNNs for crop vs weed identification from tractor RGB imagery, optimized and Deployed on NVIDIA Jetson for robotic sprayer and weeder integration.</p>
-            <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read More</a>
-          </div>
-        </div>
-        <div class="cs-panel" id="cs-panel-2" role="tabpanel" aria-labelledby="cs-tab-2" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg" alt="Red rice detection from drone imagery"></div>
-          <div class="cs-panel-copy">
-            <h3>Red rice detection from drone imagery</h3>
-            <p>RGB and multispectral drone capture into a multimodal CNN, with geotagged heatmaps and field workflow integration.</p>
-            <a href="/case-studies/drone-red-rice-detection/" class="de-btn de-btn-primary">Read More</a>
+            <p>Custom CNNs distinguish carrot crops from weeds in RGB images from tractor-mounted cameras. The models were optimized for NVIDIA Jetson and integrated with robotic sprayers and weeders.</p>
+            <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-3" role="tabpanel" aria-labelledby="cs-tab-3" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp" alt="Corn plant counting for yield forecasting"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-corn-counting.jpg" alt="Young corn plants in soil with red corn detection boxes"></div>
           <div class="cs-panel-copy">
             <h3>Corn plant counting for yield forecasting</h3>
-            <p>Automated corn plant counting with dataset QA, Train, and hybrid edge/cloud Deploy to support yield forecasting.</p>
-            <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="de-btn de-btn-primary">Read More</a>
+            <p>Automated corn plant counting uses dataset quality checks, model training, and deployment across edge and cloud systems to support yield forecasts.</p>
+            <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-4" role="tabpanel" aria-labelledby="cs-tab-4" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif" alt="Citrus disease detection from multi-source imagery"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-citrus-disease.jpg" alt="Citrus fruit on a tree with green healthy fruit boxes and red disease boxes"></div>
           <div class="cs-panel-copy">
             <h3>Citrus disease detection from multi-source imagery</h3>
-            <p>Multi-source visual inspection for citrus disease and pest symptoms, with edge Deploy and offline-oriented sync for remote farms.</p>
-            <a href="/case-studies/citrus-disease-detection/" class="de-btn de-btn-primary">Read More</a>
+            <p>Images from several sources support detection of citrus disease and pest symptoms, with edge deployment and synchronization for farms with limited connectivity.</p>
+            <a href="/case-studies/citrus-disease-detection/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-5" role="tabpanel" aria-labelledby="cs-tab-5" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/07/16964.jpg" alt="Computer vision for eyelash extension robotics"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-eyelash-robotics.jpg" alt="Robotic applicator placing an eyelash extension on a closed eye"></div>
           <div class="cs-panel-copy">
             <h3>Computer vision for eyelash extension robotics</h3>
-            <p>Multi-model stereo vision and Actor-Critic reinforcement learning for perception and robotic prong positioning.</p>
-            <a href="/case-studies/eyelash-extension-robotics/" class="de-btn de-btn-primary">Read More</a>
+            <p>Multiple vision models and stereo cameras provide perception, while reinforcement learning controls the position of the robotic prongs.</p>
+            <a href="/case-studies/eyelash-extension-robotics/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-6" role="tabpanel" aria-labelledby="cs-tab-6" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif" alt="Smart baby monitoring on embedded hardware"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-baby-monitoring.png" alt="Sleeping baby in a crib with a blue baby detection box"></div>
           <div class="cs-panel-copy">
             <h3>Smart baby monitoring on embedded hardware</h3>
-            <p>Vision + audio models optimized with quantization and sparsification for Ambarella CV28 Deploy.</p>
-            <a href="/case-studies/smart-baby-monitoring/" class="de-btn de-btn-primary">Read More</a>
+            <p>Vision and audio models were optimized with quantization and sparsification to run on Ambarella CV28 embedded hardware.</p>
+            <a href="/case-studies/smart-baby-monitoring/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
         <div class="cs-panel" id="cs-panel-7" role="tabpanel" aria-labelledby="cs-tab-7" hidden>
-          <div class="cs-panel-media"><img src="/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif" alt="UAV perception for autonomous aviation"></div>
+          <div class="cs-panel-media"><img src="/images/case-studies/case-uav-perception.png" alt="Aerial runway view with runway and airplane detection boxes"></div>
           <div class="cs-panel-copy">
             <h3>UAV perception for autonomous aviation</h3>
-            <p>Runway localization, airborne object detection, visual mapping, tracking, and re-identification for GPS-denied conditions.</p>
-            <a href="/case-studies/uav-perception-ai/" class="de-btn de-btn-primary">Read More</a>
+            <p>Runway localization, airborne object detection, visual mapping, tracking, and re-identification support navigation when GPS is unreliable.</p>
+            <a href="/case-studies/uav-perception-ai/" class="de-btn de-btn-primary">Read the case study</a>
           </div>
         </div>
       </div>

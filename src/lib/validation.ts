@@ -11,6 +11,9 @@ export const contactSchema = z.object({
   name: z.string().trim().min(2, "Name needs at least 2 characters").max(100),
   email,
   company: z.string().trim().max(200).optional().default(""),
+  jobtitle: z.string().trim().max(200).optional().default(""),
+  industry: z.string().trim().max(200).optional().default(""),
+  source: z.enum(["contact", "newsletter"]).optional().default("contact"),
   message: z.string().trim().min(10, "Message needs at least 10 characters").max(5000),
   website: z.string().max(0).optional().default(""), // honeypot: must stay empty
 });

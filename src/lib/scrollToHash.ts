@@ -38,10 +38,6 @@ export function pendingHash(): string {
   }
 }
 
-function hashId(): string {
-  return window.location.hash.replace(/^#/, "");
-}
-
 function findEl(id: string): HTMLElement | null {
   if (id.startsWith("cs-tab-")) {
     return document.querySelector(".c2-cases-section");
@@ -130,7 +126,7 @@ function reveal() {
 }
 
 /** Scroll to id. Same-page: one smooth scroll. Cross-route: wait, then one instant settle. */
-export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
+export function scrollToIdWhenReady(id: string) {
   const elNow = findEl(id);
   if (elNow && layoutReady(elNow)) {
     stopWatch?.();
@@ -138,7 +134,6 @@ export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
     if (!misaligned(elNow)) {
       markUrl(id);
       inflightId = null;
-      onSettled?.();
       return;
     }
     if (inflightId === id) return;
@@ -150,7 +145,6 @@ export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
     beginInflight(id, smooth ? 700 : 300);
     scrollOnce(elNow, smooth ? "smooth" : "auto");
     markUrl(id);
-    onSettled?.();
     return;
   }
 
@@ -171,7 +165,6 @@ export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
     observer?.disconnect();
     if (stopWatch === finish) stopWatch = null;
     reveal();
-    onSettled?.();
     beginInflight(id, 300);
   };
   stopWatch = finish;
@@ -212,15 +205,14 @@ export function scrollToIdWhenReady(id: string, onSettled?: () => void) {
 }
 
 export function scrollToLocationHash() {
-  const fromUrl = hashId();
-  const id = fromUrl || pendingHash();
+  const id = window.location.hash.replace(/^#/, "") || pendingHash();
   if (!id) return;
   scrollToIdWhenReady(id);
 }
 
 export function isPlatformHref(href: string | null) {
   if (!href) return false;
-  return /#platform\/?$/.test(href) || href.endsWith("#platform");
+  return /#platform\/?$/.test(href);
 }
 
 export function isCaseStudiesHashHref(href: string | null) {

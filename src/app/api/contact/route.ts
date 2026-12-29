@@ -3,6 +3,9 @@ import { sendMail } from "@/lib/mailer";
 import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { logRequest } from "@/lib/logger";
 import { apiJson } from "@/lib/api-response";
+import { saveInquiry } from "@/lib/inquiries";
+
+export const runtime = "nodejs";
 
 export async function POST(req: Request) {
   const started = Date.now();
@@ -46,31 +49,49 @@ export async function POST(req: Request) {
       })),
     });
   }
-  const { name, email, company, message } = parsed.data;
+  const { name, email, company, jobtitle, industry, message, source } = parsed.data;
 
   try {
-    const result = await sendMail({
-      subject: `Website contact — ${name}`,
-      text: [
-        `Name: ${name}`,
-        `Email: ${email}`,
-        `Company: ${company || "-"}`,
-        "",
-        message,
-      ].join("\n"),
-    });
-    return finish(200, { ok: true, dev: result.dev || undefined });
+    await saveInquiry({ name, email, company, jobtitle, industry, message, source });
   } catch (err) {
     logRequest({
       route: "POST /api/contact",
       ip,
       status: 500,
       ms: Date.now() - started,
-      error: err instanceof Error ? err.message : "mail failed",
+      error: err instanceof Error ? err.message : "storage failed",
     });
     return apiJson(500, {
       ok: false,
-      error: "Could not send your message. Please try again later.",
+      error: "Could not save your message. Please try again later.",
     });
   }
+
+  if (process.env.SMTP_HOST && process.env.MAIL_TO) {
+    try {
+      await sendMail({
+        subject: `Website contact — ${name.replace(/[\r\n]+/g, " ")}`,
+        replyTo: email,
+        text: [
+          `Name: ${name}`,
+          `Email: ${email}`,
+          `Company: ${company || "-"}`,
+          `Job title: ${jobtitle || "-"}`,
+          `Industry: ${industry || "-"}`,
+          "",
+          message,
+        ].join("\n"),
+      });
+    } catch (err) {
+      logRequest({
+        route: "POST /api/contact",
+        ip,
+        status: 200,
+        ms: Date.now() - started,
+        error: `Inquiry saved; email notification failed: ${err instanceof Error ? err.message : "mail failed"}`,
+      });
+    }
+  }
+
+  return finish(200, { ok: true });
 }

@@ -1,12 +1,12 @@
 ---
-title: "Audio AI for predictive maintenance"
-description: "Using acoustic signatures to detect equipment faults before visual symptoms or downtime."
+title: "Audio AI for industrial predictive maintenance"
+description: "See how changes in machine sound, including bearing noise and irregular impacts, can reveal equipment faults before visible damage or downtime occurs."
 category: "Audio AI"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/07/16964.jpg"
+cover: "/images/shared/16964.jpg"
 ---
 
-# Audio AI for predictive maintenance
+# Audio AI for industrial predictive maintenance
 
 Visual inspection misses many early failure modes. Acoustic signatures—changes in hum, bearing whine, or irregular impacts—can surface faults before they become downtime.
 
@@ -19,10 +19,18 @@ Every machine has a unique acoustic signature when it’s operating correctly. D
 
 Models trained on healthy vs faulty acoustic examples can flag anomalies earlier in the failure curve.
 
+![Audio predictive maintenance pipeline from a microphone and acoustic signal to a trained model and an anomaly alert](/images/blog/audio-predictive-maintenance-pipeline.png)
+
+*A microphone captures machine sound, and a model trained on healthy and faulty examples flags deviations from normal operation.*
+
 
 ## Advantages of an Audio-First Approach
 
 Unlike some vibration sensors, microphones can be installed without modifying the machinery itself. They are a non-invasive, cost-effective way to monitor equipment.
+
+![Engineer working beside industrial equipment in a production test area](/images/blog/industrial-equipment.jpg)
+
+*Industrial equipment can be monitored by listening for changes in its operating sound.*
 
 Acoustic changes often precede other indicators of failure, such as increased temperature or vibration. This provides a crucial early warning system.
 

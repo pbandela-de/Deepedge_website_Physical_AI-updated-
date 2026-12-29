@@ -5,19 +5,19 @@ export const data = buildCaseStudyDetail({
   kicker: "Robotics · Multi-model CV · Reinforcement learning",
   title: "Computer vision for eyelash extension robotics",
   intro:
-    "A multi-model computer vision and reinforcement learning system for an automated eyelash extension robot: stereo perception, chained vision predictions, and Actor-Critic control for prong positioning.",
-  image: "/wp-content/uploads/2026/07/16964.jpg",
-  imageAlt: "Computer vision for eyelash extension robotics",
+    "DeepEdge built a chain of computer vision models, stereo vision, and reinforcement learning to guide perception and prong positioning for an eyelash extension robot.",
+  image: "/images/case-studies/case-eyelash-robotics.jpg",
+  imageAlt: "Robotic applicator placing an eyelash extension on a closed eye",
   challenges: [
     "The application required multiple supervised vision models working together.",
     "Real-time visual perception had to meet precision requirements for robotic contact.",
     "The vision pipeline was multi-step and chained across detection tasks.",
-    "Robotic positioning needed reinforcement-learning-based control, not open-loop motion alone.",
+    "Positioning needed reinforcement-learning control.",
   ],
   solutions: [
     {
       title: "Supervised vision models",
-      copy: "Models covered eyelid detection, IsoTarget, IsoLash, stereo matching, tip detection, glue detection, and related vision tasks.",
+      copy: "The models handled eyelid detection, IsoTarget, IsoLash, stereo matching, tip detection, glue detection, and related vision tasks.",
     },
     {
       title: "Chained vision pipeline",
@@ -25,7 +25,7 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Stereo vision",
-      copy: "A dual-camera setup combined camera A and camera B predictions for stereo matching and IsoLash processing.",
+      copy: "A dual-camera setup combined predictions from both cameras for stereo matching and IsoLash processing.",
     },
     {
       title: "Reinforcement learning control",
@@ -82,12 +82,12 @@ export const data = buildCaseStudyDetail({
       copy: "Integration of vision outputs with robotic control.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Data", "Annotate", "Train", "Perceive", "Control", "Deploy"],
   lifecycleCopy:
-    "Annotation and Train for multi-model vision, then perception and RL control into Deploy on the robot.",
+    "The project covered annotation, training, visual perception, robotic control, and deployment.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar robotics perception path?",
+  ctaTitle: "Need similar perception for a robotic system?",
   ctaCopy:
-    "Discuss multi-model CV, stereo pipelines, and control integration for robotic applications.",
+    "Describe the perception tasks, camera setup, and control requirements for your robotics project.",
 });

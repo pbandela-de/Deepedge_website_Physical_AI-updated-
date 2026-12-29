@@ -3,26 +3,26 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-7",
   kicker: "Aviation · Perception · Tracking &amp; re-identification",
-  title: "UAV perception for autonomous aviation",
+  title: "UAV perception and tracking for autonomous aviation",
   intro:
-    "A computer vision perception stack for autonomous aviation: runway localization, airborne object detection, visual mapping, tracking, and re-identification for GPS-denied operating conditions.",
-  image: "/wp-content/uploads/2026/08/photo-1473968512647-3e447244af8f.avif",
-  imageAlt: "UAV perception for autonomous aviation",
+    "DeepEdge developed runway localization, object detection, visual mapping, tracking, and re-identification to support UAV navigation when GPS is unreliable.",
+  image: "/images/case-studies/case-uav-perception.png",
+  imageAlt: "Aerial runway view with runway and airplane detection boxes",
   challengeLead:
-    "The aviation system needed onboard perception that could support alignment, hazard awareness, and navigation when GPS was unreliable.",
+    "Onboard perception was needed when GPS was unreliable.",
   challenges: [
     "Runway detection and localization for autonomous alignment and landing across varied terrain.",
-    "Real-time detection and classification of airborne threats and ground hazards for obstacle avoidance.",
+    "Detect airborne threats and ground hazards.",
     "Camera-and-map geo-location for navigation in GPS-denied environments.",
   ],
   solutions: [
     {
       title: "Runway localization",
-      copy: "A computer vision model localized runways to support autonomous positioning and landing alignment.",
+      copy: "A computer vision model located runways to support autonomous positioning and alignment for landing.",
     },
     {
       title: "Airborne object detection",
-      copy: "An object detection model identified airborne objects for perception and avoidance workflows.",
+      copy: "An object detection model identified airborne objects for perception and collision-avoidance workflows.",
     },
     {
       title: "Satellite-to-scene mapping",
@@ -89,12 +89,12 @@ export const data = buildCaseStudyDetail({
       copy: "Vision capabilities that support navigation when GPS is unavailable.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Data", "Annotate", "Train", "Evaluate", "Track", "Deploy"],
   lifecycleCopy:
-    "Annotation and Train for perception models, Evaluate for operating conditions, then tracking and Deploy for the aviation stack.",
+    "The project covered annotation, training, evaluation, object tracking, and deployment of aviation perception models.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar autonomous perception path?",
+  ctaTitle: "Need similar perception for autonomous aviation?",
   ctaCopy:
-    "Discuss runway/object models, tracking, and Deploy constraints for autonomous aviation and UAV perception.",
+    "Describe the aircraft, camera inputs, perception tasks, and navigation constraints for your project.",
 });

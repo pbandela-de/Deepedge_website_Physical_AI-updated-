@@ -2,12 +2,12 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-3",
-  kicker: "Agriculture · Plant density · Edge + cloud Deploy",
+  kicker: "Agriculture · Plant density · Edge and cloud deployment",
   title: "Corn plant counting for yield forecasting",
   intro:
-    "A computer vision workflow to automate corn plant counting and support yield forecasting across geographies, growth stages, and field conditions—with hybrid edge and cloud Deploy.",
-  image: "/wp-content/uploads/2026/07/photo-1551288049-bebda4e38f71.webp",
-  imageAlt: "Corn plant counting for yield forecasting",
+    "DeepEdge automated corn plant counting from agricultural images to support yield forecasting, with deployment across edge and cloud systems.",
+  image: "/images/case-studies/case-corn-counting.jpg",
+  imageAlt: "Young corn plants in soil with red corn detection boxes",
   challenges: [
     "Manual plant counting was slow and hard to standardize at scale.",
     "Counting needed consistency across geographies and growth stages.",
@@ -17,23 +17,23 @@ export const data = buildCaseStudyDetail({
   solutions: [
     {
       title: "Data pipeline",
-      copy: "Data was imported from cloud storage, processed, curated, and labeled on the DeepEdge platform.",
+      copy: "Data was imported from cloud storage, then processed, curated, and labeled on the DeepEdge platform.",
     },
     {
-      title: "Train preparation",
-      copy: "Adaptive image resolutions and preprocessing filters prepared agricultural imagery for model development.",
+      title: "Training preparation",
+      copy: "Adaptive image resolutions and preprocessing filters prepared the agricultural images for model development.",
     },
     {
       title: "Validation and QA",
-      copy: "Labeling strategy was refined iteratively using platform analytics before promoting dataset versions.",
+      copy: "The labeling approach was refined through repeated review using dataset analytics before dataset versions were approved.",
     },
     {
-      title: "Edge + cloud Deploy",
-      copy: "Models were deployed using cloud-native and TensorRT pipelines depending on the runtime target.",
+      title: "Edge and cloud deployment",
+      copy: "Models were deployed through cloud-native pipelines or TensorRT pipelines, depending on the target runtime.",
     },
     {
       title: "Lifecycle operations",
-      copy: "Performance benchmarking and hybrid Deploy kept the path operable after the first release.",
+      copy: "Performance benchmarking and operation across edge and cloud deployment continued after the first release.",
     },
   ],
   pipeline: [
@@ -64,7 +64,7 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Data pipeline",
-      copy: "Ingestion, processing, curation, and annotation for agricultural Train.",
+      copy: "Ingestion, processing, curation, and annotation of agricultural images for training.",
     },
     {
       title: "Model development",
@@ -75,20 +75,20 @@ export const data = buildCaseStudyDetail({
       copy: "Iterative labeling and dataset quality improvement using analytics.",
     },
     {
-      title: "Edge + cloud Deploy",
-      copy: "Hybrid Deploy using cloud-native and edge inference pipelines.",
+      title: "Edge and cloud deployment",
+      copy: "Deployment through cloud-native and edge inference pipelines.",
     },
     {
       title: "Lifecycle management",
-      copy: "Benchmarking and operations across Data through Deploy.",
+      copy: "Benchmarking and operation from data preparation through deployment.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Data", "Curate", "Label", "Train", "Validate", "Deploy"],
   lifecycleCopy:
-    "Agricultural data preparation, Label, Train, validation, and hybrid edge/cloud Deploy for plant density and yield support.",
+    "The project covered data preparation, labeling, training, validation, and deployment on edge and cloud systems.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar counting and forecast path?",
+  ctaTitle: "Need similar plant counting for yield forecasting?",
   ctaCopy:
-    "Discuss dataset QA, Train configs, and hybrid Deploy for agricultural density estimation.",
+    "Describe the crop, imagery, counting requirements, and deployment environment for your forecasting project.",
 });

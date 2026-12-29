@@ -1,9 +1,9 @@
 ---
 title: "Why labeling quality bounds model quality"
-description: "Annotation quality, guidelines, and QC as inputs to Train—not afterthoughts after architecture choice."
+description: "See why annotation quality, clear labeling guidelines, and quality checks shape what a computer vision model learns and how it performs in evaluation."
 category: "Data Engineering"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/07/photo-1677442136019-21780ecad995.webp"
+cover: "/images/blog/label-cover.png"
 ---
 
 # Why labeling quality bounds model quality
@@ -17,8 +17,11 @@ Labeling quality—guidelines, review, and QC—is a first-class input to Physic
 
 Data labeling, or annotation, is the process of adding informative tags or labels to raw data (like images, text, or audio) to make it understandable for machine learning models. For an object detection model, this means drawing bounding boxes around objects. For a sentiment analysis model, it means tagging text as positive, negative, or neutral. This process is often manual, time-consuming, and requires meticulous attention to detail.
 
-
 ## Best Practices for a Robust Labeling Pipeline
+
+![Labeling pipeline from guidelines and batch labeling through review and quality control to training data](/images/blog/labeling-quality-pipeline.png)
+
+*Guidelines, review, and quality control keep labels consistent before the data is used for training.*
 
 
 ### Clear and Unambiguous Guidelines

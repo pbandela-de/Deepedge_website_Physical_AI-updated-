@@ -3,34 +3,34 @@ import { solutionPageData } from "./solutionShowcase";
 export const data = solutionPageData({
   slug: "media-entertainment",
   pill: "MEDIA &amp; ENTERTAINMENT",
-  titleHtml: "Computer vision for<br>media workflows",
+  titleHtml: "Computer vision for<br>media operations teams",
   introTitle: "Moderate, tag, and analyze video at library and live scale",
   introCopy:
-    "Media pipelines need models that keep libraries searchable and live feeds reviewable. DeepEdge supports Physical AI paths for content moderation, event analysis, and video tagging—Data and Label for asset corpora, Train and Evaluate for policy and genre splits, Deploy for studio ingest or edge capture.",
+    "DeepEdge helps media teams flag content for moderation, find important moments in event footage, and tag video libraries so assets can be searched. Models are evaluated for accuracy and latency before deployment.",
   capabilitiesSubtitle:
-    "Library and live-feed vision paths for content and operations teams.",
+    "These workflows use labeled image and video datasets to train models for moderation, event analysis, and tagging.",
   hero: {
     kind: "image",
-    src: "/wp-content/uploads/elementor/thumbs/photo-1611162617213-7d7a39e9b1d7-rs0ts0i2hbprnm81zqwir3fqghpu05uqf0ots495v8.avif",
+    src: "/images/solutions/media-entertainment/hero.avif",
     alt: "Media and entertainment content",
   },
   capabilities: [
     {
       title: "Content moderation",
-      copy: "Label policy classes on image and video assets, Train moderation models against those schemas, and Evaluate precision/recall before Deploy into brand-safety review queues.",
-      image: "/wp-content/uploads/elementor/thumbs/photo-1611162617213-7d7a39e9b1d7-rs0ts0i2hbprnm81zqwir3fqghpu05uqf0ots495v8.avif",
+      copy: "Label content according to policy categories, train moderation models on those labels, and evaluate precision and recall before sending flagged items to brand-safety reviewers.",
+      image: "/images/solutions/media-entertainment/moderation.jpg",
       alt: "Automated content moderation",
     },
     {
       title: "Live sports and event analysis",
-      copy: "Extract highlight candidates and key moments from live or recorded feeds. Version event datasets, Train detectors for sport-specific actions, and Evaluate under broadcast latency budgets before Deploy.",
-      image: "/wp-content/uploads/2026/07/47045.jpg",
+      copy: "Find possible highlights and key moments in live or recorded event feeds. Train detectors for actions specific to each sport and evaluate them against broadcast latency limits before deployment.",
+      image: "/images/solutions/media-entertainment/sports.jpg",
       alt: "Live sports and event analysis",
     },
     {
       title: "Video tagging",
-      copy: "Tag objects, scenes, and actions so media libraries stay searchable. Reuse Label templates across shows or seasons, Train tagging models on versioned corpora, and Deploy indexing jobs that write back to the asset system.",
-      image: "/wp-content/uploads/2026/07/2148233751.jpg",
+      copy: "Tag objects, scenes, and actions so media libraries can be searched. Reuse labeling templates across programs or seasons, and write model-generated tags back to the asset management system.",
+      image: "/images/solutions/media-entertainment/tagging.jpg",
       alt: "Intelligent video tagging",
     },
   ],

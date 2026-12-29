@@ -9,6 +9,7 @@ export interface MailAttachment {
 export interface SendMailOptions {
   subject: string;
   text: string;
+  replyTo?: string;
   attachments?: MailAttachment[];
 }
 
@@ -65,6 +66,7 @@ export async function sendMail(
     to,
     subject: opts.subject,
     text: opts.text,
+    replyTo: opts.replyTo,
     attachments: opts.attachments,
   });
   return { delivered: true, dev: false, messageId: info.messageId };

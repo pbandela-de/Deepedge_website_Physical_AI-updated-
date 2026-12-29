@@ -3,34 +3,34 @@ import { solutionPageData } from "./solutionShowcase";
 export const data = solutionPageData({
   slug: "enterprise-ai-agents",
   pill: "AGENTIC WORKFLOWS",
-  titleHtml: "Agentic workflows<br>on Physical AI paths",
-  introTitle: "Agents that move work across lifecycle assets under control",
+  titleHtml: "Governed AI agents for<br>Physical AI delivery teams",
+  introTitle: "Move lifecycle work forward without skipping review",
   introCopy:
-    "Agentic workflows on DeepEdge sit on the same lifecycle assets teams already use—datasets, models, Evaluate outputs, and Deploy configs. Scope is governed tool use and multi-step assistance across Data through Deploy, with versioning and access control on every change.",
+    "DeepEdge agent workflows can assist with repeated steps such as preparing labels, setting up training, and packaging models for deployment. Agents propose actions, and teams approve them using the same project records.",
   capabilitiesSubtitle:
-    "Where agents help teams advance Physical AI work without bypassing review.",
+    "Agent-assisted changes remain subject to versioning, review, access control, and the approval required before deployment.",
   hero: {
     kind: "image",
-    src: "/wp-content/uploads/2026/07/316.jpg",
+    src: "/images/shared/316.jpg",
     alt: "Enterprise AI agents",
   },
   capabilities: [
     {
       title: "Workflow agents",
-      copy: "Assist with repeatable steps across labeling prep, training setup, or Deploy packaging under defined tools. Agents propose; teams approve against the same project and asset records.",
-      image: "/wp-content/uploads/2026/07/316.jpg",
+      copy: "Agents can assist with labeling preparation, training setup, and deployment packaging using defined tools. The agent proposes each step, and the team approves it against project and asset records.",
+      image: "/images/solutions/enterprise-ai-agents/workflow.jpg",
       alt: "Intelligent enterprise agents",
     },
     {
       title: "Operations integration",
-      copy: "Connect agent steps to platform projects so outputs land in Data, Label, Train, Evaluate, or Deploy—not in a side channel. Keeps operational handoffs inside the lifecycle path.",
-      image: "/wp-content/uploads/2026/07/47045.jpg",
+      copy: "Connect agent actions to platform projects so their outputs go into Data, Label, Train, Evaluate, or Deploy. This keeps handoffs within the model development workflow.",
+      image: "/images/solutions/enterprise-ai-agents/integration.jpg",
       alt: "Agents across enterprise operations",
     },
     {
       title: "Governed agentic paths",
-      copy: "Keep versioning, review, and access control on agent-assisted changes. Evaluate and Deploy gates still apply; agents do not skip model approval or rollout policy.",
-      image: "/wp-content/uploads/2026/07/2148233751.jpg",
+      copy: "Keep version history, review, and access control on changes made with agent assistance. Evaluation and deployment approvals still apply, so agents cannot skip release requirements.",
+      image: "/images/solutions/enterprise-ai-agents/governed.jpg",
       alt: "Agentic workflows",
     },
   ],

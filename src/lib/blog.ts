@@ -16,7 +16,6 @@ export interface BlogPost {
   title: string;
   description: string;
   category: string;
-  author: string;
   cover: string;
   date: string;
   readTime: string;
@@ -196,7 +195,6 @@ function readPost(slug: string): BlogPost | null {
     title,
     description: brandCopy(String(data.description ?? "").split("\n")[0] ?? ""),
     category: String(data.category ?? "Blog"),
-    author: brandCopy(String(data.author ?? "DeepEdge AI")),
     cover: String(data.cover ?? ""),
     date: String(data.date ?? ""),
     readTime: String(data.readTime ?? ""),
@@ -206,16 +204,15 @@ function readPost(slug: string): BlogPost | null {
 }
 
 export function listPostSlugs(): string[] {
-  const fromMarkdown = fs.existsSync(BLOG_DIR)
-    ? fs
-        .readdirSync(BLOG_DIR)
-        .filter((f) => f.endsWith(".md"))
-        .map((f) => f.slice(0, -3))
-    : [];
-  return [...new Set(fromMarkdown)].sort();
+  if (!fs.existsSync(BLOG_DIR)) return [];
+  return fs
+    .readdirSync(BLOG_DIR)
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => f.slice(0, -3))
+    .sort();
 }
 
-export function listPosts(): BlogPost[] {
+function listPosts(): BlogPost[] {
   return listPostSlugs()
     .map((slug) => getPost(slug))
     .filter((p): p is BlogPost => p !== null);
@@ -235,18 +232,14 @@ const BLOG_INDEX_ORDER = [
 
 export function listIndexPosts(): BlogPost[] {
   const bySlug = new Map(listPosts().map((post) => [post.slug, post]));
-  const seen = new Set<string>();
   const ordered: BlogPost[] = [];
   for (const slug of BLOG_INDEX_ORDER) {
     const post = bySlug.get(slug);
     if (!post) continue;
     ordered.push(post);
-    seen.add(slug);
+    bySlug.delete(slug);
   }
-  for (const post of bySlug.values()) {
-    if (!seen.has(post.slug)) ordered.push(post);
-  }
-  return ordered;
+  return [...ordered, ...bySlug.values()];
 }
 
 export function getPost(slug: string): BlogPost | null {
@@ -262,8 +255,8 @@ export function neighborPosts(slug: string): {
   const index = posts.findIndex((p) => p.slug === slug);
   if (index < 0) return { prev: null, next: null };
   return {
-    prev: index > 0 ? posts[index - 1] : null,
-    next: index < posts.length - 1 ? posts[index + 1] : null,
+    prev: posts[index - 1] ?? null,
+    next: posts[index + 1] ?? null,
   };
 }
 

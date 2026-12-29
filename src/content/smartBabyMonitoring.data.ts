@@ -5,14 +5,14 @@ export const data = buildCaseStudyDetail({
   kicker: "Smart camera · Vision + audio · Ambarella CV28",
   title: "Smart baby monitoring on embedded hardware",
   intro:
-    "An embedded multimodal AI path combining computer vision and audio on Ambarella CV28: baby detection, sound classification, and wake-word detection with quantization and sparsification for real-time inference.",
-  image: "/wp-content/uploads/2026/08/photo-1544005313-94ddf0286df2.avif",
-  imageAlt: "Smart baby monitoring on embedded hardware",
+    "DeepEdge developed vision and audio models for smart baby monitoring and optimized them for real-time inference on Ambarella CV28 embedded hardware.",
+  image: "/images/case-studies/case-baby-monitoring.png",
+  imageAlt: "Sleeping baby in a crib with a blue baby detection box",
   challenges: [
     "Baby detection and sound classification had to meet product performance targets.",
     "Inference needed to run in real time on embedded hardware.",
-    "The target silicon was the resource-constrained Ambarella CV28.",
-    "The Deploy architecture needed to stay portable across related device variants.",
+    "The target device was the resource-constrained Ambarella CV28.",
+    "The deployment architecture needed to stay portable across related device variants.",
   ],
   solutions: [
     {
@@ -25,7 +25,7 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Sound classification",
-      copy: "A MobileNetV3-based audio model covered cry, laugh, cough, talking, babbling, and silence.",
+      copy: "MobileNetV3 classified cry, laugh, cough, talking, babbling, and silence.",
     },
     {
       title: "Wake-word detection",
@@ -81,20 +81,20 @@ export const data = buildCaseStudyDetail({
       copy: "Vision and audio models in one embedded application.",
     },
     {
-      title: "Edge Deploy",
+      title: "Edge deployment",
       copy: "Inference on low-power embedded hardware.",
     },
     {
       title: "Model optimization",
-      copy: "Quantization and sparsification for constrained Deploy.",
+      copy: "Quantization and sparsification for deployment on resource-constrained hardware.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Data", "Label", "Train", "Optimize", "Deploy"],
   lifecycleCopy:
-    "Video/audio dataset work through Train, then quantization/sparsification and Deploy on Ambarella CV28.",
+    "The project covered dataset preparation, training, optimization, and deployment on Ambarella CV28.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar embedded multimodal path?",
+  ctaTitle: "Need similar vision and audio models on embedded hardware?",
   ctaCopy:
-    "Discuss vision + audio Train, CV28 optimization, and C/C++ Deploy for smart-camera products.",
+    "Describe the vision and audio tasks, target hardware, and performance requirements for your embedded device.",
 });

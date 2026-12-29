@@ -42,7 +42,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
         <div class="de-weed-intro-copy">
             <a href="${c.backHref}" class="de-back">
                 <span aria-hidden="true">←</span>
-                <span>Back to Case Studies</span>
+                <span>Back to case studies</span>
             </a>
             <p class="de-weed-kicker">${c.kicker}</p>
             <h1>${c.title}</h1>
@@ -140,7 +140,7 @@ export function buildCaseStudyDetail(c: CaseStudyDetailContent): MigratedPageDat
                 <h2>${c.ctaTitle}</h2>
                 <p>${c.ctaCopy}</p>
                 <div class="de-final-buttons">
-                    <a href="#contact-form" class="de-button de-button-white">Discuss Engineering Scope</a>
+                    <a href="#contact-form" class="de-button de-button-white">Discuss engineering scope</a>
                 </div>
             </div>
         </div>

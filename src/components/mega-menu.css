@@ -38,12 +38,10 @@
 
     overflow: hidden;
 
+    min-height: 420px;
+
     font-family: "Montserrat", sans-serif;
     color: var(--dark);
-}
-
-.deepedge-mm-mega:has([data-mm-content="prebuilt"]:not([hidden])) {
-    min-height: 420px;
 }
 
 
@@ -170,7 +168,8 @@
     overflow-y: auto;
 }
 
-.deepedge-mm-mega-content[data-mm-content="prebuilt"] {
+.deepedge-mm-mega-content[data-mm-content="prebuilt"],
+.deepedge-mm-mega-content[data-mm-content="custom"] {
     display: flex;
     flex-direction: column;
     min-height: 380px;
@@ -196,12 +195,14 @@ button.deepedge-mm-main-tab {
 
 .deepedge-mm-process-link {
     display: inline-block;
-    margin: 4px 8px 12px;
-    color: var(--body);
+    margin-top: auto;
+    padding: 16px 6px 6px 10px;
+    color: var(--blue);
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 600;
+    line-height: 1.35;
     letter-spacing: 0.01em;
-    text-decoration: none;
+    text-decoration: none !important;
     text-underline-offset: 3px;
 }
 
@@ -267,7 +268,7 @@ button.deepedge-mm-modality-btn {
     border: 0;
     border-radius: 8px;
     background: transparent;
-    color: var(--blue);
+    color: var(--dark);
     font-family: inherit;
     font-size: 13px;
     font-weight: 600;
@@ -302,6 +303,7 @@ button.deepedge-mm-modality-btn {
 .deepedge-mm-list-link:hover,
 .deepedge-mm-list-link:focus-visible {
     background: var(--hover-bg);
+    color: var(--blue);
 }
 
 .deepedge-mm-list-link.deepedge-mm-is-active {
@@ -320,7 +322,7 @@ button.deepedge-mm-modality-btn {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #7C8CA5;
+    color: var(--blue);
     font-size: 14px;
 }
 
@@ -342,7 +344,7 @@ button.deepedge-mm-industry-btn {
     color: var(--dark);
     font-family: inherit;
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1.35;
     text-align: left;
     cursor: pointer;
@@ -384,22 +386,6 @@ button.deepedge-mm-industry-btn {
     flex-direction: column;
 }
 
-.deepedge-mm-usecase-pane-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px;
-    margin: 0 0 10px;
-    padding: 0 2px;
-}
-
-.deepedge-mm-usecase-pane-label {
-    color: var(--dark);
-    font-size: 12.5px;
-    font-weight: 700;
-    line-height: 1.3;
-}
-
 .deepedge-mm-usecase-list {
     display: flex;
     flex-direction: column;
@@ -409,11 +395,11 @@ button.deepedge-mm-industry-btn {
 
 .deepedge-mm-usecase-link {
     display: block;
-    padding: 9px 8px;
-    border-radius: 6px;
-    color: var(--body);
-    font-size: 12.5px;
-    font-weight: 500;
+    padding: 10px 8px;
+    border-radius: 8px;
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 600;
     line-height: 1.35;
     text-decoration: none !important;
     transition: background 0.2s ease, color 0.2s ease;
@@ -737,7 +723,8 @@ button.deepedge-mm-industry-btn {
             16px;
     }
 
-    .deepedge-mm-mega-content[data-mm-content="prebuilt"] {
+    .deepedge-mm-mega-content[data-mm-content="prebuilt"],
+    .deepedge-mm-mega-content[data-mm-content="custom"] {
         min-height: 0;
     }
 
@@ -767,7 +754,8 @@ button.deepedge-mm-industry-btn {
 
     .deepedge-mm-list-link,
     .deepedge-mm-modality-btn,
-    .deepedge-mm-industry-btn {
+    .deepedge-mm-industry-btn,
+    .deepedge-mm-usecase-link {
         font-size: 12.5px;
         padding: 7px 4px;
     }
@@ -787,9 +775,7 @@ button.deepedge-mm-industry-btn {
         grid-template-columns: 1fr;
 
         border-radius: 14px;
-    }
 
-    .deepedge-mm-mega:has([data-mm-content="prebuilt"]:not([hidden])) {
         min-height: 0;
     }
 
@@ -849,7 +835,8 @@ button.deepedge-mm-industry-btn {
         padding: 8px 10px;
     }
 
-    .deepedge-mm-mega-content[data-mm-content="prebuilt"] {
+    .deepedge-mm-mega-content[data-mm-content="prebuilt"],
+    .deepedge-mm-mega-content[data-mm-content="custom"] {
         min-height: 0;
     }
 
@@ -868,12 +855,13 @@ button.deepedge-mm-industry-btn {
         min-height: 0;
     }
 
-    .deepedge-mm-showcase-link {
+    .deepedge-mm-showcase-link,
+    .deepedge-mm-process-link {
         margin-top: 14px;
         padding: 0 6px;
     }
 
-    .deepedge-mm-column--industries,
+    .deepedge-mm-column--modality,
     .deepedge-mm-column--usecases {
         padding-top: 4px;
         border-top: 1px solid var(--border);
@@ -998,9 +986,6 @@ a.deepedge-mm-main-tab:visited {
     max-width: 100%;
     grid-template-columns: 1fr;
     box-shadow: none;
-}
-
-.de-mobile-mega .deepedge-mm-mega:has([data-mm-content="prebuilt"]:not([hidden])) {
     min-height: 0;
 }
 
@@ -1034,7 +1019,8 @@ a.deepedge-mm-main-tab:visited {
     padding: 8px 10px 12px;
 }
 
-.de-mobile-mega .deepedge-mm-mega-content[data-mm-content="prebuilt"] {
+.de-mobile-mega .deepedge-mm-mega-content[data-mm-content="prebuilt"],
+.de-mobile-mega .deepedge-mm-mega-content[data-mm-content="custom"] {
     min-height: 0;
 }
 
@@ -1065,12 +1051,13 @@ a.deepedge-mm-main-tab:visited {
     min-height: 0;
 }
 
-.de-mobile-mega .deepedge-mm-showcase-link {
+.de-mobile-mega .deepedge-mm-showcase-link,
+.de-mobile-mega .deepedge-mm-process-link {
     margin-top: 14px;
     padding: 0 6px;
 }
 
-.de-mobile-mega .deepedge-mm-column--industries,
+.de-mobile-mega .deepedge-mm-column--modality,
 .de-mobile-mega .deepedge-mm-column--usecases {
     padding-top: 4px;
     border-top: 1px solid var(--border);

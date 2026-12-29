@@ -4,17 +4,26 @@ import Link from "next/link";
 import "./footer.css";
 import { rememberHash, scrollToIdWhenReady } from "@/lib/scrollToHash";
 
-const LOGO_URL = "/deepedge-logo.png";
+const LOGO_URL = "/images/shared/deepedge-logo.png";
 
-export default function Footer() {
-  const scrollToPlatform = (e: React.MouseEvent) => {
-    rememberHash("platform");
-    const el = document.getElementById("platform");
+function scrollToHomeSection(id: string) {
+  return (e: React.MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
+    }
+    rememberHash(id);
+    const el = document.getElementById(id);
     if (el) {
       e.preventDefault();
-      scrollToIdWhenReady("platform");
+      scrollToIdWhenReady(id);
     }
   };
+}
+
+export default function Footer() {
+  const scrollToPlatform = scrollToHomeSection("platform");
+  const scrollToIndustries = scrollToHomeSection("industry-showcase");
+  const scrollToLifecycle = scrollToHomeSection("pmProcess");
 
   const scrollToContact = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -33,8 +42,7 @@ export default function Footer() {
             <img src={LOGO_URL} alt="DeepEdge" height={32} />
           </Link>
           <p className="de-footer-tagline">
-            One Platform. Every AI Use Case. Powering the future of intelligence
-            at the edge.
+            Physical AI from dataset versions to edge devices.
           </p>
         </div>
 
@@ -43,19 +51,19 @@ export default function Footer() {
             <h4>Solutions</h4>
             <nav>
               <Link href="/#platform" onClick={scrollToPlatform}>Features</Link>
-              <Link href="/#platform" onClick={scrollToPlatform}>Solutions</Link>
+              <Link href="/#industry-showcase" onClick={scrollToIndustries}>Industries</Link>
               <Link href="/pricing/">Pricing</Link>
-              <Link href="/#platform" onClick={scrollToPlatform}>Partners</Link>
+              <Link href="/hardware/">Hardware</Link>
             </nav>
           </div>
 
           <div className="de-footer-col">
             <h4>Platform</h4>
             <nav>
-              <Link href="/#platform" onClick={scrollToPlatform}>Features</Link>
-              <Link href="/#platform" onClick={scrollToPlatform}>Solutions</Link>
-              <Link href="/pricing/">Pricing</Link>
-              <Link href="/#platform" onClick={scrollToPlatform}>Partners</Link>
+              <Link href="/#pmProcess" onClick={scrollToLifecycle}>Lifecycle</Link>
+              <Link href="/device-farm/">Device Farm</Link>
+              <Link href="/pricing/">Plans</Link>
+              <Link href="/market/">Market</Link>
             </nav>
           </div>
 
@@ -69,19 +77,9 @@ export default function Footer() {
             </nav>
           </div>
 
-          <div className="de-footer-col">
-            <h4>Legal</h4>
-            <nav>
-              <Link href="/privacy-policy/">Privacy Policy</Link>
-              <Link href="/terms/">Terms &amp; Conditions</Link>
-              <Link href="/cookie-policy/">Cookie Policy</Link>
-            </nav>
-          </div>
-
           <div className="de-footer-col de-footer-contact">
             <h4>Contact Us</h4>
             <address>
-              <i className="fas fa-location-dot de-footer-address-icon" aria-hidden="true" />
               DeepEdge AI
               <br />
               6701 Koll Center Parkway Suite 250
@@ -92,55 +90,62 @@ export default function Footer() {
               <i className="fas fa-envelope de-footer-email-icon" aria-hidden="true" />
               Info@deepedge.io
             </a>
-            <div className="de-footer-social">
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
-                <i className="fab fa-linkedin-in" />
-              </a>
-              <a
-                href="https://x.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="X"
-              >
-                <i className="fab fa-x-twitter" />
-              </a>
-              <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-              >
-                <i className="fab fa-facebook-f" />
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-              >
-                <i className="fab fa-instagram" />
-              </a>
-              <a
-                href="https://youtube.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="YouTube"
-              >
-                <i className="fab fa-youtube" />
-              </a>
-            </div>
           </div>
         </div>
       </div>
 
       <div className="de-footer-bottom">
         <div className="de-footer-bottom-inner">
-          <span>© 2026 DeepEdge AI. All rights reserved.</span>
+          <div className="de-footer-meta">
+            <nav className="de-footer-legal" aria-label="Legal">
+              <Link href="/privacy-policy/">Privacy Policy</Link>
+              <Link href="/terms/">Terms &amp; Conditions</Link>
+              <Link href="/cookie-policy/">Cookie Policy</Link>
+            </nav>
+            <div className="de-footer-social">
+              <a
+                href="https://www.linkedin.com/company/deepedge-ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i className="fab fa-linkedin-in" />
+              </a>
+              <span
+                className="de-footer-social-disabled"
+                aria-disabled="true"
+                aria-label="X"
+                title="Coming soon"
+              >
+                <i className="fab fa-x-twitter" aria-hidden="true" />
+              </span>
+              <span
+                className="de-footer-social-disabled"
+                aria-disabled="true"
+                aria-label="Facebook"
+                title="Coming soon"
+              >
+                <i className="fab fa-facebook-f" aria-hidden="true" />
+              </span>
+              <span
+                className="de-footer-social-disabled"
+                aria-disabled="true"
+                aria-label="Instagram"
+                title="Coming soon"
+              >
+                <i className="fab fa-instagram" aria-hidden="true" />
+              </span>
+              <span
+                className="de-footer-social-disabled"
+                aria-disabled="true"
+                aria-label="YouTube"
+                title="Coming soon"
+              >
+                <i className="fab fa-youtube" aria-hidden="true" />
+              </span>
+            </div>
+          </div>
+          <span className="de-footer-copy">© 2026 DeepEdge AI. All rights reserved.</span>
         </div>
       </div>
     </footer>

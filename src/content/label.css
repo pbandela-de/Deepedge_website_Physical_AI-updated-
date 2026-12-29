@@ -2523,6 +2523,34 @@
 }
 
 
+/* Use the same filled image frame for every Label preview. */
+.de-platform-layout:has(.de-platform-tab.active[data-preview-fit]) .de-platform-image.de-label-preview{
+    box-sizing:border-box;
+    height:auto;
+    min-height:0;
+    align-self:center;
+    padding:12px;
+    background-image:none !important;
+    background-color:#121026;
+}
+
+.de-platform-image.de-label-preview > .de-label-preview-img{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    aspect-ratio:7 / 4;
+    object-fit:cover;
+    object-position:center;
+    border-radius:6px;
+}
+
+@media(max-width:767px){
+    .de-platform-layout:has(.de-platform-tab.active[data-preview-fit]) .de-platform-image.de-label-preview{
+        padding:8px;
+    }
+}
+
 /* SUBTLE IMAGE OVERLAY */
 
 .de-platform-image::after{
@@ -6125,4 +6153,33 @@
             18px;
     }
 
+}
+/* Show the complete model pre-labeling image. */
+.de-workflow-analytics .de-workflow-image:has(> .de-label-prelabel-image){
+    height:auto;
+}
+.de-workflow-analytics .de-workflow-image img.de-label-prelabel-image{
+    width:100%;
+    height:auto;
+    object-fit:contain;
+}
+
+/* Show the complete model-assisted correction image. */
+.de-version-section .de-version-image:has(> .de-label-correction-image){
+    height:auto;
+}
+.de-version-section .de-version-image img.de-label-correction-image{
+    width:100%;
+    height:auto;
+    object-fit:contain;
+}
+
+/* Show the complete human validation image. */
+.de-semantic-section .de-semantic-image:has(> .de-label-validation-image){
+    height:auto;
+}
+.de-semantic-section .de-semantic-image img.de-label-validation-image{
+    width:100%;
+    height:auto;
+    object-fit:contain;
 }

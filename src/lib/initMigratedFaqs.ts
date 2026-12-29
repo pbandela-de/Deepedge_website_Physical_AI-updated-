@@ -1,14 +1,12 @@
 /**
  * FAQ accordion binding for migrated pages.
- * Singleton window-capture listener (plus document capture fallback) so
- * clicks still toggle when another handler stops propagation before document.
+ * Singleton window-capture listener so clicks still toggle when another
+ * handler stops propagation before document.
  */
 
 type FaqGlobal = {
-  bindCount: number;
   onClick: (event: Event) => void;
   onKeyDown: (event: Event) => void;
-  installed: boolean;
 };
 
 declare global {
@@ -16,6 +14,9 @@ declare global {
     __deMigratedFaqs?: FaqGlobal;
   }
 }
+
+const ARTICLE_FAQS = ".mp-faq, .vf-faq";
+const ARTICLE_FAQ_HEADS = ".mp-faq article h3, .vf-faq article h3";
 
 function closeDeFaqs(section: Element) {
   section.querySelectorAll(".de-faq").forEach((other) => {
@@ -57,8 +58,8 @@ function toggleArticleFaq(head: HTMLElement, list: Element) {
   }
 }
 
-function prepareArticleFaqs(root: HTMLElement, listSelector: string) {
-  root.querySelectorAll(listSelector).forEach((list) => {
+function prepareArticleFaqs(root: HTMLElement) {
+  root.querySelectorAll(ARTICLE_FAQS).forEach((list) => {
     list.querySelectorAll("article").forEach((item) => {
       const head = item.querySelector("h3");
       if (!(head instanceof HTMLElement)) return;
@@ -80,27 +81,21 @@ function eventElement(target: EventTarget | null): Element | null {
   return null;
 }
 
-let lastHandled = 0;
-
 function onFaqClick(event: Event) {
-  // Same click reaches both window and document capture — handle once.
-  if (event.timeStamp && event.timeStamp === lastHandled) return;
   const el = eventElement(event.target);
   if (!el) return;
 
   const faqButton = el.closest(".de-faq-button");
   if (faqButton instanceof HTMLElement) {
-    lastHandled = event.timeStamp || Date.now();
     event.preventDefault();
     toggleDeFaq(faqButton);
     return;
   }
 
-  const articleHead = el.closest(".mp-faq article h3, .vf-faq article h3");
+  const articleHead = el.closest(ARTICLE_FAQ_HEADS);
   if (articleHead instanceof HTMLElement) {
-    const list = articleHead.closest(".mp-faq, .vf-faq");
+    const list = articleHead.closest(ARTICLE_FAQS);
     if (!list) return;
-    lastHandled = event.timeStamp || Date.now();
     toggleArticleFaq(articleHead, list);
   }
 }
@@ -110,61 +105,31 @@ function onFaqKeyDown(event: Event) {
   if (e.key !== "Enter" && e.key !== " ") return;
   const el = eventElement(e.target);
   if (!(el instanceof HTMLElement)) return;
-  if (!el.matches(".mp-faq article h3, .vf-faq article h3")) return;
+  if (!el.matches(ARTICLE_FAQ_HEADS)) return;
   e.preventDefault();
-  const list = el.closest(".mp-faq, .vf-faq");
+  const list = el.closest(ARTICLE_FAQS);
   if (list) toggleArticleFaq(el, list);
 }
 
-function detach(g: FaqGlobal) {
-  window.removeEventListener("click", g.onClick, true);
-  document.removeEventListener("click", g.onClick, true);
-  document.removeEventListener("keydown", g.onKeyDown);
-}
-
-function attach(g: FaqGlobal) {
-  // Window capture — some hosts stop propagation before document.
-  window.addEventListener("click", g.onClick, true);
-  document.addEventListener("keydown", g.onKeyDown);
-  g.installed = true;
-}
-
-function ensureGlobal(): FaqGlobal {
+function ensureGlobal() {
+  // Replace any listener left by an earlier copy of this module (e.g. HMR).
   const existing = window.__deMigratedFaqs;
   if (existing) {
-    detach(existing);
-    existing.onClick = onFaqClick;
-    existing.onKeyDown = onFaqKeyDown;
-    attach(existing);
-    return existing;
+    window.removeEventListener("click", existing.onClick, true);
+    document.removeEventListener("keydown", existing.onKeyDown);
   }
-  const created: FaqGlobal = {
-    bindCount: 0,
-    onClick: onFaqClick,
-    onKeyDown: onFaqKeyDown,
-    installed: false,
-  };
-  window.__deMigratedFaqs = created;
-  attach(created);
-  return created;
+  window.__deMigratedFaqs = { onClick: onFaqClick, onKeyDown: onFaqKeyDown };
+  window.addEventListener("click", onFaqClick, true);
+  document.addEventListener("keydown", onFaqKeyDown);
 }
 
 export function initMigratedFaqs(root: HTMLElement): () => void {
-  prepareArticleFaqs(root, ".mp-faq");
-  prepareArticleFaqs(root, ".vf-faq");
-
-  const g = ensureGlobal();
-  g.bindCount += 1;
+  prepareArticleFaqs(root);
+  ensureGlobal();
   root.dataset.deFaqsBound = "1";
 
+  // Listeners stay for the session; remounts are common.
   return () => {
-    const state = window.__deMigratedFaqs;
-    if (!state) {
-      delete root.dataset.deFaqsBound;
-      return;
-    }
-    state.bindCount = Math.max(0, state.bindCount - 1);
-    // Keep listeners for the session; remounts are common.
     delete root.dataset.deFaqsBound;
   };
 }

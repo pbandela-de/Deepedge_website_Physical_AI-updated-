@@ -12,7 +12,6 @@ const PAGE_SLUGS = [
   "evaluate", "data", "cookie-policy",
   "device-farm", "market", "case-studies",
   "case-studies/precision-weed-detection-agriculture",
-  "case-studies/drone-red-rice-detection",
   "case-studies/corn-plant-counting-yield-forecasting",
   "case-studies/citrus-disease-detection",
   "case-studies/eyelash-extension-robotics",
@@ -24,24 +23,19 @@ const PAGE_SLUGS = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteUrl();
   const now = new Date();
-  const urls: MetadataRoute.Sitemap = [
+  return [
     { url: `${base}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
-  ];
-  for (const slug of new Set(PAGE_SLUGS)) {
-    urls.push({
+    ...PAGE_SLUGS.map((slug) => ({
       url: `${base}/${slug}/`,
       lastModified: now,
-      changeFrequency: "monthly",
+      changeFrequency: "monthly" as const,
       priority: 0.7,
-    });
-  }
-  for (const slug of listPostSlugs()) {
-    urls.push({
+    })),
+    ...listPostSlugs().map((slug) => ({
       url: `${base}/blog/${slug}/`,
       lastModified: now,
-      changeFrequency: "monthly",
+      changeFrequency: "monthly" as const,
       priority: 0.6,
-    });
-  }
-  return urls;
+    })),
+  ];
 }

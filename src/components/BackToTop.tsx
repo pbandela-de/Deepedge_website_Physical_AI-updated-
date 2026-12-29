@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import "./back-to-top.css";
 
@@ -14,15 +14,12 @@ export default function BackToTop() {
   const pathname = usePathname();
   const [visible, setVisible] = useState(false);
 
-  const update = useCallback(() => {
-    setVisible(scrollY() > SHOW_AFTER_PX);
-  }, []);
-
   useEffect(() => {
+    const update = () => setVisible(scrollY() > SHOW_AFTER_PX);
     update();
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
-  }, [update, pathname]);
+  }, [pathname]);
 
   function handleClick() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

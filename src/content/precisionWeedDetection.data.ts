@@ -2,12 +2,12 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-1",
-  kicker: "Agriculture · Computer vision · Edge Deploy",
-  title: "Precision weed detection in agriculture",
+  kicker: "Agriculture · Computer vision · Edge deployment",
+  title: "Precision weed detection for agriculture on NVIDIA Jetson",
   intro:
-    "A computer vision path for autonomous farming: distinguish carrot crops from multiple weed species in field imagery, then Deploy on NVIDIA Jetson for robotic sprayer and weeder integration.",
-  image: "/wp-content/uploads/2026/08/photo-1560493676-04071c5f467b.avif",
-  imageAlt: "Precision weed detection in agriculture",
+    "DeepEdge trained custom models to distinguish carrot crops from weeds in tractor-camera images and deployed them on NVIDIA Jetson for robotic spraying and weeding.",
+  image: "/images/case-studies/case-weed-detection.jpg",
+  imageAlt: "Crop rows in a field with green crop detections and magenta weed detections",
   challenges: [
     "Non-selective pesticide spraying raised cost and environmental impact.",
     "Herbicide overuse increased operating cost without targeting weeds precisely.",
@@ -21,19 +21,19 @@ export const data = buildCaseStudyDetail({
     },
     {
       title: "Annotation on DeepEdge Label",
-      copy: "Field imagery was prepared and annotated on the DeepEdge platform to produce training-ready dataset versions.",
+      copy: "Field images were prepared and annotated on the DeepEdge platform to produce dataset versions ready for training.",
     },
     {
       title: "Custom CNN development",
-      copy: "Custom CNNs were trained to distinguish carrot crops from multiple weed species under field variation.",
+      copy: "Custom convolutional neural networks were trained to distinguish carrot crops from several weed species under changing field conditions.",
     },
     {
       title: "Edge optimization",
       copy: "Models were quantized and optimized for NVIDIA Jetson inference budgets.",
     },
     {
-      title: "Deploy and integration",
-      copy: "The runtime path was deployed and integrated with robotic sprayer and weeder systems.",
+      title: "Deployment and integration",
+      copy: "The deployed model was integrated with robotic sprayer and weeder systems so detections could guide targeted treatment.",
     },
   ],
   pipeline: [
@@ -58,23 +58,23 @@ export const data = buildCaseStudyDetail({
   ],
   capabilities: [
     { title: "Computer vision", copy: "Crop and weed identification from agricultural imagery." },
-    { title: "Data annotation", copy: "Agricultural image annotation and dataset preparation for Train." },
+    { title: "Data annotation", copy: "Agricultural image annotation and dataset preparation for model training." },
     {
       title: "Custom model development",
       copy: "Custom CNN development for crop and weed identification.",
     },
-    { title: "Edge Deploy", copy: "Model optimization and Deploy on NVIDIA Jetson." },
+    { title: "Edge deployment", copy: "Model optimization and deployment on NVIDIA Jetson." },
     {
       title: "Equipment integration",
       copy: "Weed detection outputs integrated with robotic farming equipment.",
     },
   ],
-  lifecycleTitle: "Lifecycle used on this engagement",
+  lifecycleTitle: "Development stages used in this project",
   lifecycle: ["Data", "Label", "Train", "Optimize", "Deploy"],
   lifecycleCopy:
-    "Data acquisition, Label, Train, hardware-aware optimization, and Deploy on Jetson for the sprayer/weeder path.",
+    "The project covered field data, annotation, training, model optimization, and deployment on NVIDIA Jetson.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Building a similar agriculture CV path?",
+  ctaTitle: "Need a similar crop and weed detection system?",
   ctaCopy:
-    "Discuss dataset work, model development, Jetson optimization, and Deploy integration for precision agriculture.",
+    "Describe the crop, weeds, camera setup, and agricultural equipment involved in your project.",
 });

@@ -1,14 +1,18 @@
 ---
-title: "Why inference moves on-device: latency, privacy, and bandwidth"
-description: "On-device inference for Physical AI: latency, bandwidth, privacy, and offline constraints versus cloud-only serving."
+title: "Why inference moves to devices at the edge"
+description: "Learn why latency, bandwidth, privacy, and offline operation lead Physical AI products to run model inference on devices located near cameras and sensors."
 category: "Edge AI"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/07/photo-1518432031352-d6fc5c10da5a.avif"
+cover: "/images/blog/field-deployment.png"
 ---
 
 Much of model training still runs in the cloud. Many Physical AI products still need inference next to cameras, sensors, and machines—where latency, bandwidth, privacy, and offline operation constrain Deploy.
 
 Edge AI here means running models on-device or on local edge hardware at the point of data capture, instead of sending every frame or sample to a remote server for inference.
+
+![Comparison of cloud inference, where frames travel to a remote server, and on-device inference, where the model runs on the local edge device](/images/blog/edge-cloud-vs-on-device.png)
+
+*Cloud inference sends captured data to a remote server. On-device inference runs the model where the data is captured.*
 
 ## What is Edge AI?
 
@@ -27,7 +31,6 @@ Processing sensitive data on-device significantly reduces privacy risks. Persona
 ### Reliability and Offline Capability
 
 Edge devices can continue to function intelligently even without a constant internet connection. This is crucial for applications in remote locations, such as agriculture, or in environments with unreliable connectivity, like transportation.
-
 ### Cost and Bandwidth Efficiency
 
 Continuously streaming large volumes of data—especially video—to the cloud is expensive and consumes significant bandwidth. By processing data locally, Edge AI reduces the amount of information that needs to be transmitted, leading to substantial cost savings.

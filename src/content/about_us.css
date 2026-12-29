@@ -27,7 +27,7 @@
 
   padding:64px 0 90px;
 
-  background:#F7F9FB;
+  background:transparent;
 
   font-family:'Montserrat',sans-serif;
 
@@ -350,7 +350,7 @@
 #deHorizontalHistory .de-history-card-2019{
 
   background-image:
-    url("/images/unsplash/photo-1522071820081-009f0129c71c.jpg");
+    url("/images/about/2019-new.webp");
 
 }
 
@@ -358,7 +358,7 @@
 #deHorizontalHistory .de-history-card-2021{
 
   background-image:
-    url("/images/unsplash/photo-1486406146926-c627a92ad1ab.jpg");
+    url("/images/about/2021-background.webp");
 
 }
 
@@ -366,7 +366,7 @@
 #deHorizontalHistory .de-history-card-2023{
 
   background-image:
-    url("/images/unsplash/photo-1461749280684-dccba630e2f6.jpg");
+    url("/images/about/2023-new.webp");
 
 }
 
@@ -374,7 +374,7 @@
 #deHorizontalHistory .de-history-card-present{
 
   background-image:
-    url("/images/unsplash/photo-1516321318423-f06f85e504b3.jpg");
+    url("/images/about/present-new.webp");
 
 }
 
@@ -1032,7 +1032,7 @@
 .de-about{
   --blue:#316FF7;
   width:100%;
-  background:#F7F9FB;
+  background:transparent;
   font-family:'Montserrat',sans-serif;
   color:#111827;
 }
@@ -1159,11 +1159,19 @@
 }
 
 .de-about-photo-mission{
-  background-image:url("/images/about/mission.jpg");
+  background-image:url("/images/about/mission-specific.webp");
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-color:#1e293b;
 }
 
 .de-about-photo-vision{
-  background-image:url("/images/about/vision.jpg");
+  background-image:url("/images/about/focus-specific.webp");
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-color:#1e293b;
 }
 
 .de-about-photo-overlay{
@@ -1288,29 +1296,12 @@
   box-shadow:0 12px 32px rgba(16,24,40,.1);
 }
 
-/* Single panoramic: keep intrinsic ratio, crop plaza/sky toward faces */
 .de-about-team-shot--wide img{
   display:block;
   width:100%;
   height:auto;
-  max-height:min(380px, 48vw);
-  aspect-ratio:21 / 9;
-  object-fit:cover;
-  object-position:center 38%;
-}
-
-@media(min-width:960px){
-  .de-about-team-shot--wide img{
-    max-height:min(400px, 28vw);
-  }
-}
-
-@media(max-width:639px){
-  .de-about-team-shot--wide img{
-    max-height:min(220px, 56vw);
-    aspect-ratio:16 / 9;
-    object-position:center 35%;
-  }
+  object-fit:contain;
+  object-position:center;
 }
 
 .de-about-hiring{
@@ -1511,7 +1502,7 @@
 @media(min-width:1024px){
   .de-about-intro .de-about-inner{
     display:grid;
-    grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+    grid-template-columns:minmax(540px,1fr) minmax(0,1.2fr);
     gap:64px;
     align-items:start;
   }
@@ -1521,6 +1512,7 @@
   }
 }
 .de-about-intro-head .de-about-title-lg{
+  max-width:none;
   font-size:48px;
   line-height:1.12;
 }
@@ -1684,4 +1676,139 @@
   .de-about-cta-row a{width:100%;justify-content:center}
   .de-about-perks{grid-template-columns:repeat(2,minmax(0,1fr));padding:24px 16px}
   .de-about-team-shot{border-radius:14px}
+}
+/* About Us imagery and responsive layout */
+.de-about .de-about-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.de-about-intro { padding: 72px 0; }
+.de-about-intro .de-about-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+.de-about-intro-head { position: static; min-width: 0; }
+.de-about-intro-head .de-about-title-lg { font-size: 44px; line-height: 1.15; }
+.de-about-kicker { font-size: 18px; }
+.de-about-editorial { gap: 16px; }
+.de-about-editorial p:first-child { font-size: 16px; line-height: 1.75; }
+.de-about-intro-media { min-width: 0; overflow: hidden; border-radius: 20px; }
+.de-about .de-about-intro-media img { aspect-ratio: 4 / 5; }
+
+.de-about h1, .de-about h2, .de-about h3 { overflow-wrap: break-word; }
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .de-about-intro .de-about-inner { gap: 32px; }
+  .de-about-intro-head .de-about-title-lg { font-size: 38px; }
+  .de-about-values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .de-about-intro { padding: 56px 0; }
+  .de-about-intro .de-about-inner { grid-template-columns: 1fr; gap: 32px; }
+  .de-about-intro-head { margin-bottom: 0; }
+  .de-about-intro-head .de-about-title-lg { font-size: 38px; }
+  .de-about .de-about-intro-media img { aspect-ratio: 16 / 9; }
+  .de-about-values, .de-about-team { padding-top: 56px; }
+  .de-about-values, .de-about-team { padding-bottom: 56px; }
+  .de-about-values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .de-about-intro { padding: 44px 0; }
+  .de-about-intro .de-about-inner { grid-template-columns: 1fr; gap: 28px; }
+  .de-about-intro-head { margin-bottom: 0; }
+  .de-about-intro-head .de-about-title-lg { font-size: 32px; }
+  .de-about-kicker { font-size: 17px; }
+  .de-about .de-about-intro-media img { aspect-ratio: 4 / 3; }
+  .de-about-values, .de-about-team { padding-top: 44px; }
+  .de-about-values, .de-about-team { padding-bottom: 44px; }
+  .de-about-values-grid { grid-template-columns: 1fr; padding-left: 0; padding-right: 0; }
+  .de-about-hiring { font-size: 15px; line-height: 1.7; }
+}
+
+@media (max-width: 359px) {
+  .de-about-intro-head .de-about-title-lg { font-size: 28px; }
+}
+
+@media (min-width: 1024px) {
+  .de-about .de-about-intro-media img { aspect-ratio: 1 / 1; object-position: 40% center; }
+}
+
+/* Fluid sizing for About Us */
+.de-about-intro-head .de-about-title-lg {
+  font-size: clamp(28px, 3.5vw, 44px);
+  line-height: 1.15;
+  text-wrap: wrap;
+}
+.de-about .de-about-values .de-about-title,
+.de-about .de-about-team .de-about-title {
+  font-size: clamp(28px, 3.5vw, 48px);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.de-about .de-about-image {
+  max-width: 100%;
+}
+.de-about-team-shot--wide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 1024px) {
+  .de-about-intro .de-about-inner { align-items: stretch; }
+  .de-about-intro-media { position: relative; min-height: 360px; }
+  .de-about .de-about-intro-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .de-about-intro-head .de-about-title-lg { font-size: 36px; }
+  .de-about .de-about-intro-media img {
+    height: clamp(280px, 42vw, 380px);
+    aspect-ratio: auto;
+  }
+  .de-about-lead { max-width: 100%; }
+}
+
+@media (max-width: 767px) {
+  .de-about-intro-head .de-about-title-lg { font-size: clamp(28px, 8vw, 36px); }
+  .de-about-intro { padding: 32px 0; }
+  .de-about-intro .de-about-inner { gap: 24px; }
+  .de-about-eyebrow { margin-bottom: 12px; }
+  .de-about .de-about-title { margin-bottom: 14px; }
+  .de-about-kicker { margin-bottom: 20px; font-size: 16px; }
+  .de-about .de-about-intro-media img { aspect-ratio: 16 / 10; }
+  .de-about-values,
+  .de-about-team { padding-top: 36px; }
+  .de-about-values,
+  .de-about-team { padding-bottom: 36px; }
+  .de-about-values-grid { gap: 14px; }
+  .de-about-value { padding: 20px; }
+}
+
+.de-about-photo-mission .de-about-photo-overlay,
+.de-about-photo-vision .de-about-photo-overlay {
+  background:
+    linear-gradient(180deg, rgba(3,7,18,0) 0%, rgba(3,7,18,.2) 20%, rgba(3,7,18,.82) 43%, rgba(3,7,18,.94) 100%),
+    linear-gradient(90deg, rgba(3,7,18,.55) 0%, rgba(3,7,18,.3) 45%, rgba(3,7,18,.1) 100%);
+}
+
+@media (max-width: 767px) {
+  .de-about-photo-mission .de-about-photo-overlay,
+  .de-about-photo-vision .de-about-photo-overlay {
+    background:
+      linear-gradient(180deg, rgba(3,7,18,.1) 0%, rgba(3,7,18,.65) 22%, rgba(3,7,18,.88) 40%, rgba(3,7,18,.94) 100%),
+      linear-gradient(90deg, rgba(3,7,18,.35), rgba(3,7,18,.1));
+  }
 }

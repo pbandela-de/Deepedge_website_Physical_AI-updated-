@@ -1,9 +1,9 @@
 ---
 title: "Five techniques for edge CV model optimization"
-description: "Quantization, compression, and related techniques to fit computer vision models to edge Deploy budgets."
+description: "Learn how quantization, compression, and hardware-specific compilation help computer vision models meet memory, latency, and power limits on edge devices."
 category: "Computer Vision"
 author: "DeepEdge AI"
-cover: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg"
+cover: "/images/shared/unsplash/photo-1518770660439-4636190af475.jpg"
 ---
 
 # Five techniques for edge CV model optimization
@@ -11,6 +11,10 @@ cover: "/wp-content/uploads/2026/07/edge-ai-industries-16-9-ratio.jpg"
 A strong validation score on a lab GPU does not imply the same model fits an edge Deploy budget. Memory, latency, power, and operator support constrain what can ship on SoCs and microcontrollers.
 
 These five techniques are commonly used to shrink and accelerate CV models before hardware-aware Evaluate and Deploy.
+
+![Five techniques for edge vision model optimization: quantization, pruning, knowledge distillation, lightweight architectures, and hardware-specific compilation](/images/blog/edge-vision-optimization-techniques.png)
+
+*Quantization, pruning, knowledge distillation, lightweight architectures, and hardware-specific compilation prepare vision models for edge devices.*
 
 
 ## Why Optimization is Non-Negotiable
@@ -29,5 +33,4 @@ Sometimes the best optimization is choosing the right architecture from the star
 ### Hardware-Specific Compilation
 
 Different edge devices have different hardware accelerators (GPUs, DSPs, NPUs). Compiling the model specifically for the target hardware can unlock significant performance gains by taking full advantage of the chip's unique capabilities.
-
 Effective optimization is an art as much as a science, often involving a combination of these techniques. By carefully balancing performance, size, and accuracy, we can bring powerful AI capabilities to even the smallest of devices.

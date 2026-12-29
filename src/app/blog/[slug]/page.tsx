@@ -9,6 +9,7 @@ import {
   otherPosts,
 } from "@/lib/blog";
 import { siteUrl } from "@/lib/seo";
+import ArticleReveal from "./ArticleReveal";
 import ArticleToc from "./ArticleToc";
 import BlogNewsletter from "./BlogNewsletter";
 import "./post.css";
@@ -63,9 +64,8 @@ export default async function BlogPostPage({
   const metaBits = [post.date, post.readTime].filter(Boolean).join(" · ");
 
   return (
-    <article className="de-article">
+    <article className="de-article" data-de-reveal-root="">
       <div className="de-article-shell">
-        <h1 className="de-article-page-title">{post.title}</h1>
         <nav className="de-article-crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
           <span aria-hidden="true">›</span>
@@ -201,12 +201,7 @@ export default async function BlogPostPage({
                     </li>
                   ))}
                 </ol>
-                <ArticleToc
-                  ids={toc.flatMap((group) => [
-                    group.item.id,
-                    ...group.children.map((child) => child.id),
-                  ])}
-                />
+                <ArticleToc ids={post.headings.map((heading) => heading.id)} />
               </nav>
             ) : null}
 
@@ -231,6 +226,7 @@ export default async function BlogPostPage({
           </aside>
         </div>
       </div>
+      <ArticleReveal />
     </article>
   );
 }

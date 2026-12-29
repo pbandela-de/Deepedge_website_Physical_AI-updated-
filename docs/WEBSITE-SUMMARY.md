@@ -130,7 +130,6 @@ Shared layout: `solutionShowcase.ts` + per-page `*.data.ts`.
 |-----|
 | `/case-studies/` |
 | `/case-studies/precision-weed-detection-agriculture/` |
-| `/case-studies/drone-red-rice-detection/` |
 | `/case-studies/corn-plant-counting-yield-forecasting/` |
 | `/case-studies/citrus-disease-detection/` |
 | `/case-studies/eyelash-extension-robotics/` |

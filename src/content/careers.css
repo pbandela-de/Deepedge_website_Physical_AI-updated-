@@ -1124,3 +1124,234 @@
         height:140px;
     }
 }
+
+/* Careers layout */
+.de-career-hero { padding: 72px 0; }
+.de-career-hero-media { min-height: 0; }
+.de-career-hero-media img {
+    height: 400px;
+    min-height: 0;
+    max-height: none;
+    object-position: center;
+}
+
+.de-career-why { padding: 72px 0; }
+.de-career-why-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+    align-items: center;
+}
+.de-career-why-photo {
+    margin: 0;
+    height: 100%;
+    min-height: 440px;
+}
+.de-career-why-photo img {
+    height: 100%;
+    min-height: 440px;
+    object-position: 58% center;
+}
+.de-career-why-heading {
+    margin: 0 0 28px;
+    text-align: left;
+}
+.de-career-why-heading p { margin: 0 !important; }
+.de-career-why-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+.de-career-why-item h3 { font-size: 18px !important; }
+.de-career-why-item p { font-size: 15px; line-height: 1.7; }
+
+.de-benefits { padding: 72px 0; }
+.de-benefit-photo,
+.de-benefit-photo img { height: 220px; }
+.de-benefit-photo img { object-position: center 40%; }
+.de-benefit-card-header { margin-bottom: 24px; }
+.de-benefit-card-header h3 { font-size: 20px !important; }
+.de-benefit-item { display: block; }
+.de-benefit-copy h4 { font-size: 15px !important; }
+.de-benefit-copy p { font-size: 14px; line-height: 1.7; }
+
+.de-career-openings { padding: 72px 0; scroll-margin-top: 88px; }
+.de-career-openings-heading { margin-bottom: 36px; }
+.de-career-openings-heading h2 { font-size: 36px; }
+.de-career-openings-heading p { margin: 0; font-size: 16px; }
+.de-career-openings-photo { overflow: hidden; border-radius: 16px; min-height: 340px; }
+.de-career-openings-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.de-career-jobs { grid-template-columns: 1fr; }
+.de-career-job { flex-wrap: nowrap; }
+.de-career-job-meta { flex: 1 1 auto; }
+.de-career-job h3 { font-size: 20px; }
+.de-career-job p { margin-top: 8px; font-size: 14px; }
+.de-career-job a.de-cta-button { align-self: center !important; flex-shrink: 0; }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .de-career-hero,
+    .de-career-why,
+    .de-benefits,
+    .de-career-openings { padding: 56px 0; }
+    .de-career-hero-grid,
+    .de-career-why-layout,
+    .de-career-openings-layout { grid-template-columns: 1fr; gap: 32px; }
+    .de-career-hero-copy { display: block; }
+    .de-career-hero-media img { height: 360px; }
+    .de-career-why-photo,
+    .de-career-why-photo img { min-height: 0; height: 360px; }
+    .de-career-why-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .de-benefits-grid { grid-template-columns: 1fr; }
+    .de-benefit-card { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); grid-template-rows: auto 1fr; padding: 0; }
+    .de-benefit-photo { grid-row: 1 / span 2; height: auto; margin: 0; }
+    .de-benefit-photo img { height: 100%; }
+    .de-benefit-card-header { padding-top: 28px; margin-bottom: 20px; }
+    .de-benefit-list { padding-bottom: 28px; }
+    .de-career-openings-photo { min-height: 0; height: 320px; }
+    .de-career-jobs { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 767px) {
+    .de-career-hero,
+    .de-career-why,
+    .de-benefits,
+    .de-career-openings { padding: 44px 0; }
+    .de-career-hero-grid,
+    .de-career-why-layout,
+    .de-career-openings-layout { grid-template-columns: 1fr; gap: 28px; }
+    .de-career-hero-copy { display: block; }
+    .de-career-hero-copy p { font-size: 15px; }
+    .de-career-hero-media img { height: 250px; }
+    .de-career-why-photo,
+    .de-career-why-photo img { min-height: 0; height: 240px; }
+    .de-career-why-heading { margin-bottom: 24px; }
+    .de-career-why-heading p,
+    .de-benefits-heading p,
+    .de-career-openings-heading p { font-size: 15px; }
+    .de-career-why-grid { grid-template-columns: 1fr; gap: 24px; }
+    .de-career-why-item { display: block; }
+    .de-career-why-item h3 { font-size: 17px !important; }
+    .de-benefits-grid { grid-template-columns: 1fr; }
+    .de-benefit-photo,
+    .de-benefit-photo img { height: 200px; }
+    .de-benefit-card-header h3 { font-size: 19px !important; }
+    .de-benefit-copy h4 { font-size: 15px !important; }
+    .de-benefit-copy p { font-size: 14px; }
+    .de-career-openings-heading h2 { font-size: 30px; }
+    .de-career-openings-photo { min-height: 0; height: 210px; }
+    .de-career-job { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .de-career-job-meta { flex: auto; }
+    .de-career-job h3 { font-size: 18px; }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+    .de-career-why-layout { gap: 32px; }
+    .de-career-openings-layout { gap: 24px; }
+    .de-career-job { flex-wrap: wrap; padding: 24px; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .de-benefit-card { display: block; padding-bottom: 28px; }
+    .de-benefit-photo { height: 260px; margin-bottom: 22px; }
+    .de-benefit-photo img { height: 260px; }
+    .de-benefit-card-header { padding-top: 0; }
+    .de-benefit-list { padding-bottom: 0; }
+    .de-career-hero-inner,
+    .de-career-why-inner,
+    .de-benefits-inner,
+    .de-career-openings-inner { width: calc(100% - 48px); }
+}
+@media (max-width: 767px) {
+    .de-site-body .de-career-job a.de-cta-button { align-self: flex-start !important; }
+}
+
+/* Preserve the full hero image and adapt to narrow screens */
+.de-career-hero-media img {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+.de-career-hero-grid > *,
+.de-career-why-layout > *,
+.de-career-openings-layout > * {
+    min-width: 0;
+}
+.de-career-hero h1,
+.de-career-why h2,
+.de-benefits h2,
+.de-career-openings h2,
+.de-career-job h3 {
+    overflow-wrap: break-word;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .de-career-hero-media img { height: auto; aspect-ratio: 3 / 2; }
+}
+@media (max-width: 767px) {
+    .de-career-hero-media img { height: auto; aspect-ratio: 3 / 2; }
+}
+@media (max-width: 359px) {
+    .de-career-hero,
+    .de-career-why,
+    .de-benefits,
+    .de-career-openings { padding: 32px 0; }
+    .de-career-hero h1 { font-size: 30px; line-height: 1.2; }
+    .de-career-why-heading h2,
+    .de-benefits-heading h2,
+    .de-career-openings-heading h2 { font-size: 26px !important; }
+}
+
+/* Fluid sizing for Careers */
+.de-career-hero-copy h1 {
+  font-size: clamp(30px, 3.6vw, 48px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.de-career-hero img,
+.de-career-why img,
+.de-benefits img,
+.de-career-openings img { max-width: 100%; }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .de-career-hero-media img {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+  .de-career-why-photo,
+  .de-career-why-photo img { height: 300px; }
+  .de-benefits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .de-benefit-photo,
+  .de-benefit-photo img { height: 190px; }
+  .de-benefit-card:last-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-bottom: 0;
+  }
+  .de-benefit-card:last-child .de-benefit-photo {
+    grid-row: 1 / span 2;
+    height: auto;
+    margin: 0;
+  }
+  .de-benefit-card:last-child .de-benefit-photo img { height: 100%; }
+  .de-benefit-card:last-child .de-benefit-card-header { padding-top: 24px; }
+  .de-benefit-card:last-child .de-benefit-list { padding-bottom: 24px; }
+  .de-career-openings-photo { height: 260px; }
+}
+
+@media (max-width: 767px) {
+  .de-career-hero,
+  .de-career-why,
+  .de-benefits,
+  .de-career-openings { padding: 32px 0; }
+  .de-career-hero-grid,
+  .de-career-why-layout,
+  .de-career-openings-layout { gap: 22px; }
+  .de-career-why-photo,
+  .de-career-why-photo img { height: 210px; }
+  .de-benefit-photo,
+  .de-benefit-photo img { height: 180px; }
+  .de-benefits-heading { margin-bottom: 24px; }
+}

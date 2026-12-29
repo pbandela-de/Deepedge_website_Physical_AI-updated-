@@ -21,6 +21,9 @@ RUN addgroup -S app && adduser -S app -G app
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/.next/standalone ./
 COPY --from=builder /app/.next/static ./.next/static
+RUN mkdir -p /app/data && chown app:app /app/data && chmod 700 /app/data
+ENV INQUIRIES_DIR=/app/data
+VOLUME /app/data
 USER app
 EXPOSE 3102
 CMD ["node", "server.js"]

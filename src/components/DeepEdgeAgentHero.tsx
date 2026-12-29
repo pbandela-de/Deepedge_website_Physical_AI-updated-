@@ -17,7 +17,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "robot-cell-intrusion",
     title: "Robot Cell Intrusion Detection",
-    image: "/wp-content/uploads/2026/07/16964.jpg",
+    image: "/images/shared/16964.jpg",
     imageAlt: "Industrial robotic arm in a production cell",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that detects people entering robot cell work envelopes during active cycles and raises an operator alert when a restricted zone is breached.",
@@ -25,7 +25,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "production-access",
     title: "Production Area Access Check",
-    image: "/wp-content/uploads/2026/07/2148233751.jpg",
+    image: "/images/home/2148233751.jpg",
     imageAlt: "Workers moving through a production facility",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that checks whether only authorized personnel enter marked production zones and flags PPE or access policy gaps at controlled doorways.",
@@ -33,7 +33,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "shop-floor-audit",
     title: "5S Shop Floor Audit",
-    image: "/wp-content/uploads/2026/07/47045.jpg",
+    image: "/images/home/47045.jpg",
     imageAlt: "Organized industrial warehouse aisle",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that audits shop-floor 5S conditions—clear aisles, labeled staging, and misplaced materials—from fixed or mobile camera views.",
@@ -41,7 +41,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "jobsite-ppe",
     title: "Jobsite PPE Compliance",
-    image: "/videos/construction-jobsite-poster.jpg",
+    image: "/images/home/construction-jobsite-poster.jpg",
     imageAlt: "Construction site with scaffolding and equipment",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that detects missing hard hats, high-visibility vests, and other required PPE on active construction jobsite camera feeds.",
@@ -49,7 +49,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "perimeter-intrusion",
     title: "Perimeter Intrusion Monitoring",
-    image: "/wp-content/uploads/2026/07/316.jpg",
+    image: "/images/shared/316.jpg",
     imageAlt: "Security monitoring view of a facility perimeter",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that monitors facility perimeters for intrusion in defined zones and supports edge Deploy when continuous cloud upload is not practical.",
@@ -57,7 +57,7 @@ const TEMPLATES: AgentTemplate[] = [
   {
     id: "line-defect",
     title: "Line Defect Inspection",
-    image: "/wp-content/uploads/2026/08/photo-1581091226825-a6a2a5aee158.avif",
+    image: "/images/shared/photo-1581091226825-a6a2a5aee158.avif",
     imageAlt: "Manufacturing line and industrial equipment",
     prompt:
       "Ask DeepEdge Agent to build an AI vision system that inspects parts on a manufacturing line for surface defects under shifting lighting and supports Evaluate before Deploy onto plant edge hardware.",
@@ -66,23 +66,16 @@ const TEMPLATES: AgentTemplate[] = [
 
 const PAGE_SIZE = 3;
 const TEMPLATE_AUTO_MS = 5000;
-const AGENT_BG_VIDEO = "/videos/construction-jobsite.mp4";
-const AGENT_BG_POSTER = "/videos/construction-jobsite-poster.jpg";
+const AGENT_BG_VIDEO = "/videos/home/deepedge-factory-robotics-hero.mp4";
+const AGENT_BG_POSTER = "/videos/home/deepedge-factory-robotics-hero-poster.jpg";
 const MOBILE_TEMPLATES_QUERY = "(max-width: 680px)";
 const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
 
-function pagesOf(items: AgentTemplate[]): AgentTemplate[][] {
-  const pages: AgentTemplate[][] = [];
-  for (let i = 0; i < items.length; i += PAGE_SIZE) {
-    pages.push(items.slice(i, i + PAGE_SIZE));
-  }
-  return pages.length > 0 ? pages : [[]];
-}
-
-function buildContactMessage(prompt: string) {
-  const trimmed = prompt.trim();
-  return ["DeepEdge Agent scope request", "", trimmed].join("\n");
-}
+const pages = Array.from({ length: Math.ceil(TEMPLATES.length / PAGE_SIZE) }, (_, i) =>
+  TEMPLATES.slice(i * PAGE_SIZE, (i + 1) * PAGE_SIZE)
+);
+const pageCount = pages.length;
+const pageWidth = 100 / pageCount;
 
 export default function DeepEdgeAgentHero() {
   const [prompt, setPrompt] = useState("");
@@ -93,10 +86,6 @@ export default function DeepEdgeAgentHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const templatesRef = useRef<HTMLDivElement>(null);
   const viewportRef = useRef<HTMLDivElement>(null);
-  const pauseAutoRef = useRef(false);
-  const pages = pagesOf(TEMPLATES);
-  const pageCount = pages.length;
-  const pageWidth = 100 / pageCount;
 
   useEffect(() => {
     const el = textareaRef.current;
@@ -153,14 +142,15 @@ export default function DeepEdgeAgentHero() {
     const root = templatesRef.current;
     if (!root) return;
 
-    const setPaused = (next: boolean) => {
-      pauseAutoRef.current = next;
+    let paused = false;
+    const onEnter = () => {
+      paused = true;
     };
-
-    const onEnter = () => setPaused(true);
-    const onLeave = () => setPaused(false);
+    const onLeave = () => {
+      paused = false;
+    };
     const onFocusOut = (event: FocusEvent) => {
-      if (!root.contains(event.relatedTarget as Node | null)) setPaused(false);
+      if (!root.contains(event.relatedTarget as Node | null)) paused = false;
     };
 
     root.addEventListener("mouseenter", onEnter);
@@ -187,7 +177,7 @@ export default function DeepEdgeAgentHero() {
     };
 
     const tick = () => {
-      if (pauseAutoRef.current || document.visibilityState === "hidden") return;
+      if (paused || document.visibilityState === "hidden") return;
       if (reduced.matches) return;
       if (mobile.matches) advanceMobile();
       else setPage((current) => (current + 1) % pageCount);
@@ -201,18 +191,17 @@ export default function DeepEdgeAgentHero() {
     };
 
     start();
-    const onPrefChange = () => start();
-    reduced.addEventListener("change", onPrefChange);
+    reduced.addEventListener("change", start);
 
     return () => {
       window.clearInterval(timer);
-      reduced.removeEventListener("change", onPrefChange);
+      reduced.removeEventListener("change", start);
       root.removeEventListener("mouseenter", onEnter);
       root.removeEventListener("mouseleave", onLeave);
       root.removeEventListener("focusin", onEnter);
       root.removeEventListener("focusout", onFocusOut);
     };
-  }, [pageCount]);
+  }, []);
 
   const applyTemplate = (template: AgentTemplate) => {
     setPrompt(template.prompt);
@@ -228,7 +217,7 @@ export default function DeepEdgeAgentHero() {
       return;
     }
 
-    const message = buildContactMessage(trimmed);
+    const message = `DeepEdge Agent scope request\n\n${trimmed}`;
     try {
       sessionStorage.setItem(AGENT_PROMPT_KEY, message);
     } catch {
@@ -273,12 +262,11 @@ export default function DeepEdgeAgentHero() {
 
       <div className="de-agent-hero-inner">
         <h1 id="de-agent-hero-title" className="de-agent-hero-title">
-          Custom AI vision for Physical AI at the edge.
+          Custom Physical AI solutions at the edge.
         </h1>
         <p className="de-agent-hero-lead">
           Describe the computer vision system you need. DeepEdge Agent captures
-          the request for Custom AI Engineering—so teams can discuss dataset,
-          model, Evaluate, and Deploy constraints with you.
+          the request for Custom AI Engineering.
         </p>
 
         <form className="de-agent-card" onSubmit={onSubmit}>

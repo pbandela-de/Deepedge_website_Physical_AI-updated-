@@ -840,3 +840,50 @@
     .de-back-wrap{ margin-bottom:20px; }
     .de-back-button{ font-size:13px; }
 }
+/* Application introduction */
+.de-back-wrap { max-width: 920px; }
+.de-application-heading {
+    max-width: 920px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 36px;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 32px;
+}
+.de-application-heading p { margin: 0 !important; }
+.de-application-photo { overflow: hidden; border-radius: 14px; background: #E8EEF4; }
+.de-application-photo img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+.de-form-note,
+.de-consent label { font-size: 13px; }
+.de-form-note a { color: #316FF7; text-decoration: underline; }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .de-application-heading { gap: 24px; }
+    .de-application-heading h1 { font-size: 34px !important; }
+    .de-application-photo img { height: 230px; }
+}
+
+@media (max-width: 767px) {
+    .de-application-heading { grid-template-columns: 1fr; gap: 24px; margin-bottom: 24px; }
+    .de-application-heading p { font-size: 15px; line-height: 1.7; }
+    .de-application-photo img { height: 200px; }
+}
+
+@media (max-width: 767px) {
+  .de-application { padding: 28px 0 40px; min-height: 0; }
+  .de-application-heading h1 { font-size: clamp(27px, 7.5vw, 32px) !important; }
+  .de-application-photo img { height: auto; aspect-ratio: 16 / 9; }
+  .de-application-card,
+  .de-form-field { min-width: 0; }
+  .de-form-input,
+  .de-form-select,
+  .de-form-textarea { max-width: 100%; }
+  .de-selected-file { overflow-wrap: anywhere; }
+}

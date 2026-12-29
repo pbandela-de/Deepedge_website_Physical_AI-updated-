@@ -19,7 +19,8 @@ type IndustryDef = {
   href: string;
   icon: string;
   title: string;
-  useCases: { href: string; title: string }[];
+  /** Each links to the industry page's capabilities section. */
+  useCases: string[];
 };
 
 type ModalityId = "vision" | "audio" | "time" | "agentic";
@@ -33,18 +34,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-helmet-safety",
       title: "Construction",
       useCases: [
-        {
-          href: "/construction/#construction-capabilities",
-          title: "Safety Monitoring",
-        },
-        {
-          href: "/construction/#construction-capabilities",
-          title: "Progress Tracking",
-        },
-        {
-          href: "/construction/#construction-capabilities",
-          title: "Quality Control",
-        },
+        "Safety Monitoring",
+        "Progress Tracking",
+        "Quality Control",
       ],
     },
     {
@@ -53,18 +45,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-industry",
       title: "Manufacturing",
       useCases: [
-        {
-          href: "/manufacturing/#manufacturing-capabilities",
-          title: "Automated Quality Control",
-        },
-        {
-          href: "/manufacturing/#manufacturing-capabilities",
-          title: "Predictive Maintenance",
-        },
-        {
-          href: "/manufacturing/#manufacturing-capabilities",
-          title: "Worker Safety Monitoring",
-        },
+        "Automated Quality Control",
+        "Predictive Maintenance",
+        "Worker Safety Monitoring",
       ],
     },
     {
@@ -73,18 +56,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-city",
       title: "Smart Cities",
       useCases: [
-        {
-          href: "/smart-cities/#smart-cities-capabilities",
-          title: "Intelligent Traffic Management",
-        },
-        {
-          href: "/smart-cities/#smart-cities-capabilities",
-          title: "Public Safety Monitoring",
-        },
-        {
-          href: "/smart-cities/#smart-cities-capabilities",
-          title: "Smart Parking Management",
-        },
+        "Intelligent Traffic Management",
+        "Public Safety Monitoring",
+        "Smart Parking Management",
       ],
     },
     {
@@ -93,18 +67,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-shield-halved",
       title: "Security &amp; Surveillance",
       useCases: [
-        {
-          href: "/security-surveillance/#security-surveillance-capabilities",
-          title: "Intrusion &amp; Threat Detection",
-        },
-        {
-          href: "/security-surveillance/#security-surveillance-capabilities",
-          title: "Secure Access Control",
-        },
-        {
-          href: "/security-surveillance/#security-surveillance-capabilities",
-          title: "Crowd &amp; Anomaly Detection",
-        },
+        "Intrusion &amp; Threat Detection",
+        "Secure Access Control",
+        "Crowd &amp; Anomaly Detection",
       ],
     },
     {
@@ -113,18 +78,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-film",
       title: "Media &amp; Entertainment",
       useCases: [
-        {
-          href: "/media-entertainment/#media-entertainment-capabilities",
-          title: "Automated Content Moderation",
-        },
-        {
-          href: "/media-entertainment/#media-entertainment-capabilities",
-          title: "Live Sports &amp; Event Analysis",
-        },
-        {
-          href: "/media-entertainment/#media-entertainment-capabilities",
-          title: "Intelligent Video Tagging",
-        },
+        "Automated Content Moderation",
+        "Live Sports &amp; Event Analysis",
+        "Intelligent Video Tagging",
       ],
     },
   ],
@@ -135,18 +91,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-headset",
       title: "Voice Intelligence",
       useCases: [
-        {
-          href: "/voice-intelligence/#voice-intelligence-capabilities",
-          title: "Conversation Understanding",
-        },
-        {
-          href: "/voice-intelligence/#voice-intelligence-capabilities",
-          title: "Intent Recognition",
-        },
-        {
-          href: "/voice-intelligence/#voice-intelligence-capabilities",
-          title: "Edge Voice Processing",
-        },
+        "Conversation Understanding",
+        "Intent Recognition",
+        "Edge Voice Processing",
       ],
     },
     {
@@ -155,18 +102,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-wave-square",
       title: "Industrial Acoustic Monitoring",
       useCases: [
-        {
-          href: "/industrial-acoustic-monitoring/#industrial-acoustic-monitoring-capabilities",
-          title: "Predictive Maintenance",
-        },
-        {
-          href: "/industrial-acoustic-monitoring/#industrial-acoustic-monitoring-capabilities",
-          title: "Equipment Monitoring",
-        },
-        {
-          href: "/industrial-acoustic-monitoring/#industrial-acoustic-monitoring-capabilities",
-          title: "Process Optimization",
-        },
+        "Predictive Maintenance",
+        "Equipment Monitoring",
+        "Process Optimization",
       ],
     },
   ],
@@ -177,18 +115,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-chart-line",
       title: "Predictive Analytics",
       useCases: [
-        {
-          href: "/predictive-analytics/#predictive-analytics-capabilities",
-          title: "Trend Forecasting",
-        },
-        {
-          href: "/predictive-analytics/#predictive-analytics-capabilities",
-          title: "Anomaly Detection",
-        },
-        {
-          href: "/predictive-analytics/#predictive-analytics-capabilities",
-          title: "Operational Analytics",
-        },
+        "Trend Forecasting",
+        "Anomaly Detection",
+        "Operational Analytics",
       ],
     },
   ],
@@ -199,18 +128,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-robot",
       title: "Enterprise AI Agents",
       useCases: [
-        {
-          href: "/enterprise-ai-agents/#enterprise-ai-agents-capabilities",
-          title: "Intelligent Agents",
-        },
-        {
-          href: "/enterprise-ai-agents/#enterprise-ai-agents-capabilities",
-          title: "Enterprise Operations",
-        },
-        {
-          href: "/enterprise-ai-agents/#enterprise-ai-agents-capabilities",
-          title: "Agentic Workflows",
-        },
+        "Intelligent Agents",
+        "Enterprise Operations",
+        "Agentic Workflows",
       ],
     },
   ],
@@ -229,42 +149,32 @@ const MODALITY_META: {
 
 const DEFAULT_MODALITY: ModalityId = "vision";
 
-function modalitySelectBtn(opts: {
-  id: ModalityId;
-  icon: string;
-  title: string;
-  active?: boolean;
-}) {
-  const activeClass = opts.active ? " deepedge-mm-is-active" : "";
+/** Modality and industry pickers share markup; `attr` tells them apart. */
+function selectBtn(
+  className: string,
+  attr: string,
+  opts: { id: string; icon: string; title: string },
+  active: boolean
+) {
+  const activeClass = active ? " deepedge-mm-is-active" : "";
   return (
-    `<button type="button" class="deepedge-mm-list-link deepedge-mm-modality-btn${activeClass}" data-mm-modality="${opts.id}" aria-pressed="${opts.active ? "true" : "false"}">` +
+    `<button type="button" class="${className}${activeClass}" ${attr}="${opts.id}" aria-pressed="${active}">` +
     `<span class="deepedge-mm-list-icon" aria-hidden="true"><i class="${opts.icon}"></i></span>` +
     `<span class="deepedge-mm-list-label">${opts.title}</span></button>`
   );
 }
 
-function industrySelectBtn(opts: IndustryDef & { active?: boolean }) {
-  const activeClass = opts.active ? " deepedge-mm-is-active" : "";
-  return (
-    `<button type="button" class="deepedge-mm-industry-btn${activeClass}" data-mm-industry="${opts.id}" aria-pressed="${opts.active ? "true" : "false"}">` +
-    `<span class="deepedge-mm-list-icon" aria-hidden="true"><i class="${opts.icon}"></i></span>` +
-    `<span class="deepedge-mm-list-label">${opts.title}</span></button>`
-  );
-}
-
-function useCasePane(opts: IndustryDef & { active?: boolean }) {
-  const hidden = opts.active ? "" : " hidden";
+function useCasePane(opts: IndustryDef, active: boolean) {
+  const hidden = active ? "" : " hidden";
+  const href = `${opts.href}#${opts.href.slice(1, -1)}-capabilities`;
   const cases = opts.useCases
     .map(
-      (uc) =>
-        `<a href="${uc.href}" class="deepedge-mm-usecase-link">${uc.title}</a>`
+      (title) =>
+        `<a href="${href}" class="deepedge-mm-usecase-link">${title}</a>`
     )
     .join("");
   return (
     `<div class="deepedge-mm-usecase-pane"${hidden} data-mm-industry-pane="${opts.id}">` +
-    `<div class="deepedge-mm-usecase-pane-head">` +
-    `<span class="deepedge-mm-usecase-pane-label">${opts.title}</span>` +
-    `</div>` +
     `<div class="deepedge-mm-usecase-list">${cases}</div>` +
     `</div>`
   );
@@ -278,42 +188,43 @@ function customDevCards() {
       icon: "fa-solid fa-user-gear",
       title: "Custom AI Engineering",
       description:
-        "POD delivery across Data, Label, Train, Evaluate, Deploy, and Device Farm for your Physical AI path.",
+        "Engineering support for data, labeling, training, evaluation, deployment, and device testing.",
     }) +
     industryCard({
       href: "/services/data-annotation/",
       icon: "fa-solid fa-tags",
       title: "Data Annotation &amp; Labeling",
       description:
-        "Managed human-in-the-loop labeling delivered as training-ready dataset versions.",
+        "Human-reviewed annotation delivered as dataset versions ready for training.",
     }) +
     industryCard({
       href: "/hardware/",
       icon: "fa-solid fa-microchip",
       title: "Hardware",
       description:
-        "Hardware-aware evaluation and benchmarking before you lock Deploy silicon.",
+        "Measure model performance on target hardware before choosing deployment devices.",
     }) +
     `</div>` +
     `<a href="/#pmProcess" class="deepedge-mm-process-link">See the engineering process</a>`
   );
 }
 
-/** Pre-built pane: Modality | By Industry | Use Cases (modality-scoped). */
+/** Pre-built pane: By Industry | Modality | Use Cases (modality-scoped). */
 function prebuiltColumns() {
   const modalityBtns = MODALITY_META.map((mod) =>
-    modalitySelectBtn({
-      ...mod,
-      active: mod.id === DEFAULT_MODALITY,
-    })
+    selectBtn(
+      "deepedge-mm-list-link deepedge-mm-modality-btn",
+      "data-mm-modality",
+      mod,
+      mod.id === DEFAULT_MODALITY
+    )
   );
 
   const industryGroups = MODALITY_META.map((mod) => {
     const industries = PREBUILT_BY_MODALITY[mod.id];
-    const defaultId = industries[0].id;
     const hidden = mod.id === DEFAULT_MODALITY ? "" : " hidden";
-    const btns = industries.map((ind) =>
-      industrySelectBtn({ ...ind, active: ind.id === defaultId })
+    const btns = industries.map((ind, i) =>
+      selectBtn("deepedge-mm-industry-btn", "data-mm-industry", ind, i === 0)
     );
     return (
       `<div class="deepedge-mm-column-list" role="group" aria-label="${mod.title} industries" data-mm-modality-industries="${mod.id}"${hidden}>` +
@@ -324,10 +235,8 @@ function prebuiltColumns() {
 
   const useCaseGroups = MODALITY_META.map((mod) => {
     const industries = PREBUILT_BY_MODALITY[mod.id];
-    const defaultId = industries[0].id;
     const hidden = mod.id === DEFAULT_MODALITY ? "" : " hidden";
-    const panes = industries.map((ind) =>
-      useCasePane({ ...ind, active: ind.id === defaultId })
+    const panes = industries.map((ind, i) => useCasePane(ind, i === 0)
     );
     return (
       `<div data-mm-modality-usecases="${mod.id}"${hidden}>` +
@@ -338,16 +247,16 @@ function prebuiltColumns() {
 
   return (
     `<div class="deepedge-mm-columns deepedge-mm-columns--prebuilt">` +
+    `<div class="deepedge-mm-column deepedge-mm-column--industries">` +
+    `<h4 class="deepedge-mm-column-title">By Industry</h4>` +
+    industryGroups.join("") +
+    `<a href="/#industry-showcase" class="deepedge-mm-showcase-link" data-mm-showcase data-de-target="${DEFAULT_MODALITY}">Explore Industry Showcase</a>` +
+    `</div>` +
     `<div class="deepedge-mm-column deepedge-mm-column--modality">` +
     `<h4 class="deepedge-mm-column-title">Modality</h4>` +
     `<div class="deepedge-mm-column-list" role="group" aria-label="Modalities">` +
     modalityBtns.join("") +
     `</div>` +
-    `<a href="/#industry-showcase" class="deepedge-mm-showcase-link" data-mm-showcase data-de-target="${DEFAULT_MODALITY}">Explore Industry Showcase</a>` +
-    `</div>` +
-    `<div class="deepedge-mm-column deepedge-mm-column--industries">` +
-    `<h4 class="deepedge-mm-column-title">By Industry</h4>` +
-    industryGroups.join("") +
     `</div>` +
     `<div class="deepedge-mm-column deepedge-mm-column--usecases">` +
     `<h4 class="deepedge-mm-column-title">Use Cases</h4>` +

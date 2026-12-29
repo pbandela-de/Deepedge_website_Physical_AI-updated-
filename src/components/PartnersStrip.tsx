@@ -1,42 +1,26 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { bindScrollReveal } from "@/components/ScrollReveal";
+import { useEffect, useState } from "react";
+import { RevealRoot } from "@/components/ScrollReveal";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper";
 import "swiper/css";
 import "./partners-strip.css";
 
-const HOST = "/wp-content/uploads/elementor/thumbs";
+const HOST = "/images/shared/partners";
 
 const LOGOS = [
-  {
-    src: `${HOST}/nvidia-rrsqfeixm98zjf8g0mh02bhl0uiu8pa9rwb7oj52rg.png`,
-    alt: "NVIDIA",
-  },
-  {
-    src: `${HOST}/Intel-Logo-rrsqfeixm98zjf8g0mh02bhl0uiu8pa9rwb7oj52rg.png`,
-    alt: "Intel",
-  },
-  {
-    src: `${HOST}/Ambarella-rrsqffgrt3a9v172v4vmmt91m8e7gee040yp5t3ol8.png`,
-    alt: "Ambarella",
-  },
-  {
-    src: `${HOST}/Qualcomm-logo-rrsqffgrt3a9v172v4vmmt91m8e7gee040yp5t3ol8.png`,
-    alt: "Qualcomm",
-  },
-  {
-    src: `${HOST}/Sima-logo-rrsqfgelzxbk6n5ppna97b0i7m9ko3hqg5m6n32af0.png`,
-    alt: "SiMa.ai",
-  },
+  { src: `${HOST}/nvidia.png`, alt: "NVIDIA" },
+  { src: `${HOST}/intel.png`, alt: "Intel" },
+  { src: `${HOST}/ambarella.png`, alt: "Ambarella" },
+  { src: `${HOST}/qualcomm.png`, alt: "Qualcomm" },
+  { src: `${HOST}/sima.png`, alt: "SiMa.ai" },
 ] as const;
 
 const LOOP_LOGOS = [...LOGOS, ...LOGOS, ...LOGOS];
 
 export default function PartnersStrip() {
   const [reduceMotion, setReduceMotion] = useState(false);
-  const revealRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -46,14 +30,8 @@ export default function PartnersStrip() {
     return () => media.removeEventListener("change", sync);
   }, []);
 
-  useEffect(() => {
-    const el = revealRef.current;
-    if (!el) return;
-    return bindScrollReveal(el);
-  }, []);
-
   return (
-    <div ref={revealRef} data-de-reveal-root="">
+    <RevealRoot>
     <section
       className="de-partners"
       id="trusted-partners-carousel"
@@ -63,12 +41,10 @@ export default function PartnersStrip() {
         <div className="de-partners-copy">
           <p className="de-partners-eyebrow">AI Silicon &amp; Hardware</p>
           <h2 id="trusted-partners-heading" className="de-partners-title">
-            Optimized for production AI silicon
+            Evaluate models on the hardware you will ship
           </h2>
           <p className="de-partners-dek">
-            Evaluate and deploy models against NVIDIA, Intel, Ambarella,
-            Qualcomm, and SiMa.ai class targets used in robotics, industrial,
-            and edge systems.
+            DeepEdge evaluates and deploys models for NVIDIA, Intel, Ambarella, Qualcomm, and SiMa.ai hardware used in robotics, industrial systems, and edge devices.
           </p>
         </div>
         <div className="de-partners-rail">
@@ -107,6 +83,6 @@ export default function PartnersStrip() {
         </div>
       </div>
     </section>
-    </div>
+    </RevealRoot>
   );
 }

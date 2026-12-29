@@ -8,18 +8,16 @@ export const hardwarePage: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="de-svc-hero-copy">
                 <span class="de-module">EDGE AI HARDWARE</span>
-                <h1>Evaluate models on target edge hardware</h1>
-                <p class="de-hero-kicker">Hardware-aware checks across Evaluate, Device Farm, and Deploy.</p>
-                <p class="de-hero-copy">Test models against target hardware, optimize inference for device budgets, and validate latency, FPS, memory, power, and thermal behavior before Deploy—so silicon choice rests on measured results.</p>
-                <p class="de-hero-copy">Hardware-aware workflows span NVIDIA Jetson, Ambarella CVflow, Qualcomm, Intel, ARM, AMD, Edge TPU, and cloud GPUs used alongside edge targets.</p>
+                <h1>Evaluate edge models on the hardware you ship</h1>
+                <p class="de-hero-copy">DeepEdge evaluates models against target hardware and measures latency, frames per second, memory use, power consumption, and temperature before deployment.</p>
                 <div class="de-hero-buttons">
-                    <a href="#contact-form" class="de-btn de-btn-primary">Request Hardware Evaluation</a>
-                    <a href="#contact-form" class="de-btn de-btn-white">Request a Benchmark</a>
+                    <a href="#contact-form" class="de-btn de-btn-primary">Request hardware evaluation</a>
+                    <a href="#contact-form" class="de-btn de-btn-white">Request a device benchmark</a>
                 </div>
             </div>
             <div class="de-window-wrap">
                 <div class="de-window de-image-window">
-                    <img class="de-hero-image" src="/images/unsplash/photo-1518770660439-4636190af475.jpg" alt="Circuit board used in edge AI hardware evaluation" width="720" height="540" fetchpriority="high" />
+                    <img class="de-hero-image" src="/images/shared/unsplash/photo-1518770660439-4636190af475.jpg" alt="Circuit board used in edge AI hardware evaluation" width="720" height="540" fetchpriority="high" />
                 </div>
             </div>
         </div>
@@ -31,11 +29,9 @@ export const hardwarePage: MigratedPageData = {
     <div class="de-inner">
         <div class="de-center">
             <h2 class="de-title">Why hardware enters the lifecycle early</h2>
-            <p class="de-subtitle">Physical AI runs next to cameras, sensors, machines, and robots.</p>
+            <p class="de-subtitle">Physical AI models often run next to cameras, sensors, machines, and robots. Those devices limit compute, memory, latency, power, and temperature.</p>
         </div>
-        <p class="de-subtitle de-svc-intro">Physical AI systems operate close to cameras, sensors, machines, and robots. Models must fit the compute, memory, latency, power, and thermal constraints of that hardware.</p>
-        <p class="de-subtitle de-svc-intro">Compute, memory, latency, power, thermal behavior, and inference runtimes all affect whether a checkpoint is Deploy-ready.</p>
-        <p class="de-subtitle de-svc-intro">DeepEdge brings hardware considerations into Train, Evaluate, Device Farm, and Deploy—not only at final packaging.</p>
+        <p class="de-subtitle de-svc-intro">DeepEdge includes hardware constraints during training, evaluation, Device Farm testing, and deployment, rather than only during final packaging.</p>
     </div>
 </div>
 </section>`,
@@ -62,10 +58,10 @@ export const hardwarePage: MigratedPageData = {
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Hardware-aware development</h2>
-        <p class="de-subtitle">Treat target silicon as an input, not a last-mile conversion step.</p>
+        <p class="de-subtitle">Treat the target hardware as a requirement from the start of model development.</p>
     </div>
     <div class="de-hwa-lead">
-        <p>Hardware should not be deferred until after model development is finished.</p>
+        <p>Include the candidate device and its limits when planning data, model architecture, and optimization.</p>
         <p>The lifecycle connects:</p>
     </div>
     <ol class="de-hwa-flow">
@@ -79,11 +75,11 @@ export const hardwarePage: MigratedPageData = {
     <div class="de-hwa-cols">
         <article class="de-hwa-card">
             <i class="fas fa-microchip" aria-hidden="true"></i>
-            <p>Identify device constraints earlier and adapt models and inference pipelines to the intended Deploy environment.</p>
+            <p>Identify device constraints early and adapt the model and inference pipeline to the intended deployment environment.</p>
         </article>
         <article class="de-hwa-card">
             <i class="fas fa-gauge-high" aria-hidden="true"></i>
-            <p>Platform workflows support hardware-aware evaluation and optimization, including compression, quantization, and hardware-specific inference paths.</p>
+            <p>DeepEdge supports hardware-aware evaluation and optimization, including compression, quantization, and inference paths specific to the target hardware.</p>
         </article>
     </div>
 </div>
@@ -92,32 +88,32 @@ export const hardwarePage: MigratedPageData = {
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Edge deployment examples from case studies</h2>
-        <p class="de-subtitle">From model path to production silicon.</p>
+        <p class="de-subtitle">Published case studies show how models were adapted for edge hardware.</p>
     </div>
-    <p class="de-subtitle de-svc-intro">Published case studies show how models were adapted for constrained edge environments across agriculture, smart cameras, and related systems.</p>
+    <p class="de-subtitle de-svc-intro">These examples cover agricultural robotics, smart cameras, and systems that combine edge and cloud processing.</p>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-tractor" aria-hidden="true"></i></div>
             <h3>Autonomous Vision on NVIDIA Jetson</h3>
-            <p>In an agricultural robotics case study, tractor-mounted RGB cameras captured imagery under varied field conditions.</p>
-            <p>Work included custom CNN development for crop/weed recognition, high-resolution RGB acquisition, AI-assisted annotation, quantization, TensorRT optimization, NVIDIA Jetson Deploy, and integration with sprayer/weeder systems.</p>
-            <p>The case follows Data → Label → Train → Optimize → Deploy on target edge hardware.</p>
+            <p>In an agricultural robotics project, cameras mounted on a tractor captured RGB images under varied field conditions.</p>
+            <p>DeepEdge developed custom CNNs to distinguish crops from weeds, then used quantization and TensorRT optimization to deploy them on NVIDIA Jetson.</p>
+            <p>The work covered data collection, annotation, training, optimization, deployment, and integration with robotic sprayer and weeder systems.</p>
             <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-camera" aria-hidden="true"></i></div>
             <h3>Edge Vision and Audio on Ambarella CV28</h3>
-            <p>A smart-camera case study required vision and audio models on a low-power Ambarella CV28.</p>
-            <p>The stack combined YOLOv5s detection, MobileNetV3 sound classification, wake-word detection, quantization, sparsification, ONNX workflows, hardware acceleration, and a C/C++ production pipeline.</p>
-            <p>Design centered on CV28 constraints rather than late model conversion. The case study reports sustained real-time operation at 28 FPS on that hardware.</p>
+            <p>A smart-camera project required vision and audio models to run on the low-power Ambarella CV28.</p>
+            <p>The system combined YOLOv5s detection, MobileNetV3 sound classification, wake-word detection, quantization, sparsification, and a C/C++ inference pipeline.</p>
+            <p>The smart-camera study reports sustained operation at 28 FPS on Ambarella CV28.</p>
             <a href="/case-studies/smart-baby-monitoring/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-seedling" aria-hidden="true"></i></div>
             <h3>Edge + Cloud AI for Agricultural Monitoring</h3>
-            <p>Another agricultural case study combined cloud-native processing with edge Deploy.</p>
-            <p>Work included custom CNNs, adaptive 960×960 processing, noise-reduction preprocessing, TensorRT, cloud infrastructure, iterative dataset QA, benchmarking, and hybrid edge/cloud Deploy.</p>
-            <p>Same lifecycle stages can target cloud or edge depending on workload and Deploy requirements.</p>
+            <p>An agricultural monitoring project combined cloud processing with deployment on edge hardware.</p>
+            <p>The corn plant counting work used custom CNNs, image preprocessing, TensorRT, iterative dataset quality checks, and deployment across edge and cloud environments.</p>
+            <p>The same development stages can target cloud or edge hardware, depending on the workload and deployment requirements.</p>
             <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
     </div>
@@ -129,8 +125,8 @@ export const hardwarePage: MigratedPageData = {
         <h2 class="de-title">Comparable hardware benchmarks</h2>
         <p class="de-subtitle">Same model, same workload, target runtime, real devices.</p>
     </div>
-    <p class="de-subtitle de-svc-intro">Datasheet TOPS are a starting point. Your model and workload are the actual test.</p>
-    <p class="de-subtitle de-svc-intro">Run consistent evaluation across candidate hardware platforms.</p>
+    <p class="de-subtitle de-svc-intro">Peak performance figures on a hardware datasheet are only a starting point. The useful test runs your model and workload on the candidate device.</p>
+    <p class="de-subtitle de-svc-intro">Use the same model, workload, and evaluation method when comparing candidate hardware.</p>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-clone" aria-hidden="true"></i></div>
@@ -150,7 +146,7 @@ export const hardwarePage: MigratedPageData = {
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
             <h3>Real Hardware</h3>
-            <p>Measure on devices under consideration for Deploy.</p>
+            <p>Measure on the devices you are considering for deployment.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
@@ -160,46 +156,20 @@ export const hardwarePage: MigratedPageData = {
     </div>
 </div>
 </section>`,
-    `<section class="de-section de-alt de-cap-section">
-<div class="de-inner">
-    <div class="de-center">
-        <h2 class="de-title">Metrics to collect</h2>
-    </div>
-    <div class="de-hw-table-wrap">
-        <table class="de-hw-table">
-            <thead>
-                <tr>
-                    <th scope="col">Metric</th>
-                    <th scope="col">Purpose</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Latency</td><td>Inference response time</td></tr>
-                <tr><td>FPS / Throughput</td><td>Workload processing capacity</td></tr>
-                <tr><td>Memory</td><td>Model and runtime memory requirements</td></tr>
-                <tr><td>Power</td><td>Device power under workload</td></tr>
-                <tr><td>Thermal</td><td>Sustained workload thermal behavior</td></tr>
-                <tr><td>Inference Time</td><td>Model execution time</td></tr>
-                <tr><td>Runtime Compatibility</td><td>Software and operator constraints</td></tr>
-                <tr><td>Model Size</td><td>Deploy footprint</td></tr>
-            </tbody>
-        </table>
-    </div>
-</div>
-</section>`,
+    
     `<section class="de-section de-light de-cap-section">
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Optimization for edge constraints</h2>
         <p class="de-subtitle">Fit models to memory, latency, and runtime budgets.</p>
     </div>
-    <p class="de-subtitle de-svc-intro">A cloud-GPU checkpoint may need optimization before it fits an embedded or edge device.</p>
+    <p class="de-subtitle de-svc-intro">A model checkpoint trained on a cloud GPU may need optimization before it fits the memory and compute limits of an embedded or edge device.</p>
     <p class="de-subtitle de-svc-intro">Supported optimization approaches include:</p>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-compress" aria-hidden="true"></i></div>
             <h3>Quantization</h3>
-            <p>Reduce precision to improve inference efficiency while managing accuracy requirements.</p>
+            <p>Reduce numerical precision to improve inference speed while checking that accuracy remains acceptable.</p>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-file-zipper" aria-hidden="true"></i></div>
@@ -222,13 +192,13 @@ export const hardwarePage: MigratedPageData = {
             <p>Measure the optimized model on the actual target device.</p>
         </article>
     </div>
-    <p class="de-subtitle de-svc-intro">Case studies include quantized CNNs with TensorRT on NVIDIA Jetson and quantization/sparsification on Ambarella CV28.</p>
+    <p class="de-subtitle de-svc-intro">Examples include TensorRT on NVIDIA Jetson and optimization on Ambarella CV28.</p>
 </div>
 </section>`,
     `<section class="de-section de-alt de-cap-section">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Runtimes matched to Deploy targets</h2>
+        <h2 class="de-title">Runtimes matched to deployment targets</h2>
         <p class="de-subtitle">Align model export with the intended inference stack.</p>
     </div>
     <div class="de-cap-grid de-hw-runtime-grid">
@@ -249,16 +219,15 @@ export const hardwarePage: MigratedPageData = {
             <p>Portable model representations across compatible runtimes and Deploy environments.</p>
         </article>
     </div>
-    <p class="de-subtitle de-svc-intro">Platform workflows also connect PyTorch, TensorFlow, and ONNX model paths with cloud infrastructure and edge Deploy.</p>
+    <p class="de-subtitle de-svc-intro">Model paths include PyTorch, TensorFlow, and ONNX.</p>
 </div>
 </section>`,
     `<section class="de-section de-light de-cap-section" id="platforms">
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Hardware classes in scope</h2>
-        <p class="de-subtitle">Hardware-aware workflows across common edge and cloud classes.</p>
+        <p class="de-subtitle">DeepEdge supports hardware-aware development across common edge devices and cloud GPUs.</p>
     </div>
-    <p class="de-subtitle de-svc-intro">Hardware-aware workflows cover:</p>
     <div class="de-cap-grid">
         <article class="de-cap-card" id="jetson">
             <div class="de-cap-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
@@ -308,10 +277,9 @@ export const hardwarePage: MigratedPageData = {
     <div class="de-inner">
         <div class="de-center">
             <h2 class="de-title">Device Farm</h2>
-            <p class="de-subtitle">Benchmark Evaluate-approved models on physical devices.</p>
+            <p class="de-subtitle">DeepEdge Device Farm benchmarks evaluated models on physical devices.</p>
         </div>
-        <p class="de-subtitle de-svc-intro">Device Farm runs hardware evaluation under conditions closer to actual Deploy.</p>
-        <p class="de-subtitle de-svc-intro">Run workloads across physical devices and compare how the same model behaves by chipset.</p>
+        <p class="de-subtitle de-svc-intro">Run the same workload on different physical devices and compare how the model performs on each chipset.</p>
         <p class="de-svc-stage-links de-hw-flow">
             <span>Model</span>
             <span aria-hidden="true">→</span>
@@ -325,170 +293,23 @@ export const hardwarePage: MigratedPageData = {
             <span aria-hidden="true">→</span>
             <span>Report</span>
         </p>
-        <p class="de-subtitle de-svc-intro">Measure:</p>
-        <ul class="de-need-list">
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Latency</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>FPS</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Memory</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Power</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Thermal behavior</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Runtime compatibility</span></li>
-            <li><span class="de-fail-icon" aria-hidden="true"><i class="fas fa-check"></i></span><span>Hardware-specific performance</span></li>
-        </ul>
         <div class="de-svc-choice-grid de-hw-farm-card">
             <article class="de-fail-card">
                 <div class="de-fail-icon" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
-                <h3>Device Farm</h3>
-                <p>Hardware-aware evaluation on real devices so platform choice is based on measured behavior, not peak TOPS.</p>
+                <p>Choose hardware based on measurements from physical devices rather than peak performance specifications alone.</p>
                 <a href="/device-farm/" class="de-btn de-btn-primary">Explore Device Farm</a>
             </article>
         </div>
     </div>
 </div>
 </section>`,
-    `<section class="de-section de-light de-cap-section">
-<div class="de-inner">
-    <div class="de-center">
-        <h2 class="de-title">Choosing hardware from workload requirements</h2>
-        <p class="de-subtitle">Start from the application requirements, then shortlist silicon.</p>
-    </div>
-    <p class="de-subtitle de-svc-intro">Hardware selection should begin with the AI application requirements.</p>
-    <div class="de-cap-grid">
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
-            <h3>Compute</h3>
-            <p>Can the device support the required model and workload?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-stopwatch" aria-hidden="true"></i></div>
-            <h3>Latency</h3>
-            <p>Can the full inference pipeline meet the required latency?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
-            <h3>Throughput</h3>
-            <p>Can the device process the required frames, samples, or events?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-            <h3>Memory</h3>
-            <p>Do weights, activations, runtime, and application processes fit available memory?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-temperature-half" aria-hidden="true"></i></div>
-            <h3>Power &amp; Thermal</h3>
-            <p>Can the device sustain the workload within power and thermal limits?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
-            <h3>Runtime</h3>
-            <p>Does the platform support required operators, compiler, and inference runtime?</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-industry" aria-hidden="true"></i></div>
-            <h3>Deployment Environment</h3>
-            <p>Will the device operate within the physical and connectivity constraints of the application?</p>
-        </article>
-    </div>
-</div>
-</section>`,
-    `<section class="de-section de-alt de-cap-section">
-<div class="de-inner">
-    <div class="de-center">
-        <h2 class="de-title">Physical AI contexts that need hardware evaluation</h2>
-        <p class="de-subtitle">Where models must run next to the physical world.</p>
-    </div>
-    <p class="de-subtitle de-svc-intro">Hardware-aware workflows support applications where inference must operate close to the physical environment.</p>
-    <div class="de-cap-grid">
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-eye" aria-hidden="true"></i></div>
-            <h3>Computer Vision</h3>
-            <p>Object detection, segmentation, tracking, and visual inspection.</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
-            <h3>Smart Cameras</h3>
-            <p>Real-time vision and audio inference on embedded devices.</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
-            <h3>Robotics</h3>
-            <p>Perception workloads for autonomous machines.</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-leaf" aria-hidden="true"></i></div>
-            <h3>Agriculture</h3>
-            <p>Edge AI for agricultural robots, cameras, and field systems.</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-plane" aria-hidden="true"></i></div>
-            <h3>Autonomous Systems</h3>
-            <p>Perception workloads under compute, latency, and connectivity constraints.</p>
-        </article>
-        <article class="de-cap-card">
-            <div class="de-cap-icon"><i class="fas fa-industry" aria-hidden="true"></i></div>
-            <h3>Industrial AI</h3>
-            <p>Real-time workloads for monitoring, inspection, and automation.</p>
-        </article>
-    </div>
-    <p class="de-subtitle de-svc-intro">Case studies spanning agricultural robotics and smart-camera AI show that hardware requirements vary by physical application.</p>
-</div>
-</section>`,
-    `<section class="de-section de-light de-padding">
-<div class="de-inner de-life-section-system">
-    <div class="de-center">
-        <h2 class="de-title">From model path to production hardware</h2>
-        <p class="de-subtitle">Hardware evaluation sits inside the lifecycle.</p>
-    </div>
-    <p class="de-subtitle de-svc-intro">Hardware evaluation connects Data, Label, Train, Evaluate, optimization, and Deploy.</p>
-    <div class="de-life">
-        <a class="de-life-item de-life-link" href="/data/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-                <strong>01 DATA</strong>
-            </div>
-        </a>
-        <a class="de-life-item de-life-link" href="/label/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-tags" aria-hidden="true"></i></div>
-                <strong>02 LABEL</strong>
-            </div>
-        </a>
-        <a class="de-life-item de-life-link" href="/train/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-flask" aria-hidden="true"></i></div>
-                <strong>03 TRAIN</strong>
-            </div>
-        </a>
-        <a class="de-life-item de-life-link" href="/evaluate/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
-                <strong>04 EVALUATE</strong>
-            </div>
-        </a>
-        <a class="de-life-item de-life-link" href="/evaluate/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-sliders" aria-hidden="true"></i></div>
-                <strong>05 OPTIMIZE</strong>
-            </div>
-        </a>
-        <a class="de-life-item de-life-link" href="/deploy/">
-            <div class="de-life-card">
-                <div class="de-life-icon"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></div>
-                <strong>06 DEPLOY</strong>
-            </div>
-        </a>
-    </div>
-</div>
-</section>`,
+    
     `<section class="de-section de-light de-final-section">
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Benchmark before you lock Deploy silicon</h2>
-            <p>Measure the workload on candidate devices before production.</p>
-            <p>Share model, dataset, target application, latency/throughput/power budgets, and candidate devices.</p>
-            <p>DeepEdge can help define the benchmark and evaluate the workload against the intended Deploy environment.</p>
+            <h2>Benchmark before choosing production hardware</h2>
+            <p>Share the model, dataset, application, candidate devices, and limits for latency, throughput, and power.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-btn de-btn-primary">Request a Hardware Benchmark</a>
                 <a href="#contact-form" class="de-btn de-btn-white">Talk to an Engineer</a>
@@ -508,49 +329,49 @@ export const hardwarePage: MigratedPageData = {
                 <span>What is Edge AI hardware?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Edge AI hardware processes AI workloads close to where data is generated—cameras, robots, industrial equipment, and embedded systems.</div>
+            <div class="de-faq-answer">Edge AI hardware runs model inference on or near cameras, sensors, robots, and embedded devices, where the data is captured. Examples include NVIDIA Jetson and Ambarella devices.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>What is Edge AI hardware benchmarking?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Hardware benchmarking measures how a model and its software stack perform on specific target devices under defined workload conditions.</div>
+            <div class="de-faq-answer">Hardware benchmarking runs a model on candidate devices and measures latency, throughput, memory use, power, temperature, and runtime compatibility.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>Why benchmark AI models on real hardware?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Performance depends on model, input pipeline, runtime, and hardware. Real-device evaluation exposes constraints that training metrics or datasheets alone miss.</div>
+            <div class="de-faq-answer">Training accuracy and datasheet specifications do not show how a particular model behaves on a device. Testing on real hardware reveals latency, memory, power, and thermal limits before deployment.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>Which hardware platforms does DeepEdge support?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Hardware-aware workflows cover NVIDIA Jetson, Ambarella CVflow, Qualcomm, ARM, Intel, AMD, Edge TPU, and cloud GPU environments.</div>
+            <div class="de-faq-answer">DeepEdge hardware-aware workflows cover NVIDIA Jetson, Ambarella CVflow, Qualcomm, ARM, Intel, AMD, Edge TPU, and cloud GPUs.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>Does DeepEdge sell hardware?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">No. DeepEdge focuses on AI development, evaluation, optimization, and Deploy. Hardware is evaluated as part of the lifecycle—DeepEdge does not manufacture or sell boards.</div>
+            <div class="de-faq-answer">No. DeepEdge develops, optimizes, and evaluates models for target hardware, and does not sell the hardware itself.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>What is Device Farm?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Device Farm evaluates AI workloads on physical devices and compares performance across target hardware environments before Deploy.</div>
+            <div class="de-faq-answer">DeepEdge Device Farm runs models on physical edge devices and compares latency, throughput, power, temperature, and memory across chipsets before deployment.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
                 <span>Can DeepEdge optimize models for edge hardware?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">Yes. Platform and engineering workflows include quantization, compression, sparsification, and hardware-aware inference paths, depending on the target model and hardware.</div>
+            <div class="de-faq-answer">Yes. DeepEdge can optimize models through quantization, compression, sparsification, and preparation for target inference runtimes. The optimized model is then measured on the target device.</div>
         </div>
     </div>
 </div>

@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { bindScrollReveal } from "@/components/ScrollReveal";
+import { useState } from "react";
+import { RevealRoot } from "@/components/ScrollReveal";
 
 type PostCarouselCard = {
   slug: string;
@@ -26,25 +26,17 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
   const pageCount = pages.length;
   const [page, setPage] = useState(0);
   const pageWidth = 100 / pageCount;
-  const revealRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const el = revealRef.current;
-    if (!el) return;
-    return bindScrollReveal(el);
-  }, []);
 
   return (
-    <div ref={revealRef} data-de-reveal-root="">
+    <RevealRoot>
     <section className="de-post-carousel">
       <div className="de-post-carousel-container">
         <div className="de-post-carousel-header">
           <div className="de-post-carousel-heading">
             <div className="de-post-carousel-eyebrow">Stay Updated</div>
-            <h2 className="de-post-carousel-title">Engineering notes from the edge</h2>
+            <h2 className="de-post-carousel-title">Physical AI engineering notes</h2>
             <p className="de-post-carousel-description">
-              Technical writing on edge inference, data quality, computer
-              vision, and applied ML systems.
+              Articles from DeepEdge engineers on on-device inference, computer vision, data labeling, audio, and time-series forecasting.
             </p>
           </div>
           <div className="de-carousel-arrows">
@@ -132,6 +124,6 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
         </div>
       </div>
     </section>
-    </div>
+    </RevealRoot>
   );
 }

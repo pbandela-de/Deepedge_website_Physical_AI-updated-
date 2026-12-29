@@ -315,99 +315,248 @@ html.de-hash-pending .de-site-body {
   }
 }
 
-/* Primary CTAs match header CONNECT (pill, type, fill, hover). */
-.de-hero-cta,
-.de-button-primary,
-.de-btn-primary,
-.mp-btn-primary,
-.de-cta-button,
-.de-featured-article-button,
-.de-submit-button,
-.de-contact button[type="submit"],
-.de-supplement-inner > a:first-of-type,
-.de-slide-button,
-#deButton {
+/* Marketing CTAs are quiet text links, not pills. */
+.de-site-body :is(
+  .de-hero-cta,
+  .de-button,
+  .de-button-primary,
+  .de-button-white,
+  .de-btn,
+  .de-btn-primary,
+  .de-btn-white,
+  .mp-btn,
+  .mp-btn-primary,
+  .mp-btn-white,
+  .de-cta-button,
+  .de-featured-article-button,
+  .de-submit-button,
+  .de-slide-button,
+  .de-final-outline,
+  .de-plan-cta,
+  .de-about-cta-ghost,
+  .de-deploy-cta-button,
+  .de-deploy-cta-primary
+),
+.de-site-body .de-contact button[type="submit"],
+.de-site-body .de-supplement-inner > a:first-of-type,
+.de-site-body #deButton,
+.de-site-body .de-platform-page :is(
+  .de-button,
+  .de-button-primary,
+  .de-button-white,
+  .de-btn,
+  .de-btn-primary,
+  .de-btn-white,
+  .de-final-outline,
+  .mp-btn,
+  .mp-btn-primary,
+  .mp-btn-white,
+  .de-deploy-cta-button,
+  .de-deploy-cta-primary
+),
+.de-site-body .de-final-section :is(.de-button-white, .de-final-outline),
+.de-site-body .de-final-buttons :is(.de-button-white, .de-btn-primary, .de-btn-white) {
   display: inline-flex !important;
   align-items: center !important;
-  justify-content: center !important;
-  gap: 8px !important;
-  min-height: 42px !important;
-  padding: 12px 30px !important;
-  border: none !important;
-  border-radius: 999px !important;
-  background: var(--de-blue) !important;
-  color: #ffffff !important;
+  justify-content: flex-start !important;
+  align-self: flex-start !important;
+  gap: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #316ff7 !important;
   font-family: "Montserrat", sans-serif !important;
   font-size: 14px !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
-  line-height: 1 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.4 !important;
   text-decoration: none !important;
-  box-shadow: none !important;
+  text-transform: none !important;
   transform: none !important;
+  filter: none !important;
   white-space: nowrap;
+  cursor: pointer;
 }
 
-.de-hero-cta:hover,
-.de-button-primary:hover,
-.de-btn-primary:hover,
-.mp-btn-primary:hover,
-.de-cta-button:hover,
-.de-featured-article-button:hover,
-.de-submit-button:hover,
-.de-contact button[type="submit"]:hover:not(:disabled),
-.de-supplement-inner > a:first-of-type:hover,
-.de-slide-button:hover,
-#deButton:hover {
-  background: #2459d6 !important;
-  color: #ffffff !important;
+.de-site-body :is(
+  .de-hero-cta,
+  .de-button-primary,
+  .de-button-white,
+  .de-btn-primary,
+  .de-btn-white,
+  .mp-btn-primary,
+  .mp-btn-white,
+  .de-cta-button,
+  .de-featured-article-button,
+  .de-submit-button,
+  .de-slide-button,
+  .de-final-outline,
+  .de-plan-cta,
+  .de-about-cta-ghost,
+  .de-deploy-cta-primary
+):is(:hover, :focus-visible),
+.de-site-body .de-contact button[type="submit"]:hover:not(:disabled),
+.de-site-body .de-contact button[type="submit"]:focus-visible,
+.de-site-body .de-supplement-inner > a:first-of-type:is(:hover, :focus-visible),
+.de-site-body #deButton:is(:hover, :focus-visible),
+.de-site-body .de-platform-page :is(
+  .de-button-primary,
+  .de-button-white,
+  .de-btn-primary,
+  .de-btn-white,
+  .de-final-outline,
+  .mp-btn-primary,
+  .mp-btn-white,
+  .de-deploy-cta-primary
+):is(:hover, :focus-visible),
+.de-site-body .de-final-section :is(.de-button-white, .de-final-outline):is(:hover, :focus-visible),
+.de-site-body .de-final-buttons :is(.de-button-white, .de-btn-primary, .de-btn-white):is(:hover, :focus-visible) {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #2459d6 !important;
   box-shadow: none !important;
   transform: none !important;
   filter: none !important;
-  text-decoration: none !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
 }
 
-.de-slide-button,
-#deButton {
-  width: auto !important;
-  align-self: flex-start !important;
+.de-site-body :is(
+  .de-hero-cta,
+  .de-button-primary,
+  .de-button-white,
+  .de-btn-primary,
+  .de-btn-white,
+  .de-cta-button,
+  .de-slide-button,
+  .de-plan-cta,
+  .de-submit-button
+):focus-visible,
+.de-site-body .de-contact button[type="submit"]:focus-visible,
+.de-site-body #deButton:focus-visible {
+  outline: 2px solid #316ff7 !important;
+  outline-offset: 3px !important;
 }
 
-.de-contact button[type="submit"] {
-  width: 100% !important;
-  white-space: normal;
+.de-site-body :is(
+  .de-hero-cta,
+  .de-button,
+  .de-button-primary,
+  .de-button-white,
+  .de-btn,
+  .de-btn-primary,
+  .de-btn-white,
+  .de-plan-cta,
+  .de-about-cta-ghost,
+  .de-cta-button,
+  .de-slide-button,
+  .de-featured-article-button
+) :is(i, svg, .de-hero-cta-arrow) {
+  display: none !important;
 }
 
-.de-button-white,
-.de-btn-white,
-.mp-btn-white,
-.de-final-outline {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 8px !important;
-  min-height: 42px !important;
-  padding: 12px 30px !important;
-  border-radius: 999px !important;
-  font-family: "Montserrat", sans-serif !important;
-  font-size: 14px !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
-  line-height: 1 !important;
-  text-decoration: none !important;
-  box-shadow: none !important;
-  transform: none !important;
+/* Homepage slider links use the same text arrow as the blog cards. */
+.de-site-body .de-hero-slider a.de-hero-cta > .de-hero-cta-arrow {
+  display: inline-block !important;
+  margin-left: 7px;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+  transition: transform 0.22s ease;
 }
 
-.de-button-white:hover,
-.de-btn-white:hover,
-.mp-btn-white:hover,
-.de-final-outline:hover {
-  transform: none !important;
-  box-shadow: none !important;
+.de-site-body .de-hero-slider a.de-hero-cta:is(:hover, :focus-visible) > .de-hero-cta-arrow {
+  transform: translateX(4px);
 }
 
-/* Inner-page back links: match Platform Data `.de-back` (Montserrat 12/600, CONNECT blue, no chip). */
+/* Other blue text-link buttons use the same arrow as the blog cards.
+   The platform slide button rewrites its label with textContent, so the
+   arrow is added with ::after and stays in place when the slide changes.
+   Links that already show an arrow are left as they are. */
+.de-site-body :is(
+  a.de-button,
+  a.de-button-primary,
+  a.de-button-white,
+  a.de-btn,
+  a.de-btn-primary,
+  a.de-btn-white,
+  a.mp-btn,
+  a.mp-btn-primary,
+  a.mp-btn-white,
+  a.de-slide-button,
+  a.de-final-outline,
+  a.de-plan-cta,
+  a.de-about-cta-ghost,
+  a.de-deploy-cta-button,
+  a.de-deploy-cta-primary,
+  .de-career-job a.de-cta-button,
+  button.de-submit-button
+)::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 7px;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.22s ease;
+}
+
+.de-site-body :is(
+  a.de-button,
+  a.de-button-primary,
+  a.de-button-white,
+  a.de-btn,
+  a.de-btn-primary,
+  a.de-btn-white,
+  a.mp-btn,
+  a.mp-btn-primary,
+  a.mp-btn-white,
+  a.de-slide-button,
+  a.de-final-outline,
+  a.de-plan-cta,
+  a.de-about-cta-ghost,
+  a.de-deploy-cta-button,
+  a.de-deploy-cta-primary,
+  .de-career-job a.de-cta-button,
+  button.de-submit-button
+):is(:hover, :focus-visible)::after {
+  transform: translateX(4px);
+}
+
+/* The careers hero link uses the same class as the homepage slider links,
+   which already contain their own arrow. */
+.de-site-body a.de-hero-cta:not(.de-hero-slider a)::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 7px;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.22s ease;
+}
+
+.de-site-body a.de-hero-cta:not(.de-hero-slider a):is(:hover, :focus-visible)::after {
+  transform: translateX(4px);
+}
+
+/* Final-section buttons stay without the text-link arrow. CONNECT styling is applied below. */
+.de-site-body .de-final-buttons a.de-button-white::after,
+.de-site-body .de-final-buttons a.de-final-outline::after {
+  content: none;
+}
+
+/* Inner-page back links: match Platform Data `.de-back` (Montserrat 12/600, primary blue, no chip). */
 .de-site-body a.de-back,
 .de-site-body a.vf-back,
 .de-site-body a.mp-back,
@@ -501,23 +650,31 @@ html.de-hash-pending .de-site-body {
 }
 
 @media (max-width: 767px) {
-  .de-hero-cta,
-  .de-button-primary,
-  .de-btn-primary,
-  .mp-btn-primary,
-  .de-cta-button,
-  .de-featured-article-button,
-  .de-submit-button,
-  .de-contact button[type="submit"],
-  .de-supplement-inner > a:first-of-type,
-  .de-slide-button,
-  #deButton,
-  .de-header-connect,
-  .de-button-white,
-  .de-btn-white,
-  .mp-btn-white,
-  .de-final-outline {
-    min-height: 48px !important;
+  .de-site-body :is(
+    .de-hero-cta,
+    .de-button-primary,
+    .de-btn-primary,
+    .mp-btn-primary,
+    .de-cta-button,
+    .de-featured-article-button,
+    .de-submit-button,
+    .de-slide-button,
+    .de-button-white,
+    .de-btn-white,
+    .mp-btn-white,
+    .de-final-outline,
+    .de-plan-cta,
+    .de-about-cta-ghost
+  ),
+  .de-site-body .de-contact button[type="submit"],
+  .de-site-body #deButton {
+    min-height: 0 !important;
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
   }
 
   .de-site-body .de-about-value p,
@@ -533,5 +690,276 @@ html.de-hash-pending .de-site-body {
   .de-site-body .de-post-carousel-description {
     font-size: 14px !important;
     line-height: 1.65 !important;
+  }
+}
+
+/* Final-section CTAs use the same filled button treatment as header CONNECT. */
+.de-site-body .de-final-section .de-final-buttons a,
+.de-site-body a.de-button.de-button-white {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: center !important;
+  gap: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 40px !important;
+  padding: 10px 20px !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: #316ff7 !important;
+  background-color: #316ff7 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  text-transform: none !important;
+  transform: none !important;
+  filter: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.de-site-body .de-final-section .de-final-buttons a:is(:hover, :focus-visible),
+.de-site-body a.de-button.de-button-white:is(:hover, :focus-visible) {
+  background: #2459d6 !important;
+  background-color: #2459d6 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  transform: none !important;
+  filter: none !important;
+  text-decoration: none !important;
+}
+
+.de-site-body .de-final-section .de-final-buttons a:focus-visible,
+.de-site-body a.de-button.de-button-white:focus-visible {
+  outline: 2px solid #2459d6 !important;
+  outline-offset: 3px !important;
+}
+
+.de-site-body .de-final-section .de-final-buttons a::after,
+.de-site-body a.de-button.de-button-white::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Secondary final CTAs stay outlined, with CONNECT height, padding, and radius. */
+.de-site-body .de-final-section .de-final-buttons a.de-final-outline,
+.de-site-body .de-final-section .de-final-buttons a.de-btn-white,
+.de-site-body .de-final-section .de-final-buttons a.de-button-white:not(:first-child) {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #0d1630 !important;
+  border: 1px solid #d0d5dd !important;
+}
+
+.de-site-body .de-final-section .de-final-buttons a.de-final-outline:is(:hover, :focus-visible),
+.de-site-body .de-final-section .de-final-buttons a.de-btn-white:is(:hover, :focus-visible),
+.de-site-body .de-final-section .de-final-buttons a.de-button-white:not(:first-child):is(:hover, :focus-visible) {
+  background: #f8fafc !important;
+  background-color: #f8fafc !important;
+  color: #0d1630 !important;
+  border-color: #b8c0cc !important;
+  text-decoration: none !important;
+}
+
+@media (max-width: 600px) {
+  .de-site-body .de-final-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .de-site-body .de-final-section .de-final-buttons a,
+  .de-site-body a.de-button.de-button-white {
+    width: 100% !important;
+    white-space: normal;
+  }
+}
+
+/* Pricing plan and final-card CTAs stay CONNECT-style buttons. */
+.de-site-body .de-pricing-page a.de-plan-cta {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch !important;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 40px !important;
+  margin-top: auto !important;
+  padding: 10px 16px !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: #316ff7 !important;
+  background-color: #316ff7 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  text-transform: none !important;
+  transform: none !important;
+  filter: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.de-site-body .de-pricing-page a.de-plan-cta:is(:hover, :focus-visible) {
+  background: #2459d6 !important;
+  background-color: #2459d6 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  transform: none !important;
+  filter: none !important;
+  text-decoration: none !important;
+}
+
+.de-site-body .de-pricing-page a.de-plan-cta:focus-visible {
+  outline: 2px solid #2459d6 !important;
+  outline-offset: 3px !important;
+}
+
+.de-site-body .de-pricing-page a.de-plan-cta::after {
+  content: none !important;
+  display: none !important;
+}
+
+.de-site-body .de-pricing-page a.de-pricing-final-primary,
+.de-site-body .de-pricing-page a.de-pricing-final-secondary {
+  align-self: center !important;
+  width: auto !important;
+  min-width: 180px !important;
+  margin-top: 0 !important;
+  padding: 10px 20px !important;
+}
+
+.de-site-body .de-pricing-page a.de-pricing-final-secondary {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #0d1630 !important;
+  border: 1px solid #d0d5dd !important;
+}
+
+.de-site-body .de-pricing-page a.de-pricing-final-secondary:is(:hover, :focus-visible) {
+  background: #f8fafc !important;
+  background-color: #f8fafc !important;
+  color: #0d1630 !important;
+  border-color: #b8c0cc !important;
+  text-decoration: none !important;
+}
+
+@media (max-width: 767px) {
+  .de-site-body .de-pricing-page a.de-plan-cta {
+    min-height: 40px !important;
+    width: 100% !important;
+    padding: 10px 16px !important;
+    border-radius: 8px !important;
+    background: #316ff7 !important;
+    background-color: #316ff7 !important;
+    box-shadow: none !important;
+  }
+
+  .de-site-body .de-pricing-page a.de-pricing-final-primary,
+  .de-site-body .de-pricing-page a.de-pricing-final-secondary {
+    width: 100% !important;
+    max-width: 280px !important;
+    padding: 10px 20px !important;
+  }
+
+  .de-site-body .de-pricing-page a.de-pricing-final-secondary {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border: 1px solid #d0d5dd !important;
+  }
+}
+
+/* Platform and solution "Book a technical demo" hero CTAs use CONNECT-style buttons. */
+.de-site-body .de-hero-buttons a.de-button.de-button-primary,
+.de-site-body .vf-hero .vf-buttons a.de-btn.de-btn-primary,
+.de-site-body .mp-hero .mp-buttons a.mp-btn.mp-btn-primary,
+.de-site-body .c2-hero-copy a.de-btn.de-btn-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: flex-start !important;
+  gap: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 40px !important;
+  padding: 10px 20px !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: #316ff7 !important;
+  background-color: #316ff7 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  text-transform: none !important;
+  transform: none !important;
+  filter: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.de-site-body .de-hero-buttons a.de-button.de-button-primary:is(:hover, :focus-visible),
+.de-site-body .vf-hero .vf-buttons a.de-btn.de-btn-primary:is(:hover, :focus-visible),
+.de-site-body .mp-hero .mp-buttons a.mp-btn.mp-btn-primary:is(:hover, :focus-visible),
+.de-site-body .c2-hero-copy a.de-btn.de-btn-primary:is(:hover, :focus-visible) {
+  background: #2459d6 !important;
+  background-color: #2459d6 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  transform: none !important;
+  filter: none !important;
+  text-decoration: none !important;
+}
+
+.de-site-body .de-hero-buttons a.de-button.de-button-primary:focus-visible,
+.de-site-body .vf-hero .vf-buttons a.de-btn.de-btn-primary:focus-visible,
+.de-site-body .mp-hero .mp-buttons a.mp-btn.mp-btn-primary:focus-visible,
+.de-site-body .c2-hero-copy a.de-btn.de-btn-primary:focus-visible {
+  outline: 2px solid #2459d6 !important;
+  outline-offset: 3px !important;
+}
+
+.de-site-body .de-hero-buttons a.de-button.de-button-primary::after,
+.de-site-body .vf-hero .vf-buttons a.de-btn.de-btn-primary::after,
+.de-site-body .mp-hero .mp-buttons a.mp-btn.mp-btn-primary::after,
+.de-site-body .c2-hero-copy a.de-btn.de-btn-primary::after {
+  content: none !important;
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  .de-site-body .de-hero-buttons a.de-button.de-button-primary,
+  .de-site-body .vf-hero .vf-buttons a.de-btn.de-btn-primary,
+  .de-site-body .mp-hero .mp-buttons a.mp-btn.mp-btn-primary,
+  .de-site-body .c2-hero-copy a.de-btn.de-btn-primary {
+    min-height: 40px !important;
+    width: auto !important;
+    padding: 10px 20px !important;
+    border: 0 !important;
+    border-radius: 8px !important;
+    background: #316ff7 !important;
+    background-color: #316ff7 !important;
+    box-shadow: none !important;
   }
 }

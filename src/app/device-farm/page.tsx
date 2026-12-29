@@ -1,26 +1,21 @@
 import type { Metadata } from "next";
-import { PAGE_SEO, siteUrl } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import WidgetPage from "@/components/WidgetPage";
+import JsonLd from "@/components/JsonLd";
+import { faqPageJsonLd } from "@/lib/faqSchema";
 import { data } from "@/content/device_farm.data";
 import "@/content/device_farm.css";
 import "@/content/train.css";
 import "@/content/platform-rhythm.css";
 import "@/content/platform-pages.css";
 
-const SEO = PAGE_SEO["device-farm"];
-
-export const metadata: Metadata = {
-  title: SEO.title,
-  description: SEO.description,
-  alternates: { canonical: `${siteUrl()}/device-farm/` },
-  openGraph: {
-    title: SEO.title,
-    description: SEO.description,
-    url: `${siteUrl()}/device-farm/`,
-    images: [{ url: SEO.ogImage }],
-  },
-};
+export const metadata: Metadata = pageMetadata("device-farm");
 
 export default function Page() {
-  return <WidgetPage data={data} className="de-platform-page" />;
+  return (
+    <>
+      <JsonLd data={faqPageJsonLd("device-farm")} />
+      <WidgetPage data={data} className="de-platform-page" />
+    </>
+  );
 }

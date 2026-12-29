@@ -55,6 +55,58 @@ function matchPanelHeight(tabsEl: HTMLElement, panel: HTMLElement) {
   if (h > 0) panel.style.setProperty("height", `${h}px`, "important");
 }
 
+function activeIndex(tabs: Element[]) {
+  return Math.max(
+    0,
+    tabs.findIndex((t) => t.classList.contains("active"))
+  );
+}
+
+function currentHash() {
+  return window.location.hash.replace(/^#/, "") || pendingHash();
+}
+
+/** Wires a tab set whose preview panel height follows the tab column. */
+function bindTabs(
+  tabs: Element[],
+  select: (index: number) => void,
+  tabsEl: HTMLElement | null,
+  panel: HTMLElement,
+  sync: () => void,
+  cleanups: Array<() => void>
+) {
+  tabs.forEach((tab, index) => {
+    on(tab, "click", () => select(index), cleanups);
+  });
+
+  select(activeIndex(tabs));
+
+  const ro =
+    tabsEl && typeof ResizeObserver !== "undefined"
+      ? new ResizeObserver(sync)
+      : null;
+  if (tabsEl && ro) ro.observe(tabsEl);
+  window.addEventListener("resize", sync);
+  cleanups.push(() => {
+    ro?.disconnect();
+    window.removeEventListener("resize", sync);
+    panel.style.height = "";
+  });
+}
+
+function trackOrigin(layout: Element, cleanups: Array<() => void>) {
+  const rememberOrigin: EventListener = (event) => {
+    const t = event.target;
+    if (!(t instanceof Element)) return;
+    const a = t.closest("a");
+    if (!(a instanceof HTMLAnchorElement)) return;
+    if (!a.pathname.includes("/case-studies/")) return;
+    rememberCaseStudyOrigin(window.location.pathname, a.pathname);
+  };
+  layout.addEventListener("click", rememberOrigin, true);
+  cleanups.push(() => layout.removeEventListener("click", rememberOrigin, true));
+}
+
 export function initMigratedTabs(root: HTMLElement): () => void {
   const cleanups: Array<() => void> = [];
 
@@ -76,36 +128,45 @@ export function initMigratedTabs(root: HTMLElement): () => void {
 
     const sync = () => {
       if (compact) return;
+      const active = tabs.find((tab) => tab.classList.contains("active"));
+      if (active?.hasAttribute("data-preview-fit")) {
+        image.style.removeProperty("height");
+        return;
+      }
       if (tabsEl) matchPanelHeight(tabsEl, image);
     };
 
+    const hasTabLabels = tabs.some((tab) => tab.hasAttribute("data-alt"));
+    if (hasTabLabels && !image.hasAttribute("data-default-label")) {
+      image.setAttribute(
+        "data-default-label",
+        image.getAttribute("aria-label") || ""
+      );
+    }
+    const defaultLabel = image.getAttribute("data-default-label");
+
     const select = (index: number) => {
       activate(tabs, index, "aria-selected");
-      setPreview(image, tabBackground(tabs[index], fallbacks, index));
+      const url = tabBackground(tabs[index], fallbacks, index);
+      setPreview(image, url);
+      const previewImg = image.querySelector<HTMLImageElement>(
+        ":scope > img.de-label-preview-img"
+      );
+      if (previewImg) {
+        if (previewImg.getAttribute("src") !== url) {
+          previewImg.setAttribute("src", url);
+        }
+        previewImg.alt = tabs[index].getAttribute("data-alt") || "";
+        previewImg.style.objectPosition =
+          tabs[index].getAttribute("data-position") || "center";
+      } else if (hasTabLabels) {
+        const label = tabs[index].getAttribute("data-alt") || defaultLabel;
+        if (label) image.setAttribute("aria-label", label);
+      }
       sync();
     };
 
-    tabs.forEach((tab, index) => {
-      on(tab, "click", () => select(index), cleanups);
-    });
-
-    const current = Math.max(
-      0,
-      tabs.findIndex((t) => t.classList.contains("active"))
-    );
-    select(current);
-
-    const ro =
-      tabsEl && typeof ResizeObserver !== "undefined"
-        ? new ResizeObserver(sync)
-        : null;
-    if (tabsEl && ro) ro.observe(tabsEl);
-    window.addEventListener("resize", sync);
-    cleanups.push(() => {
-      ro?.disconnect();
-      window.removeEventListener("resize", sync);
-      image.style.height = "";
-    });
+    bindTabs(tabs, select, tabsEl, image, sync, cleanups);
   });
 
   root.querySelectorAll(".cs-cases").forEach((layout) => {
@@ -127,26 +188,11 @@ export function initMigratedTabs(root: HTMLElement): () => void {
       on(tab, "click", () => select(index), cleanups);
     });
 
-    const rememberOrigin: EventListener = (event) => {
-      const t = event.target;
-      if (!(t instanceof Element)) return;
-      const a = t.closest("a");
-      if (!(a instanceof HTMLAnchorElement)) return;
-      if (!a.pathname.includes("/case-studies/")) return;
-      rememberCaseStudyOrigin(window.location.pathname, a.pathname);
-    };
-    layout.addEventListener("click", rememberOrigin, true);
-    cleanups.push(() =>
-      layout.removeEventListener("click", rememberOrigin, true)
-    );
+    trackOrigin(layout, cleanups);
 
-    const hash = window.location.hash.replace(/^#/, "") || pendingHash();
+    const hash = currentHash();
     const fromHash = tabs.findIndex((t) => t.id === hash);
-    const current = Math.max(
-      0,
-      tabs.findIndex((t) => t.classList.contains("active"))
-    );
-    select(fromHash >= 0 ? fromHash : current);
+    select(fromHash >= 0 ? fromHash : activeIndex(tabs));
   });
 
   root.querySelectorAll(".cshub-index").forEach((layout) => {
@@ -176,20 +222,9 @@ export function initMigratedTabs(root: HTMLElement): () => void {
       }, cleanups);
     });
 
-    const rememberOrigin: EventListener = (event) => {
-      const t = event.target;
-      if (!(t instanceof Element)) return;
-      const a = t.closest("a");
-      if (!(a instanceof HTMLAnchorElement)) return;
-      if (!a.pathname.includes("/case-studies/")) return;
-      rememberCaseStudyOrigin(window.location.pathname, a.pathname);
-    };
-    layout.addEventListener("click", rememberOrigin, true);
-    cleanups.push(() =>
-      layout.removeEventListener("click", rememberOrigin, true)
-    );
+    trackOrigin(layout, cleanups);
 
-    const hash = window.location.hash.replace(/^#/, "") || pendingHash();
+    const hash = currentHash();
     const hashedRow = rows.find((row) => row.id === hash);
     if (hashedRow) {
       applyFilter(hashedRow.getAttribute("data-cshub-domain") || "all");
@@ -227,27 +262,7 @@ export function initMigratedTabs(root: HTMLElement): () => void {
       sync();
     };
 
-    tabs.forEach((tab, index) => {
-      on(tab, "click", () => select(index), cleanups);
-    });
-
-    const current = Math.max(
-      0,
-      tabs.findIndex((t) => t.classList.contains("active"))
-    );
-    select(current);
-
-    const ro =
-      tabsEl && typeof ResizeObserver !== "undefined"
-        ? new ResizeObserver(sync)
-        : null;
-    if (tabsEl && ro) ro.observe(tabsEl);
-    window.addEventListener("resize", sync);
-    cleanups.push(() => {
-      ro?.disconnect();
-      window.removeEventListener("resize", sync);
-      visual.style.height = "";
-    });
+    bindTabs(tabs, select, tabsEl, visual, sync, cleanups);
   });
 
   root.querySelectorAll(".mp-explore").forEach((layout) => {
@@ -265,38 +280,12 @@ export function initMigratedTabs(root: HTMLElement): () => void {
     const select = (index: number) => {
       activate(tabs, index, null);
       const meta = MARKET_HEADS[index] || MARKET_HEADS[0];
-      const label =
-        tabs[index].querySelector("strong")?.textContent?.trim() || meta.title;
-      if (headStrong) {
-        headStrong.textContent = meta.title.startsWith("Featured")
-          ? meta.title
-          : `Featured ${label}`;
-      }
+      if (headStrong) headStrong.textContent = meta.title;
       if (headCount) headCount.textContent = meta.count;
       sync();
     };
 
-    tabs.forEach((tab, index) => {
-      on(tab, "click", () => select(index), cleanups);
-    });
-
-    const current = Math.max(
-      0,
-      tabs.findIndex((t) => t.classList.contains("active"))
-    );
-    select(current);
-
-    const ro =
-      tabsEl && typeof ResizeObserver !== "undefined"
-        ? new ResizeObserver(sync)
-        : null;
-    if (tabsEl && ro) ro.observe(tabsEl);
-    window.addEventListener("resize", sync);
-    cleanups.push(() => {
-      ro?.disconnect();
-      window.removeEventListener("resize", sync);
-      browser.style.height = "";
-    });
+    bindTabs(tabs, select, tabsEl, browser, sync, cleanups);
   });
 
   return () => {

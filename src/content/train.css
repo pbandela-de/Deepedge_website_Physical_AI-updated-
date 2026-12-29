@@ -2728,6 +2728,35 @@
 }
 
 
+/* Use the same filled image frame for every Train preview. */
+.de-platform-layout:has(.de-platform-tab.active[data-preview-fit]) .de-platform-image.de-label-preview{
+    box-sizing:border-box;
+    height:auto;
+    min-height:0;
+    align-self:center;
+    padding:12px;
+    background-image:none !important;
+    background-color:#121026;
+}
+
+.de-platform-image.de-label-preview > .de-label-preview-img{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    aspect-ratio:7 / 4;
+    object-fit:cover;
+    object-position:center;
+    border-radius:6px;
+}
+
+@media(max-width:767px){
+    .de-platform-layout:has(.de-platform-tab.active[data-preview-fit]) .de-platform-image.de-label-preview{
+        padding:8px;
+    }
+}
+
+
 /* SUBTLE IMAGE OVERLAY */
 
 .de-platform-image::after{
