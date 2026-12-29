@@ -128,7 +128,7 @@
 }
 
 .c2-hero-overlay h1 {
-  max-width: 16ch;
+  max-width: 100%;
   margin: 0 0 28px;
   color: #ffffff;
   font-size: clamp(36px, 4.6vw, 56px);
@@ -330,6 +330,7 @@
 
   .c2-hero-overlay h1 {
     max-width: none;
+    font-size: clamp(27px, 7vw, 36px);
   }
 
   .c2-hero-intro h2 {
