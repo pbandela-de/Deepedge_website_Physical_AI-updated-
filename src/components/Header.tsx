@@ -311,11 +311,6 @@ export default function Header() {
             </Link>
           </div>
           <div className="de-nav-item">
-            <Link href="/agent/" className="de-nav-link">
-              Agent
-            </Link>
-          </div>
-          <div className="de-nav-item">
             <Link href="/pricing/" className="de-nav-link">
               Pricing
             </Link>
@@ -360,7 +355,7 @@ export default function Header() {
                   <small>Articles on edge inference, computer vision, labeling, audio, and time series.</small>
                 </Link>
                 <Link href="/case-studies/" onClick={closeAll}>
-                  <strong>Case Studies</strong>
+                  <strong>Case studies</strong>
                   <small>Customer projects from the field problem through the model pipeline and deployment.</small>
                 </Link>
                 <a
@@ -386,7 +381,7 @@ export default function Header() {
               aria-expanded={aboutOpen}
               onClick={() => setAboutOpen((v) => !v)}
             >
-              About Us{" "}
+              Company{" "}
               <span className="de-caret" aria-hidden="true">
                 <i className="fa-solid fa-chevron-down" />
               </span>
@@ -394,7 +389,7 @@ export default function Header() {
             {aboutOpen && (
               <div className="de-dropdown">
                 <Link href="/about/" onClick={closeAll}>
-                  <strong>About Us</strong>
+                  <strong>About us</strong>
                   <small>DeepEdge’s mission, platform, engineering approach, and team.</small>
                 </Link>
                 <Link href="/careers/" onClick={closeAll}>
@@ -407,7 +402,7 @@ export default function Header() {
         </nav>
 
         <Link href="#contact-form" className="de-header-connect" onClick={scrollToContact}>
-          CONNECT
+          Talk to an engineer
         </Link>
 
         <button
@@ -442,9 +437,6 @@ export default function Header() {
           <Link href="/#platform" onClick={scrollToPlatform}>
             Platform
           </Link>
-          <Link href="/agent/" onClick={closeAll}>
-            Agent
-          </Link>
           <Link href="/pricing/" onClick={closeAll}>
             Pricing
           </Link>
@@ -470,7 +462,7 @@ export default function Header() {
             Blogs
           </Link>
           <Link href="/case-studies/" onClick={closeAll}>
-            Case Studies
+            Case studies
           </Link>
           <a
             href="https://docs.deepedge.ai/"
@@ -481,7 +473,7 @@ export default function Header() {
             Documentation
           </a>
           <Link href="/about/" onClick={closeAll}>
-            About Us
+            About us
           </Link>
           <Link href="/careers/" onClick={closeAll}>
             Careers
@@ -491,7 +483,7 @@ export default function Header() {
             className="de-header-connect"
             onClick={scrollToContact}
           >
-            CONNECT
+            Talk to an engineer
           </Link>
         </div>
       )}

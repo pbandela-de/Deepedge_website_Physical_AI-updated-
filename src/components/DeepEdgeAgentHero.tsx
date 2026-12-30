@@ -323,8 +323,8 @@ export default function DeepEdgeAgentHero() {
 
   return (
     <section
-      className="de-agent-hero"
-      id="deepedge-agent"
+      className="de-agent-hero de-home-hero"
+      id="home-hero"
       aria-labelledby="de-agent-hero-title"
       data-scroll-reveal="off"
     >
@@ -353,16 +353,18 @@ export default function DeepEdgeAgentHero() {
 
       <div className="de-agent-hero-inner">
         <h1 id="de-agent-hero-title" className="de-agent-hero-title">
-          Build custom Physical{"\u00a0"}AI that runs on the edge.
+          Build Physical{"\u00a0"}AI that runs on the hardware you ship.
         </h1>
         <p className="de-agent-hero-lead">
-          Describe the system you need. DeepEdge Agent builds a deployable
-          pipeline that sees the scene, understands what is happening, and acts.
+          DeepEdge takes vision, audio, and time-series models from field data
+          through labeling, training, and hardware-aware evaluation, then onto a
+          cloud service or an edge device. Use the platform yourself, or bring in
+          DeepEdge engineers when the constraint is harder than a tool can solve.
         </p>
 
-        <form className="de-agent-card" onSubmit={onSubmit}>
+        <form className="de-agent-card" id="deepedge-agent" onSubmit={onSubmit}>
           <label className="de-agent-sr-only" htmlFor="de-agent-prompt">
-            Describe your custom AI vision system
+            Describe the vision system you need
           </label>
           <textarea
             id="de-agent-prompt"
@@ -375,28 +377,15 @@ export default function DeepEdgeAgentHero() {
               setPrompt(event.target.value);
               setActiveTemplate(null);
             }}
-            placeholder="Ask DeepEdge Agent to scope a custom AI vision system that..."
+            placeholder="Ask DeepEdge Agent to scope a system that…"
             maxLength={4000}
             required
             minLength={10}
           />
 
           <div className="de-agent-card-footer">
-            <button
-              type="submit"
-              className="de-agent-submit"
-              aria-label="Send request to contact form"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M12 19V5M5 12l7-7 7 7"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+            <button type="submit" className="de-agent-submit">
+              Send request
             </button>
           </div>
         </form>

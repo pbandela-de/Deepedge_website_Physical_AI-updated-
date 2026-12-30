@@ -70,8 +70,7 @@ function homeChromeReady() {
   if (!(partners instanceof HTMLElement) || partners.offsetHeight <= 24) {
     return false;
   }
-  // Home stacks Agent (first) + video HeroSlider (second). Wait for every
-  // chrome band that is present so #platform offsets stay correct.
+  // Home stacks the Agent hero first, then the video HeroSlider.
   if (agent instanceof HTMLElement && agent.offsetHeight <= 80) return false;
   if (slider instanceof HTMLElement && slider.offsetHeight <= 80) return false;
   return Boolean(agent || slider);

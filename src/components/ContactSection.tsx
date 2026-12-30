@@ -112,12 +112,12 @@ export default function ContactSection() {
     <section className="de-contact" id="contact-form">
       <div className="de-contact-inner">
         <div className="de-contact-left">
-          <p className="de-contact-eyebrow">CONTACT US</p>
+          <p className="de-contact-eyebrow">Contact</p>
           <h2>
-            Scope your next <span className="de-contact-accent">edge AI</span> deployment with us
+            Tell us what is <span className="de-contact-accent">blocking</span> production
           </h2>
           <p className="de-contact-sub">
-            Tell us about your use case, target hardware, and the issue preventing deployment to production.
+            Share the use case, the hardware you plan to ship, and the constraint that is keeping the model off the device. A DeepEdge engineer will review the architecture with you.
           </p>
           <div className="de-contact-features">
             <div className="de-contact-feature">
@@ -136,7 +136,7 @@ export default function ContactSection() {
               </div>
               <div className="de-contact-feature-text">
                 <h3>Scope with Physical AI engineers</h3>
-                <p>Discuss your data, model requirements, and target hardware with DeepEdge researchers and engineers.</p>
+                <p>Data, model requirements, and target hardware, reviewed with the people who build and deploy these systems.</p>
               </div>
             </div>
             <div className="de-contact-feature">
@@ -147,8 +147,8 @@ export default function ContactSection() {
                 </svg>
               </div>
               <div className="de-contact-feature-text">
-                <h3>Keep first talks confidential</h3>
-                <p>Initial consultations are protected by DeepEdge’s standard nondisclosure agreement.</p>
+                <h3>First conversations stay confidential</h3>
+                <p>Initial consultations are covered by DeepEdge’s standard nondisclosure agreement.</p>
               </div>
             </div>
             <div className="de-contact-feature">
@@ -159,8 +159,7 @@ export default function ContactSection() {
                 </svg>
               </div>
               <div className="de-contact-feature-text">
-                <h3>Validate architecture quickly</h3>
-                <p>Architecture review in under 48 hours.</p>
+                <h3>Architecture review in under 48 hours</h3>
               </div>
             </div>
           </div>
@@ -257,7 +256,7 @@ export default function ContactSection() {
                 <button type="submit" disabled={status.kind === "sending"}>
                   {status.kind === "sending" ? "Sending…" : "Book a technical scoping call"}
                 </button>
-                <p className="de-contact-response">RESPONSE TIME: &lt; 24 HOURS</p>
+                <p className="de-contact-response">Response time: under 24 hours</p>
               </form>
             )}
           </div>

@@ -5,7 +5,7 @@ export const data = buildCaseStudyDetail({
   kicker: "Robotics · Multi-model CV · Reinforcement learning",
   title: "Computer vision for eyelash extension robotics",
   intro:
-    "DeepEdge built a chain of computer vision models, stereo vision, and reinforcement learning to guide perception and prong positioning for an eyelash extension robot.",
+    "The robot needed several vision models, real-time perception precise enough for robotic contact, and reinforcement-learning control of the prongs. DeepEdge built a chained vision pipeline with stereo cameras and an Actor-Critic policy-gradient controller, with rewards based on isolation thresholds and collision avoidance.",
   image: "/images/case-studies/case-eyelash-robotics.jpg",
   imageAlt: "Robotic applicator placing an eyelash extension on a closed eye",
   challenges: [
@@ -87,7 +87,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project covered annotation, training, visual perception, robotic control, and deployment.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need similar perception for a robotic system?",
+  ctaTitle: "Describe the perception tasks, camera setup, and control requirements",
   ctaCopy:
-    "Describe the perception tasks, camera setup, and control requirements for your robotics project.",
+    "Describe the perception tasks, camera setup, and control requirements.",
 });

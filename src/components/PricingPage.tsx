@@ -88,13 +88,13 @@ export default function PricingPage() {
         <div className="de-pricing-inner">
           <header className="de-pricing-heading de-pricing-hero">
             <h1 id="de-pricing-title">
-              Pricing that scales with your AI ambitions.
+              Start with a dataset. Scale when the model has to ship.
             </h1>
             <p>
-              From your first dataset to production-ready Physical AI
-              deployments, DeepEdge provides the tools, compute, and
-              infrastructure to build, train, evaluate, and deploy intelligent
-              AI solutions.
+              DeepEdge gives teams the tools, compute, and infrastructure to
+              build, train, evaluate, and deploy Physical AI. Begin on Free.
+              Move up when the work needs more users, storage, labeling, or
+              hardware evaluation.
             </p>
           </header>
 
@@ -210,10 +210,10 @@ export default function PricingPage() {
       >
         <div className="de-pricing-inner">
           <header className="de-pricing-heading">
-            <h2 id="de-compare-title">Compare Plans</h2>
+            <h2 id="de-compare-title">Compare plans</h2>
             <p>
-              Find the right combination of tools, resources, and capabilities
-              for your AI development workflow.
+              See which plan covers the tools, resources, and deployment checks
+              your workflow needs.
             </p>
           </header>
 
@@ -295,11 +295,14 @@ export default function PricingPage() {
         <div className="de-pricing-inner">
           <header className="de-pricing-heading">
             <h2 id="de-compute-title">
-              Compute and Infrastructure Built for AI Workloads
+              Compute and infrastructure
             </h2>
             <p>
-              Scale your AI development and deployment workloads with flexible
-              compute and storage resources.
+              GPU compute with selectable configurations and allocated hours.
+              Storage for datasets, model artifacts, annotations, logs, and
+              traces. Inference capacity and request limits. Enterprise options
+              for dedicated GPUs, private cloud, on-premises infrastructure, and
+              custom allocation.
             </p>
           </header>
           <div className="de-compute-grid">
@@ -328,18 +331,13 @@ export default function PricingPage() {
         <div className="de-pricing-inner">
           <header className="de-pricing-heading">
             <h2 id="de-services-title">
-              More Than a Platform. A Complete AI Partner.
+              More than a platform
             </h2>
             <p>
-              Get expert assistance to accelerate your AI initiatives with
-              tailored development, deployment, and optimization services.
-            </p>
-            <p className="de-services-note">
-              Commercial add-ons include managed labeling, AI solution
-              development, pipeline setup, model optimization, on-premise or
-              private deployment, dedicated infrastructure, SLA and priority
-              support, custom workflows, and pre-built AI solutions. These are
-              available separately from Enterprise subscriptions.
+              Add managed labeling, solution development, pipeline setup, model
+              optimization, private deployment, dedicated infrastructure, SLA
+              and priority support, custom workflows, or pre-built solutions.
+              These services sit alongside Enterprise subscriptions.
             </p>
             <a
               href="#contact-form"
@@ -415,12 +413,9 @@ export default function PricingPage() {
         <div className="de-pricing-inner">
           <div className="de-pricing-final-card">
             <h2 id="de-pricing-final-title">
-              Ready to Build the Next Generation of AI?
+              Ready to move a model from dataset to device?
             </h2>
-            <p>
-              Start building, training, and deploying intelligent AI solutions
-              with DeepEdge.
-            </p>
+            <p>Start for free or talk to sales.</p>
             <div className="de-pricing-final-actions">
               <a
                 href="#contact-form"

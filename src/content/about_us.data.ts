@@ -7,12 +7,12 @@ export const data: MigratedPageData = {
     <div class="de-about-intro-head">
       <p class="de-about-eyebrow">About DeepEdge</p>
       <h1 id="de-about-intro-title" class="de-about-title de-about-title-lg">
-        Bringing Physical AI from data to <span>deployment</span>
+        A platform and an engineering team for models that have to run on <span>devices</span>
       </h1>
-      <p class="de-about-kicker">We build AI systems for cameras, sensors, robots, and edge devices.</p>
+      <p class="de-about-kicker">DeepEdge helps product and enterprise teams build, evaluate, and deploy computer vision, audio, and time-series models for connected and embedded systems.</p>
       <div class="de-about-editorial">
-        <p>DeepEdge is a Physical AI platform and engineering company based in Pleasanton, California. We help businesses develop, evaluate, and deploy computer vision, audio, and time-series models.</p>
-        <p>Our platform and engineering team support customers throughout development. We work with hardware from NVIDIA, Intel, Qualcomm, and Ambarella to help models run efficiently on the devices our customers use.</p>
+        <p>The company is headquartered in Pleasanton, California, and supports models for cameras, drones, robots, sensors, and edge devices.</p>
+        <p>The platform covers Data, Label, Train, Evaluate, Deploy, Device Farm, and Market. Engineering teams are available when the work needs delivery support. DeepEdge works with NVIDIA, Intel, Qualcomm, and Ambarella hardware. Customers keep ownership of the datasets, models, and custom code created for their projects.</p>
       </div>
     </div>
     <div class="de-about-intro-media">
@@ -24,10 +24,10 @@ export const data: MigratedPageData = {
   <div class="de-about-inner">
     <p class="de-about-eyebrow">Mission &amp; focus</p>
     <h2 id="de-about-dna-title" class="de-about-title de-about-title-lg">
-      Run intelligence where <span>data is created</span>
+      Mission and <span>focus</span>
     </h2>
     <p class="de-about-lead">
-      Physical AI needs more than model training in the cloud. DeepEdge connects data preparation, labeling, training, evaluation, and hardware-aware deployment so teams can move from field data to inference within device limits.
+      Help teams manage the full Physical AI workflow, from data through deployment and device testing, and base deployment decisions on field data, evaluation metrics, and edge-device limits.
     </p>
     <div class="de-about-split">
       <article class="de-about-photo-card de-about-photo-mission">
@@ -70,7 +70,7 @@ export const data: MigratedPageData = {
             <div class="de-card-year">2019</div>
             <h3>Company founded</h3>
             <p>
-              DeepEdge began with a focus on AI that runs close to cameras, sensors, and embedded systems, where the data is generated.
+              Founded to run AI close to cameras, sensors, and embedded systems, where the data is generated.
             </p>
           </div>
         </div>
@@ -90,7 +90,7 @@ export const data: MigratedPageData = {
             <div class="de-card-year">2021</div>
             <h3>Platform foundations</h3>
             <p>
-              Early platform work focused on computer vision models and deployment on resource-limited edge devices used in products.
+              Platform foundations for computer vision models on resource-limited edge devices.
             </p>
           </div>
         </div>
@@ -102,7 +102,7 @@ export const data: MigratedPageData = {
             <div class="de-card-year">2023</div>
             <h3>Lifecycle expansion</h3>
             <p>
-              The platform expanded to cover data management, annotation, training, evaluation, and deployment that accounts for target hardware.
+              Lifecycle expansion across data, annotation, training, evaluation, and hardware-aware deployment.
             </p>
           </div>
         </div>
@@ -122,7 +122,7 @@ export const data: MigratedPageData = {
             <div class="de-card-year">Present</div>
             <h3>Platform + engineering</h3>
             <p>
-              Teams can use Data, Label, Train, Evaluate, and Deploy, test models in Device Farm, reuse assets in Market, or work with DeepEdge engineering teams.
+              Platform plus engineering: teams can use the products, test in Device Farm, reuse assets in Market, or work with DeepEdge engineers.
             </p>
           </div>
         </div>
@@ -132,33 +132,33 @@ export const data: MigratedPageData = {
 </section>`,
     `<section class="de-about de-about-values" aria-labelledby="de-about-values-title">
   <div class="de-about-inner">
-    <p class="de-about-eyebrow">Working principles</p>
+    <p class="de-about-eyebrow">How the teams work</p>
     <h2 id="de-about-values-title" class="de-about-title">
-      How we <span>work</span>
+      How the teams <span>work</span>
     </h2>
     <p class="de-about-lead">
-      We make decisions based on evidence, keep customers informed, and protect their ownership of the work.
+      Use evaluation and Device Farm measurements, keep project records visible, and leave datasets, models, and custom code with the customer.
     </p>
     <div class="de-about-values-grid">
       <article class="de-about-value">
         <i class="fas fa-lightbulb" aria-hidden="true"></i>
         <h3>Technical rigor</h3>
-        <p>We evaluate models on real data and physical devices, considering speed, memory, and power requirements from the start.</p>
+        <p>Use evaluation and Device Farm measurements. Consider data, latency, memory, and power early.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-handshake" aria-hidden="true"></i>
-        <h3>Transparent collaboration</h3>
-        <p>Customers can track dataset versions, configurations, evaluation results, and deployment targets throughout each project.</p>
+        <h3>Partnered delivery</h3>
+        <p>Dataset versions, configurations, metrics, and deployment targets stay visible to the customer.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-key" aria-hidden="true"></i>
-        <h3>Customer ownership</h3>
-        <p>Customers own the datasets, models, and custom code created for their projects.</p>
+        <h3>Customer IP ownership</h3>
+        <p>Datasets, models, and custom code from an engagement belong to the customer.</p>
       </article>
       <article class="de-about-value">
         <i class="fas fa-shield-alt" aria-hidden="true"></i>
         <h3>Responsible deployment</h3>
-        <p>We consider privacy, safety, and the operating environment before deploying a model.</p>
+        <p>Privacy, safety, and the place a model runs are part of the decision.</p>
       </article>
     </div>
   </div>
@@ -170,7 +170,7 @@ export const data: MigratedPageData = {
       The people who ship <span>DeepEdge</span>
     </h2>
     <p class="de-about-lead">
-      Researchers, systems architects, machine learning engineers, and other practitioners build the DeepEdge platform and deliver Physical AI projects with customers.
+      Researchers, systems architects, machine learning engineers, and other practitioners build the platform and deliver projects with customers.
     </p>
     <div class="de-about-team-gallery" role="list">
       <figure class="de-about-team-shot de-about-team-shot--wide" role="listitem">

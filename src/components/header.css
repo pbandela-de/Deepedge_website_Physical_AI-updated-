@@ -117,9 +117,9 @@
   font-family: "Montserrat", sans-serif;
   font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
   line-height: 1.2;
-  text-transform: uppercase;
+  text-transform: none;
   color: #ffffff;
   background: var(--de-blue);
   border: 0;

@@ -11,7 +11,7 @@ import "@/content/platform-safari.css";
 
 const title = "Physical AI Platform for Edge Deployment | DeepEdge.ai";
 const description =
-  "DeepEdge is a Physical AI platform that takes vision, audio, and time-series models from dataset versions to deployment on edge devices. Book a demo.";
+  "Build, evaluate, and deploy vision, audio, and time-series models on the hardware you ship. DeepEdge covers data, labeling, training, Device Farm testing, and edge release.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

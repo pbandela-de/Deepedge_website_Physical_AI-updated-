@@ -39,7 +39,7 @@ export const pricingPlans: PricingPlan[] = [
     name: "Free",
     label: "Get Started",
     description:
-      "Explore the DeepEdge platform and build your first image and video AI workflows.",
+      "Explore the platform and build a first workflow.",
     monthlyPrice: "$0",
     annualPrice: "$0",
     priceSuffix: "/ month",
@@ -60,7 +60,7 @@ export const pricingPlans: PricingPlan[] = [
     name: "Starter",
     label: "Build",
     description:
-      "Collaborate with a small team to label data, train models, and deploy to the cloud.",
+      "For teams starting to develop and experiment.",
     monthlyPrice: "Custom pricing",
     annualPrice: "Custom pricing",
     pricePlaceholder: true,
@@ -83,7 +83,7 @@ export const pricingPlans: PricingPlan[] = [
     label: "Scale",
     badge: "MOST POPULAR",
     description:
-      "Build and deploy multimodal Physical AI models to cloud and edge devices.",
+      "For growing teams that need custom architectures, hyperparameter tuning, and more evaluation.",
     monthlyPrice: "Custom pricing",
     annualPrice: "Custom pricing",
     pricePlaceholder: true,
@@ -107,7 +107,7 @@ export const pricingPlans: PricingPlan[] = [
     name: "Enterprise",
     label: "Enterprise",
     description:
-      "Scale Physical AI across your organization with advanced security and control.",
+      "Flexible infrastructure, advanced controls, and dedicated support for production-scale deployments.",
     monthlyPrice: "Custom pricing",
     annualPrice: "Custom pricing",
     pricePlaceholder: true,
@@ -559,62 +559,62 @@ export const computeCards = [
 
 export const pricingFaqs = [
   {
-    question: "What is included in the DeepEdge Free plan?",
+    question: "What can I do on Free?",
     answer:
       "The Free plan costs $0 per month and includes 1 workspace user, 2 projects, and 1 GB of dataset storage. It supports image and video data, labeling, standard model training, batch evaluation, and 1 active cloud endpoint.",
   },
   {
-    question: "Which plans include Device Farm?",
+    question: "Which plans include Device Farm testing?",
     answer:
       "Pro includes limited access to Device Farm for evaluating models on physical edge devices. Enterprise includes full access, including parallel evaluation across multiple devices, device reservations, and private device farms.",
   },
   {
-    question: "Can I share assets through DeepEdge Market?",
+    question: "Can my team share assets through Market?",
     answer:
       "Every plan can browse and download public Market assets. Pro and Enterprise include a private Market for publishing, versioning, and sharing assets within your organization.",
   },
   {
-    question: "Can I upgrade my subscription?",
+    question: "Can I move to another plan?",
     answer:
       "DeepEdge offers Free, Starter, Pro, and Enterprise plans. Contact the DeepEdge team to discuss moving to another plan and the terms that apply to the change.",
   },
   {
-    question: "What happens when I exceed my GPU allocation?",
+    question: "What if I need more GPU hours?",
     answer:
       "Contact the DeepEdge team to discuss options if you need compute beyond your plan’s GPU allocation.",
   },
   {
-    question: "Are GPU hours included in my subscription?",
+    question: "Are GPU hours included in the plan?",
     answer:
       "Yes. GPU hours are included with each plan, and the allocation for each plan is shown on its plan card.",
   },
   {
-    question: "How can I import my data?",
+    question: "How do I bring my data into DeepEdge?",
     answer:
       "Every plan supports local uploads, Amazon S3 imports, and imports from other DeepEdge projects. All plans support image and video workflows. Pro and Enterprise add audio, LiDAR, time-series, and multimodal workflows.",
   },
   {
-    question: "Does DeepEdge support private cloud deployments?",
+    question: "Can I deploy in a private cloud?",
     answer:
       "Private cloud and on-prem deployment is listed with the Enterprise plan. On-Premise / Private Deployment is also available as an enterprise service add-on. Contact sales to discuss the deployment option for your organization.",
   },
   {
-    question: "Can I deploy models on edge devices?",
+    question: "Can I deploy on the device I plan to ship?",
     answer:
       "Every plan includes cloud deployment. Pro and Enterprise include edge deployment and rollback. Enterprise also includes embedded, private cloud, and on-premises deployment.",
   },
   {
-    question: "Can I purchase additional labeling capacity?",
+    question: "Can I add more labeling capacity?",
     answer:
       "Managed Labeling is available as a commercial add-on. Contact sales to discuss additional labeling capacity.",
   },
   {
-    question: "Do unused GPU hours roll over?",
+    question: "Do unused GPU hours carry over?",
     answer:
       "Rollover terms for unused GPU hours are confirmed by the DeepEdge team. Contact sales for the terms that apply to your plan.",
   },
   {
-    question: "Can I request a custom Enterprise configuration?",
+    question: "Can Enterprise be configured for our deployment?",
     answer: "Yes. Contact sales to request a custom Enterprise configuration.",
   },
 ];

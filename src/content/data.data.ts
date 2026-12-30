@@ -12,8 +12,8 @@ export const data: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="de-hero-content">
                 <span class="de-module">DATA</span>
-                <h1>Manage and version image datasets for <span class="de-accent de-accent-inline">training pipelines</span></h1>
-                <p class="de-hero-copy">DeepEdge Data lets computer vision teams import image and video datasets, save versions as contents change, and inspect samples before labeling or training. A selected version can then move to Label, Train, or Evaluate.</p>
+                <h1>Every training run should point to a dataset <span class="de-accent de-accent-inline">you can reopen</span></h1>
+                <p class="de-hero-copy">DeepEdge Data lets computer vision teams import image and video datasets, save versions as contents change, and inspect samples before labeling or training. The selected version then moves to Label, Train, or Evaluate.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-button de-button-primary">Book a technical demo</a>
                 </div>
@@ -40,8 +40,8 @@ export const data: MigratedPageData = {
 <div class="de-platform-wrap">
     <div class="de-inner">
         <div class="de-center">
-            <h2 class="de-title">Keep dataset versions organized within each project</h2>
-        <p class="de-subtitle">Create datasets within a project, browse samples by version, and inspect metadata and annotations. Select the saved version that labeling or training should use.</p>
+            <h2 class="de-title">Keep versions organized inside each project</h2>
+        <p class="de-subtitle">Browse samples by version. Inspect metadata and annotations. Choose the snapshot that labeling or training should use.</p>
     </div>
         <div class="de-platform-layout">
             <div class="de-platform-tabs de-platform-tabs-compact" role="tablist" aria-label="Dataset platform features">
@@ -70,7 +70,7 @@ export const data: MigratedPageData = {
     `<section class="de-section de-alt de-cap-section" id="core-capabilities">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">How Data prepares datasets for labeling and training</h2>
+        <h2 class="de-title">How Data prepares the next stage</h2>
         <p class="de-subtitle">Labeling, training, and evaluation jobs can refer to a specific dataset version.</p>
     </div>
     <div class="de-cap-grid">
@@ -110,8 +110,8 @@ export const data: MigratedPageData = {
     `<section class="de-section de-light de-cap-section" id="data-import">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Import paths</h2>
-        <p class="de-subtitle">Import data from files on your computer, from Amazon S3, or from a dataset version already stored in DeepEdge.</p>
+        <h2 class="de-title">Import from where the data already lives</h2>
+        <p class="de-subtitle">Upload from a computer, import from Amazon S3 with a public bucket URL or a presigned URL, or reuse a dataset version from another DeepEdge project.</p>
     </div>
     <div class="de-import-paths">
         <article class="de-cap-card de-import-path">
@@ -287,8 +287,8 @@ export const data: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Discuss dataset import and versioning with DeepEdge</h2>
-            <p>Share your media types, annotation formats, and how dataset versions should move into Label and Train.</p>
+            <h2>Share the media types, annotation formats, and version handoff you need</h2>
+            <p>Share the media types, annotation formats, and version handoff you need.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-button de-button-white">Book a technical demo</a>
                 <a href="/#platform" class="de-button de-final-outline">Explore the DeepEdge platform</a>

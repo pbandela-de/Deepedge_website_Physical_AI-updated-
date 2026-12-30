@@ -3,9 +3,9 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-1",
   kicker: "Agriculture · Computer vision · Edge deployment",
-  title: "Precision weed detection for agriculture on NVIDIA Jetson",
+  title: "Precision weed detection on NVIDIA Jetson",
   intro:
-    "DeepEdge trained custom models to distinguish carrot crops from weeds in tractor-camera images and deployed them on NVIDIA Jetson for robotic spraying and weeding.",
+    "Non-selective spraying raised cost and environmental impact. Manual weed identification did not scale. DeepEdge trained custom CNNs to distinguish carrot crops from weeds in tractor-camera RGB images, optimized them for NVIDIA Jetson, and integrated detections with robotic sprayers and weeders.",
   image: "/images/case-studies/case-weed-detection.jpg",
   imageAlt: "Crop rows in a field with green crop detections and magenta weed detections",
   challenges: [
@@ -74,7 +74,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project covered field data, annotation, training, model optimization, and deployment on NVIDIA Jetson.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need a similar crop and weed detection system?",
+  ctaTitle: "Describe the crop, weeds, camera setup, and equipment",
   ctaCopy:
-    "Describe the crop, weeds, camera setup, and agricultural equipment involved in your project.",
+    "Describe the crop, weeds, camera setup, and equipment.",
 });

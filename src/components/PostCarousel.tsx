@@ -33,10 +33,10 @@ export default function PostCarousel({ posts }: { posts: PostCarouselCard[] }) {
       <div className="de-post-carousel-container">
         <div className="de-post-carousel-header">
           <div className="de-post-carousel-heading">
-            <div className="de-post-carousel-eyebrow">Stay Updated</div>
-            <h2 className="de-post-carousel-title">Physical AI engineering notes</h2>
+            <div className="de-post-carousel-eyebrow">Engineering notes</div>
+            <h2 className="de-post-carousel-title">Physical AI, written by the people who ship it</h2>
             <p className="de-post-carousel-description">
-              Articles from DeepEdge engineers on on-device inference, computer vision, data labeling, audio, and time-series forecasting.
+              Articles on on-device inference, computer vision, data labeling, audio, and time-series forecasting.
             </p>
           </div>
           <div className="de-carousel-arrows">

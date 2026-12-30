@@ -8,9 +8,9 @@ export const servicesEngineering: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="de-svc-hero-copy">
                 <span class="de-module">SERVICES</span>
-                <h1>Custom AI engineering for teams deploying at the edge</h1>
-                <p class="de-hero-copy de-svc-lead">Work with a DeepEdge engineering team of machine learning engineers, annotators, and embedded engineers when you need delivery support without building a full internal edge AI team.</p>
-                <p class="de-hero-copy">The team works on the DeepEdge platform from data preparation through deployment and device testing, under one technical contact. You keep ownership of the models, datasets, and custom code.</p>
+                <h1>An engineering team for the model your product has to ship</h1>
+                <p class="de-hero-copy de-svc-lead">When you need delivery support without building a full internal edge AI team, DeepEdge brings machine learning engineers, annotators, and embedded engineers. The work runs on the DeepEdge platform, from data preparation through deployment and device testing, under one technical contact.</p>
+                <p class="de-hero-copy">You keep ownership of the models, datasets, and custom code.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Discuss engineering scope</a>
                 </div>
@@ -24,23 +24,23 @@ export const servicesEngineering: MigratedPageData = {
         <div class="de-cap-grid de-svc-facts">
             <article class="de-cap-card">
                 <div class="de-cap-icon"><i class="fas fa-seedling" aria-hidden="true"></i></div>
-                <h3>Seed &amp; Start POD</h3>
-                <p>Focuses on one model development path at a time, using standard evaluation hardware.</p>
+                <h3>Seed and Start POD</h3>
+                <p>One model development path at a time, on standard evaluation hardware.</p>
             </article>
             <article class="de-cap-card">
                 <div class="de-cap-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
                 <h3>Scale-Up POD</h3>
-                <p>Works on several model development paths in parallel and targets the hardware used in your production system.</p>
+                <p>Several paths in parallel, aimed at the hardware in your production system.</p>
             </article>
             <article class="de-cap-card">
                 <div class="de-cap-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
                 <h3>Two to Three Months</h3>
-                <p>Each engagement follows an agreed delivery timeline for the defined model development work.</p>
+                <p>Each engagement follows an agreed timeline for the defined work.</p>
             </article>
             <article class="de-cap-card">
                 <div class="de-cap-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
                 <h3>Full Ownership</h3>
-                <p>You keep the models, datasets, and custom code, rather than receiving a licensed system you cannot control.</p>
+                <p>You receive models, datasets, and custom code you can control.</p>
             </article>
         </div>
     </div>
@@ -48,7 +48,7 @@ export const servicesEngineering: MigratedPageData = {
 </section>`,
     `<section class="de-section de-alt de-cap-section">
 <div class="de-inner">
-    <h2 class="de-title">What We Do</h2>
+    <h2 class="de-title">What the team does</h2>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-cogs" aria-hidden="true"></i></div>
@@ -154,8 +154,8 @@ export const servicesEngineering: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Start with the blocking constraint</h2>
-            <p>Describe the constraint preventing production deployment, and DeepEdge will assess whether a custom engineering engagement is appropriate.</p>
+            <h2>Describe the constraint that is preventing production deployment</h2>
+            <p>Describe the constraint that is preventing production deployment.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-btn de-btn-primary">Discuss engineering scope</a>
             </div>
@@ -176,9 +176,9 @@ export const servicesAnnotation: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="de-svc-hero-copy">
                 <span class="de-module">SERVICES</span>
-                <h1>Managed data annotation for Physical AI training datasets</h1>
+                <h1>Training-ready labels, reviewed before they reach the model</h1>
                 <p class="de-hero-kicker">DeepEdge annotators label your data and deliver dataset versions ready for training.</p>
-                <p class="de-hero-copy">Managed annotation turns images, video, audio, LiDAR, and multimodal data into labeled datasets. Annotators follow your class definitions, guidelines, and quality requirements, and labels receive human review before delivery for training and evaluation.</p>
+                <p class="de-hero-copy">Annotators follow your class definitions, guidelines, and quality requirements. Labels receive human review before delivery.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Discuss annotation scope</a>
                 </div>
@@ -334,7 +334,7 @@ export const servicesAnnotation: MigratedPageData = {
                 <span>What is the difference between DeepEdge Label and managed annotation services?</span>
                 <span class="de-faq-arrow" aria-hidden="true">⌄</span>
             </button>
-            <div class="de-faq-answer">DeepEdge Label is the annotation workspace for teams that label data themselves, with model assistance and quality review. Managed annotation is a service in which DeepEdge annotators label the data and deliver training-ready datasets.</div>
+            <div class="de-faq-answer">Label is the workspace for teams that annotate themselves. Managed annotation is the service in which DeepEdge annotators do the labeling and deliver the datasets.</div>
         </div>
         <div class="de-faq">
             <button class="de-faq-button" type="button" aria-expanded="false">
@@ -371,8 +371,8 @@ export const servicesAnnotation: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Start with taxonomy and a sample batch</h2>
-            <p>Send your class definitions and a sample of the data. DeepEdge will review the complexity and define the annotation workflow for delivery into training.</p>
+            <h2>Send the class definitions and a sample batch</h2>
+            <p>Send the class definitions and a sample batch. DeepEdge will review complexity and define the workflow.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-btn de-btn-primary">Discuss annotation scope</a>
             </div>

@@ -5,7 +5,7 @@ export const data = buildCaseStudyDetail({
   kicker: "Agriculture · Plant density · Edge and cloud deployment",
   title: "Corn plant counting for yield forecasting",
   intro:
-    "DeepEdge automated corn plant counting from agricultural images to support yield forecasting, with deployment across edge and cloud systems.",
+    "Manual counting was slow and hard to standardize across geographies and growth stages. DeepEdge automated corn plant counting from agricultural images, with dataset quality checks, model training, and deployment across edge and cloud systems.",
   image: "/images/case-studies/case-corn-counting.jpg",
   imageAlt: "Young corn plants in soil with red corn detection boxes",
   challenges: [
@@ -88,7 +88,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project covered data preparation, labeling, training, validation, and deployment on edge and cloud systems.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need similar plant counting for yield forecasting?",
+  ctaTitle: "Describe the crop, imagery, counting requirements, and deployment environment",
   ctaCopy:
-    "Describe the crop, imagery, counting requirements, and deployment environment for your forecasting project.",
+    "Describe the crop, imagery, counting requirements, and deployment environment.",
 });

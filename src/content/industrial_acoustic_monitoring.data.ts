@@ -3,12 +3,12 @@ import { solutionPageData } from "./solutionShowcase";
 export const data = solutionPageData({
   slug: "industrial-acoustic-monitoring",
   pill: "INDUSTRIAL AUDIO",
-  titleHtml: "Machine-sound monitoring for<br>industrial maintenance teams",
-  introTitle: "Hear fault cues in machinery before visual failure",
+  titleHtml: "Hear the fault before the machine shows it",
+  introTitle: "Hear the fault before the machine shows it",
   introCopy:
-    "DeepEdge helps maintenance teams detect changes in machinery sound that may indicate a fault before visible damage or downtime. Audio models are evaluated against known failures and plant noise before deployment near the equipment.",
+    "Detect changes in machinery sound that may indicate a fault before visible damage or downtime. Evaluate audio models against known failures and plant noise before deployment near the equipment.",
   capabilitiesSubtitle:
-    "Acoustic monitoring can add information that visual inspection misses, using labeled recordings of normal operation and equipment faults.",
+    "Predictive maintenance audio, equipment health, and process cues, evaluated against plant noise.",
   hero: {
     kind: "image",
     src: "/images/shared/316.jpg",
@@ -17,19 +17,19 @@ export const data = solutionPageData({
   capabilities: [
     {
       title: "Predictive maintenance audio",
-      copy: "Label changes in sound that occur before equipment failure, and train anomaly-detection or classification models on those recordings. Evaluate them against known failure modes before using the results in maintenance planning.",
+      copy: "Label sound changes that precede failure and evaluate against known failure modes.",
       image: "/images/solutions/industrial-acoustic-monitoring/maintenance.jpg",
       alt: "Audio-based predictive maintenance",
     },
     {
-      title: "Equipment health monitoring",
-      copy: "Compare machinery sound with a baseline recorded during normal operation. Keep baselines for each equipment type, train models to flag changes, and evaluate them against background noise in the plant.",
+      title: "Equipment health",
+      copy: "Compare live sound with a baseline for each equipment type, against plant noise.",
       image: "/images/solutions/industrial-acoustic-monitoring/equipment.jpg",
       alt: "Industrial equipment monitoring",
     },
     {
-      title: "Process audio cues",
-      copy: "Use sound patterns as additional information about process quality and production-line condition. Combine audio with visual data when useful, and evaluate the model before deployment.",
+      title: "Process cues",
+      copy: "Use sound as added information about process quality, alone or with vision.",
       image: "/images/solutions/industrial-acoustic-monitoring/process.jpg",
       alt: "Process optimization with audio AI",
     },

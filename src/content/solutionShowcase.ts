@@ -1,6 +1,4 @@
 import type { MigratedPageData } from "@/components/WidgetPage";
-import { SOLUTION_CASE_STUDIES_HTML } from "./solutionCaseStudies";
-
 export type SolutionCapability = {
   title: string;
   copy: string;
@@ -24,6 +22,14 @@ const SOLUTION_PILL_ICON: Record<string, string> = {
   "enterprise-ai-agents": "fas fa-robot",
 };
 
+export type SolutionRelatedStudy = {
+  href: string;
+  title: string;
+  copy: string;
+  image: string;
+  alt: string;
+};
+
 export type SolutionPageContent = {
   slug: string;
   pill: string;
@@ -33,7 +39,27 @@ export type SolutionPageContent = {
   capabilitiesSubtitle: string;
   capabilities: SolutionCapability[];
   hero: SolutionHeroMedia;
+  relatedStudy?: SolutionRelatedStudy;
 };
+
+function relatedStudyHtml(study: SolutionRelatedStudy | undefined): string {
+  if (!study) {
+    return `<p class="cs-intro">Browse published DeepEdge case studies from the field problem to a model in production.</p>
+    <p><a href="/case-studies/" class="de-btn de-btn-primary">Browse case studies</a></p>`;
+  }
+  return `<div class="cs-cases">
+      <div class="cs-panels">
+        <div class="cs-panel active">
+          <div class="cs-panel-media"><img src="${study.image}" alt="${study.alt}"></div>
+          <div class="cs-panel-copy">
+            <h3>${study.title}</h3>
+            <p>${study.copy}</p>
+            <a href="${study.href}" class="de-btn de-btn-primary">Read the case study</a>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
 
 function heroMediaHtml(hero: SolutionHeroMedia): string {
   if (hero.kind === "video") {
@@ -109,9 +135,13 @@ export function solutionPageData(page: SolutionPageContent): MigratedPageData {
     <div class="c2-section-head">
       <p class="c2-label">CASE STUDY</p>
       <h2 class="de-title">Related DeepEdge case studies</h2>
-      <p class="cs-intro">These DeepEdge projects cover agriculture, robotics, embedded devices, and aviation, from the field problem through model deployment.</p>
+      <p class="cs-intro">${
+        page.relatedStudy
+          ? "Closest published proof for this solution."
+          : "These projects show how DeepEdge work moves from the field to a model in production."
+      }</p>
     </div>
-    ${SOLUTION_CASE_STUDIES_HTML}
+    ${relatedStudyHtml(page.relatedStudy)}
   </div>
 </section>`,
     ],

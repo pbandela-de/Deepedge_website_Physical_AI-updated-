@@ -8,10 +8,10 @@ export const data: MigratedPageData = {
         <div class="de-data-hero-grid">
             <div class="cshub-hero-copy">
                 <span class="de-module">CASE STUDIES</span>
-                <h1>Physical AI case studies from field problem to deployment</h1>
-                <p class="de-hero-copy">Explore DeepEdge projects in agriculture, robotics, embedded devices, and aviation, from the problem in the field to a model running in production.</p>
+                <h1>From a field problem to a model in production</h1>
+                <p class="de-hero-copy">These projects show how DeepEdge work moves from the constraint in the field to a model running on the hardware or pipeline the product uses.</p>
                 <div class="de-hero-buttons">
-                    <a href="#case-studies-index" class="de-btn de-btn-primary">Browse Physical AI studies</a>
+                    <a href="#case-studies-index" class="de-btn de-btn-primary">Browse the studies</a>
                 </div>
             </div>
             <div class="de-window-wrap">
@@ -39,8 +39,8 @@ export const data: MigratedPageData = {
             </a>
             <div class="cshub-copy">
                 <p class="cshub-domain">Agriculture</p>
-                <h3><a href="/case-studies/precision-weed-detection-agriculture/">Precision weed detection in agriculture</a></h3>
-                <p>Custom CNNs distinguish carrot crops from weeds in RGB images from tractor-mounted cameras. The models were optimized for NVIDIA Jetson and integrated with robotic sprayers and weeders.</p>
+                <h3><a href="/case-studies/precision-weed-detection-agriculture/">Precision weed detection on NVIDIA Jetson</a></h3>
+                <p>DeepEdge trained custom CNNs to distinguish carrot crops from weeds in tractor-camera RGB images, optimized them for NVIDIA Jetson, and integrated detections with robotic sprayers and weeders.</p>
                 <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -51,7 +51,7 @@ export const data: MigratedPageData = {
             <div class="cshub-copy">
                 <p class="cshub-domain">Agriculture</p>
                 <h3><a href="/case-studies/corn-plant-counting-yield-forecasting/">Corn plant counting for yield forecasting</a></h3>
-                <p>Automated corn plant counting uses dataset quality checks, model training, and deployment across edge and cloud systems to support yield forecasts.</p>
+                <p>DeepEdge automated corn plant counting from agricultural images, with dataset quality checks, model training, and deployment across edge and cloud systems.</p>
                 <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -62,7 +62,7 @@ export const data: MigratedPageData = {
             <div class="cshub-copy">
                 <p class="cshub-domain">Agriculture</p>
                 <h3><a href="/case-studies/citrus-disease-detection/">Citrus disease detection from multi-source imagery</a></h3>
-                <p>Images from several sources support detection of citrus disease and pest symptoms, with edge deployment and synchronization for farms with limited connectivity.</p>
+                <p>DeepEdge built inspection models for citrus disease and pest symptoms from handheld, SSD, CCTV, ATV, and drone imagery, with agronomist review in labeling and edge deployment plus synchronization for offline conditions.</p>
                 <a href="/case-studies/citrus-disease-detection/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -73,7 +73,7 @@ export const data: MigratedPageData = {
             <div class="cshub-copy">
                 <p class="cshub-domain">Robotics</p>
                 <h3><a href="/case-studies/eyelash-extension-robotics/">Computer vision for eyelash extension robotics</a></h3>
-                <p>Multiple vision models and stereo cameras provide perception, while reinforcement learning controls the position of the robotic prongs.</p>
+                <p>DeepEdge built a chained vision pipeline with stereo cameras and an Actor-Critic policy-gradient controller, with rewards based on isolation thresholds and collision avoidance.</p>
                 <a href="/case-studies/eyelash-extension-robotics/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -83,8 +83,8 @@ export const data: MigratedPageData = {
             </a>
             <div class="cshub-copy">
                 <p class="cshub-domain">Embedded AI</p>
-                <h3><a href="/case-studies/smart-baby-monitoring/">Smart baby monitoring on embedded hardware</a></h3>
-                <p>Vision and audio models were optimized with quantization and sparsification to run on Ambarella CV28 embedded hardware.</p>
+                <h3><a href="/case-studies/smart-baby-monitoring/">Smart baby monitoring on Ambarella CV28</a></h3>
+                <p>DeepEdge prepared vision and audio datasets, trained YOLOv5s detection, MobileNetV3 sound classification, and wake-word detection, then used quantization, sparsification, and a C/C++ pipeline for CV28.</p>
                 <a href="/case-studies/smart-baby-monitoring/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -94,8 +94,8 @@ export const data: MigratedPageData = {
             </a>
             <div class="cshub-copy">
                 <p class="cshub-domain">Aviation</p>
-                <h3><a href="/case-studies/uav-perception-ai/">UAV perception for autonomous aviation</a></h3>
-                <p>Runway localization, airborne object detection, visual mapping, tracking, and re-identification support navigation when GPS is unreliable.</p>
+                <h3><a href="/case-studies/uav-perception-ai/">UAV perception when GPS is unreliable</a></h3>
+                <p>DeepEdge developed runway localization, airborne object detection, satellite-to-scene mapping, tracking, re-identification, and a web application for path review.</p>
                 <a href="/case-studies/uav-perception-ai/" class="de-btn de-btn-primary">Read the case study</a>
             </div>
         </article>
@@ -106,7 +106,7 @@ export const data: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Need a similar path?</h2>
+            <h2>Describe the field problem and the hardware or pipeline</h2>
             <p>Describe the problem you need to solve, and DeepEdge can discuss an engineering approach based on projects like these.</p>
             <div class="de-final-buttons">
                 <a href="#contact-form" class="de-btn de-btn-primary">Discuss engineering scope</a>

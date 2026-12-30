@@ -3,9 +3,9 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-7",
   kicker: "Aviation · Perception · Tracking &amp; re-identification",
-  title: "UAV perception and tracking for autonomous aviation",
+  title: "UAV perception when GPS is unreliable",
   intro:
-    "DeepEdge developed runway localization, object detection, visual mapping, tracking, and re-identification to support UAV navigation when GPS is unreliable.",
+    "The aircraft needed onboard perception for runway localization, airborne and ground hazards, and camera-and-map geo-location. DeepEdge developed runway localization, airborne object detection, satellite-to-scene mapping, tracking, re-identification, and a web application for path review.",
   image: "/images/case-studies/case-uav-perception.png",
   imageAlt: "Aerial runway view with runway and airplane detection boxes",
   challengeLead:
@@ -94,7 +94,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project covered annotation, training, evaluation, object tracking, and deployment of aviation perception models.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need similar perception for autonomous aviation?",
+  ctaTitle: "Describe the aircraft, camera inputs, perception tasks, and navigation constraints",
   ctaCopy:
-    "Describe the aircraft, camera inputs, perception tasks, and navigation constraints for your project.",
+    "Describe the aircraft, camera inputs, perception tasks, and navigation constraints.",
 });

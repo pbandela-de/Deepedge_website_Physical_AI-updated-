@@ -74,6 +74,14 @@
   text-align: center;
 }
 
+.de-home-hero .de-agent-hero-title {
+  max-width: 18ch;
+}
+
+.de-home-hero .de-agent-hero-lead {
+  max-width: 62ch;
+}
+
 .de-agent-hero-title {
   margin: 0 auto;
   max-width: 28ch;
@@ -96,7 +104,8 @@
 }
 
 .de-agent-card {
-  margin: 36px auto 0;
+  margin: 28px auto 0;
+  scroll-margin-top: calc(var(--de-header-height, 80px) + 16px);
   width: min(720px, 100%);
   padding: 18px 18px 14px;
   border-radius: 16px;
@@ -144,23 +153,21 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  min-height: 40px;
+  padding: 8px 14px;
   border: 0;
   border-radius: 12px;
   background: var(--de-blue, #316ff7);
   color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
   transition:
     background 0.2s ease,
     transform 0.2s ease,
     box-shadow 0.2s ease;
   box-shadow: 0 8px 20px rgba(49, 111, 247, 0.28);
-}
-
-.de-agent-submit svg {
-  width: 18px;
-  height: 18px;
 }
 
 .de-agent-submit:hover {
@@ -174,7 +181,7 @@
 }
 
 .de-agent-templates-label {
-  margin: 28px 0 14px;
+  margin: 22px 0 12px;
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.02em;

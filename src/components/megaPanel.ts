@@ -34,9 +34,9 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       icon: "fa-solid fa-helmet-safety",
       title: "Construction",
       useCases: [
-        "Safety Monitoring",
-        "Progress Tracking",
-        "Quality Control",
+        "Safety monitoring",
+        "Progress tracking",
+        "Quality control",
       ],
     },
     {
@@ -54,7 +54,7 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       id: "smart-cities",
       href: "/smart-cities/",
       icon: "fa-solid fa-city",
-      title: "Smart Cities",
+      title: "Smart cities",
       useCases: [
         "Intelligent Traffic Management",
         "Public Safety Monitoring",
@@ -65,7 +65,7 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       id: "security",
       href: "/security-surveillance/",
       icon: "fa-solid fa-shield-halved",
-      title: "Security &amp; Surveillance",
+      title: "Security and surveillance",
       useCases: [
         "Intrusion &amp; Threat Detection",
         "Secure Access Control",
@@ -76,7 +76,7 @@ const PREBUILT_BY_MODALITY: Record<ModalityId, IndustryDef[]> = {
       id: "media",
       href: "/media-entertainment/",
       icon: "fa-solid fa-film",
-      title: "Media &amp; Entertainment",
+      title: "Media and entertainment",
       useCases: [
         "Automated Content Moderation",
         "Live Sports &amp; Event Analysis",
@@ -144,7 +144,7 @@ const MODALITY_META: {
   { id: "vision", icon: "fa-regular fa-eye", title: "Vision" },
   { id: "audio", icon: "fa-solid fa-microphone-lines", title: "Audio" },
   { id: "time", icon: "fa-solid fa-clock", title: "Time series" },
-  { id: "agentic", icon: "fa-solid fa-robot", title: "Agentic" },
+  { id: "agentic", icon: "fa-solid fa-robot", title: "Agentic workflows" },
 ];
 
 const DEFAULT_MODALITY: ModalityId = "vision";
@@ -193,14 +193,14 @@ function customDevCards() {
     industryCard({
       href: "/services/data-annotation/",
       icon: "fa-solid fa-tags",
-      title: "Data Annotation &amp; Labeling",
+      title: "Data annotation and labeling",
       description:
         "Human-reviewed annotation delivered as dataset versions ready for training.",
     }) +
     industryCard({
       href: "/hardware/",
       icon: "fa-solid fa-microchip",
-      title: "Hardware",
+      title: "Hardware evaluation",
       description:
         "Measure model performance on target hardware before choosing deployment devices.",
     }) +
@@ -248,18 +248,18 @@ function prebuiltColumns() {
   return (
     `<div class="deepedge-mm-columns deepedge-mm-columns--prebuilt">` +
     `<div class="deepedge-mm-column deepedge-mm-column--industries">` +
-    `<h4 class="deepedge-mm-column-title">By Industry</h4>` +
+    `<h4 class="deepedge-mm-column-title">By industry</h4>` +
     industryGroups.join("") +
     `<a href="/#industry-showcase" class="deepedge-mm-showcase-link" data-mm-showcase data-de-target="${DEFAULT_MODALITY}">Explore Industry Showcase</a>` +
     `</div>` +
     `<div class="deepedge-mm-column deepedge-mm-column--modality">` +
-    `<h4 class="deepedge-mm-column-title">Modality</h4>` +
+    `<h4 class="deepedge-mm-column-title">By modality</h4>` +
     `<div class="deepedge-mm-column-list" role="group" aria-label="Modalities">` +
     modalityBtns.join("") +
     `</div>` +
     `</div>` +
     `<div class="deepedge-mm-column deepedge-mm-column--usecases">` +
-    `<h4 class="deepedge-mm-column-title">Use Cases</h4>` +
+    `<h4 class="deepedge-mm-column-title">Use cases</h4>` +
     useCaseGroups.join("") +
     `</div></div>`
   );
@@ -274,7 +274,7 @@ export const megaPanelHtml =
   `<span> Pre-built solutions </span></button>` +
   `<button type="button" class="deepedge-mm-main-tab" data-mm-pane="custom">` +
   `<span class="deepedge-mm-main-tab-icon"><i class="fa-solid fa-wrench"></i></span>` +
-  `<span> Custom AI Development </span></button></div>` +
+  `<span> Engineering </span></button></div>` +
   `<div class="deepedge-mm-mega-right">` +
   `<div class="deepedge-mm-mega-content" data-mm-content="prebuilt">` +
   prebuiltColumns() +

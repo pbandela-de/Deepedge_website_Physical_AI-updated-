@@ -3,9 +3,9 @@ import { buildCaseStudyDetail } from "@/content/buildCaseStudyDetail";
 export const data = buildCaseStudyDetail({
   backHref: "/case-studies/#cs-tab-6",
   kicker: "Smart camera · Vision + audio · Ambarella CV28",
-  title: "Smart baby monitoring on embedded hardware",
+  title: "Smart baby monitoring on Ambarella CV28",
   intro:
-    "DeepEdge developed vision and audio models for smart baby monitoring and optimized them for real-time inference on Ambarella CV28 embedded hardware.",
+    "Baby detection and sound classification had to run in real time on a resource-constrained device, and the design had to stay portable across related variants. DeepEdge prepared vision and audio datasets, trained YOLOv5s detection, MobileNetV3 sound classification for cry, laugh, cough, talking, babbling, and silence, and wake-word detection, then used quantization, sparsification, and a C/C++ pipeline for CV28.",
   image: "/images/case-studies/case-baby-monitoring.png",
   imageAlt: "Sleeping baby in a crib with a blue baby detection box",
   challenges: [
@@ -94,7 +94,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project covered dataset preparation, training, optimization, and deployment on Ambarella CV28.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need similar vision and audio models on embedded hardware?",
+  ctaTitle: "Describe the vision and audio tasks, target hardware, and performance requirements",
   ctaCopy:
-    "Describe the vision and audio tasks, target hardware, and performance requirements for your embedded device.",
+    "Describe the vision and audio tasks, target hardware, and performance requirements.",
 });

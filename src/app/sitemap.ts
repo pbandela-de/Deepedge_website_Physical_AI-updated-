@@ -10,7 +10,7 @@ const PAGE_SLUGS = [
   "industrial-acoustic-monitoring", "predictive-analytics",
   "enterprise-ai-agents", "train", "terms", "deploy", "label",
   "evaluate", "data", "cookie-policy",
-  "device-farm", "market", "agent", "case-studies",
+  "device-farm", "market", "case-studies",
   "case-studies/precision-weed-detection-agriculture",
   "case-studies/corn-plant-counting-yield-forecasting",
   "case-studies/citrus-disease-detection",

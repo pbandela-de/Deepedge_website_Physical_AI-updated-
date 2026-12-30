@@ -39,9 +39,9 @@ export default function PartnersStrip() {
     >
       <div className="de-partners-inner">
         <div className="de-partners-copy">
-          <p className="de-partners-eyebrow">AI Silicon &amp; Hardware</p>
+          <p className="de-partners-eyebrow">Hardware</p>
           <h2 id="trusted-partners-heading" className="de-partners-title">
-            Evaluate models on the hardware you will ship
+            Evaluate the model on the hardware you will ship
           </h2>
           <p className="de-partners-dek">
             DeepEdge evaluates and deploys models for NVIDIA, Intel, Ambarella, Qualcomm, and SiMa.ai hardware used in robotics, industrial systems, and edge devices.

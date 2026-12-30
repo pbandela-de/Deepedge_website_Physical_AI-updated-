@@ -7,9 +7,9 @@ export const hardwarePage: MigratedPageData = {
     <div class="de-inner">
         <div class="de-data-hero-grid">
             <div class="de-svc-hero-copy">
-                <span class="de-module">EDGE AI HARDWARE</span>
-                <h1>Evaluate edge models on the hardware you ship</h1>
-                <p class="de-hero-copy">DeepEdge evaluates models against target hardware and measures latency, frames per second, memory use, power consumption, and temperature before deployment.</p>
+                <span class="de-module">HARDWARE</span>
+                <h1>Choose hardware after the model has run on it</h1>
+                <p class="de-hero-copy">DeepEdge evaluates models against target hardware and measures latency, frames per second, memory, power, and temperature before deployment. Physical AI often runs next to cameras, sensors, machines, and robots, where those limits decide whether the product works.</p>
                 <div class="de-hero-buttons">
                     <a href="#contact-form" class="de-btn de-btn-primary">Request hardware evaluation</a>
                     <a href="#contact-form" class="de-btn de-btn-white">Request a device benchmark</a>
@@ -28,10 +28,10 @@ export const hardwarePage: MigratedPageData = {
 <div class="de-fail-section">
     <div class="de-inner">
         <div class="de-center">
-            <h2 class="de-title">Why hardware enters the lifecycle early</h2>
-            <p class="de-subtitle">Physical AI models often run next to cameras, sensors, machines, and robots. Those devices limit compute, memory, latency, power, and temperature.</p>
+            <h2 class="de-title">Hardware enters the lifecycle early</h2>
+            <p class="de-subtitle">Physical AI often runs next to cameras, sensors, machines, and robots, where latency, memory, power, and temperature decide whether the product works.</p>
         </div>
-        <p class="de-subtitle de-svc-intro">DeepEdge includes hardware constraints during training, evaluation, Device Farm testing, and deployment, rather than only during final packaging.</p>
+        <p class="de-subtitle de-svc-intro">Data, model development, evaluation, hardware, optimization, and deployment stay connected. Compression, quantization, and hardware-specific inference paths follow from those measurements.</p>
     </div>
 </div>
 </section>`,
@@ -87,33 +87,27 @@ export const hardwarePage: MigratedPageData = {
     `<section class="de-section de-alt de-cap-section">
 <div class="de-inner">
     <div class="de-center">
-        <h2 class="de-title">Edge deployment examples from case studies</h2>
+        <h2 class="de-title">Proof from published work</h2>
         <p class="de-subtitle">Published case studies show how models were adapted for edge hardware.</p>
     </div>
     <p class="de-subtitle de-svc-intro">These examples cover agricultural robotics, smart cameras, and systems that combine edge and cloud processing.</p>
     <div class="de-cap-grid">
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-tractor" aria-hidden="true"></i></div>
-            <h3>Autonomous Vision on NVIDIA Jetson</h3>
-            <p>In an agricultural robotics project, cameras mounted on a tractor captured RGB images under varied field conditions.</p>
-            <p>DeepEdge developed custom CNNs to distinguish crops from weeds, then used quantization and TensorRT optimization to deploy them on NVIDIA Jetson.</p>
-            <p>The work covered data collection, annotation, training, optimization, deployment, and integration with robotic sprayer and weeder systems.</p>
+            <h3>NVIDIA Jetson</h3>
+            <p>Custom CNNs distinguished crops from weeds in tractor-camera images, then were quantized and optimized with TensorRT for robotic sprayers and weeders.</p>
             <a href="/case-studies/precision-weed-detection-agriculture/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-camera" aria-hidden="true"></i></div>
-            <h3>Edge Vision and Audio on Ambarella CV28</h3>
-            <p>A smart-camera project required vision and audio models to run on the low-power Ambarella CV28.</p>
-            <p>The system combined YOLOv5s detection, MobileNetV3 sound classification, wake-word detection, quantization, sparsification, and a C/C++ inference pipeline.</p>
-            <p>The smart-camera study reports sustained operation at 28 FPS on Ambarella CV28.</p>
+            <h3>Ambarella CV28</h3>
+            <p>A smart-camera project ran YOLOv5s detection, MobileNetV3 sound classification, and wake-word detection after quantization and sparsification. The study reports sustained operation at 28 FPS.</p>
             <a href="/case-studies/smart-baby-monitoring/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
         <article class="de-cap-card">
             <div class="de-cap-icon"><i class="fas fa-seedling" aria-hidden="true"></i></div>
-            <h3>Edge + Cloud AI for Agricultural Monitoring</h3>
-            <p>An agricultural monitoring project combined cloud processing with deployment on edge hardware.</p>
-            <p>The corn plant counting work used custom CNNs, image preprocessing, TensorRT, iterative dataset quality checks, and deployment across edge and cloud environments.</p>
-            <p>The same development stages can target cloud or edge hardware, depending on the workload and deployment requirements.</p>
+            <h3>Edge and cloud</h3>
+            <p>Corn plant counting used custom CNNs, preprocessing, TensorRT, dataset quality checks, and deployment across edge and cloud environments.</p>
             <a href="/case-studies/corn-plant-counting-yield-forecasting/" class="de-btn de-btn-primary">Read the case study</a>
         </article>
     </div>
@@ -123,7 +117,7 @@ export const hardwarePage: MigratedPageData = {
 <div class="de-inner">
     <div class="de-center">
         <h2 class="de-title">Comparable hardware benchmarks</h2>
-        <p class="de-subtitle">Same model, same workload, target runtime, real devices.</p>
+        <p class="de-subtitle">Compare hardware with the same model, the same workload, the intended runtime, and real devices. Peak datasheet numbers are only a starting point.</p>
     </div>
     <p class="de-subtitle de-svc-intro">Peak performance figures on a hardware datasheet are only a starting point. The useful test runs your model and workload on the candidate device.</p>
     <p class="de-subtitle de-svc-intro">Use the same model, workload, and evaluation method when comparing candidate hardware.</p>
@@ -308,11 +302,11 @@ export const hardwarePage: MigratedPageData = {
 <div class="de-final-wrap">
     <div class="de-inner">
         <div class="de-final-cta">
-            <h2>Benchmark before choosing production hardware</h2>
-            <p>Share the model, dataset, application, candidate devices, and limits for latency, throughput, and power.</p>
+            <h2>Tell us the candidate devices and the limits the product has to meet</h2>
+            <p>Tell us the candidate devices and the latency, memory, and power limits the product has to meet.</p>
             <div class="de-final-buttons">
-                <a href="#contact-form" class="de-btn de-btn-primary">Request a Hardware Benchmark</a>
-                <a href="#contact-form" class="de-btn de-btn-white">Talk to an Engineer</a>
+                <a href="#contact-form" class="de-btn de-btn-primary">Request a device benchmark</a>
+                <a href="#contact-form" class="de-btn de-btn-white">Talk to an engineer</a>
             </div>
         </div>
     </div>

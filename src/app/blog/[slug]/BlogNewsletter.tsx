@@ -53,9 +53,9 @@ export default function BlogNewsletter() {
       <div className="de-article-news-icon" aria-hidden="true">
         <i className="fas fa-envelope-open-text" />
       </div>
-      <h2>Physical AI articles</h2>
+      <h2>Notes from the edge</h2>
       <p>
-        Receive DeepEdge articles on edge deployment, computer vision, data labeling, and related engineering topics.
+        Engineering articles on on-device inference, computer vision, labeling, audio, and time-series forecasting.
       </p>
       {status === "ok" ? (
         <p className="de-article-news-ok">You are on the list.</p>

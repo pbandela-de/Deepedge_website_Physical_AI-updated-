@@ -6,9 +6,9 @@ export const data: MigratedPageData = {
     <div class="de-career-hero-inner">
         <div class="de-career-hero-grid">
             <div class="de-career-hero-copy">
-                <h1>Build the future of Physical AI with DeepEdge</h1>
-                <p>Join our team in Pleasanton, California, or work with us as part of our distributed team. Help us turn real-world data into AI systems that run on physical devices.</p>
-                <a href="#open-positions" class="de-hero-cta">View open positions</a>
+                <h1>Build the systems that take a model from data to a device</h1>
+                <p>DeepEdge hires engineers and practitioners to work on Data, Label, Train, Evaluate, Deploy, Device Farm, and customer projects, from Pleasanton, California, and distributed teams.</p>
+                <a href="#open-positions" class="de-hero-cta">See open engineering roles</a>
             </div>
             <div class="de-career-hero-media">
                 <img src="/images/careers/robotics-engineers.webp" alt="Two engineers collaborating to test a robotic arm in a laboratory" width="1200" height="800" fetchpriority="high" />
@@ -25,20 +25,20 @@ export const data: MigratedPageData = {
             <div>
                 <div class="de-career-why-heading">
                     <h2>Why work at DeepEdge?</h2>
-                    <p>Work across the AI lifecycle and see your ideas become systems that people use every day.</p>
+                    <p>Physical AI problems, ownership of outcomes, and research carried through deployment.</p>
                 </div>
                 <div class="de-career-why-grid">
                     <article class="de-career-why-item">
-                        <h3>Solve real-world challenges</h3>
-                        <p>Develop computer vision, audio, and time-series models that work efficiently on physical devices.</p>
+                        <h3>Physical AI problems</h3>
+                        <p>Vision, audio, and time-series models constrained by latency, memory, power, and field data.</p>
                     </article>
                     <article class="de-career-why-item">
-                        <h3>Bring ideas to deployment</h3>
-                        <p>Train and evaluate models, optimize them for their target hardware, and deploy them to customers.</p>
+                        <h3>Research through deployment</h3>
+                        <p>Carry technical ideas through training, evaluation, hardware optimization, and release.</p>
                     </article>
                     <article class="de-career-why-item">
-                        <h3>Collaborate and take ownership</h3>
-                        <p>Work closely with a small team across our platform and customer projects, and take ownership of the results.</p>
+                        <h3>Small, high-ownership team</h3>
+                        <p>Work across platform and custom engineering, with clear responsibility for the technical result.</p>
                     </article>
                 </div>
             </div>
@@ -49,7 +49,7 @@ export const data: MigratedPageData = {
     <div class="de-benefits-inner">
         <div class="de-benefits-heading">
             <h2>Benefits and support</h2>
-            <p>We support your professional growth and well-being. Benefits vary by role and location, and we will discuss the details with you during the hiring process.</p>
+            <p>Benefits depend on role and location. Open roles list location; details are discussed in hiring.</p>
         </div>
         <div class="de-benefits-grid">
             <article class="de-benefit-card">

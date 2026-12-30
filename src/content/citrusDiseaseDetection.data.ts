@@ -5,7 +5,7 @@ export const data = buildCaseStudyDetail({
   kicker: "Agriculture · Visual inspection · Multi-source deployment",
   title: "Citrus disease detection from multi-source imagery",
   intro:
-    "DeepEdge built visual inspection models that detect citrus disease and pest symptoms in images from several sources, with edge deployment for farms that have limited connectivity.",
+    "Manual checks could not keep up with field scale, and remote farms had limited connectivity. DeepEdge built inspection models for citrus disease and pest symptoms from handheld, SSD, CCTV, ATV, and drone imagery, with agronomist review in labeling and edge deployment plus synchronization for offline conditions.",
   image: "/images/case-studies/case-citrus-disease.jpg",
   imageAlt: "Citrus fruit on a tree with green healthy fruit boxes and red disease boxes",
   challenges: [
@@ -92,7 +92,7 @@ export const data = buildCaseStudyDetail({
   lifecycleCopy:
     "The project moved from image collection and annotation through training and edge deployment to dashboards for monitoring crop health.",
   ctaEyebrow: "Physical AI engineering",
-  ctaTitle: "Need a similar crop health inspection system?",
+  ctaTitle: "Describe the crops, image sources, symptoms, and connectivity limits",
   ctaCopy:
-    "Describe the crops, image sources, disease symptoms, and connectivity limits involved in your inspection project.",
+    "Describe the crops, image sources, symptoms, and connectivity limits.",
 });

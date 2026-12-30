@@ -42,7 +42,7 @@ export default function Footer() {
             <img src={LOGO_URL} alt="DeepEdge" height={32} />
           </Link>
           <p className="de-footer-tagline">
-            Physical AI from dataset versions to edge devices.
+            Physical AI, from field data to the device that runs it.
           </p>
         </div>
 

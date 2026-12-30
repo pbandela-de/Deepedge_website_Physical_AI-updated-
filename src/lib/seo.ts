@@ -11,7 +11,7 @@ const PAGE_SEO: Record<string, PageSeo> = {
   'about': {
     title: "Physical AI Platform and Engineering",
     description:
-      "DeepEdge is a Physical AI platform and engineering team in Pleasanton, building and deploying models for cameras, sensors, and edge devices. Talk to us.",
+      "DeepEdge is a Physical AI platform and engineering team in Pleasanton, building and deploying models for cameras, sensors, and edge devices.",
     ogImage: "/images/shared/og-logo.png",
   },
   'careers/apply': {
@@ -21,15 +21,15 @@ const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/images/shared/og-logo.png",
   },
   'blog': {
-    title: "Physical AI Engineering Notes and Guides",
+    title: "Engineering notes on Physical AI and edge deployment",
     description:
-      "Read DeepEdge engineering articles on edge inference, computer vision, data labeling, audio monitoring, and time-series forecasting for Physical AI teams.",
+      "Read how DeepEdge engineers think about on-device inference, computer vision, labeling, audio monitoring, and time-series forecasting.",
     ogImage: "/images/home/photo-1518432031352-d6fc5c10da5a.avif",
   },
   'careers': {
     title: "Careers Building the Physical AI Lifecycle",
     description:
-      "Join DeepEdge engineers working on data, labeling, training, evaluation, deployment, and device testing in Pleasanton and distributed teams. See roles.",
+      "Join DeepEdge engineers working from data preparation to deployment on physical devices, in Pleasanton and with distributed teams.",
     ogImage: "/images/shared/og-logo.png",
   },
   'case-studies/precision-weed-detection-agriculture': {
@@ -72,7 +72,7 @@ const PAGE_SEO: Record<string, PageSeo> = {
     title: "Physical AI Case Studies from Field to Deploy",
     absoluteTitle: "Physical AI Case Studies from Field to Deploy | DeepEdge.ai",
     description:
-      "Browse DeepEdge Physical AI case studies in agriculture, robotics, embedded devices, and aviation, from the field problem to a model running in production.",
+      "Browse DeepEdge case studies from the field problem to a model running on the hardware or pipeline the product uses.",
     ogImage: "/images/case-studies/og-agriculture.avif",
   },
   'construction': {
@@ -88,22 +88,22 @@ const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/images/shared/og-logo.png",
   },
   'data': {
-    title: "Dataset Management for Computer Vision | DeepEdge.ai",
-    absoluteTitle: "Dataset Management for Computer Vision | DeepEdge.ai",
+    title: "Dataset Versioning for Computer Vision | DeepEdge.ai",
+    absoluteTitle: "Dataset Versioning for Computer Vision | DeepEdge.ai",
     description:
-      "Version image and video datasets in DeepEdge Data. Import from local storage or Amazon S3, load VOC, COCO, or YOLO labels, and reuse versions for training.",
+      "Import image and video datasets, save versions, load VOC, COCO, or YOLO labels, and send a chosen version to labeling, training, or evaluation.",
     ogImage: "/images/platform/data/hero.png",
   },
   'deploy': {
     title: "Cloud and Edge Model Deployment Platform",
     description:
-      "Package approved models for cloud, edge, embedded, and on-premises targets with DeepEdge Deploy. Version releases, monitor services, and roll back updates.",
+      "Package approved models for cloud, edge, embedded, and on-premises targets. Version releases, monitor services, and roll back updates.",
     ogImage: "/images/shared/unsplash/photo-1558494949-ef010cbdcc31.jpg",
   },
   'device-farm': {
     title: "Edge Device Farm for Model Benchmarks",
     description:
-      "Benchmark evaluated models on physical edge devices in DeepEdge Device Farm. Compare chipsets by frame rate, latency, power, temperature, and memory use.",
+      "Run evaluated models on physical edge devices. Compare chipsets by frame rate, latency, power, temperature, and memory before you choose hardware.",
     ogImage: "/images/shared/unsplash/photo-1520919971261-fe0be1461d0b.jpg",
   },
   'enterprise-ai-agents': {
@@ -115,7 +115,7 @@ const PAGE_SEO: Record<string, PageSeo> = {
   'evaluate': {
     title: "Evaluate Models Before Cloud or Edge Deploy",
     description:
-      "Score trained models, compare candidates, inspect errors, and measure latency, frames per second, and memory on target hardware with DeepEdge Evaluate.",
+      "Score trained models, compare candidates, inspect errors, and measure latency, frame rate, and memory on target hardware before deployment.",
     ogImage: "/images/shared/unsplash/photo-1496181133206-80ce9b88a853.jpg",
   },
   'industrial-acoustic-monitoring': {
@@ -127,7 +127,7 @@ const PAGE_SEO: Record<string, PageSeo> = {
   'label': {
     title: "Multi-Modal Annotation for Physical AI",
     description:
-      "Annotate image, video, audio, LiDAR, and multimodal datasets in DeepEdge Label using model pre-labels, human review, object tracking, and quality checks.",
+      "Annotate image, video, audio, LiDAR, and multimodal datasets with model pre-labels, human review, tracking, and quality checks before training.",
     ogImage: "/images/shared/og-logo.png",
   },
   'manufacturing': {
@@ -137,9 +137,9 @@ const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/images/shared/og-logo.png",
   },
   'market': {
-    title: "Market for Reusable Physical AI Assets",
+    title: "Reuse Physical AI Models and Datasets",
     description:
-      "Publish and reuse models, datasets, annotation templates, training pipelines, evaluation assets, and deployment blueprints in DeepEdge Market. Book a demo.",
+      "Publish and reuse models, datasets, annotation templates, training pipelines, evaluation assets, and deployment blueprints across DeepEdge projects.",
     ogImage: "/images/shared/og-logo.png",
   },
   'media-entertainment': {
@@ -155,9 +155,9 @@ const PAGE_SEO: Record<string, PageSeo> = {
     ogImage: "/images/shared/og-logo.png",
   },
   'pricing': {
-    title: "Physical AI Platform Pricing Plans",
+    title: "Physical AI Platform Pricing",
     description:
-      "Compare DeepEdge Free, Starter, Pro, and Enterprise plans, including resources, platform capabilities, compute, and enterprise services for Physical AI.",
+      "Compare DeepEdge Free, Starter, Pro, and Enterprise plans for dataset work, labeling, training, evaluation, and deployment. Start free or talk to sales.",
     ogImage: "/images/shared/og-logo.png",
   },
   'privacy-policy': {
@@ -187,37 +187,31 @@ const PAGE_SEO: Record<string, PageSeo> = {
   'train': {
     title: "Train Models on Labeled Dataset Versions",
     description:
-      "Train vision, audio, time-series, and multimodal models on labeled datasets in DeepEdge Train, with experiment tracking and fine-tuning. Book a demo.",
+      "Train vision, audio, time-series, and multimodal models on labeled datasets, track every experiment, and prepare checkpoints for evaluation.",
     ogImage: "/images/shared/og-logo.png",
   },
   'hardware': {
     title: "Evaluate Models on Target Edge Hardware",
     description:
-      "Measure latency, frame rate, memory, power, and temperature on NVIDIA Jetson, Ambarella, Qualcomm, and Intel devices before deployment. Request a test.",
+      "Measure latency, frame rate, memory, power, and temperature on NVIDIA Jetson, Ambarella, Qualcomm, and Intel devices before you choose what to ship.",
     ogImage: "/images/shared/unsplash/photo-1518770660439-4636190af475.jpg",
   },
   'services': {
     title: "Custom AI Engineering for Physical AI",
     description:
-      "Work with DeepEdge engineers on datasets, annotation, model development, optimization, and deployment. You keep ownership of the models and custom code.",
+      "Work with DeepEdge engineers on datasets, annotation, model development, optimization, and deployment. You keep the models, datasets, and custom code.",
     ogImage: "/images/shared/og-logo.png",
   },
   'services/data-annotation': {
     title: "Managed Data Annotation for Physical AI",
     description:
-      "Get human-reviewed labels delivered as training-ready datasets for image, video, audio, LiDAR, and multimodal Physical AI data. Discuss annotation scope.",
+      "Human-reviewed labels delivered as training-ready dataset versions for image, video, audio, LiDAR, and multimodal Physical AI data.",
     ogImage: "/images/shared/og-logo.png",
   },
   'voice-intelligence': {
-    title: "Audio AI for Voice Processing at the Edge",
+    title: "On-Device Voice Models for Product Teams",
     description:
-      "Build conversation understanding, intent recognition, and on-device voice models with DeepEdge when latency or privacy requires processing on the device.",
-    ogImage: "/images/shared/og-logo.png",
-  },
-  agent: {
-    title: "DeepEdge Agent for Deployable Physical AI Pipelines",
-    description:
-      "Describe the vision system you need. DeepEdge Agent scopes a deployable pipeline that sees the scene, understands what is happening, and acts. Talk to engineers.",
+      "Build conversation understanding, intent recognition, and on-device voice models when latency or privacy requires processing next to the microphone.",
     ogImage: "/images/shared/og-logo.png",
   },
 };
