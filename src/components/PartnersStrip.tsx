@@ -39,7 +39,7 @@ export default function PartnersStrip() {
     >
       <div className="de-partners-inner">
         <div className="de-partners-copy">
-          <p className="de-partners-eyebrow">Hardware</p>
+          <p className="de-partners-eyebrow">Model evaluation</p>
           <h2 id="trusted-partners-heading" className="de-partners-title">
             Evaluate the model on the hardware you will ship
           </h2>

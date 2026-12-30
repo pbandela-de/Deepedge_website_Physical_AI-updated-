@@ -356,10 +356,11 @@ export default function DeepEdgeAgentHero() {
           Build Physical{"\u00a0"}AI that runs on the hardware you ship.
         </h1>
         <p className="de-agent-hero-lead">
-          DeepEdge takes vision, audio, and time-series models from field data
-          through labeling, training, and hardware-aware evaluation, then onto a
-          cloud service or an edge device. Use the platform yourself, or bring in
-          DeepEdge engineers when the constraint is harder than a tool can solve.
+          Build deployment-ready AI pipelines directly from basic text
+          descriptions, eliminating manual coding. Convert concepts into
+          operational edge AI prototypes in minutes rather than spending months
+          in development. Bypass SDK installations, build configurations, and
+          repetitive boilerplate code.
         </p>
 
         <form className="de-agent-card" id="deepedge-agent" onSubmit={onSubmit}>

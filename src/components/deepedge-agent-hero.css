@@ -74,8 +74,15 @@
   text-align: center;
 }
 
+.de-home-hero .de-agent-hero-inner {
+  width: min(1180px, 100%);
+}
+
 .de-home-hero .de-agent-hero-title {
-  max-width: 18ch;
+  max-width: none;
+  font-size: clamp(28px, 3.35vw, 42px);
+  text-wrap: unset;
+  white-space: nowrap;
 }
 
 .de-home-hero .de-agent-hero-lead {
@@ -358,6 +365,14 @@
     left: 10px;
     right: 10px;
     bottom: 10px;
+  }
+}
+
+@media (max-width: 820px) {
+  .de-home-hero .de-agent-hero-title {
+    white-space: normal;
+    text-wrap: balance;
+    font-size: clamp(26px, 6.4vw, 34px);
   }
 }
 

@@ -13,7 +13,7 @@ interface HeroSlide {
   tab: string;
   heading: string;
   description: string;
-  lead: string;
+  lead?: string;
   points: HeroPoint[];
   buttonText?: string;
   buttonHref?: string;
@@ -25,8 +25,7 @@ interface HeroSlide {
 const SLIDES: HeroSlide[] = [
   {
     tab: "Intro",
-    heading: "One path from a saved dataset to a released model",
-    lead: "Version the data. Label and train on that version. Measure accuracy and hardware fit.",
+    heading: "Build Physical AI that runs on the hardware you ship.",
     points: [
       {
         label: "Version every dataset",
@@ -55,8 +54,8 @@ const SLIDES: HeroSlide[] = [
       },
     ],
     description:
-      "Version the data. Label and train on that version. Measure accuracy and hardware fit. Package the approved model for the runtime, memory, and chip that will run it. Release it to the cloud or to the edge.",
-    buttonText: "See the platform",
+      "DeepEdge takes vision, audio, and time-series models from field data through labeling, training, and hardware-aware evaluation, then onto a cloud service or an edge device. Use the platform yourself, or bring in DeepEdge engineers when the constraint is harder than a tool can solve.",
+    buttonText: "Learn more",
     buttonHref: "#platform",
     video: "/videos/home/hero-intro.mp4",
     poster: "/videos/home/hero-intro-poster.jpg",
@@ -72,9 +71,9 @@ const SLIDES: HeroSlide[] = [
         icon: "fa-photo-film",
       },
       {
-        label: "Keep annotations consistent",
-        detail: "Keep boxes, polygons, masks, and tracks consistent.",
-        icon: "fa-tags",
+        label: "AI accelerated annotations",
+        detail: "Use AI to speed boxes, polygons, masks, and tracks, then keep them consistent.",
+        icon: "fa-bolt",
       },
       {
         label: "Evaluate before release",
@@ -82,9 +81,9 @@ const SLIDES: HeroSlide[] = [
         icon: "fa-clipboard-check",
       },
       {
-        label: "Train detection and inspection",
-        detail: "Train detection, tracking, and inspection models on those datasets.",
-        icon: "fa-video",
+        label: "Train any CV model",
+        detail: "Train image classification, object detection, or other computer vision models.",
+        icon: "fa-brain",
       },
       {
         label: "Deploy on edge hardware or in the cloud",
@@ -567,7 +566,9 @@ export default function HeroSlider() {
               <p className="de-hero-eyebrow">
                 {i === 0 ? "Physical AI platform" : slide.tab}
               </p>
-              <p className="de-hero-lead">{slide.lead}</p>
+              {slide.lead ? (
+                <p className="de-hero-lead">{slide.lead}</p>
+              ) : null}
               <h2>{slide.heading}</h2>
               <p>{slide.description}</p>
               {slide.buttonText && (

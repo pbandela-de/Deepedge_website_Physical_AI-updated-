@@ -382,6 +382,17 @@
   display: none;
 }
 
+.de-hero-slide:first-child .de-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.de-site-body .de-hero-slider .de-hero-slide:first-child a.de-hero-cta {
+  align-self: flex-end !important;
+  margin-left: auto;
+}
+
 @media (min-width: 768px) {
   .de-hero-media {
     max-height: 430px;
@@ -472,10 +483,8 @@
   }
 
   .de-hero-content p:not(.de-hero-eyebrow):not(.de-hero-lead) {
-    display: -webkit-box;
-    -webkit-line-clamp: 4;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: block;
+    overflow: visible;
   }
 
   .de-hero-content h2 {
