@@ -4,16 +4,20 @@ Marketing site (Next.js 16, TypeScript). Content pages are migrated Elementor HT
 
 ## Quick start
 
+Requires Node.js 20 or later.
+
 ```bash
-cd deepedge-react
-cp .env.example .env   # optional; forms work without SMTP
+git clone https://github.com/pbandela-de/Deepedge_website_Physical_AI-updated-.git
+cd Deepedge_website_Physical_AI-updated-
 npm install
-npm run dev -- -p 3011
+npm run dev
 ```
 
-Open http://localhost:3011
+Open http://localhost:3000
 
-Health: `GET http://localhost:3011/api/health/` → `{ "ok": true, "service": "deepedge-web" }`
+Health: `GET http://localhost:3000/api/health/` → `{ "ok": true, "service": "deepedge-web" }`
+
+Copy `.env.example` to `.env.local` only if you need custom settings. Local `npm run dev` does not need secrets: leave `SITE_PASSWORD` empty to keep the optional Basic Auth gate off, and leave `SMTP_HOST` empty so contact forms log instead of sending mail. Never commit a filled `.env` or `.env.local`.
 
 ## Commands
 
@@ -34,6 +38,7 @@ See `.env.example`.
 | Variable | Role |
 |---|---|
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for sitemap and Open Graph |
+| `SITE_USER` / `SITE_PASSWORD` | Optional Basic Auth gate in `src/proxy.ts`. Empty `SITE_PASSWORD` turns the gate off (local default). |
 | `MAIL_TO` | Inbox for contact and job applications |
 | `MAIL_FROM` | From address (falls back to `SMTP_USER`) |
 | `SMTP_HOST` | If empty, submissions are logged and the API returns `dev: true` |
