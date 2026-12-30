@@ -311,6 +311,11 @@ export default function Header() {
             </Link>
           </div>
           <div className="de-nav-item">
+            <Link href="/agent/" className="de-nav-link">
+              Agent
+            </Link>
+          </div>
+          <div className="de-nav-item">
             <Link href="/pricing/" className="de-nav-link">
               Pricing
             </Link>
@@ -436,6 +441,9 @@ export default function Header() {
         <div className="de-mobile-menu">
           <Link href="/#platform" onClick={scrollToPlatform}>
             Platform
+          </Link>
+          <Link href="/agent/" onClick={closeAll}>
+            Agent
           </Link>
           <Link href="/pricing/" onClick={closeAll}>
             Pricing

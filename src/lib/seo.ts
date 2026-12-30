@@ -214,6 +214,12 @@ const PAGE_SEO: Record<string, PageSeo> = {
       "Build conversation understanding, intent recognition, and on-device voice models with DeepEdge when latency or privacy requires processing on the device.",
     ogImage: "/images/shared/og-logo.png",
   },
+  agent: {
+    title: "DeepEdge Agent for Deployable Physical AI Pipelines",
+    description:
+      "Describe the vision system you need. DeepEdge Agent scopes a deployable pipeline that sees the scene, understands what is happening, and acts. Talk to engineers.",
+    ogImage: "/images/shared/og-logo.png",
+  },
 };
 
 export function siteUrl(): string {

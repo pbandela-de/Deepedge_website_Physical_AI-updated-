@@ -76,7 +76,7 @@
 
 .de-agent-hero-title {
   margin: 0 auto;
-  max-width: 20ch;
+  max-width: 28ch;
   font-family: var(--de-font-sans, Montserrat, Arial, sans-serif);
   font-size: clamp(28px, 4.4vw, 48px);
   font-weight: 700;
@@ -199,6 +199,10 @@
   display: flex;
   transition: transform 0.35s ease;
   will-change: transform;
+}
+
+.de-agent-templates-track.is-instant {
+  transition: none;
 }
 
 .de-agent-templates-page {
