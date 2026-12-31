@@ -61,7 +61,7 @@ const SLIDES: HeroSlide[] = [
     poster: "/videos/home/hero-intro-poster.jpg",
   },
   {
-    tab: "Vision",
+    tab: "Computer Vision",
     heading: "Computer vision for the cameras already on site",
     lead: "Detection, tracking, and inspection models for a line, a jobsite, or a camera network.",
     points: [
@@ -93,7 +93,7 @@ const SLIDES: HeroSlide[] = [
     ],
     description:
       "Import images, turn MP4 or AVI video into frames, and train detection, tracking, and inspection models. Evaluate them before a line, a jobsite, or a camera network goes live.",
-    buttonText: "Explore Vision",
+    buttonText: "Explore CV",
     buttonHref: "#industry-showcase",
     industryTarget: "vision",
     video: "/videos/home/stage-vision.mp4",
@@ -604,7 +604,7 @@ export default function HeroSlider() {
                   <span className="de-hero-card-icon" aria-hidden="true">
                     <i className={`fas ${point.icon}`} />
                   </span>
-                  <strong>{point.label}</strong>
+                  <strong title={point.label}>{point.label}</strong>
                   <span>{point.detail}</span>
                 </li>
               ))}
